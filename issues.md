@@ -8,6 +8,17 @@ No open issues.
 
 ## Tooling notes
 
+### 2026-07-06 — git — local `main` silently diverged from `origin/main` ("ahead 170, behind 173")
+
+- **What I expected:** local `main` in the primary worktree tracks `origin/main` cleanly since nobody works directly on `main`.
+- **What happened:** `git status`/`git branch -vv` showed local `main` both ahead and behind `origin/main` by ~170 commits each — caused by `scripts/merge-all-branches.js` creating local-only merge commits in parallel with the same content being separately pushed/merged to `origin/main` via PRs and GitHub Actions. The two trails diverged in commit identity while carrying near-identical content; nobody noticed because each side looked internally consistent.
+- **Why:** no routine check ever diffed local `main` against `origin/main` directly — divergence like this is invisible unless you look for it.
+- **Next time:** run `git fetch --prune` + `git branch -vv` before any branch sync/cleanup/merge request, and if both ahead/behind are non-zero, diff the actual file trees (`git diff main origin/main --stat`) before assuming local holds real unpushed work. See `CLAUDE.md`'s Git discipline section for the added rule.
+
+### 2026-07-06 — git — commit conventions
+
+- **Next time:** check the per-repo git config before committing, and confirm any destructive git action first.
+
 ### 2026-06-12 — preview MCP — screenshots blank at non-zero scroll
 
 - **What I expected:** `preview_screenshot` captures the scrolled viewport.
