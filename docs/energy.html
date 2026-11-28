@@ -47,6 +47,13 @@
       -webkit-overflow-scrolling: touch;
       padding-bottom: 2px;
     }
+    /* Thirteen chips on one row put the last one five sideways swipes away on a
+       phone. There the row wraps and scrolls with the page: pinned, it would
+       cover a quarter of the screen. */
+    @media (max-width: 540px) {
+      .e-jumpnav { position: static; padding: 0 0 10px; border-bottom: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+      .e-jumpnav-track { flex-wrap: wrap; overflow-x: visible; gap: 6px; }
+    }
     .e-jumpnav-track::-webkit-scrollbar { height: 6px; }
     .e-jumpnav-track::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
     .e-chip {

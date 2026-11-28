@@ -1,0 +1,756 @@
+[
+  {
+    "id": "ifr-world-robotics-2026-industrial",
+    "title": "World Robotics 2026: Industrial Robots",
+    "publisher": "International Federation of Robotics",
+    "authors": [
+      "Christopher Müller (IFR Statistical Department)"
+    ],
+    "date": "2026-09-24",
+    "type": "International body",
+    "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+    "pdf_url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+    "pages": null,
+    "summary": "The IFR's annual statistics on industrial robot installations and operational stock for 2025 with forecasts to 2029. Figures here come from the free executive summary and two press releases; the full report is paid.",
+    "findings": [
+      {
+        "text": "Global installations reached 603,307 units in 2025 (+11%), a record; forecast 655,000 in 2026 and 806,000 in 2029.",
+        "quote": "2025: 603,307 units (+11%)",
+        "page": "15",
+        "pdf_page": 4
+      },
+      {
+        "text": "China installed 354,226 units in 2025 (+20%), about 59% of world installations; domestic Chinese suppliers held 55% (57% in 2024).",
+        "quote": "Their installations rose by 15%, reaching 195,000 units – a domestic market share of 55% in 2025 compared to 57% in 2024.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "The US became the second-largest market in 2025, with 38,428 units (+12%), overtaking Japan (36,219 units, -19%).",
+        "quote": "The United States surpassed Japan in 2025 to become the second largest market for industrial robots, following China.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "IFR says most humanoids remain prototypes or pilots and that industrial robots are economically superior for industrial production tasks at this stage.",
+        "quote": "Most humanoids remain prototypes or pilot-stage technologies rather than industrial-grade products.",
+        "page": "17",
+        "pdf_page": 6
+      },
+      {
+        "text": "Europe contracted 14% to 73,054 units in 2025.",
+        "quote": "experienced a weak year with a 14% contraction of robot demand down to 73,054 units",
+        "page": "15",
+        "pdf_page": 4
+      }
+    ],
+    "recommendations": [],
+    "figures": [
+      {
+        "label": "Global industrial robot installations",
+        "value": 603307,
+        "year": 2025,
+        "note": "units installed in the year, IFR World Robotics 2026"
+      },
+      {
+        "label": "Global operational stock of industrial robots",
+        "value": 5079078,
+        "year": 2025,
+        "note": "units, end of year"
+      },
+      {
+        "label": "China installations",
+        "value": 354226,
+        "year": 2025,
+        "note": "units; domestic-brand share 55%"
+      },
+      {
+        "label": "US installations",
+        "value": 38428,
+        "year": 2025,
+        "note": "units; +12%"
+      },
+      {
+        "label": "Japan installations",
+        "value": 36219,
+        "year": 2025,
+        "note": "units; -19%"
+      },
+      {
+        "label": "Republic of Korea installations",
+        "value": 30000,
+        "year": 2025,
+        "note": "units; approx, -1%"
+      },
+      {
+        "label": "Market value of industrial robot installations",
+        "value": "US$18.6bn",
+        "year": 2025,
+        "note": "+11%"
+      }
+    ],
+    "confidence": "High",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "cset-physical-ai-primer-2026",
+    "title": "Physical AI: A Primer for Policymakers on AI-Robotics Convergence",
+    "publisher": "CSET, Georgetown",
+    "authors": [
+      "John VerWey"
+    ],
+    "date": "2026-02",
+    "type": "Think tank",
+    "url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Physical-AI.pdf",
+    "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Physical-AI.pdf",
+    "pages": 35,
+    "summary": "A CSET issue brief mapping the AI-robotics supply chain and assessing relative national standing using publications, patents and investment data. It closes with a competitiveness template and a call for a policy research agenda; it has no numbered recommendations.",
+    "findings": [
+      {
+        "text": "CSET says the supply chain is non-standardized, each company using its own approach, which hampers scale and adds cost.",
+        "quote": "each robotics company is pursuing its own unique approach, meaning the supply chain of components and parts remains largely non-standardized, hampering scalability and adding cost",
+        "page": "2",
+        "pdf_page": 3
+      },
+      {
+        "text": "Hidden giants in Japan and Germany control component chokepoints; costs remain high.",
+        "quote": "Hidden giants in Japan, Germany, and elsewhere control key chokepoints in the component ecosystem.",
+        "page": "29",
+        "pdf_page": 30
+      },
+      {
+        "text": "Actual dollars and installations are industrial robots and AMRs, not humanoids; Korea and Singapore lead per-capita adoption because of economics, not directives.",
+        "quote": "While industry enthusiasm for humanoids grows, the actual dollars and unit installations consist of industrial robots and AMRs.",
+        "page": "29",
+        "pdf_page": 30
+      },
+      {
+        "text": "The robotics policy agenda is immature versus semiconductors, AI and quantum, and lacks robust datasets.",
+        "quote": "The policy agenda around robotics is immature compared to other emerging technologies like semiconductors, AI, and quantum",
+        "page": "30",
+        "pdf_page": 31
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Develop a policy research agenda to cut through hype and characterize depth of robotics adoption.",
+        "quote": "There is a need for a policy research agenda that develops mature analysis to cut through the hype, identify genuine advances, and characterize the potential depth of robotics adoption across economies.",
+        "page": "30",
+        "pdf_page": 31
+      },
+      {
+        "text": "Pursue a national-security research agenda on the gap between physical and dexterous intelligence, including tactile sensors, kinematics and real-world data.",
+        "quote": "Policies that address (in particular) the acute lack of quality tactile sensors, kinematics, and real-world data would facilitate the development and adoption of robotics in these key sectors.",
+        "page": "30",
+        "pdf_page": 31
+      }
+    ],
+    "figures": [
+      {
+        "label": "Morgan Stanley humanoid market projection cited by CSET",
+        "value": "US$5 trillion by 2050",
+        "year": 2050,
+        "note": "quoted analyst estimate, not CSET's"
+      }
+    ],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "merics-embodied-ai-china-2026",
+    "title": "Embodied AI: China's ambitious path to transform its robotics industry",
+    "publisher": "MERICS",
+    "authors": [
+      "Wendy Chang",
+      "Rebecca Arcesati",
+      "Altynay Junusova"
+    ],
+    "date": "2026-04-22",
+    "type": "Think tank",
+    "url": "https://merics.org/sites/default/files/2026-04/MER-RZ-Report-Embodied-AI-260422-Web.pdf",
+    "pdf_url": "https://merics.org/sites/default/files/2026-04/MER-RZ-Report-Embodied-AI-260422-Web.pdf",
+    "pages": 22,
+    "summary": "A MERICS China Tech Observatory report on China's humanoid and embodied-AI push, covering policy, funding, supply-chain dependence on Nvidia and Western/Japanese components, and risks. It addresses European firms rather than making a numbered recommendation list.",
+    "findings": [
+      {
+        "text": "China's humanoids are cheaper than Western ones but still too expensive; costs would need to fall at least by half for commercial viability.",
+        "quote": "For commercial viability, the costs would have to fall by at least half.",
+        "page": "3",
+        "pdf_page": 3
+      },
+      {
+        "text": "China's humanoid sector depends on Nvidia chips and software but is localizing its hardware supply chain.",
+        "quote": "The sector is dependent on Nvidia’s AI chips and software ecosystem, but rapidly localizing its hardware supply chain.",
+        "page": "3",
+        "pdf_page": 3
+      },
+      {
+        "text": "China's humanoids still lack precision and dexterity and are mostly in site-specific trials.",
+        "quote": "China’s humanoids still lack precision and dexterity and are mostly deployed in limited tasks and in site-specific trials.",
+        "page": "3",
+        "pdf_page": 3
+      },
+      {
+        "text": "Chinese EV makers' battery and sensor supply chains give them an edge entering robotics.",
+        "quote": "As the EV-makers’ supply chains already contain batteries, sensors and other components, many EV firms have added robotics to their repertoire.",
+        "page": "3",
+        "pdf_page": 3
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "European companies should monitor the supply chain for Chinese substitution of Western and Japanese components.",
+        "quote": "European companies should monitor the supply chain and be especially alert to Chinese firms working to replace components traditionally supplied by Western or Japanese manufacturers.",
+        "page": "15",
+        "pdf_page": 15
+      },
+      {
+        "text": "European observers should note collaboration between robot makers and EV/battery industries.",
+        "quote": "European observers should also take note of the strong collaboration between robotics companies and other industries, such as EV and battery-makers",
+        "page": "15",
+        "pdf_page": 15
+      }
+    ],
+    "figures": [],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "wilson-deployment-gap-2026",
+    "title": "The Deployment Gap: Why America Risks Losing the Robotics Race",
+    "publisher": "Wilson Center",
+    "authors": [
+      "Sunny Cheung"
+    ],
+    "date": "2026-07-02",
+    "type": "Think tank",
+    "url": "https://www.wilsoncenter.org/microsite/4/node/130319",
+    "pdf_url": null,
+    "pages": null,
+    "summary": "A Wilson Center analysis piece arguing that China is organizing demand for humanoids and embodied AI through state-owned enterprises, and that the US lacks a deployment system. It makes five recommendations for a US physical AI strategy. Author views only.",
+    "findings": [
+      {
+        "text": "In June 2026 MIIT and SASAC launched a nationwide initiative to move humanoids and embodied AI into real workplaces; by end of 2026 Beijing plans to identify 100+ high-value applications and build capacity to deploy humanoids at tens of thousands of units.",
+        "quote": "By the end of 2026, Beijing plans to identify more than 100 high-value applications and build the capacity to deploy humanoid robots at the scale of tens of thousands of units.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Unitree reported more than 5,500 humanoid shipments in 2025 in its IPO disclosures.",
+        "quote": "Unitree filed for a Shanghai Stock Exchange listing after reporting more than 5,500 humanoid shipments in 2025 in its IPO disclosures.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "US companies are stranded between research and scale: robots expensive, manufacturers reluctant, startups lack deployment data.",
+        "quote": "Yet companies are often stranded between research and scale.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "White House should set a national physical AI and robotics strategy with measurable deployment goals.",
+        "quote": "First, the White House should establish a national physical AI and robotics strategy spanning the relevant economic, security, infrastructure, health, and labor agencies.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Federal agencies should be early customers for robots in hazardous or labor-constrained work.",
+        "quote": "Second, federal agencies should become early customers, procuring and testing robots for hazardous-material handling, infrastructure inspection, disaster response, logistics, laboratory automation, nuclear maintenance, wildfire management, and other dangerous or labor-constrained work.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Build shared real-world testing environments at national labs, depots, ports, hospitals and factories.",
+        "quote": "Third, government should establish shared real-world testing environments.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Use milestone-based contracts, advance purchase commitments and challenge competitions.",
+        "quote": "Fourth, Washington should use milestone-based contracts, advance purchase commitments, and challenge competitions to reward improvements in reliability and cost.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Build a secure allied robotics supply chain for motors, reducers, actuators, sensors, hands and batteries.",
+        "quote": "Finally, the United States should build a secure allied robotics supply chain.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "figures": [
+      {
+        "label": "Unitree humanoid shipments",
+        "value": 5500,
+        "year": 2025,
+        "note": "'more than', per Unitree IPO disclosure as reported by the author"
+      }
+    ],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "itif-us-humanoid-industry-falling-behind-2026",
+    "title": "The U.S. Humanoid Robot Industry Is Falling Behind",
+    "publisher": "ITIF",
+    "authors": [
+      "Trelysa Long"
+    ],
+    "date": "2026-07-14",
+    "type": "Think tank",
+    "url": "https://itif.org/publications/2026/07/14/the-u-s-humanoid-robot-industry-is-falling-behind/",
+    "pdf_url": null,
+    "pages": null,
+    "summary": "A short ITIF blog comparing 2025 humanoid unit sales by company and repeating ITIF's call for a national robotics strategy. It follows ITIF's 2025 report 'A Time to Act'.",
+    "findings": [
+      {
+        "text": "Chinese firms sold about 12,868 humanoids in 2025 versus 450 by major US firms (sales not production), citing Visual Capitalist.",
+        "quote": "In total, major Chinese firms sold approximately 12,868 humanoid robots in 2025, compared to just 450 sold by major U.S. companies.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Company-level 2025 sales: Unitree 5,500, AgiBot 5,168, UBTECH 1,000; Figure AI, Agility Robotics and Tesla about 150 each.",
+        "quote": "China's Unitree sold 5,500 G1 robots, AgiBot sold 5,168 A2 robots, and UBTECH sold 1,000 Walker robots.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "US robot exports were 5.4% of total robot exports in 2022.",
+        "quote": "The United States has also fallen behind in foreign demand, with its robot exports accounting for only 5.4 percent of total robot exports in 2022.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Adopt a comprehensive national robotics strategy covering the whole ecosystem.",
+        "quote": "that strengthens U.S. competitiveness across the entire robotics ecosystem",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "A national robotics moonshot would best position the US; other options include better industry data collection, more research, support for domestic makers and faster adoption by businesses and agencies.",
+        "quote": "While large-scale investments such as a national robotics moonshot initiative would best position the United States to compete",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "figures": [
+      {
+        "label": "Humanoid units sold, major Chinese firms",
+        "value": 12868,
+        "year": 2025,
+        "note": "sales not production; Visual Capitalist data cited by ITIF"
+      },
+      {
+        "label": "Humanoid units sold, major US firms",
+        "value": 450,
+        "year": 2025,
+        "note": "Figure AI, Agility, Tesla about 150 each"
+      }
+    ],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "doshi-cfr-house-homeland-testimony-2026-03",
+    "title": "Rush Doshi's testimony on the security risks of Chinese AI and robots",
+    "publisher": "House Homeland Security Committee hearing",
+    "authors": [
+      "Rush Doshi"
+    ],
+    "date": "2026-03-17",
+    "type": "Congressional",
+    "url": "https://www.congress.gov/119/meeting/house/118982/witnesses/HHRG-119-HM08-Wstate-DoshiPhDR-20260317.pdf",
+    "pdf_url": "https://www.congress.gov/119/meeting/house/118982/witnesses/HHRG-119-HM08-Wstate-DoshiPhDR-20260317.pdf",
+    "pages": null,
+    "summary": "Written testimony to a House Homeland Security subcommittee on national-security risks of PRC robots, with six areas of policy recommendations. It is an individual's testimony, not CFR's institutional position.",
+    "findings": [
+      {
+        "text": "Chinese factories installed about 295,000 industrial robots in 2024 versus 34,000 in the US (witness's figure; IFR's later estimate for China differs).",
+        "quote": "In 2024, Chinese factories installed approximately 295,000 new indus trial robots compared to 34,000 installations in the United States",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Chinese firms made up a vast majority of an estimated 16,000 humanoids sold globally in 2025; Unitree's basic humanoid is priced near $6,000.",
+        "quote": "Chinese firms now make up a vast majority of the estimated 16,000 humanoid robots sold globally in 2025.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "None of the world's top ten industrial robotics companies is headquartered in the US.",
+        "quote": "None of the world’s top ten industrial robotics companies are headquartered in the United States.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Codify and extend the ICTS connected-device framework to cover PRC-made robots; CISA to bar PRC robots from critical infrastructure and audit deployments.",
+        "quote": "Congress should codify and significantly extend the Information and Communications Technology and Services (ICTS) executive order framework to cover PRC-manufactured robotic systems.",
+        "page": "8",
+        "pdf_page": 8
+      },
+      {
+        "text": "Prohibit federal agencies and contractors from procuring robots or AI models from companies subject to PRC national security laws.",
+        "quote": "Congress should enact legislation prohibiting federal agencies and federal contractors from procuring robotic systems or AI models developed by companies subject to PRC national security laws.",
+        "page": "9",
+        "pdf_page": 9
+      },
+      {
+        "text": "Direct CISA to require critical-infrastructure operators to inventory and report PRC-made systems and mandate security audits.",
+        "quote": "Congress should direct CISA to require operators of critical infrastructure to inventory and report all PRC-",
+        "page": "9",
+        "pdf_page": 9
+      },
+      {
+        "text": "Pursue domestic production plus 'allied scale', a common robotics market with partners such as Japan.",
+        "quote": "The answer to this dilemma is to pursue domestic production alongside “allied scale” with partners to rival China’s enormous scale in this sector.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Reform CFIUS from reactive, transaction-based to a proactive technology protection strategy covering the AI and robotics stack.",
+        "quote": "Congress should shift from a reactive, transaction-based posture to a proactive technology protection strategy that secures the entire AI and robotics stack.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "figures": [
+      {
+        "label": "China industrial robot installations (witness figure)",
+        "value": 295000,
+        "year": 2024,
+        "note": "IFR WR2025 era figure cited by witness; US 34,000"
+      },
+      {
+        "label": "Humanoids sold globally (estimate)",
+        "value": 16000,
+        "year": 2025,
+        "note": "witness's estimate, source in endnote 15"
+      }
+    ],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28",
+    "hearing_title": "Prepared statement: DeepSeek and Unitree Robotics: Examining the National Security Risks of PRC AI, Robotics, and Autonomous Technologies"
+  },
+  {
+    "id": "auvsi-robbins-house-science-testimony-2026-04",
+    "title": "AUVSI testimony, \"Robots Made in America\" hearing",
+    "publisher": "House Science Committee hearing",
+    "authors": [
+      "Michael Robbins"
+    ],
+    "date": "2026-04-21",
+    "type": "Congressional",
+    "url": "https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-RobbinsM-20260421.pdf",
+    "pdf_url": "https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-RobbinsM-20260421.pdf",
+    "pages": 14,
+    "summary": "Written testimony of AUVSI's CEO for the 21 April 2026 House hearing, with four policy priorities for Congress. The hearing charter states the US has no national robotics strategy. Industry-association testimony.",
+    "findings": [
+      {
+        "text": "AUVSI cites ITIF: only 8.3% of US manufacturing firms have incorporated robots.",
+        "quote": "The Information Technology & Innovation Foundation reports that only 8.3 percent of U.S. manufacturing firms have incorporated robots at all.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "US innovation strength is not converting to production and adoption fast enough.",
+        "quote": "The United States still has major strengths in innovation, but we are not converting those strengths into production and adoption fast enough.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Support a coordinated national strategy for robotics and physical AI with workforce development as a pillar; cites the National Robotics Commission Act.",
+        "quote": "Congress should support the development of a coordinated national strategy for robotics and physical AI that includes robust workforce development as a core pillar.",
+        "page": "12",
+        "pdf_page": 12
+      },
+      {
+        "text": "Restrict federal procurement of adversary-made uncrewed ground systems (American Security Robotics Act, H.R. 8189 / S. 4235) and humanoids (Humanoid ROBOT Act, S. 3275).",
+        "quote": "Congress should take action to address the threat posed by adversary-linked uncrewed ground vehicles, including robotics, in federal procurement.",
+        "page": "12",
+        "pdf_page": 12
+      },
+      {
+        "text": "Strengthen the US robotics industrial base and allied supply chains for sensors, batteries, rare-earth magnets and electronics.",
+        "quote": "Congress should prioritize strengthening the U.S. robotics industrial base and building secure allied supply chains for critical technologies.",
+        "page": "12",
+        "pdf_page": 12
+      },
+      {
+        "text": "Create a NIST/MEP-led national robotics adoption initiative for small and mid-sized manufacturers.",
+        "quote": "Congress should support a national robotics adoption initiative led through the National Institute of Standards and Technology (NIST) and the Manufacturing Extension Partnership",
+        "page": "13",
+        "pdf_page": 13
+      },
+      {
+        "text": "Increase funding for NIST's Manufacturing USA program including the ARM Institute.",
+        "quote": "Congress should increase funding for NIST’s Manufacturing USA program, including the ARM Institute",
+        "page": "13",
+        "pdf_page": 13
+      },
+      {
+        "text": "Continue advancing risk-based restrictions on adversary-linked technologies such as LiDAR in critical infrastructure.",
+        "quote": "Congress should continue advancing risk-based restrictions on adversary-linked technologies deployed in critical infrastructure and other sensitive environments",
+        "page": "13",
+        "pdf_page": 13
+      }
+    ],
+    "figures": [
+      {
+        "label": "US manufacturing firms using robots",
+        "value": "8.3%",
+        "year": null,
+        "note": "ITIF figure cited by AUVSI; year/definition not given in the testimony text read"
+      }
+    ],
+    "confidence": "High",
+    "captured_at": "2026-11-28",
+    "hearing_title": "Testimony: Robots Made in America: Advancing U.S. Leadership in Manufacturing and Automation"
+  },
+  {
+    "id": "carnegie-europe-general-purpose-robotics-2026",
+    "title": "Europe Is Falling Behind in General-Purpose Robotics. Here's What It Can Do to Catch Up.",
+    "publisher": "Carnegie Endowment for International Peace",
+    "authors": [
+      "Pavlo Zvenyhorodskyi"
+    ],
+    "date": "2026-03-25",
+    "type": "Think tank",
+    "url": "https://carnegieendowment.org/europe/posts/2026/03/europe-general-purpose-robotics-trade-economics",
+    "pdf_url": null,
+    "pages": null,
+    "summary": "A Carnegie commentary arguing Europe trails the US and China in complete general-purpose robot systems and that its component edge is shrinking. It proposes a goal of domestic capacity for sensitive uses and scrutiny of foreign acquisitions.",
+    "findings": [
+      {
+        "text": "About 13,000 general-purpose robots were sold globally in 2025.",
+        "quote": "General-purpose robotics is still under development, with just over 13,000 units sold globally last year.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Europe's only clear advantage is hardware, especially actuators, and Chinese acquisitions of German firms such as KUKA are narrowing it.",
+        "quote": "Europe’s only clear advantage lies in hardware.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Airbus signed a deal with China's UBTech to deploy humanoids on its production lines.",
+        "quote": "Airbus, Europe’s flagship aerospace manufacturer, recently signed a deal with China’s UBTech to deploy the firm’s humanoids on its production lines.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Ensure sufficient domestic production capacity for the most strategically sensitive uses such as government operations and critical logistics.",
+        "quote": "One idea would be to ensure Europe has sufficient capacity to produce domestic alternatives for the most strategically sensitive use cases, such as government operations or critical logistics.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Reduce structural constraints on industry (private capital access, labor rules) rather than give one-off benefits to favored firms.",
+        "quote": "A guiding principle for the European Commission and member states should be reducing structural constraints on industry, rather than granting one-off benefits to favored companies.",
+        "page": null,
+        "pdf_page": null
+      },
+      {
+        "text": "Apply heightened scrutiny to foreign acquisitions of firms making critical hardware components.",
+        "quote": "Member states should apply heightened scrutiny to foreign acquisitions of firms producing critical hardware components in sectors where Europe still holds a competitive edge.",
+        "page": null,
+        "pdf_page": null
+      }
+    ],
+    "figures": [
+      {
+        "label": "General-purpose robots sold globally",
+        "value": 13000,
+        "year": 2025,
+        "note": "'just over'; Carnegie does not give a source in the text read"
+      }
+    ],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "uscc-2026-annual-report-robotics",
+    "title": "USCC 2026 Report to Congress: the robotics passages",
+    "publisher": "U.S.-China Economic and Security Review Commission",
+    "authors": [],
+    "date": "2026-11",
+    "type": "Congressional",
+    "url": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf",
+    "pdf_url": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf",
+    "pages": null,
+    "summary": "The Commission's annual report to Congress, with 30 recommendations. Robotics appears mainly in the AI chapter (China's humanoid deployment, falling prices, and US responses) and the data chapter (training-data facilities, connected-device risk). None of the recommendations in its list names robots or embodied AI.",
+    "findings": [
+      {
+        "text": "Chinese firms Agibot, Unitree and UBTech accounted for nearly 70% of the global humanoid market share in 2025.",
+        "quote": "In 2025, Chinese humanoid robotics companies such as Agibot, Unitree, and UBTech accounted for nearly 70 percent of the global humanoid market share.",
+        "page": "77",
+        "pdf_page": 89
+      },
+      {
+        "text": "Report cites Morgan Stanley projecting Chinese humanoid sales more than quadrupling to 50,000 units in 2026, and 263,000 units by 2030, nearly eight times the projected US total.",
+        "quote": "Longer-term forecasts point to a much wider gap, where Chinese humanoid robot companies are expected to sell 263,000 units by 2030, nearly eight times the projected U.S. total.",
+        "page": "77",
+        "pdf_page": 89
+      },
+      {
+        "text": "On 8 June 2026 DOD's updated Section 1260H list added Unitree and RoboSense.",
+        "quote": "adding Unitree and RoboSense.",
+        "page": "77-78",
+        "pdf_page": 89
+      },
+      {
+        "text": "A 27 July 2026 White House-convened interagency National Security Determination said all foreign-made advanced robots pose national security and safety risks; the FCC then added them to its Covered List.",
+        "quote": "On July 27, 2026, a White House-convened interagency body issued a National Security Determination stating that all foreign-made advanced robots—including those from China—pose national security and safety risks.",
+        "page": "78",
+        "pdf_page": 90
+      },
+      {
+        "text": "The Covered List reaches the consumer market, effectively banning sales of Chinese robots in the US.",
+        "quote": "adding Unitree and RoboSense.",
+        "page": "78",
+        "pdf_page": 90
+      }
+    ],
+    "recommendations": [],
+    "figures": [
+      {
+        "label": "Chinese humanoid makers' share of global humanoid market",
+        "value": "nearly 70%",
+        "year": 2025,
+        "note": "Agibot, Unitree, UBTech; USCC citing outside source (endnote 286)"
+      },
+      {
+        "label": "Chinese humanoid sales forecast",
+        "value": 50000,
+        "year": 2026,
+        "note": "Morgan Stanley forecast cited by USCC"
+      },
+      {
+        "label": "Chinese humanoid sales forecast",
+        "value": 263000,
+        "year": 2030,
+        "note": "forecast cited by USCC, about 8x projected US total"
+      }
+    ],
+    "confidence": "High",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "cset-chinas-embodied-ai-agi-2025",
+    "title": "China's Embodied AI: A Path to AGI",
+    "publisher": "CSET, Georgetown",
+    "authors": [
+      "William C. Hannas",
+      "Huey-Meei Chang",
+      "Valentin Weber",
+      "Daniel H. Chou"
+    ],
+    "date": "2025-12",
+    "type": "Think tank",
+    "url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Embodied-AI.pdf",
+    "pdf_url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Embodied-AI.pdf",
+    "pages": 25,
+    "summary": "A CSET issue brief arguing Chinese policy and research leaders treat embodied AI as a route to AGI, backed by national and local innovation centers. It recommends monitoring and benchmarking China's progress with allies.",
+    "findings": [
+      {
+        "text": "China's embodied AI is backed by national and local policy support and large innovation centers linked to universities and tech firms in coastal cities.",
+        "quote": "This trend toward embodied AI is backed by policy support at the national and local government levels, which has led to large embodied AI innovation centers linked to top universities and tech firms being established in coastal cities and provinces.",
+        "page": "1",
+        "pdf_page": 2
+      },
+      {
+        "text": "Authors say it remains uncertain how much embodied AI research will advance AGI versus just robot functionality, and how well sim-to-real transfer works.",
+        "quote": "embodiment per se will not lead automatically to AGI",
+        "page": "21",
+        "pdf_page": 22
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Create a broad monitoring effort on China's AI progress, modeled on China's own mining of foreign technology data.",
+        "quote": "What’s needed is a broad monitoring effort—modeled, perhaps, on China’s own prodigious efforts to mine data on foreign technology",
+        "page": "21",
+        "pdf_page": 22
+      },
+      {
+        "text": "Pursue allied collaboration in monitoring China's AI progress and benchmark its claimed achievements.",
+        "quote": "allied collaboration in monitoring China’s AI progress as a basis for engagement and mitigation should also be promptly pursued",
+        "page": "22",
+        "pdf_page": 23
+      },
+      {
+        "text": "Consider broader approaches to AGI than scaling up LLMs.",
+        "quote": "consider broader approaches to AGI beyond scaling up LLMs",
+        "page": null,
+        "pdf_page": 2
+      }
+    ],
+    "figures": [],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "helper-house-science-testimony-2026-04",
+    "title": "Susan Helper's testimony, \"Robots Made in America\" hearing",
+    "publisher": "House Science Committee hearing",
+    "authors": [
+      "Susan Helper (Case Western Reserve University)"
+    ],
+    "date": "2026-04-21",
+    "type": "Congressional",
+    "url": "https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-HelperS-20260421.pdf",
+    "pdf_url": "https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-HelperS-20260421.pdf",
+    "pages": 21,
+    "summary": "Economist testimony framing robotics as a response to both manufacturing labor shortages and a competitiveness gap with China, and proposing a high-road adoption strategy with procurement, tariff phase-in and a national commission.",
+    "findings": [
+      {
+        "text": "Witness states China operates more industrial robots than the rest of the world combined, citing a coordinated industrial strategy.",
+        "quote": "China now operates more industrial robots than the rest of the world combined.",
+        "page": "4",
+        "pdf_page": 4
+      },
+      {
+        "text": "US imports of robotics came mostly from Japan, Germany and South Korea in 2024; China about 4.2% (USITC, as cited).",
+        "quote": "Imports from China are only 4.2% of total robotics imports, or $29.7million.",
+        "page": "20",
+        "pdf_page": 20
+      }
+    ],
+    "recommendations": [
+      {
+        "text": "Use federal procurement, including advance market commitments for domestically made robots.",
+        "quote": "Government procurement — including advance market commitments for domestically manufactured robotic systems — can provide the demand certainty that allows domestic manufacturers to invest confidently in capacity.",
+        "page": "19",
+        "pdf_page": 19
+      },
+      {
+        "text": "Create an expert body such as a National Commission on Robotics for policy coordination.",
+        "quote": "creation of an expert body such as the proposed National Commission on Robotics",
+        "page": "20",
+        "pdf_page": 20
+      }
+    ],
+    "figures": [
+      {
+        "label": "Share of US robotics imports from China",
+        "value": "4.2% ($29.7m)",
+        "year": 2024,
+        "note": "USITC via witness"
+      }
+    ],
+    "confidence": "Medium",
+    "captured_at": "2026-11-28",
+    "hearing_title": "Written testimony: Robots Made in America: Advancing U.S. Leadership in Manufacturing and Automation"
+  }
+]

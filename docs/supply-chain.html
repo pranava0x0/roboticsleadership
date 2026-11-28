@@ -79,7 +79,10 @@
     .stakeholder-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); margin-top: 16px; }
     .stakeholder-group { border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); padding: 16px; }
     .stakeholder-group h3 { margin: 0 0 4px; font-size: 16px; }
-    .stakeholder-group .group-sub { font-size: 12px; color: var(--text-muted); margin: 0 0 10px; }
+    .stakeholder-group .group-sub { font-size: 12px; color: var(--text-muted); margin: 0; }
+    .stakeholder-group > summary { cursor: pointer; min-height: 44px; }
+    .stakeholder-group > summary h3 { display: inline; }
+    .stakeholder-group[open] > summary { margin-bottom: 10px; }
     .entity { border-top: 1px solid var(--border); padding: 10px 0; }
     .entity:last-child { padding-bottom: 0; }
     .entity .entity-head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
@@ -521,10 +524,13 @@
         'OEMs & Demand': 'Who buys and deploys at scale.',
         'Research & Talent': 'Where the know-how comes from.',
       };
+      // Five groups stacked to 5,432px on a phone. Each ships closed there, showing
+      // its name and how many organisations it holds, and open where the grid has columns.
+      const wide = window.matchMedia('(min-width: 761px)').matches;
       document.getElementById('stakeholder-grid').innerHTML = groups.map(g => `
-        <div class="stakeholder-group">
-          <h3>${RT.escapeHTML(g.group)}</h3>
-          <p class="group-sub">${RT.escapeHTML(GROUP_SUBS[g.group] || '')}</p>
+        <details class="stakeholder-group"${wide ? ' open' : ''}>
+          <summary><h3>${RT.escapeHTML(g.group)}</h3>
+          <p class="group-sub">${RT.escapeHTML(GROUP_SUBS[g.group] || '')} ${g.entities.length} listed.</p></summary>
           ${g.entities.map(e => `
             <div class="entity">
               <div class="entity-head">
@@ -541,7 +547,7 @@
               }).join('')}</div>
             </div>
           `).join('')}
-        </div>
+        </details>
       `).join('');
     }
 
