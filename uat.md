@@ -185,3 +185,36 @@ Patterns weighed: **sticky in-page index** (used: summit, draft EO; energy had o
 - Interaction gate: all 23 tasks within unchanged budgets at 375/768/1280px (69 paths); includes detail panels, searches, jump links, source evidence and collapsed sections.
 - Full Node suite, strict validation (zero broken references), check-only static bake, Actions lint and internal-link checks pass. No dependency installs.
 - Scope: refreshed evidence and corrected claims; 91 company profiles and the older energy inventory are not fully reverified. See `data/research/refresh-2026-10-26.md`.
+
+## 2026-11-28 — Interaction pass, policy tabs, state records
+
+Total interactions from the front page (mobile / tablet / desktop). Across the 62 tasks measured both times, a phone reader spends 407 → 378; tablet 310 → 314; desktop 288 → 288.
+
+| Task | Before | After | What changed |
+|---|---|---|---|
+| Supply chain: last stakeholder group | 13 / 6 / 5 | 3 / 6 / 5 | Stakeholder groups are disclosures, closed under 761px. |
+| Supply chain: commission note | 10 / 7 / 7 | 3 / 2 / 2 | The jump chip opens the note it points at. |
+| Policies: last agency row | 11 / 10 / 12 | 4 / 11 / 12 | Each agency's program list is a disclosure, closed on phones. |
+| Policies: last executive record (Show all) | 15 / 17 / 10 | 12 / 17 / 10 | Shorter lede; sub-tabs wrap instead of scrolling sideways. |
+| Policies: first state record | 6 / 5 / 5 | 5 / 4 / 4 | Records print inside their theme with the quote in place; no table, no detail sheet. |
+| Energy: labs area | 10 / 5 / 3 | 7 / 5 / 3 | Jump chips wrap on phones. |
+| Energy: shortlist, via jump nav | 8 / 5 / 3 | 5 / 5 / 3 | Same. |
+| Supply chain: key figures, last row | 8 / 4 / 2 | 6 / 4 / 2 | Same. |
+| R&D: last benchmark, last area, BOM shares, component stack | 13, 10, 7, 8 | 12, 9, 6, 7 | Sub-tabs wrap on phones (mobile only). |
+
+New tasks: International first target 4 / 2 / 2 and last country 3 / 3 / 3; Reports first finding 4 / 2 / 2 and last report's recommendations 9 / 6 / 7; state weaponized-robot bill quote 3 / 3 / 3; last record of the last state theme 8 / 6 / 6.
+
+Costs that rose:
+
+- **Content, not layout.** The 2026-11-28 refresh put longer stories at the top: front-page tasks +1 on phones (lead and briefs are taller), and the 20th news story 7 / 4 / 4 → 10 / 8 / 7.
+- **Price of wrapping.** A wrapped chip row is taller than a scrolling one: Energy first candidate 10 → 11, R&D world models 4 → 5, supply-chain share rows 6 → 7 (phones). The wrapped sub-tab row first pushed R&D's first model row under the fold (2 → 4); phone-only spacing (tighter summary table, 13px tab labels) brought it back to 2.
+
+Unchanged and within budget: last company row with Show all 23 / 31 / 38, summit tasks 9–12, China plan tasks, HR 7334 detail 5 / 6 / 5, hearing transcript.
+
+Budgets: re-established from the full run. Where a task's cost did not change, the old budget stands (seven would otherwise have loosened by re-deriving the 15% margin).
+
+Scroll depth, saved section state cleared: policies 4.7 desktop / 5.8 phone screens (6.3 phone on 2026-11-26); every page under budget; 0 dead links, 0 broken images, no sideways overflow, 0 script errors. A browser that has opened sections before restores them, and policies then reads 15 screens: clear `details-state-*` in localStorage before measuring.
+
+Browser check of `policies.html?tab=states` at 375px and desktop: 8 themes, 30 records, each jump chip opens its theme and scrolls to it, no tap target under 44px.
+
+Left alone: the last company row behind Show all (23 on a phone; a filter or search reaches any company in 2–4), summit agenda tasks, the 20th news story (a feed, cost follows story length).
