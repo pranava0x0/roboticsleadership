@@ -84,18 +84,20 @@
   <main id="main">
     <h1 class="page-title">Robotics policy.</h1>
     <p class="page-lede">
-      Federal bills, rules and programs; state and local laws; and proposals made in reports, testimony and by officials that no government has adopted yet. Records are dated at the source.
+      Federal, state and foreign robotics policy, the reports policymakers cite, and proposals no government has adopted yet.
     </p>
-    <noscript><p class="note-block noscript-note">This page needs JavaScript to build its tables. The records it shows are in <a href="data/policies.json">policies.json</a>, <a href="data/state_policy.json">state_policy.json</a> and <a href="data/agencies.json">agencies.json</a>. These pages work without it: <a href="index.html">Front page</a>, <a href="news.html">News</a>, <a href="china.html">US vs China</a>, <a href="rd.html">R&amp;D</a> and <a href="section-232-robotics.html">Sec. 232</a>.</p></noscript>
+    <noscript><p class="note-block noscript-note">This page needs JavaScript to build its tables. The records it shows are in <a href="data/policies.json">policies.json</a>, <a href="data/state_policy.json">state_policy.json</a>, <a href="data/agencies.json">agencies.json</a>, <a href="data/intl_policy.json">intl_policy.json</a> and <a href="data/reports.json">reports.json</a>. These pages work without it: <a href="index.html">Front page</a>, <a href="news.html">News</a>, <a href="china.html">US vs China</a>, <a href="rd.html">R&amp;D</a> and <a href="section-232-robotics.html">Sec. 232</a>.</p></noscript>
     <nav class="subtab-list" data-subtabs aria-label="Policy sections">
       <a href="#panel-federal" data-subtab="federal">Federal</a>
       <a href="#panel-states" data-subtab="states">States &amp; cities</a>
+      <a href="#panel-international" data-subtab="international">International</a>
+      <a href="#panel-reports" data-subtab="reports">Reports</a>
       <a href="#panel-potential" data-subtab="potential">Potential</a>
     </nav>
 
     <section class="subtab-panel" id="panel-federal" aria-label="Federal">
     <nav class="chip-nav chip-nav-scroll" id="policy-jump" aria-label="Federal sections">
-      <a id="policy-research-jump" href="#policy-research">Hearings and source archive</a><a href="#sec-congress">Congress</a><a href="#sec-executive">Programs</a><a href="#sec-agencies">Agencies</a><a href="#sec-tax">Tax incentives</a><a href="#sec-commission">Commission</a>
+      <a id="policy-research-jump" href="#policy-research">Hearings</a><a href="#sec-congress">Congress</a><a href="#sec-executive">Programs</a><a href="#sec-agencies">Agencies</a><a href="#sec-tax">Tax incentives</a><a href="#sec-commission">Commission</a>
     </nav>
 
     <!-- Top KPIs -->
@@ -272,7 +274,7 @@
     <section class="subtab-panel" id="panel-states" aria-label="States and cities">
       <aside class="bluf" aria-label="Summary">
         <p class="bluf-body">
-          <strong>State and local rules shape robot operation and deployment.</strong> California regulates autonomous-vehicle testing and passenger service through separate permits. Pennsylvania permits qualifying delivery devices; Philadelphia is considering a delivery fee. Broad state tax incentives may also apply to robotics firms.
+          <strong>State and local rules decide where robots may operate.</strong> States license driverless vehicles and delivery robots. Massachusetts, New York and New York City have bills on weaponized or police robots, and San Mateo County would require a permit for autonomous robots at work. Each record quotes the text it describes.
         </p>
       </aside>
 
@@ -283,33 +285,7 @@
         <div class="kpi-card"><span class="kpi-label">Loading…</span><span class="kpi-value skeleton" style="height:22px;"></span></div>
       </div>
 
-      <h2 class="section-title">State policy themes</h2>
-      <div class="sp-theme-grid" id="sp-themes"></div>
-
-      <details class="collapsible-section" id="sec-onbooks" open>
-        <summary>
-          <h2 class="section-title">Already on the books</h2>
-          <p class="muted" style="font-size:13px;margin:-4px 0 10px;">State and local records tracked here.</p>
-        </summary>
-        <div class="table-wrap">
-          <table class="data-table" id="sp-onbooks-table">
-            <thead>
-              <tr>
-                <th>State</th>
-                <th>Program / law</th>
-                <th class="hide-mobile">Type</th>
-                <th class="hide-mobile">Status</th>
-                <th class="hide-mobile">Startup eligible</th>
-              </tr>
-            </thead>
-            <tbody id="sp-onbooks-tbody">
-              <tr><td colspan="5" class="muted center">Loading state records…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </details>
-
-      <div id="sp-empty" class="empty-state" hidden>No state or local records tracked yet.</div>
+      <div id="sp-body"><p class="muted">Loading state records…</p></div>
       <details class="collapsible-section" id="st-sec-commission">
         <summary>
           <h2 class="section-title">SCSP robotics commission findings</h2>
@@ -317,6 +293,17 @@
         </summary>
         <div id="st-commission-note"><p class="muted-cell">Loading…</p></div>
       </details>
+    </section>
+
+    <section class="subtab-panel" id="panel-international" aria-label="International">
+      <p class="page-lede">National robotics policy outside the United States and China: strategies, laws, funding and standards, each with its targets quoted from the source. China's plans are on <a href="china.html#sec-china-plans">US vs China</a>.</p>
+      <div id="intl-body"><p class="muted-cell">Loading the records.</p></div>
+      <p class="muted">China's national and city plans, with their targets in the original Chinese, are on <a href="china.html#sec-china-plans">US vs China</a>.</p>
+    </section>
+
+    <section class="subtab-panel" id="panel-reports" aria-label="Reports">
+      <p class="page-lede">Published reports on robotics competitiveness and policy, newest first. The SCSP commission report is indexed page by page on the <a href="scsp-summit.html#report">summit page</a>.</p>
+      <div id="reports-body"><p class="muted-cell">Loading the reports.</p></div>
     </section>
 
     <section class="subtab-panel" id="panel-potential" aria-label="Potential policies">
@@ -640,6 +627,9 @@
           'dot': 'Department of Transportation (NHTSA, FRA, FMCSA, FAA)'
         };
         
+        // On a phone each agency's list ran to ~430px (12 rows, 5,171px); it ships
+        // closed there behind a count and open where the table has room.
+        const wide = window.matchMedia('(min-width: 761px)').matches;
         rdTbody.innerHTML = rdAgencies.map(a => {
           const sub = subtextMap[a.id] || a.full_name;
           const agencyPolicies = policies.filter(p => p.agency_responsible && p.agency_responsible.includes(a.id));
@@ -662,7 +652,7 @@
               <td class="col-applications">${RT.escapeHTML(a.applications) || '—'}</td>
               <td class="col-manufacturing">${RT.escapeHTML(a.manufacturing) || '—'}</td>
               <td>
-                ${programsList ? `<ul>${programsList}</ul>` : '—'}
+                ${programsList ? `<details class="agency-programs"${wide ? ' open' : ''}><summary>${[policyItems.length ? `${policyItems.length} tracked polic${policyItems.length === 1 ? 'y' : 'ies'}` : '', noteItems.length ? `${noteItems.length} note${noteItems.length === 1 ? '' : 's'}` : ''].filter(Boolean).join(', ')}</summary><ul>${programsList}</ul></details>` : '—'}
               </td>
             </tr>
           `;
@@ -822,7 +812,22 @@
   });
   </script>
   <script>
-  document.addEventListener('DOMContentLoaded', () => RT.initSubTabs('[data-subtabs]', { param: 'tab' }));
+  // International and Reports load only when a reader opens the tab.
+  document.addEventListener('DOMContentLoaded', () => {
+    const lazy = {
+      international: { el: '#intl-body', load: () => /* on demand */ RT.loadData('intl_policy'), render: RT.renderIntlPolicy },
+      reports: { el: '#reports-body', load: () => /* on demand */ RT.loadData('reports'), render: RT.renderReports },
+    };
+    const open = (id) => {
+      const t = lazy[id];
+      if (!t || t.done) return;
+      t.done = true;
+      const el = document.querySelector(t.el);
+      t.load().then((data) => { RT.paint(el, t.render(data) || '<p class="empty-state">No records yet.</p>'); RT.applyCollapsibleState(); })
+        .catch((err) => { t.done = false; console.error(`${id} failed to load:`, err); RT.paint(el, '<p class="muted-cell">Could not load these records. Switch tabs and back to try again.</p>'); });
+    };
+    RT.initSubTabs('[data-subtabs]', { param: 'tab', onChange: open });
+  });
   </script>
   <script defer>
   document.addEventListener('DOMContentLoaded', async () => {
@@ -852,71 +857,9 @@
       </div>
     `).join('');
 
-    // ---------- Theme cards ----------
-    document.getElementById('sp-themes').innerHTML = statePolicy.map(t => {
-      const points = (t.key_points || []).map(p => `<li>${RT.escapeHTML(p)}</li>`).join('');
-      const states = (t.example_states || []).map(s => `<span class="pill outline">${RT.escapeHTML(s)}</span>`).join('');
-      const links = (t.sources || []).map(s => link(s)).join('');
-      return `
-        <article class="card sp-card">
-          <div class="row" style="gap:6px;">
-            <span class="pill dir-${RT.slug(t.direction)}">${RT.escapeHTML(t.direction)}</span>
-          </div>
-          <h3 class="card-title">${RT.escapeHTML(t.title)}</h3>
-          <p class="sp-summary">${RT.escapeHTML(t.summary)}</p>
-          ${states ? `<div class="sp-states">${states}</div>` : ''}
-          ${points || links ? `<details class="sp-more"><summary>Key points${links ? ' &amp; sources' : ''}</summary>
-            ${points ? `<ul class="sp-points">${points}</ul>` : ''}
-            ${links ? `<span class="sp-deeper-label">Go deeper</span><div class="sp-links">${links}</div>` : ''}
-          </details>` : ''}
-        </article>
-      `;
-    }).join('');
-
-    // ---------- "On the books" table ----------
-    const tbody = document.getElementById('sp-onbooks-tbody');
-    if (stateRecords.length) {
-      const sorted = RT.sortBy(stateRecords, p => p.state || '', 'asc');
-      tbody.innerHTML = sorted.map(p => `
-        <tr tabindex="0" role="link"
-            data-href="${RT.escapeHTML(p.full_text_url || RT.sourceURL((p.sources || [])[0]))}">
-          <td><strong class="mono">${RT.escapeHTML(p.state || '—')}</strong></td>
-          <td>${RT.escapeHTML(p.title)}<span class="secondary-line">${RT.escapeHTML(p.robotics_scope || '')}</span></td>
-          <td class="hide-mobile">${RT.escapeHTML(p.type || '—')}</td>
-          <td class="hide-mobile">${statusPill(p.status)}</td>
-          <td class="hide-mobile">${p.type !== 'Incentive Program' ? '—' : (p.startup_eligible ? '<span class="pill positive">Potentially eligible</span>' : '<span class="pill outline">Limited</span>')}</td>
-        </tr>
-      `).join('');
-      tbody.querySelectorAll('tr[data-href]').forEach(tr => {
-        const go = () => { window.location.href = tr.dataset.href; };
-        tr.addEventListener('click', go);
-        tr.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
-        });
-      });
-    } else {
-      tbody.innerHTML = '';
-      document.getElementById('sp-empty').hidden = false;
-    }
-
-    // ---------- helpers ----------
-    function link(s) {
-      const url = RT.sourceURL(s);
-      const label = (s && s.label) || url;
-      const external = /^https?:\/\//.test(url);
-      const attrs = external ? ' target="_blank" rel="noopener"' : '';
-      const arrow = external ? ' ↗' : ' →';
-      return `<a href="${RT.escapeHTML(url)}"${attrs}>${RT.escapeHTML(label)}${arrow}</a>`;
-    }
-    function statusPill(s) {
-      if (!s) return '';
-      const map = {
-        'Introduced': 'mixed', 'Committee': 'mixed', 'Passed House': 'positive',
-        'Passed Senate': 'positive', 'Signed': 'positive', 'In effect': 'positive',
-        'Expired': 'outline', 'Active': 'positive', 'In development': 'mixed', 'Draft': 'outline',
-      };
-      return `<span class="pill ${map[s] || 'outline'}">${RT.escapeHTML(s)}</span>`;
-    }
+    // ---------- Themes, each with its records ----------
+    RT.paint(document.getElementById('sp-body'), RT.renderStatePolicy(statePolicy, stateRecords) || '<div class="empty-state">No state or local records tracked yet.</div>');
+    RT.applyCollapsibleState();
   });
   </script>
   <script>

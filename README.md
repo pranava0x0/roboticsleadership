@@ -25,7 +25,9 @@ docs/                  static site, publish root
   data/
     companies.json     101 companies, funding rounds, deployments
     policies.json      federal bills, state incentive programs
-    state_policy.json  curated state-policy themes (delivery robots, AV, incentives, clusters, AI preemption)
+    state_policy.json  curated state-policy themes; State/City records in policies.json point at one via state_theme
+    intl_policy.json   national robotics policy outside the US and China, targets quoted from each source
+    reports.json       reports and testimony: findings, recommendations and figures, quoted with page numbers
     news.json          news + research items
     themes.json        cross-cutting narratives
     sources.json       scraper config

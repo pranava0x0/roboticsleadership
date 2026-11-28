@@ -378,7 +378,8 @@
         "url": "https://phila.legistar.com/LegislationDetail.aspx?From=RSS&FullText=1&GUID=CE66787D-5BD4-467C-8259-4E1CCF17F7C6&ID=8029006"
       }
     ],
-    "id": "phila-bill-260526-delivery"
+    "id": "phila-bill-260526-delivery",
+    "state_theme": "state-delivery-robots"
   },
   {
     "id": "rfa-coalition-launch",
@@ -446,7 +447,8 @@
         "url": "https://coag.gov/ai/"
       }
     ],
-    "id": "co-sb26-189-admt"
+    "id": "co-sb26-189-admt",
+    "state_theme": "state-ai-laws-preemption"
   },
   {
     "type": "Initiative",
@@ -1639,7 +1641,8 @@
       "policy-momentum",
       "physical-ai",
       "industrial-deployments"
-    ]
+    ],
+    "state_theme": "state-autonomous-vehicles"
   },
   {
     "id": "tx-robotics-investment",
@@ -1681,7 +1684,8 @@
     "themes": [
       "industrial-deployments",
       "policy-momentum"
-    ]
+    ],
+    "state_theme": "state-incentives-tax-credits"
   },
   {
     "id": "nist-ai-rmf",
@@ -1762,7 +1766,8 @@
     "archive_url_application": "https://web.archive.org/web/20260515100314/https://www.michiganbusiness.org/",
     "themes": [
       "policy-momentum"
-    ]
+    ],
+    "state_theme": "state-incentives-tax-credits"
   },
   {
     "id": "pa-pittsburgh-robotics",
@@ -1806,7 +1811,8 @@
       "industrial-deployments",
       "policy-momentum"
     ],
-    "archive_url": "https://web.archive.org/web/20260527195917/https://dced.pa.gov/"
+    "archive_url": "https://web.archive.org/web/20260527195917/https://dced.pa.gov/",
+    "state_theme": "state-robotics-clusters"
   },
   {
     "id": "chips-act-advanced-manufacturing",
@@ -1934,7 +1940,8 @@
     "last_updated": "2026-05-17",
     "themes": [
       "industrial-deployments"
-    ]
+    ],
+    "state_theme": "state-incentives-tax-credits"
   },
   {
     "id": "nsf-nri-3",
@@ -2187,7 +2194,8 @@
     "last_updated": "2026-09-22",
     "archive_url": "https://web.archive.org/web/20260123150850/https://esd.ny.gov/excelsior-jobs-program",
     "archive_url_application": "https://web.archive.org/web/20260123150850/https://esd.ny.gov/excelsior-jobs-program",
-    "themes": []
+    "themes": [],
+    "state_theme": "state-incentives-tax-credits"
   },
   {
     "id": "fl-hb311-autonomous-vehicles",
@@ -2230,7 +2238,8 @@
     "themes": [
       "policy-momentum",
       "physical-ai"
-    ]
+    ],
+    "state_theme": "state-autonomous-vehicles"
   },
   {
     "id": "az-eo-2018-04-av",
@@ -2276,7 +2285,8 @@
       "policy-momentum",
       "physical-ai",
       "industrial-deployments"
-    ]
+    ],
+    "state_theme": "state-autonomous-vehicles"
   },
   {
     "id": "ca-california-competes-tax-credit",
@@ -2319,7 +2329,8 @@
       "policy-momentum",
       "industrial-deployments",
       "us-supply-chain"
-    ]
+    ],
+    "state_theme": "state-incentives-tax-credits"
   },
   {
     "id": "nv-ab511-autonomous-vehicles",
@@ -2362,7 +2373,8 @@
     "themes": [
       "policy-momentum",
       "physical-ai"
-    ]
+    ],
+    "state_theme": "state-autonomous-vehicles"
   },
   {
     "id": "rd-tax-credit",
@@ -3046,5 +3058,743 @@
     ],
     "last_updated": "2026-11-23",
     "comment_deadline": "2027-02-22"
+  },
+  {
+    "id": "ma-h5444-weaponized-robots",
+    "title": "Massachusetts — H.5444, ban on weaponized robots",
+    "type": "Bill",
+    "level": "State",
+    "state": "MA",
+    "introduced_date": "2026-05-20",
+    "introduced_date_basis": "House passage; the original bill, H.1978, was filed in 2025",
+    "status": "Passed House",
+    "status_as_of": "2026-11-28",
+    "bill_number": "H.5444 (formerly H.1978, H.4637)",
+    "sponsor": "Reps. Sabadosa and Duffy",
+    "summary": "H.5444 adds G.L. c.269 s.20 making it unlawful for any person to knowingly manufacture, modify, sell, transfer, possess or operate a robotic device equipped or mounted with a weapon, with a 2.5 to 5 year state prison term for a first offense. It also bars using a robotic device to threaten, criminally harass or physically restrain a person, and exempts the US Department of Defense, the National Guard and defense contractors working within their contracts. The House passed it 155-1 on 2026-05-20 and it was referred to Senate Ways and Means on 2026-05-21; the page shows no later action.",
+    "robotics_scope": "Defines 'robotic device' as any device capable of locomotion, navigation, movement or flight operating at a distance from its operator, so it reaches legged, wheeled and aerial robots including humanoids.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://malegislature.gov/Bills/194/H5444.html",
+    "quote": "It shall be unlawful for any person to knowingly manufacture, modify, sell, transfer, possess or operate a robotic device equipped or mounted with a weapon.",
+    "quote_where": "H.5444, G.L. c.269 s.20(b)(1)",
+    "sources": [
+      {
+        "url": "https://malegislature.gov/Bills/194/H5444",
+        "label": "MA Legislature H.5444 bill history"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H5444.html",
+        "label": "MA Legislature H.5444 text"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H1978",
+        "label": "MA Legislature H.1978 original filing"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H4637",
+        "label": "MA Legislature H.4637 committee draft"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-weaponized-police-robots",
+    "tags": [
+      "weaponized-and-police-robots"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "tx-sb2807-av-authorization",
+    "title": "Texas — SB 2807, state authorization for driverless commercial vehicles",
+    "type": "Bill",
+    "level": "State",
+    "state": "TX",
+    "introduced_date": "2025-06-20",
+    "introduced_date_basis": "signed by the Governor",
+    "status": "In effect",
+    "status_as_of": "2026-11-28",
+    "bill_number": "SB 2807",
+    "sponsor": "Hagenbuch",
+    "summary": "SB 2807 amends Transportation Code ch. 545 subch. J to require a person to receive and maintain Texas DMV authorization before operating an automated motor vehicle without a human driver to carry property or passengers commercially on Texas roads. TxDMV may suspend, revoke or restrict an authorization, and DPS and local police enforce traffic laws. The Governor signed it 2025-06-20, it took effect 2025-09-01, and the authorization requirement became enforceable 2026-05-28 after TxDMV rules took effect 2026-02-27.",
+    "robotics_scope": "Covers Level 4 and Level 5 driverless vehicles (robotaxis and autonomous trucks) operated commercially, a licensing regime for autonomous ground robots on public roads.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02807F.htm",
+    "quote": "may not operate an automated motor vehicle to transport property or passengers in furtherance of a commercial enterprise on a highway or street in this state without a human driver unless: (1) the person receives and maintains authorization to operate automated motor vehicles from the department",
+    "quote_where": "SB 2807 enrolled, new Transportation Code subch. J (authorization requirement, section number not captured)",
+    "sources": [
+      {
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2807",
+        "label": "Texas Legislature Online SB 2807 history"
+      },
+      {
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02807F.htm",
+        "label": "SB 2807 enrolled text"
+      },
+      {
+        "url": "https://www.txdmv.gov/AVprogram",
+        "label": "TxDMV Automated Vehicles Regulatory Program"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-autonomous-vehicles",
+    "tags": [
+      "autonomous-vehicles"
+    ],
+    "themes": [
+      "policy-momentum",
+      "physical-ai"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ny-a399-weaponized-robots",
+    "title": "New York — A.399 / S.3133, ban on weaponized robots and drones",
+    "type": "Bill",
+    "level": "State",
+    "state": "NY",
+    "introduced_date": "2025-01-08",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "A.399 / S.3133",
+    "sponsor": "Assemblymember Clyde Vanel (with Lunsford)",
+    "summary": "A.399 would add General Business Law s.396-eeee making it unlawful for any person, including persons acting under color of law, to manufacture, modify, sell, transfer, equip, use or operate a ground robotic device or uncrewed aircraft mounted with a weapon in New York. It also bars using a robot to menace, criminally harass or physically restrain a person, with civil penalties starting at $25,000. Last Assembly action is a referral to the Codes Committee on 2026-01-07; it has not moved out of committee.",
+    "robotics_scope": "Defines 'robotic device' as a mechanical device capable of locomotion on the ground that operates at a distance from its operator based on commands, sensor data or artificial intelligence, which covers legged and humanoid robots.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A399&term=2025&Summary=Y&Actions=Y&Text=Y",
+    "quote": "It shall be unlawful for any person, whether or not acting under color of law, to manufacture, modify, sell, transfer, equip, use, or operate a robotic device or an uncrewed aircraft equipped or mounted with a weapon within the state.",
+    "quote_where": "A.399, GBL s.396-eeee subd. 2",
+    "sources": [
+      {
+        "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A399&term=2025&Summary=Y&Actions=Y&Text=Y",
+        "label": "NY Assembly A00399 summary, actions and text"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-weaponized-police-robots",
+    "tags": [
+      "weaponized-and-police-robots"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "nyc-int0871-armed-police-robots",
+    "title": "New York City — Int. 871-2026, no armed robots for the NYPD",
+    "type": "Bill",
+    "level": "City",
+    "state": "NY",
+    "introduced_date": "2026-04-30",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "Int. 871-2026",
+    "sponsor": "Council Member Jennifer Gutierrez (with Nurse, Hudson, Louis, Hanif, Restler)",
+    "summary": "Int. 871 would add Administrative Code s.14-199.3 barring the NYPD from authorizing the use, attempted use or threatened use of a robot armed with any weapon, or of a robot in any manner substantially likely to cause physical injury. A device used solely to deactivate explosives is excepted, and the law would take effect immediately. It was introduced and referred to the Committee on Public Safety on 2026-04-30; a proposed amended version 871-A is attached dated 2026-10-22, and the Council record shows no vote.",
+    "robotics_scope": "Defines 'robot' as an object or system that senses, processes and acts and is operated autonomously or remotely, which covers the NYPD's quadruped robot dogs and any humanoid.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7998392&GUID=1053E228-AFBE-4257-8D97-AF12DBD7079B&Options=ID|Text|&Search=",
+    "quote": "The department shall not authorize the use, attempted use or threatened use of a robot armed with any weapon.",
+    "quote_where": "Proposed Int. No. 871-A, s.14-199.3(b)",
+    "sources": [
+      {
+        "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7998392&GUID=1053E228-AFBE-4257-8D97-AF12DBD7079B&Options=ID|Text|&Search=",
+        "label": "NYC Council Legistar Int 0871-2026"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-weaponized-police-robots",
+    "tags": [
+      "weaponized-and-police-robots"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ca-sanmateo-county-humanoid-permit-ordinance",
+    "title": "San Mateo County, California — permit ordinance for commercial autonomous robots",
+    "type": "Regulation",
+    "level": "City",
+    "state": "CA",
+    "introduced_date": "2026-08-11",
+    "status": "Introduced",
+    "status_as_of": "2026-11-28",
+    "bill_number": null,
+    "sponsor": "Supervisor Ray Mueller",
+    "summary": "On 2026-09-15 the Board of Supervisors voted 4-0 on an ordinance requiring a permit for businesses in unincorporated county areas that use robots with cameras or sensors, operating at least partly without human control near the public or workers, and powered by rechargeable lithium-ion batteries. Applicants must supply manufacturer, safety record and recall information, an Economic Impact Assessment and a Workforce Mitigation Plan offering redeployment at equal pay, 60 days' notice plus severance, or payment of a County Automation Impact Fee into a Workforce Retraining Fund. Businesses also pay a fee to help fire agencies buy equipment and train. The county says the ordinance returns to the Board for final adoption and would take effect 30 days later.",
+    "robotics_scope": "Directly regulates commercial deployment of humanoid and other autonomous AI-controlled robots in workplaces, including displacement-mitigation requirements.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://www.smcgov.org/ceo/news/san-mateo-county-supervisors-pass-new-public-safety-worker-protections-autonomous-robots",
+    "quote": "The ordinance applies to businesses in unincorporated San Mateo County and does not prohibit the use of AI-controlled robots.",
+    "quote_where": "County press release, 2026-09-15, paragraph 2",
+    "sources": [
+      {
+        "url": "https://www.smcgov.org/ceo/news/san-mateo-county-supervisors-pass-new-public-safety-worker-protections-autonomous-robots",
+        "label": "San Mateo County press release, Sept 15, 2026"
+      }
+    ],
+    "confidence": "Medium",
+    "state_theme": "state-workforce-automation",
+    "tags": [
+      "workforce-and-warehouse"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ct-pa25-1-foreign-drone-ban",
+    "title": "Connecticut — Public Act 25-1, ban on buying and flying foreign-made drones",
+    "type": "Bill",
+    "level": "State",
+    "state": "CT",
+    "introduced_date": "2025-03-10",
+    "introduced_date_basis": "enacted",
+    "status": "In effect",
+    "status_as_of": "2026-11-28",
+    "bill_number": "PA 25-1 (HB 7066)",
+    "sponsor": null,
+    "summary": "PA 25-1 bars state agencies, municipalities and their contractors from purchasing small unmanned aircraft made or assembled by a covered foreign entity (China, Russia, entity-list persons and their affiliates) from 2026-10-01 and from operating them from 2028-10-01. The state police and emergency services department (DESPP) faces earlier dates: purchase 2025-10-01 and operation 2027-10-01. State or federal funds cannot buy these drones after those dates, with waivers for exigent circumstances, counter-drone use and criminal investigations. It also bars equipping any aircraft or drone with a deadly weapon. Enacted 2025-03-10; effective 2025-07-01.",
+    "robotics_scope": "Bans procurement and use of Chinese- and Russian-made unmanned aircraft systems, a robot category, by all state and local government bodies; it does not cover ground robots.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://prdext2.cga.ct.gov/2025/sum/pdf/2025SUM00001-R01HB-07066-SUM.pdf",
+    "quote": "Regarding drones, the act generally prohibits, beginning on varying dates, state agencies, municipalities, and those who contract with either from purchasing or using certain drones assembled or manufactured by a covered foreign entity (e.g., China or Russia) (§ 5).",
+    "quote_where": "OLR Public Act Summary PA 25-1, p.1",
+    "sources": [
+      {
+        "url": "https://prdext2.cga.ct.gov/2025/sum/pdf/2025SUM00001-R01HB-07066-SUM.pdf",
+        "label": "CT OLR Public Act Summary PA 25-1"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-foreign-procurement",
+    "tags": [
+      "foreign-adversary-procurement"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "la-hb606-act437-delivery-devices",
+    "title": "Louisiana — Act 437 of 2026 (HB 606), personal delivery devices",
+    "type": "Bill",
+    "level": "State",
+    "state": "LA",
+    "introduced_date": "2026-03-16",
+    "introduced_date_basis": "House committee vote, the earliest action on the pages read",
+    "status": "Signed",
+    "status_as_of": "2026-11-28",
+    "bill_number": "HB 606 / Act 437",
+    "sponsor": "Rep. Ryan Bourriaque",
+    "summary": "Act 437 amends R.S. 32:210 to 210.6 so that a business may operate a personal delivery device in any pedestrian or nonpedestrian area of the state if it yields to traffic, does not unreasonably interfere and follows local rules. It treats the device like a pedestrian or bicyclist, drops the night-lighting requirement, and changes local authority from prohibiting the devices to regulating them in the interest of public safety, if consistent with state law. House concurred in Senate amendments 92-0, the Senate passed it 35-0, and the Governor signed it 2026-05-29, effective that day.",
+    "robotics_scope": "Governs sidewalk and bike-lane delivery robots statewide and limits cities' ability to ban them.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474979",
+    "quote": "A business entity may operate a personal delivery device in any pedestrian or nonpedestrian area of the state, provided the device:",
+    "quote_where": "Enrolled HB 606, R.S. 32:210.3",
+    "sources": [
+      {
+        "url": "https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB606&sbi=y",
+        "label": "Louisiana Legislature HB 606 history"
+      },
+      {
+        "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474979",
+        "label": "HB 606 enrolled text"
+      },
+      {
+        "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1485001",
+        "label": "Act 437 resume digest"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-delivery-robots",
+    "tags": [
+      "delivery-robots"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ma-robobench-grants",
+    "title": "Massachusetts — RoboBench grants for shared robotics facilities",
+    "type": "Incentive Program",
+    "level": "State",
+    "state": "MA",
+    "introduced_date": "2026-08-20",
+    "introduced_date_basis": "awards announced",
+    "status": "Active",
+    "status_as_of": "2026-11-28",
+    "bill_number": null,
+    "sponsor": "Massachusetts Technology Collaborative (Innovation Institute), Healey-Driscoll administration",
+    "summary": "RoboBench is a capital grant program funded by the Mass Leads Act that pays for shared robotics infrastructure such as manufacturing facilities and testing platforms. On 2026-08-20 the administration announced $6,571,823 to four recipients: Boston University $573,381, MassRobotics $1,998,442 for a Manufacturing Implementation Center, UMass Amherst $2,000,000 to expand the NERVE Center to two campuses, and Worcester Polytechnic Institute $2,000,000 for the PracticePoint medical-robotics facility.",
+    "robotics_scope": "Directly funds robotics testing, validation and small-batch manufacturing infrastructure for startups and researchers.",
+    "estimated_budget_usd": 6571823,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://innovation.masstech.org/robobench",
+    "quote": "RoboBench is a capital grant opportunity supported by the Mass Leads Act to strengthen the state's robotics ecosystem.",
+    "quote_where": "MassTech RoboBench page, opening paragraph",
+    "sources": [
+      {
+        "url": "https://innovation.masstech.org/robobench",
+        "label": "MassTech RoboBench program page and awardees"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-robotics-clusters",
+    "tags": [
+      "incentives-and-hubs"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ma-h5576-econ-dev-robotics-25m",
+    "title": "Massachusetts — H.5576, $25 million for robotics capital grants (House text)",
+    "type": "Bill",
+    "level": "State",
+    "state": "MA",
+    "introduced_date": "2026-07-08",
+    "introduced_date_basis": "House passage",
+    "status": "Passed House",
+    "status_as_of": "2026-11-28",
+    "bill_number": "H.5576",
+    "sponsor": "House Committee on Ways and Means",
+    "summary": "The House-engrossed economic development bill includes item 7002-8084, $25,000,000 for a competitive program run by the Massachusetts Technology Park Corporation giving capital grants for robotics R&D, incubation, testing, training, workforce development and commercialization to nonprofits, universities and businesses. The House passed it 148-2 on 2026-07-08. The Senate substituted its own text (S.3178) on 2026-07-24, the House non-concurred on 2026-07-30 and both chambers appointed a conference committee; no later action appears on the page.",
+    "robotics_scope": "Appropriates state money specifically for robotics R&D, testing and workforce programs.",
+    "estimated_budget_usd": 25000000,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://malegislature.gov/Bills/194/H5576.pdf",
+    "quote": "provide capital grants to support research and development of robotics technology including, but not limited to, robotics incubation, testing, training, workforce development, research and development and commercialization activities",
+    "quote_where": "H.5576, line item 7002-8084",
+    "sources": [
+      {
+        "url": "https://malegislature.gov/Bills/194/H5576",
+        "label": "MA Legislature H.5576 bill history"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H5576.pdf",
+        "label": "H.5576 text (item 7002-8084)"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H5562",
+        "label": "MA Legislature H.5562 bill history"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-robotics-clusters",
+    "tags": [
+      "incentives-and-hubs"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ca-dmv-av-regulations-heavy-duty-2026",
+    "title": "California — DMV autonomous-vehicle rules: heavy trucks, citations and emergency geofencing",
+    "type": "Regulation",
+    "level": "State",
+    "state": "CA",
+    "introduced_date": "2026-04-28",
+    "introduced_date_basis": "rules adopted",
+    "status": "In effect",
+    "status_as_of": "2026-11-28",
+    "bill_number": null,
+    "sponsor": "California Department of Motor Vehicles",
+    "summary": "The DMV adopted rules on 2026-04-28 that remove the prohibition on autonomous vehicles of 10,001 pounds GVWR or more, so manufacturers can apply for heavy-duty AV test and deployment permits. Permit applicants must complete 50,000 miles (light-duty) or 500,000 miles (heavy-duty) of testing at each phase and file a safety case. Police can issue a Notice of AV Noncompliance for moving violations, companies must answer first responders within 30 seconds, and local officials can issue emergency geofencing directives that fleets must follow within two minutes. Some provisions took effect immediately and others phase in on dates set in the regulatory documents.",
+    "robotics_scope": "Sets the permit, safety, remote-operations and enforcement regime for driverless cars and, for the first time, driverless freight trucks in California.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://www.dmv.ca.gov/portal/news-and-media/new-autonomous-vehicle-regulations-strengthen-oversight-and-enforcement-authorize-trucks-and-transit/",
+    "quote": "Under the updated regulations, AV manufacturers may now apply for permits to test and deploy heavy-duty autonomous vehicle technology on California roadways.",
+    "quote_where": "DMV press release, 2026-04-28, paragraph 2",
+    "sources": [
+      {
+        "url": "https://www.dmv.ca.gov/portal/news-and-media/new-autonomous-vehicle-regulations-strengthen-oversight-and-enforcement-authorize-trucks-and-transit/",
+        "label": "California DMV press release, April 28, 2026"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-autonomous-vehicles",
+    "tags": [
+      "autonomous-vehicles"
+    ],
+    "themes": [
+      "policy-momentum",
+      "physical-ai"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ny-a10766-s9950-delivery-device-permit",
+    "title": "New York — A.10766 / S.9950, permits for delivery-robot operators",
+    "type": "Bill",
+    "level": "State",
+    "state": "NY",
+    "introduced_date": "2026-04-01",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "A.10766 / S.9950",
+    "sponsor": "Assemblymember Wright; Senator Martinez",
+    "summary": "The bills add Article 34-E to the Vehicle and Traffic Law defining a personal delivery device as a powered device of up to 400 pounds that transports property and can navigate with or without active human control. Operators would need a DMV permit ($50 fee) with proof of at least $100,000 general liability insurance and proposed locations, and the devices would follow pedestrian traffic rules. A mayor of a city of one million or more could set up a fee on operators to fund a delivery worker support fund. The Assembly bill was referred to Transportation on 2026-04-01 and the Senate bill was introduced 2026-04-17; the pages read show no further action.",
+    "robotics_scope": "Creates a state permit and traffic-law regime for sidewalk delivery robots, with a worker-support fee aimed at New York City.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://legislation.nysenate.gov/pdf/bills/2025/S9950",
+    "quote": "No personal delivery device operator shall operate a personal delivery device without having received a permit pursuant to this article.",
+    "quote_where": "S.9950, VTL s.1291(1)",
+    "sources": [
+      {
+        "url": "https://legislation.nysenate.gov/pdf/bills/2025/S9950",
+        "label": "NY Senate S.9950 printed text"
+      },
+      {
+        "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A10766&term=2025&Summary=Y&Actions=Y&Text=N",
+        "label": "NY Assembly A10766 summary and actions"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-delivery-robots",
+    "tags": [
+      "delivery-robots"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "mi-make-it-in-michigan-mobility-prototyping-grants",
+    "title": "Michigan — Make It in Michigan mobility prototyping grants, round three",
+    "type": "Incentive Program",
+    "level": "State",
+    "state": "MI",
+    "introduced_date": "2026-09-17",
+    "introduced_date_basis": "third-round awards announced",
+    "status": "Active",
+    "status_as_of": "2026-11-28",
+    "bill_number": null,
+    "sponsor": "Michigan Office of Future Mobility and Electrification (OFME) with Centrepolis Accelerator at Lawrence Technological University",
+    "summary": "On 2026-09-17 Michigan announced 26 awardees in the third round of the program, a combined $2 million in funding and services for air, ground and maritime mobility, autonomous systems, critical mobility components and advanced manufacturing. The program has three tracks, including Uncrewed Autonomous Systems, and across three rounds has received over 400 applications and awarded more than $5 million to 69 companies. Projects include autonomous air, ground and maritime systems and drone components.",
+    "robotics_scope": "Funds Michigan companies building autonomous ground, air and maritime systems and their components, with an explicit uncrewed-autonomous-systems track.",
+    "estimated_budget_usd": 2000000,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": true,
+    "application_url": null,
+    "full_text_url": "https://www.michigan.gov/leo/news/2026/09/17/michigan-awards-2m-to-advance-mobility-and-manufacturing-technologies-through-grant-program",
+    "quote": "The State of Michigan is announcing 26 awardees in the third round of the \"Make It in Michigan\" Mobility Prototyping Grant Program, providing a combined $2 million in funding and services to advance innovative technologies across mobility, defense, aerospace and advanced manufacturing.",
+    "quote_where": "Michigan LEO press release, 2026-09-17, first paragraph",
+    "sources": [
+      {
+        "url": "https://www.michigan.gov/leo/news/2026/09/17/michigan-awards-2m-to-advance-mobility-and-manufacturing-technologies-through-grant-program",
+        "label": "Michigan LEO press release, Sept 17, 2026"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-incentives-tax-credits",
+    "tags": [
+      "incentives-and-hubs"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ma-h3634-autonomous-vehicles",
+    "title": "Massachusetts — H.3634, license for fully autonomous vehicles",
+    "type": "Bill",
+    "level": "State",
+    "state": "MA",
+    "introduced_date": "2025-01-17",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "H.3634",
+    "sponsor": "Rep. Daniel Cahill and Rep. Natalie Blais",
+    "summary": "H.3634 would add G.L. c.90 s.19L letting a person operate a fully autonomous vehicle on Massachusetts highways without a human driver under a MassDOT autonomous operation license. It requires minimal-risk-condition capability, a law-enforcement interaction plan, and proof of at least $1 million liability coverage, and it requires a human driver on board any fully autonomous vehicle of 10,000 pounds or more. It was referred to the Transportation Committee 2025-02-27, heard 2025-06-24, and on 2026-04-06 was accompanied by a study order (H.5326).",
+    "robotics_scope": "Would create the state's first legal pathway for driverless robotaxis and small driverless delivery vehicles while keeping a driver in heavy trucks.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://malegislature.gov/Bills/194/H3634.html",
+    "quote": "A person may operate on the highways in the commonwealth a fully autonomous vehicle or a motor vehicle equipped with an automated driving system capable of performing the entire dynamic driving task with the automated driving system engaged without a human driver if the vehicle meets the following conditions",
+    "quote_where": "H.3634, Section 2",
+    "sources": [
+      {
+        "url": "https://malegislature.gov/Bills/194/H3634",
+        "label": "MA Legislature H.3634 bill history"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H3634.html",
+        "label": "MA Legislature H.3634 text"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-autonomous-vehicles",
+    "tags": [
+      "autonomous-vehicles"
+    ],
+    "themes": [
+      "policy-momentum",
+      "physical-ai"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ma-robotic-digital-twin-initiative",
+    "title": "Massachusetts — Robotic Digital Twin Initiative awards",
+    "type": "Incentive Program",
+    "level": "State",
+    "state": "MA",
+    "introduced_date": "2026-06-17",
+    "introduced_date_basis": "awards announced",
+    "status": "Active",
+    "status_as_of": "2026-11-28",
+    "bill_number": null,
+    "sponsor": "Massachusetts Technology Collaborative (Innovation Institute), Healey-Driscoll administration",
+    "summary": "On 2026-06-17 the administration awarded nearly $2 million to six Massachusetts robotics organizations, including Boston Dynamics ($494,640) and Northeastern University ($281,660), to build digital twins of robots that are made publicly available to other developers. The release says grantees will leverage more than $1.3 million in additional matching resources. Digital twins let users test robots virtually before real-world deployment.",
+    "robotics_scope": "Funds simulation models of commercial robots to lower prototyping costs for hardware developers.",
+    "estimated_budget_usd": 1932763,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://innovation.masstech.org/news/healey-driscoll-administration-awards-2-million-support-robotic-digital-twins-initiative",
+    "quote": "The funding will help accelerate commercialization pathways for robotics hardware developers by expanding access to digital twin technologies.",
+    "quote_where": "MassTech press release, 2026-06-17, paragraph 1",
+    "sources": [
+      {
+        "url": "https://innovation.masstech.org/news/healey-driscoll-administration-awards-2-million-support-robotic-digital-twins-initiative",
+        "label": "MassTech press release, June 17, 2026"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-robotics-clusters",
+    "tags": [
+      "incentives-and-hubs"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "pa-ric-physical-ai-accelerator-racp",
+    "title": "Pennsylvania — $1.5 million state grant for CMU's Physical AI Accelerator",
+    "type": "Incentive Program",
+    "level": "State",
+    "state": "PA",
+    "introduced_date": "2026-02-27",
+    "status": "Active",
+    "status_as_of": "2026-11-28",
+    "bill_number": null,
+    "sponsor": "Gov. Josh Shapiro; Redevelopment Assistance Capital Program",
+    "summary": "On 2026-02-27 Governor Shapiro announced a $1.5 million state grant from the Redevelopment Assistance Capital Program toward a 25,000 sq ft Physical AI Accelerator inside Carnegie Mellon's Robotics Innovation Center at Hazelwood Green, Pittsburgh. The grant covers construction costs; design begins in 2026 and construction is expected to finish by March 2028. The accelerator is meant to host corporate launch teams, startups and CMU researchers working on physical AI.",
+    "robotics_scope": "State capital money for a university-run robotics and physical-AI commercialization space.",
+    "estimated_budget_usd": 1500000,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://www.cmu.edu/news/stories/archives/2026/february/pennsylvania-invests-in-cmu-project-to-advance-physical-ai-innovation",
+    "quote": "The $1.5 million state grant from the Redevelopment Assistance Capital Program will support construction costs.",
+    "quote_where": "CMU news release, Feb 27, 2026",
+    "sources": [
+      {
+        "url": "https://www.cmu.edu/news/stories/archives/2026/february/pennsylvania-invests-in-cmu-project-to-advance-physical-ai-innovation",
+        "label": "CMU news release, Feb 27, 2026 (reporting the governor's announcement)"
+      }
+    ],
+    "confidence": "Medium",
+    "state_theme": "state-robotics-clusters",
+    "tags": [
+      "incentives-and-hubs"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ky-hb741-personal-delivery-devices",
+    "title": "Kentucky — HB 741, personal delivery devices",
+    "type": "Bill",
+    "level": "State",
+    "state": "KY",
+    "introduced_date": "2026-02-25",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "HB 741",
+    "sponsor": "Rep. C. Lewis",
+    "summary": "HB 741 would let a business entity operate a personal delivery device on sidewalks, crosswalks, bike lanes, shoulders and parking lots, with the rights and duties of a pedestrian or bicyclist. Devices would need an identifying number, brakes and night lights, be capped at 10 mph in pedestrian areas, 20 mph elsewhere and 500 pounds, and have a human agent able to monitor and control them. Operators need at least $100,000 general liability insurance, and local governments could not impose any tax, fee or other requirement on the devices or operators. It was introduced 2026-02-25 and sent to the House Transportation Committee on 2026-03-04; the page, updated 2026-11-16, shows no later action.",
+    "robotics_scope": "Statewide authorization for sidewalk delivery robots that would bar local taxes, fees and other requirements on them.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb741/orig_bill.pdf",
+    "quote": "A local government shall not impose any tax or fee or impose any other requirement on a personal delivery device or business entity operating a personal delivery device.",
+    "quote_where": "HB 741 as introduced, Section 1(8)",
+    "sources": [
+      {
+        "url": "https://apps.legislature.ky.gov/record/26rs/hb741.html",
+        "label": "Kentucky General Assembly HB 741 status page"
+      },
+      {
+        "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb741/orig_bill.pdf",
+        "label": "HB 741 as introduced"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-delivery-robots",
+    "tags": [
+      "delivery-robots"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ny-s10671-humanoid-robots-in-schools",
+    "title": "New York — S.10671, no AI humanoid robots as teachers",
+    "type": "Bill",
+    "level": "State",
+    "state": "NY",
+    "introduced_date": "2026-07-29",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "S.10671",
+    "sponsor": "Sen. Mayer, with Sens. Gonzalez and May",
+    "summary": "The bill adds Education Law section 3039. It requires each school district, charter school and BOCES to adopt a written policy on humanoid robots in schools, and the policy must prohibit using an AI-enabled humanoid robot in an instructional capacity, defined as leading instruction, tutoring, grading, or other duties of a certified teacher or assistant. It takes effect 90 days after becoming law. It was ordered printed and committed to the Rules Committee on 2026-07-29.",
+    "robotics_scope": "Defines a humanoid robot in state law and bars AI-enabled ones from instructional roles in schools.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://legislation.nysenate.gov/pdf/bills/2025/S10671",
+    "quote": "Each school district, charter school, and board of cooperative educational services shall adopt and implement a written policy governing the use of humanoid robots in schools.",
+    "quote_where": "Bill text, section 3039 subdivision 2",
+    "sources": [
+      {
+        "url": "https://legislation.nysenate.gov/pdf/bills/2025/S10671",
+        "label": "NY Senate bill text, S.10671"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-workforce-automation",
+    "tags": [
+      "other"
+    ],
+    "themes": [
+      "policy-momentum",
+      "physical-ai"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ny-a3719-robot-tax-act",
+    "title": "New York — A.3719, the \"robot tax act\"",
+    "type": "Bill",
+    "level": "State",
+    "state": "NY",
+    "introduced_date": "2025-01-30",
+    "status": "Committee",
+    "status_as_of": "2026-11-28",
+    "bill_number": "A.3719",
+    "sponsor": "M. of A. Burke",
+    "summary": "The bill would add Tax Law section 209-A, a corporate tax surcharge equal to the state and local wage-based taxes (income tax, unemployment insurance, local occupational taxes) tied to an employee's final year of employment, where the employee was displaced because the position was replaced by technology. Technology is defined to include machinery, AI algorithms and computer applications. It was referred to the Ways and Means Committee on introduction; later actions were not read on an official status page.",
+    "robotics_scope": "Robot-tax proposal; reaches robots only as 'machinery' among replacement technologies.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://legislation.nysenate.gov/pdf/bills/2025/A3719",
+    "quote": "This act shall be known and may be cited as the \"robot tax act\".",
+    "quote_where": "Bill text, section 1",
+    "sources": [
+      {
+        "url": "https://legislation.nysenate.gov/pdf/bills/2025/A3719",
+        "label": "NY bill text, A.3719"
+      }
+    ],
+    "confidence": "Medium",
+    "state_theme": "state-workforce-automation",
+    "tags": [
+      "workforce-and-warehouse"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
   }
 ]

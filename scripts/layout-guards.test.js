@@ -298,7 +298,7 @@ test('KPI labels wrap instead of clipping at 375px (2026-11-15, C7)', () => {
 });
 
 test('pages that are not baked tell no-JS readers where the data is (2026-11-15, C5)', () => {
-  const data = { companies: ['companies'], policies: ['policies', 'state_policy', 'agencies'], 'supply-chain': ['supply_chain'], energy: [], 'scsp-summit': ['scsp-ai-robotics-2026', 'scsp-robotics-commission-2026'] };
+  const data = { companies: ['companies'], policies: ['policies', 'state_policy', 'agencies', 'intl_policy', 'reports'], 'supply-chain': ['supply_chain'], energy: [], 'scsp-summit': ['scsp-ai-robotics-2026', 'scsp-robotics-commission-2026'] };
   for (const [page, files] of Object.entries(data)) {
     const html = read(`${page}.html`);
     const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));

@@ -249,7 +249,7 @@
     ],
     [
      "tap",
-     "#sec-commission > summary"
+     "#supply-jump a[href='#sec-commission']"
     ],
     [
      "see",
@@ -314,7 +314,7 @@
     ],
     [
      "see",
-     "#sp-onbooks-tbody tr"
+     "#sp-state-delivery-robots .plan-version .sp-quote"
     ]
    ]
   },
@@ -907,6 +907,118 @@
     [
      "see",
      "#panel-components .rd-bom:last-of-type dl"
+    ]
+   ]
+  },
+  "policy_intl_first_target": {
+   "steps": [
+    [
+     "nav",
+     "policies.html"
+    ],
+    [
+     "tap",
+     "[data-subtab='international']"
+    ],
+    [
+     "see",
+     "#intl-body .intl-targets li"
+    ]
+   ]
+  },
+  "policy_intl_last_country": {
+   "steps": [
+    [
+     "nav",
+     "policies.html"
+    ],
+    [
+     "tap",
+     "[data-subtab='international']"
+    ],
+    [
+     "tap",
+     "#intl-jump a:last-child"
+    ],
+    [
+     "see",
+     "#intl-body details.intl-country:last-of-type .intl-targets li"
+    ]
+   ]
+  },
+  "policy_report_first_finding": {
+   "steps": [
+    [
+     "nav",
+     "policies.html"
+    ],
+    [
+     "tap",
+     "[data-subtab='reports']"
+    ],
+    [
+     "see",
+     "#reports-body .report-entry .intl-targets li"
+    ]
+   ]
+  },
+  "policy_report_last_recs": {
+   "steps": [
+    [
+     "nav",
+     "policies.html"
+    ],
+    [
+     "tap",
+     "[data-subtab='reports']"
+    ],
+    [
+     "tap",
+     "#reports-body .report-entry:last-of-type > summary"
+    ],
+    [
+     "see",
+     "#reports-body .report-entry:last-of-type .intl-targets li"
+    ]
+   ]
+  },
+  "state_weaponized_bill_quote": {
+   "steps": [
+    [
+     "nav",
+     "policies.html"
+    ],
+    [
+     "tap",
+     ".subtab-list a[data-subtab=\"states\"]"
+    ],
+    [
+     "tap",
+     "#sp-jump a[href=\"#sp-state-weaponized-police-robots\"]"
+    ],
+    [
+     "see",
+     "#sp-ma-h5444-weaponized-robots .sp-quote"
+    ]
+   ]
+  },
+  "state_last_theme_last_record": {
+   "steps": [
+    [
+     "nav",
+     "policies.html"
+    ],
+    [
+     "tap",
+     ".subtab-list a[data-subtab=\"states\"]"
+    ],
+    [
+     "tap",
+     "#sp-jump a[href=\"#sp-state-robotics-clusters\"]"
+    ],
+    [
+     "see",
+     "#sp-state-robotics-clusters .plan-version:last-child .plan-src"
     ]
    ]
   }

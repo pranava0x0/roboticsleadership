@@ -941,6 +941,130 @@
       </details>`;
   }
 
+  // ---------- Policy outside the US and China (policies.html, International tab) ----------
+  // One closed <details> per country, newest instrument first, with a chip per
+  // country above them: one tap opens a country, and every target sits in the
+  // open body with its original-language quote. Money keeps its own currency;
+  // the dollar figure is an approximation and says so.
+  function intlMoney(b) {
+    if (!b || b.amount == null) return '';
+    const amount = `${Number(b.amount).toLocaleString('en-US')} ${b.currency || ''}`.trim();
+    const usd = b.usd_approx != null ? ` (about ${formatUSD(b.usd_approx)})` : '';
+    return `${amount}${usd}${b.period ? `, ${b.period}` : ''}`;
+  }
+
+  function renderIntlPolicy(records) {
+    if (!records || !records.length) return '';
+    const countries = [];
+    const by = new Map();
+    for (const r of records) {
+      if (!by.has(r.country)) { by.set(r.country, []); countries.push(r.country); }
+      by.get(r.country).push(r);
+    }
+    const src = (s) => `<a class="report-cite" href="${escapeHTML(safeURL(s.url))}" target="_blank" rel="noopener">${escapeHTML(s.label || urlHostname(s.url))}</a>`;
+    const one = (r) => `
+          <li class="plan-version" id="intl-${escapeHTML(r.id)}">
+            <p class="plan-title"><strong>${escapeHTML(r.title)}</strong>${r.title_original ? ` <span lang="${escapeHTML(r.lang || 'und')}">${escapeHTML(r.title_original)}</span>` : ''}</p>
+            <p class="plan-meta">${escapeHTML([r.issuer, r.type, r.issued_date, r.status, r.applies_from ? `applies from ${r.applies_from}` : ''].filter(Boolean).join(' · '))}</p>
+            <p class="intl-summary">${escapeHTML(r.summary)}</p>
+            ${intlMoney(r.budget) ? `<p class="intl-money"><strong>Money:</strong> ${escapeHTML(intlMoney(r.budget))}${r.budget.fx_note ? ` <span class="muted">${escapeHTML(r.budget.fx_note)}</span>` : ''}</p>` : ''}
+            ${(r.targets || []).length ? `<ul class="intl-targets">${r.targets.map((t) => `
+              <li>${escapeHTML(t.text)}${t.quote ? ` <q lang="${escapeHTML(t.quote_lang || 'en')}">${escapeHTML(t.quote)}</q>` : ''}${t.where ? ` <span class="muted">${escapeHTML(t.where)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+            <p class="plan-src">${(r.sources || []).map(src).join(' ')} <span class="muted">${(r.sources || []).some((s) => s.primary) ? '' : 'As reported in the press; the government text is not linked here. '}${r.translation === 'ours' ? 'Where a quote is not in English, the English beside it is this site\'s.' : (r.title_original ? 'Quoted from the official English translation.' : '')}</span></p>
+          </li>`;
+    const blocks = countries.map((c, i) => {
+      const rows = by.get(c).slice().sort((a, b) => (String(a.issued_date) < String(b.issued_date) ? 1 : -1));
+      return `
+      <details class="collapsible-section intl-country" id="intl-${escapeHTML(slug(c))}"${i === 0 ? ' open' : ''}>
+        <summary><h2 class="section-title">${escapeHTML(c)}</h2><p class="muted">${rows.length} record${rows.length === 1 ? '' : 's'} · latest ${escapeHTML(rows[0].issued_date || '—')}: ${escapeHTML(rows[0].title)}</p></summary>
+        <ol class="plan-versions">${rows.map(one).join('')}</ol>
+      </details>`;
+    }).join('');
+    return `
+      <nav class="chip-nav chip-nav-scroll" id="intl-jump" aria-label="Countries">${countries.map((c) => `<a href="#intl-${escapeHTML(slug(c))}">${escapeHTML(c)} <span class="muted">${by.get(c).length}</span></a>`).join('')}</nav>
+      ${blocks}`;
+  }
+
+  // ---------- Reports (policies.html, Reports tab) ----------
+  // Newest first, one closed <details> each. The summary line carries date,
+  // publisher and title; the body carries figures, findings and recommendations,
+  // each linked to its page when the report is a PDF.
+  // States & cities tab (policies.html): one block per theme from state_policy.json,
+  // holding that theme's key points and every State/City record filed under it
+  // (policies.json `state_theme`), with the quoted text in place.
+  const POLICY_STATUS_TONE = {
+    Introduced: 'mixed', Committee: 'mixed', 'Passed House': 'positive', 'Passed Senate': 'positive',
+    Signed: 'positive', 'In effect': 'positive', Expired: 'outline', Active: 'positive',
+    'In development': 'mixed', Draft: 'outline',
+  };
+  function renderStatePolicy(themes, records) {
+    const recs = (records || []).filter((r) => r.level === 'State' || r.level === 'City');
+    const list = (themes || []).map((t) => ({ t, rows: recs.filter((r) => r.state_theme === t.id) }));
+    const known = new Set((themes || []).map((t) => t.id));
+    const rest = recs.filter((r) => !known.has(r.state_theme));
+    if (rest.length) list.push({ t: { id: 'state-other', title: 'Other state and local records', summary: '', key_points: [], sources: [] }, rows: rest });
+    const groups = list.filter((g) => g.rows.length || (g.t.key_points || []).length);
+    if (!groups.length) return '';
+    const src = (s) => `<a class="report-cite" href="${escapeHTML(safeURL(sourceURL(s)))}" target="_blank" rel="noopener">${escapeHTML((s && s.label) || urlHostname(sourceURL(s)))}</a>`;
+    const one = (r) => {
+      const where = [r.level === 'City' ? `Local, ${r.state || ''}` : r.state, r.type, r.bill_number].filter(Boolean).join(' · ');
+      const extra = (r.sources || []).filter((s) => sourceURL(s) && sourceURL(s) !== r.full_text_url);
+      return `
+          <li class="plan-version" id="sp-${escapeHTML(r.id)}">
+            <p class="plan-title"><strong>${escapeHTML(r.title)}</strong></p>
+            <p class="plan-meta">${escapeHTML(where)} <span class="pill ${POLICY_STATUS_TONE[r.status] || 'outline'}">${escapeHTML(r.status || '—')}</span>${r.status_as_of ? ` <span class="tnum">as of ${escapeHTML(r.status_as_of)}</span>` : ''}${r.type === 'Incentive Program' ? ` · ${r.startup_eligible ? 'startups may qualify' : 'limited for startups'}` : ''}</p>
+            <p class="intl-summary">${escapeHTML(r.summary)}</p>
+            ${r.quote ? `<p class="sp-quote"><q>${escapeHTML(r.quote)}</q>${r.quote_where ? ` <span class="muted">${escapeHTML(r.quote_where)}</span>` : ''}</p>` : ''}
+            <p class="plan-src">${r.full_text_url ? `<a class="report-cite" href="${escapeHTML(safeURL(r.full_text_url))}" target="_blank" rel="noopener">Full text</a> ` : ''}${extra.map(src).join(' ')}</p>
+          </li>`;
+    };
+    const blocks = groups.map((g, i) => {
+      const rows = g.rows.slice().sort((a, b) => (String(a.state || '') + a.title < String(b.state || '') + b.title ? -1 : 1));
+      const places = [...new Set(rows.map((r) => r.state).filter(Boolean))];
+      return `
+      <details class="collapsible-section sp-group" id="sp-${escapeHTML(g.t.id)}"${i === 0 ? ' open' : ''}>
+        <summary><h2 class="section-title">${escapeHTML(g.t.title)}</h2><p class="muted">${rows.length} record${rows.length === 1 ? '' : 's'}${places.length ? ` · ${escapeHTML(places.join(', '))}` : ''}</p></summary>
+        ${g.t.summary ? `<p class="intl-summary">${escapeHTML(g.t.summary)}</p>` : ''}
+        ${(g.t.key_points || []).length || (g.t.sources || []).length ? `<details class="agency-programs sp-points"><summary>Key points and sources</summary>
+          ${(g.t.key_points || []).length ? `<ul class="intl-targets">${g.t.key_points.map((k) => `<li>${escapeHTML(k)}</li>`).join('')}</ul>` : ''}
+          ${(g.t.sources || []).length ? `<p class="plan-src">${g.t.sources.map(src).join(' ')}</p>` : ''}
+        </details>` : ''}
+        ${rows.length ? `<ol class="plan-versions">${rows.map(one).join('')}</ol>` : ''}
+      </details>`;
+    }).join('');
+    return `
+      <nav class="chip-nav chip-nav-scroll" id="sp-jump" aria-label="State policy themes">${groups.map((g) => `<a href="#sp-${escapeHTML(g.t.id)}">${escapeHTML(g.t.short || g.t.title)} <span class="muted">${g.rows.length}</span></a>`).join('')}</nav>
+      ${blocks}`;
+  }
+
+  function renderReports(reports) {
+    if (!reports || !reports.length) return '';
+    const sorted = reports.slice().sort((a, b) => (String(a.date) < String(b.date) ? 1 : -1));
+    const page = (r, x) => {
+      if (!x.page && !x.pdf_page) return '';
+      const label = `p. ${x.page || x.pdf_page}`;
+      return r.pdf_url && x.pdf_page
+        ? ` <a class="report-cite" href="${escapeHTML(safeURL(`${r.pdf_url}#page=${x.pdf_page}`))}" target="_blank" rel="noopener">${escapeHTML(label)}</a>`
+        : ` <span class="muted">${escapeHTML(label)}</span>`;
+    };
+    const quoted = (r, list) => list.map((x) => `
+              <li>${escapeHTML(x.text)}${x.quote ? ` <q>${escapeHTML(x.quote)}</q>` : ''}${page(r, x)}</li>`).join('');
+    const types = [...new Set(sorted.map((r) => r.type).filter(Boolean))];
+    return `
+      <p class="muted reports-count">${sorted.length} reports, ${escapeHTML(sorted[sorted.length - 1].date.slice(0, 4))}–${escapeHTML(sorted[0].date.slice(0, 4))}: ${types.map((t) => `${sorted.filter((r) => r.type === t).length} ${escapeHTML(t.toLowerCase())}`).join(', ')}. Findings and recommendations are each report's own, quoted from it.</p>
+      ${sorted.map((r, i) => `
+      <details class="collapsible-section report-entry" id="report-${escapeHTML(r.id)}"${i === 0 ? ' open' : ''}>
+        <summary><h2 class="section-title">${escapeHTML(r.title)}</h2><p class="muted">${escapeHTML([r.date, r.publisher, r.type, (r.recommendations || []).length ? `${r.recommendations.length} recommendation${r.recommendations.length === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · '))}</p></summary>
+        <p class="intl-summary">${escapeHTML(r.summary)}</p>
+        ${r.hearing_title ? `<p class="muted">Filed as: ${escapeHTML(r.hearing_title)}</p>` : ''}
+        ${(r.figures || []).length ? `<div class="table-wrap"><table class="data-table report-figs"><thead><tr><th>Figure</th><th>Value</th><th>Year</th></tr></thead><tbody>${r.figures.map((f) => `
+          <tr><td>${escapeHTML(f.label)}${f.note ? `<span class="secondary-line">${escapeHTML(f.note)}</span>` : ''}</td><td class="tnum">${escapeHTML(typeof f.value === 'number' ? f.value.toLocaleString('en-US') : String(f.value))}</td><td class="tnum">${escapeHTML(String(f.year || '—'))}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        ${(r.findings || []).length ? `<h3 class="plans-h">Findings</h3><ul class="intl-targets">${quoted(r, r.findings)}</ul>` : ''}
+        ${(r.recommendations || []).length ? `<h3 class="plans-h">Recommendations</h3><ul class="intl-targets">${quoted(r, r.recommendations)}</ul>` : ''}
+        <p class="plan-src"><a class="report-cite" href="${escapeHTML(safeURL(r.url))}" target="_blank" rel="noopener">Report page</a>${r.pdf_url ? ` <a class="report-cite" href="${escapeHTML(safeURL(r.pdf_url))}" target="_blank" rel="noopener">PDF</a>` : ''}${r.authors && r.authors.length ? ` <span class="muted">${escapeHTML(r.authors.join(', '))}</span>` : ''}</p>
+      </details>`).join('')}`;
+  }
+
   function renderUnitreeRows(uc) {
     const rows = (uc.unitree_case && uc.unitree_case.rows) || [];
     return rows.map((r) => `
@@ -1799,6 +1923,9 @@
     renderChinaSections,
     renderChinaPlans,
     renderOpenComments,
+    renderIntlPolicy,
+    renderReports,
+    renderStatePolicy,
     renderUnitreeRows,
     chinaMethodNote,
     computeKPIs,
