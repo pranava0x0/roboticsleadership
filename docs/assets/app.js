@@ -533,12 +533,19 @@
   function openAround(el) {
     for (let d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
   }
-  function revealHashTarget() {
+  function revealHashTarget(within) {
     if (!loadHashPending) return false;
     const el = document.getElementById(loadHash);
     if (!el) return false; // a later paint may still create it
+    // A page that paints one container late passes it, so a hash aimed elsewhere on
+    // the page is not consumed (or scrolled to) by that container's paint.
+    if (within && !within.contains(el)) return false;
     loadHashPending = false;
     openAround(el);
+    // A target in an unselected sub-tab panel cannot be scrolled to until its tab opens.
+    const panel = el.closest('[role="tabpanel"][hidden]');
+    const tab = panel && document.getElementById(panel.getAttribute('aria-labelledby'));
+    if (tab) tab.click();
     const go = () => el.scrollIntoView();
     go();
     // Web fonts reflow tall pages; a scroll taken before they load can land short.

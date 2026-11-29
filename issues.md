@@ -4,6 +4,20 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-11-28 — policies.html — shared links to a country, state theme or state record landed at the top — Fixed
+- **Area:** `docs/policies.html` (lazy International/Reports tabs, state themes), `docs/assets/app.js` (`revealHashTarget`).
+- **Description:** A URL a country chip produces, such as `policies.html?tab=international#intl-japan`, opened the right tab but did not scroll to the country on reload or when shared. State theme and record anchors (`#sp-...`) had the same fault. Found in review of PR 326.
+- **Root cause:** code bug. `initSubTabs` looks the fragment up at load, before the tab's fetch (or the page's own data load) has created the target, and nothing looked again after the paint.
+- **Fix:** both paint paths call `RT.revealHashTarget(container)` after `applyCollapsibleState`. `revealHashTarget` takes an optional container, so a hash aimed elsewhere on the page is not consumed by a late paint, and it opens the sub-tab a hidden target sits in (`policies.html#sp-state-weaponized-police-robots` now opens the States tab).
+- **Regression tests:** `layout-guards.test.js` (policies reveals after each late paint).
+
+### 2026-11-28 — policies.html — an open program list's summary shrank to 28px on phones — Fixed
+- **Area:** `docs/assets/styles.css` (`.agency-programs[open] > summary`).
+- **Description:** Opening an agency's program list or a state theme's "Key points and sources" shrank the control that closes it from 44px to 28px. Found in review of PR 326.
+- **Root cause:** code bug. The 28px rule was written to save height in the desktop agencies table and was not scoped to desktop.
+- **Fix:** the rule sits inside `@media (hover: hover) and (pointer: fine)`; a touch screen keeps 44px in both states (measured 44 / 44 on a phone, 44 / 28 on desktop).
+- **Regression tests:** `layout-guards.test.js` (same test).
+
 ### 2026-11-24 — news data — eight stories were stored twice under different ids — Fixed
 - **Area:** `scripts/scraper-news.js` (`makeId`), `docs/data/news.json`, `scripts/validate.js`.
 - **Description:** Eight `source_url`s each had two news records: five Robot Report RSS items with ids differing only in the trailing number (`rss-hirebotics-adds-line-tracking-715` / `-455`), and three scraped records next to the curated record for the same story (`hn-49719258` beside `ubtech-liuzhou-humanoid-factory-2026-09`). Each showed twice in the news feed and its counts.

@@ -1322,7 +1322,11 @@ a.kpi-card:hover {
   #executive-table td .secondary-line { -webkit-line-clamp: 1; line-clamp: 1; }
 }
 .agency-programs > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: 13px; color: var(--text-muted); }
-.agency-programs[open] > summary { min-height: 28px; }
+/* An open list in a desktop table cell does not need a finger-sized row; a touch
+   screen keeps the 44px target in both states (review of PR 326). */
+@media (hover: hover) and (pointer: fine) {
+  .agency-programs[open] > summary { min-height: 28px; }
+}
 
 /* ============================================================
    Detail panel — bottom sheet on mobile, side panel on desktop

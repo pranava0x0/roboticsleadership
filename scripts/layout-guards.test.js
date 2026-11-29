@@ -270,6 +270,22 @@ test('hash links to rendered or collapsed targets open and land (2026-11-15, C2)
   assert(/plansPainted\.then\(\(\) => RT\.revealHashTarget\(\)\)/.test(read('china.html')), 'china.html reveals before its plans paint');
 });
 
+test('policies reveals a hash target after each late paint, and open disclosures keep a 44px target on touch (review, PR #326)', () => {
+  const pol = read('policies.html');
+  // International and Reports paint after a fetch; the state themes paint after the page's own data loads.
+  assert(/RT\.applyCollapsibleState\(\); RT\.revealHashTarget\(el\);/.test(pol), 'the lazy tabs no longer reveal a #target after painting');
+  assert(/RT\.applyCollapsibleState\(\);\s*\/\/[^\n]*\n\s*RT\.revealHashTarget\(document\.getElementById\('sp-body'\)\);/.test(pol), 'the state themes no longer reveal a #target after painting');
+  const app = read('assets/app.js');
+  assert(/if \(within && !within\.contains\(el\)\) return false;\s*loadHashPending = false;/.test(app), 'a container paint may consume a hash aimed elsewhere on the page');
+  assert(/el\.closest\('\[role="tabpanel"\]\[hidden\]'\)/.test(app), 'a target in an unselected sub-tab panel no longer opens its tab');
+  // The 28px open summary is a desktop-table saving only; unscoped, it shrinks the tap target a phone uses to close the list.
+  const css = read('assets/styles.css');
+  const shrink = css.indexOf('.agency-programs[open] > summary { min-height: 28px; }');
+  assert(shrink > 0, 'the open-summary rule moved; update this guard');
+  assert(/@media \(hover: hover\) and \(pointer: fine\) \{\s*$/.test(css.slice(0, shrink)), 'the 28px open summary applies to touch screens');
+  assert(/\.agency-programs > summary \{[^}]*min-height: 44px/.test(css), 'disclosure summaries lost their 44px touch target');
+});
+
 test('a malformed #fragment cannot stop app.js (2026-11-16 review: index.html#50% left window.RT undefined on every page)', () => {
   const app = read('assets/app.js');
   assert(/function safeDecode\(s\) \{\s*try \{ return decodeURIComponent\(s\); \} catch \(e\) \{ return s; \}/.test(app), 'safeDecode is missing or no longer catches');

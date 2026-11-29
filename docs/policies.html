@@ -823,7 +823,7 @@
       if (!t || t.done) return;
       t.done = true;
       const el = document.querySelector(t.el);
-      t.load().then((data) => { RT.paint(el, t.render(data) || '<p class="empty-state">No records yet.</p>'); RT.applyCollapsibleState(); })
+      t.load().then((data) => { RT.paint(el, t.render(data) || '<p class="empty-state">No records yet.</p>'); RT.applyCollapsibleState(); RT.revealHashTarget(el); })
         .catch((err) => { t.done = false; console.error(`${id} failed to load:`, err); RT.paint(el, '<p class="muted-cell">Could not load these records. Switch tabs and back to try again.</p>'); });
     };
     RT.initSubTabs('[data-subtabs]', { param: 'tab', onChange: open });
@@ -860,6 +860,8 @@
     // ---------- Themes, each with its records ----------
     RT.paint(document.getElementById('sp-body'), RT.renderStatePolicy(statePolicy, stateRecords) || '<div class="empty-state">No state or local records tracked yet.</div>');
     RT.applyCollapsibleState();
+    // policies.html?tab=states#sp-<theme or record>: the target exists only now.
+    RT.revealHashTarget(document.getElementById('sp-body'));
   });
   </script>
   <script>
