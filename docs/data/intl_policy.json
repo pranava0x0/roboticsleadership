@@ -31,10 +31,10 @@
         "where": "Annex I, Part A list"
       },
       {
-        "text": "Autonomous mobile machinery must carry a remote supervisory function that can only stop, start or move the machine to a safe state.",
-        "quote": "The supervisory function shall only allow actions to stop and to start remotely the machinery or related product or move it to a safe position and a safe state to avoid causing other risks.",
+        "text": "Where relevant, autonomous mobile machinery must have a supervisory function for its autonomous mode. That function may only stop or start the machine remotely, or move it to a safe position and state.",
+        "quote": "Where relevant, autonomous mobile machinery or related products shall have a supervisory function specific to the autonomous mode. This function shall allow the supervisor to remotely receive information from the machinery. The supervisory function shall only allow actions to stop and to start remotely the machinery or related product or move it to a safe position and a safe state to avoid causing other risks.",
         "quote_lang": "en",
-        "where": "Annex III, section on autonomous mobile machinery"
+        "where": "Annex III, section 3.2.4 (Supervisory function)"
       }
     ],
     "budget": null,
