@@ -42,6 +42,24 @@ test('every quotation is in the saved source text', () => {
   assert.deepEqual(missing, [], `quotations absent from raw/:\n  ${missing.join('\n  ')}`);
 });
 
+// A copied quotation is in the source, so the test above passes it, while it supports a
+// different claim (review of PR 326: the FCC Covered List finding carried the 1260H quote).
+test('no two findings, recommendations or targets in one record share a quotation', () => {
+  const repeated = [];
+  const check = (id, items) => {
+    const seen = new Set();
+    for (const x of items) {
+      if (!x.quote) continue;
+      const q = squash(x.quote);
+      if (seen.has(q)) repeated.push(`${id}: ${x.quote.slice(0, 60)}`);
+      seen.add(q);
+    }
+  };
+  for (const r of reports) check(r.id, [...r.findings, ...r.recommendations]);
+  for (const r of intl) check(r.id, r.targets);
+  assert.deepEqual(repeated, [], `the same quotation backs two claims:\n  ${repeated.join('\n  ')}`);
+});
+
 test('a record with no primary source is not rated High', () => {
   for (const r of intl) if (!r.sources.some((s) => s.primary)) assert.notEqual(r.confidence, 'High', `${r.id} is press-sourced and rated High`);
 });
