@@ -120,6 +120,48 @@ const SCHEMAS = {
       }
     },
   },
+  // intl_policy.json — national robotics policy outside the US and China (policies.html, International tab).
+  intl_policy: {
+    required: ['id', 'country', 'issuer', 'title', 'type', 'issued_date', 'status', 'summary', 'targets', 'translation', 'sources', 'confidence', 'captured_at'],
+    types: { targets: 'array', sources: 'array' },
+    custom: (rec, addError) => {
+      const types = ['Strategy', 'Law', 'Regulation', 'Funding programme', 'Standard', 'Alliance'];
+      if (!types.includes(rec.type)) addError(`type "${rec.type}" not in {${types.join(', ')}}`);
+      if (!['official', 'ours'].includes(rec.translation)) addError(`translation "${rec.translation}" not in {official, ours}`);
+      if (!['High', 'Medium'].includes(rec.confidence)) addError(`confidence "${rec.confidence}" not in {High, Medium}: a Low record stays in the research folder`);
+      if (!/^\d{4}(-\d{2}){0,2}$/.test(String(rec.issued_date))) addError(`issued_date "${rec.issued_date}" is not YYYY, YYYY-MM or YYYY-MM-DD`);
+      if (rec.title_original && !rec.lang) addError('title_original needs lang, or the page cannot mark its language');
+      if (!Array.isArray(rec.sources) || rec.sources.length === 0) addError('record has no sources[]');
+      (rec.sources || []).forEach((s, i) => {
+        if (!s || !/^https:\/\//.test(String(s.url)) || typeof s.primary !== 'boolean') addError(`sources[${i}] needs an https url and a boolean primary`);
+      });
+      if (!Array.isArray(rec.targets) || rec.targets.length === 0) addError('record has no targets[]: a policy with nothing quoted from it is not ready');
+      (rec.targets || []).forEach((t, i) => {
+        if (!t || !t.text) addError(`targets[${i}] has no text`);
+        if (t && t.quote && !t.quote_lang) addError(`targets[${i}] has a quote and no quote_lang`);
+      });
+      if (rec.budget && (typeof rec.budget.amount !== 'number' || !rec.budget.currency)) addError('budget needs a numeric amount and a currency');
+    },
+  },
+  // reports.json — published reports and testimony (policies.html, Reports tab).
+  reports: {
+    required: ['id', 'title', 'publisher', 'date', 'type', 'url', 'summary', 'findings', 'recommendations', 'figures', 'confidence', 'captured_at'],
+    types: { findings: 'array', recommendations: 'array', figures: 'array' },
+    custom: (rec, addError) => {
+      const types = ['Government', 'Congressional', 'Think tank', 'Industry association', 'International body', 'Market research'];
+      if (!types.includes(rec.type)) addError(`type "${rec.type}" not in {${types.join(', ')}}`);
+      if (!['High', 'Medium'].includes(rec.confidence)) addError(`confidence "${rec.confidence}" not in {High, Medium}`);
+      if (!/^\d{4}(-\d{2}){0,2}$/.test(String(rec.date))) addError(`date "${rec.date}" is not YYYY, YYYY-MM or YYYY-MM-DD`);
+      if (!/^https:\/\//.test(String(rec.url))) addError('url must be https');
+      const items = [...(rec.findings || []), ...(rec.recommendations || [])];
+      if (items.length === 0) addError('report has no findings or recommendations');
+      items.forEach((x, i) => {
+        if (!x || !x.text) addError(`item ${i} has no text`);
+        if (x && x.pdf_page != null && !Number.isInteger(x.pdf_page)) addError(`item ${i} pdf_page must be an integer: it becomes #page= in a link`);
+        if (x && x.pdf_page != null && !rec.pdf_url) addError(`item ${i} has a pdf_page and the report has no pdf_url`);
+      });
+    },
+  },
   state_policy: {
     required: ['id', 'title', 'summary', 'direction', 'sources'],
     types: {
@@ -587,8 +629,16 @@ function checkCrossRefs() {
   companies.forEach((c) => {
     check(c, 'company', 'themes', T);
   });
+  // A State or City record prints on policies.html inside its state_policy.json theme; one
+  // with no theme, or a renamed one, would drop into an "Other" block nobody curated.
+  let stateThemes = null;
+  try { stateThemes = new Set(JSON.parse(readFileSync(resolve(DATA_DIR, 'state_policy.json'), 'utf8')).map((t) => t.id)); } catch { /* reported by the file's own schema check */ }
   policies.forEach((p) => {
     check(p, 'policy', 'themes', T);
+    if (stateThemes && (p.level === 'State' || p.level === 'City') && !stateThemes.has(p.state_theme)) {
+      errs.push(`policy "${p.id}" → state_theme "${p.state_theme}" is not a theme id in state_policy.json`);
+    }
+    if (p.quote && !p.quote_where) errs.push(`policy "${p.id}" → has a quote and no quote_where`);
     if (p.agency_responsible) {
       if (!Array.isArray(p.agency_responsible)) {
         errs.push(`policy "${p.id}" → agency_responsible should be an array`);
@@ -610,7 +660,7 @@ function main() {
   const requested = args.find((a) => !a.startsWith('--'));
   const files = requested
     ? [requested]
-    : ['companies', 'policies', 'news', 'themes', 'sources', 'agencies', 'state_policy', 'supply_chain', 'us_china', 'rd'];
+    : ['companies', 'policies', 'news', 'themes', 'sources', 'agencies', 'state_policy', 'intl_policy', 'reports', 'supply_chain', 'us_china', 'rd'];
 
   if (allowUncurated) {
     console.log('⚠ --allow-uncurated: curation gate OFF (shape checks only). Deploy validation still enforces it.\n');

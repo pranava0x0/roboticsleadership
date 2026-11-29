@@ -155,7 +155,7 @@ test('policy is one page with Federal, States and Potential sub-tabs; removed pa
   assert(!dup.length, `duplicate ids after merging the States page: ${dup.join(', ')}`);
   for (const f of readdirSync(resolve(ROOT, 'docs')).filter((n) => n.endsWith('.html'))) {
     const page = read(f);
-    const bad = page.match(/href="(states|themes|physical-ai-action-plan)\.html/);
+    const bad = page.match(/href="(states|themes)\.html/);
     assert(!bad, `${f} still links to ${bad && bad[1]}.html`);
   }
 });
@@ -180,10 +180,16 @@ test('front page carries every theme, with figures and sources', () => {
   assert(read('index.html').includes('id="themes"'), 'index.html lost the #themes anchor news.html links to');
 });
 
-test('energy: Project Prime Mover ships collapsed, and print opens it', () => {
-  // Always-visible draft RFI pushed energy.html to 14.4 phone screens (budget 15).
+test('energy: the scroll-spy moves the chip strip sideways, never the page', () => {
+  // Under 540px the jump nav wraps and is not sticky. scrollIntoView on the
+  // active chip scrolled the page back up to it whenever a section changed.
   const html = read('energy.html');
-  assert(/<details class="collapsible-section e-section" id="prime-mover"(?![^>]*\bopen\b)/.test(html), 'prime-mover is not a closed details');
+  assert(!html.includes('.scrollIntoView('), 'energy.html calls scrollIntoView again');
+  assert(/navEl\.scrollWidth > navEl\.clientWidth/.test(html), 'energy scroll-spy lost its overflow check');
+});
+
+test('energy: collapsed sections still open for print', () => {
+  const html = read('energy.html');
   assert(/beforeprint/.test(html) && /afterprint/.test(html), 'energy.html lost its print handler for collapsed sections');
 });
 
@@ -270,6 +276,22 @@ test('hash links to rendered or collapsed targets open and land (2026-11-15, C2)
   assert(/plansPainted\.then\(\(\) => RT\.revealHashTarget\(\)\)/.test(read('china.html')), 'china.html reveals before its plans paint');
 });
 
+test('policies reveals a hash target after each late paint, and open disclosures keep a 44px target on touch (review, PR #326)', () => {
+  const pol = read('policies.html');
+  // International and Reports paint after a fetch; the state themes paint after the page's own data loads.
+  assert(/RT\.applyCollapsibleState\(\); RT\.revealHashTarget\(el\);/.test(pol), 'the lazy tabs no longer reveal a #target after painting');
+  assert(/RT\.applyCollapsibleState\(\);\s*\/\/[^\n]*\n\s*RT\.revealHashTarget\(document\.getElementById\('sp-body'\)\);/.test(pol), 'the state themes no longer reveal a #target after painting');
+  const app = read('assets/app.js');
+  assert(/if \(within && !within\.contains\(el\)\) return false;\s*loadHashPending = false;/.test(app), 'a container paint may consume a hash aimed elsewhere on the page');
+  assert(/el\.closest\('\[role="tabpanel"\]\[hidden\]'\)/.test(app), 'a target in an unselected sub-tab panel no longer opens its tab');
+  // The 28px open summary is a desktop-table saving only; unscoped, it shrinks the tap target a phone uses to close the list.
+  const css = read('assets/styles.css');
+  const shrink = css.indexOf('.agency-programs[open] > summary { min-height: 28px; }');
+  assert(shrink > 0, 'the open-summary rule moved; update this guard');
+  assert(/@media \(hover: hover\) and \(pointer: fine\) \{\s*$/.test(css.slice(0, shrink)), 'the 28px open summary applies to touch screens');
+  assert(/\.agency-programs > summary \{[^}]*min-height: 44px/.test(css), 'disclosure summaries lost their 44px touch target');
+});
+
 test('a malformed #fragment cannot stop app.js (2026-11-16 review: index.html#50% left window.RT undefined on every page)', () => {
   const app = read('assets/app.js');
   assert(/function safeDecode\(s\) \{\s*try \{ return decodeURIComponent\(s\); \} catch \(e\) \{ return s; \}/.test(app), 'safeDecode is missing or no longer catches');
@@ -298,7 +320,7 @@ test('KPI labels wrap instead of clipping at 375px (2026-11-15, C7)', () => {
 });
 
 test('pages that are not baked tell no-JS readers where the data is (2026-11-15, C5)', () => {
-  const data = { companies: ['companies'], policies: ['policies', 'state_policy', 'agencies'], 'supply-chain': ['supply_chain'], energy: [], 'scsp-summit': ['scsp-ai-robotics-2026', 'scsp-robotics-commission-2026'] };
+  const data = { companies: ['companies'], policies: ['policies', 'state_policy', 'agencies', 'intl_policy', 'reports'], 'supply-chain': ['supply_chain'], energy: [], 'scsp-summit': ['scsp-ai-robotics-2026', 'scsp-robotics-commission-2026'] };
   for (const [page, files] of Object.entries(data)) {
     const html = read(`${page}.html`);
     const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));

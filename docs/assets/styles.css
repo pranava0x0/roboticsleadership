@@ -1309,6 +1309,24 @@ a.kpi-card:hover {
     overflow: hidden;
   }
 }
+/* 53 program rows averaged 122px on a phone (2026-11-28): Federal Register titles
+   ran to five lines above the two-line scope. Three lines of title, one of scope. */
+@media (max-width: 540px) {
+  #executive-table td strong {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+  #executive-table td .secondary-line { -webkit-line-clamp: 1; line-clamp: 1; }
+}
+.agency-programs > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: 13px; color: var(--text-muted); }
+/* An open list in a desktop table cell does not need a finger-sized row; a touch
+   screen keeps the 44px target in both states (review of PR 326). */
+@media (hover: hover) and (pointer: fine) {
+  .agency-programs[open] > summary { min-height: 28px; }
+}
 
 /* ============================================================
    Detail panel — bottom sheet on mobile, side panel on desktop
@@ -2016,7 +2034,7 @@ table, .kpi-value, .kpi-sub, .chart text { font-variant-numeric: tabular-nums; }
 /* ============================================================
    Event brief (scsp-summit.html)
    ============================================================ */
-/* In-page index (summit, draft EO), pinned under the site header so every section stays one tap away. */
+/* In-page index (summit, Section 232), pinned under the site header so every section stays one tap away. */
 .jump-nav {
   position: sticky; top: var(--header-h); z-index: 20;
   display: flex; gap: 6px; margin: 18px 0 4px; padding: 8px 0;
@@ -2035,6 +2053,12 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .chip-nav-scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
 .chip-nav-scroll::-webkit-scrollbar { display: none; }
 .chip-nav-scroll a { flex: 0 0 auto; }
+/* On a phone the one-row index hid most of its chips off the right edge: the
+   last supply-chain chip was two sideways swipes away, the last energy chip five.
+   Under 540px the row wraps, so every section is one tap from the top. */
+@media (max-width: 540px) {
+  .chip-nav-scroll { flex-wrap: wrap; overflow-x: visible; }
+}
 .jump-nav a, .chip-nav a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
   border: 1px solid var(--border); border-radius: var(--radius-pill); font-size: 13px;
@@ -2130,6 +2154,13 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
   font-size: 14px;
   text-decoration: none;
   white-space: nowrap;
+}
+/* Five tabs on one row hid the last two off a phone's right edge. */
+@media (max-width: 540px) {
+  .subtab-list { flex-wrap: wrap; overflow-x: visible; margin-top: 12px; }
+  .subtab-list a { padding: 0 10px; font-size: 13px; }
+  /* The second row of tabs pushed the first model row under the fold; the summary gives the room back. */
+  .rd-summary th, .rd-summary td { padding-top: 6px; padding-bottom: 6px; }
 }
 .subtab-list a:hover { border-color: var(--border-strong); background: var(--surface-2); }
 .subtab-list a[aria-selected="true"] {
@@ -2349,6 +2380,18 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .plan-targets > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: 14px; font-weight: 600; }
 .plan-src { margin: 6px 0 0; font-size: 13px; }
 .plans-caveats { font-size: 13px; color: var(--text-muted); max-width: 760px; }
+/* International and Reports tabs (policies.html): the same record rhythm as the China plans. */
+.plan-title [lang]:not([lang="zh"]) { color: var(--text-muted); font-size: 13px; }
+.intl-summary { margin: 4px 0 6px; font-size: 14px; max-width: 760px; }
+.intl-money { margin: 4px 0; font-size: 14px; }
+.intl-targets { margin: 6px 0; padding-left: 18px; font-size: 14px; max-width: 820px; }
+.intl-targets li { margin: 6px 0; }
+.intl-targets q { color: var(--text-muted); font-size: 13px; }
+/* Source labels here are document titles, not hostnames: let them wrap, or one
+   long label widens the whole page on a phone. */
+.intl-country .plan-src .report-cite, .report-entry .plan-src .report-cite { white-space: normal; overflow-wrap: anywhere; }
+#intl-jump a .muted { margin-left: 5px; }
+.reports-count { font-size: 13.5px; max-width: 760px; }
 
 /* policies.html: open federal comment windows, soonest first (RT.renderOpenComments) */
 #open-comments:empty { display: none; }
@@ -2357,3 +2400,8 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .open-comments a { display: block; min-height: 44px; padding: 4px 0; text-decoration: none; }
 .open-comments .oc-title { font-weight: 600; text-decoration: underline; }
 .open-comments .muted { font-size: 0.9em; white-space: nowrap; }
+/* States & cities tab (policies.html, RT.renderStatePolicy): a law's own words under its summary. */
+.sp-quote { margin: 4px 0; font-size: 13.5px; max-width: 760px; }
+.sp-quote q { color: var(--text-muted); font-style: italic; }
+.sp-group .plan-src .report-cite { white-space: normal; overflow-wrap: anywhere; }
+#sp-jump a .muted { margin-left: 5px; }

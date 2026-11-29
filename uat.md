@@ -156,27 +156,12 @@ Baseline and result, 2026-10-14 (total interactions; mobile / tablet / desktop):
 | Summit: commission figures, scrolling | 62 / 31 / 29 | 31 / 16 / 16 | Same, plus SCSP's earlier work collapsed. |
 | Summit: commission figures, via jump nav | n/a | 5 / 3 / 2 | |
 | Summit: bio from an agenda name | 9 / 7 / 7 | 9 / 7 / 8 | Tap opens the sheet in place; closing it returns to the agenda. Desktop +1 is the sticky bar's height. |
-| Draft EO: Sec. 6, via jump nav | n/a (12 / 7 / 7 scrolling) | 5 / 3 / 2 | New sticky section index; the hash opens the section. |
 | Energy: shortlist, via jump nav | n/a (11 / 7 / 6 scrolling) | 8 / 6 / 4 | "Shortlist" chip added. |
 | States: first on-the-books row | 10 / 6 / 5 | 6 / 5 / 4 | Theme cards keep summary + states; key points and sources sit behind "Key points". |
 
 Unchanged and within budget: front lead 0, Figure AI detail 4–6, HR 7334 detail 4–5, China last metric 4–7, supply-chain share rows 6–8, news search 2, theme detail 2–3. Jump-nav counts include the sideways swipes to reach a chip off the end of the row (5 for Energy's "Shortlist" on a phone). Remaining heaviest: the front page's top-companies block (9 swipes on mobile) and summit agenda end (8). See backlog.
 
-Patterns weighed: **sticky in-page index** (used: summit, draft EO; energy had one), **bottom sheet** for a record a reader dips into from a list (used: summit speakers; companies/policies/themes already did), **accordion with summary visible** (used: org news, states key points), **collapsed-by-default long tail** (used). Not used: tabs (hide content from crawlers and from in-page search, and break the one-scroll reading of a brief); back-to-top button (the sticky header already carries the nav); popovers (no hover on touch).
-
-## 2026-09-24 — RFI and action-plan specificity
-
-- Replaced headline-based RFI prioritization with three proposed missions, a common task record, and 32/20/12/7 evidence requests across the existing draft variants. Revision date, variant, and question ID identify responses.
-- Action plan ties proposed six-site work to accountable leads, deliverables, deadlines, replication, installed cost, and buy/retest/stop decisions. Cohort size and deadlines are proposals; older background claims retain their stated research baseline.
-- Verified both pages in Chrome at 375px and 1280px: no horizontal overflow, broken local anchors, or page errors. All four draft buttons render expected question counts. Letter print remains seven pages.
-- Checks: npm test, npm run validate, npm run bake:check, git diff --check.
-
-
-## 2026-09-24 — Executive-order conversion
-
-- Converted the action-plan page into an unofficial nine-section executive-order draft. Preserved the URL and prior section anchors; updated navigation, RFI cross-link, metadata, README, and llms.txt.
-- Added presidential authority language, signing-relative deadlines, agency responsibilities, voluntary non-Federal participation, appropriations limits, and standard general provisions. Drafting sources sit outside the operative text.
-- Verified Chrome at 375px and 1280px, local anchors, RFI variant toggles, and page errors. Print: five pages of draft order plus one page of drafting notes. Full tests, validation, static rendering, and diff checks pass.
+Patterns weighed: **sticky in-page index** (used: summit; energy had one), **bottom sheet** for a record a reader dips into from a list (used: summit speakers; companies/policies/themes already did), **accordion with summary visible** (used: org news, states key points), **collapsed-by-default long tail** (used). Not used: tabs (hide content from crawlers and from in-page search, and break the one-scroll reading of a brief); back-to-top button (the sticky header already carries the nav); popovers (no hover on touch).
 
 ## 2026-10-26 — All-tab research refresh
 
@@ -185,3 +170,44 @@ Patterns weighed: **sticky in-page index** (used: summit, draft EO; energy had o
 - Interaction gate: all 23 tasks within unchanged budgets at 375/768/1280px (69 paths); includes detail panels, searches, jump links, source evidence and collapsed sections.
 - Full Node suite, strict validation (zero broken references), check-only static bake, Actions lint and internal-link checks pass. No dependency installs.
 - Scope: refreshed evidence and corrected claims; 91 company profiles and the older energy inventory are not fully reverified. See `data/research/refresh-2026-10-26.md`.
+
+## 2026-11-28 — Interaction pass, policy tabs, state records
+
+Total interactions from the front page (mobile / tablet / desktop). Across the 62 tasks measured both times, a phone reader spends 407 → 378; tablet 310 → 314; desktop 288 → 288.
+
+| Task | Before | After | What changed |
+|---|---|---|---|
+| Supply chain: last stakeholder group | 13 / 6 / 5 | 3 / 6 / 5 | Stakeholder groups are disclosures, closed under 761px. |
+| Supply chain: commission note | 10 / 7 / 7 | 3 / 2 / 2 | The jump chip opens the note it points at. |
+| Policies: last agency row | 11 / 10 / 12 | 4 / 11 / 12 | Each agency's program list is a disclosure, closed on phones. |
+| Policies: last executive record (Show all) | 15 / 17 / 10 | 12 / 17 / 10 | Shorter lede; sub-tabs wrap instead of scrolling sideways. |
+| Policies: first state record | 6 / 5 / 5 | 5 / 4 / 4 | Records print inside their theme with the quote in place; no table, no detail sheet. |
+| Energy: labs area | 10 / 5 / 3 | 7 / 5 / 3 | Jump chips wrap on phones. |
+| Energy: shortlist, via jump nav | 8 / 5 / 3 | 5 / 5 / 3 | Same. |
+| Supply chain: key figures, last row | 8 / 4 / 2 | 6 / 4 / 2 | Same. |
+| R&D: last benchmark, last area, BOM shares, component stack | 13, 10, 7, 8 | 12, 9, 6, 7 | Sub-tabs wrap on phones (mobile only). |
+
+New tasks: International first target 4 / 2 / 2 and last country 3 / 3 / 3; Reports first finding 4 / 2 / 2 and last report's recommendations 9 / 6 / 7; state weaponized-robot bill quote 3 / 3 / 3; last record of the last state theme 8 / 6 / 6.
+
+Costs that rose:
+
+- **Content, not layout.** The 2026-11-28 refresh put longer stories at the top: front-page tasks +1 on phones (lead and briefs are taller), and the 20th news story 7 / 4 / 4 → 10 / 8 / 7.
+- **Price of wrapping.** A wrapped chip row is taller than a scrolling one: Energy first candidate 10 → 11, R&D world models 4 → 5, supply-chain share rows 6 → 7 (phones). The wrapped sub-tab row first pushed R&D's first model row under the fold (2 → 4); phone-only spacing (tighter summary table, 13px tab labels) brought it back to 2.
+
+Unchanged and within budget: last company row with Show all 23 / 31 / 38, summit tasks 9–12, China plan tasks, HR 7334 detail 5 / 6 / 5, hearing transcript.
+
+Budgets: re-established from the full run. Where a task's cost did not change, the old budget stands (seven would otherwise have loosened by re-deriving the 15% margin).
+
+Scroll depth, saved section state cleared: policies 4.7 desktop / 5.8 phone screens (6.3 phone on 2026-11-26); every page under budget; 0 dead links, 0 broken images, no sideways overflow, 0 script errors. A browser that has opened sections before restores them, and policies then reads 15 screens: clear `details-state-*` in localStorage before measuring.
+
+Browser check of `policies.html?tab=states` at 375px and desktop: 8 themes, 30 records, each jump chip opens its theme and scrolls to it, no tap target under 44px.
+
+Left alone: the last company row behind Show all (23 on a phone; a filter or search reaches any company in 2–4), summit agenda tasks, the 20th news story (a feed, cost follows story length).
+
+### Later the same day: state outcomes, government sources, a shorter energy page
+
+- Full run, 68 tasks at three sizes, no unreachable targets. Totals: phone 409 → 410, tablet 336 → 336, desktop 311 → 311.
+- Energy: first candidate via the jump nav 5 → 4 on a phone. The page is 6.1 phone screens and 3.4 desktop.
+- States: the weaponized-robot bill quote 3 → 5 on a phone. Records sort by state, and a California record now sits above the Massachusetts bill. Content, not layout.
+- Budgets: those two changed (5 and 6). Seven others would have loosened by re-deriving the margin on an unchanged cost; the old budgets stand.
+- Browser check at 375px and desktop: 34 state and local records in 8 themes across 15 states, 11 international records, 97 proposals on the Potential tab; deep links land under the header; no sideways overflow, no script errors.

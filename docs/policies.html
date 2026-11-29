@@ -84,18 +84,20 @@
   <main id="main">
     <h1 class="page-title">Robotics policy.</h1>
     <p class="page-lede">
-      Federal bills, rules and programs; state and local laws; and proposals made in reports, testimony and by officials that no government has adopted yet. Records are dated at the source.
+      Federal, state and foreign robotics policy, the reports policymakers cite, and proposals no government has adopted yet.
     </p>
-    <noscript><p class="note-block noscript-note">This page needs JavaScript to build its tables. The records it shows are in <a href="data/policies.json">policies.json</a>, <a href="data/state_policy.json">state_policy.json</a> and <a href="data/agencies.json">agencies.json</a>. These pages work without it: <a href="index.html">Front page</a>, <a href="news.html">News</a>, <a href="china.html">US vs China</a>, <a href="rd.html">R&amp;D</a> and <a href="section-232-robotics.html">Sec. 232</a>.</p></noscript>
+    <noscript><p class="note-block noscript-note">This page needs JavaScript to build its tables. The records it shows are in <a href="data/policies.json">policies.json</a>, <a href="data/state_policy.json">state_policy.json</a>, <a href="data/agencies.json">agencies.json</a>, <a href="data/intl_policy.json">intl_policy.json</a> and <a href="data/reports.json">reports.json</a>. These pages work without it: <a href="index.html">Front page</a>, <a href="news.html">News</a>, <a href="china.html">US vs China</a>, <a href="rd.html">R&amp;D</a> and <a href="section-232-robotics.html">Sec. 232</a>.</p></noscript>
     <nav class="subtab-list" data-subtabs aria-label="Policy sections">
       <a href="#panel-federal" data-subtab="federal">Federal</a>
       <a href="#panel-states" data-subtab="states">States &amp; cities</a>
+      <a href="#panel-international" data-subtab="international">International</a>
+      <a href="#panel-reports" data-subtab="reports">Reports</a>
       <a href="#panel-potential" data-subtab="potential">Potential</a>
     </nav>
 
     <section class="subtab-panel" id="panel-federal" aria-label="Federal">
     <nav class="chip-nav chip-nav-scroll" id="policy-jump" aria-label="Federal sections">
-      <a id="policy-research-jump" href="#policy-research">Hearings and source archive</a><a href="#sec-congress">Congress</a><a href="#sec-executive">Programs</a><a href="#sec-agencies">Agencies</a><a href="#sec-tax">Tax incentives</a><a href="#sec-commission">Commission</a>
+      <a id="policy-research-jump" href="#policy-research">Hearings</a><a href="#sec-congress">Congress</a><a href="#sec-executive">Programs</a><a href="#sec-agencies">Agencies</a><a href="#sec-tax">Tax incentives</a><a href="#sec-commission">Commission</a>
     </nav>
 
     <!-- Top KPIs -->
@@ -272,7 +274,7 @@
     <section class="subtab-panel" id="panel-states" aria-label="States and cities">
       <aside class="bluf" aria-label="Summary">
         <p class="bluf-body">
-          <strong>State and local rules shape robot operation and deployment.</strong> California regulates autonomous-vehicle testing and passenger service through separate permits. Pennsylvania permits qualifying delivery devices; Philadelphia is considering a delivery fee. Broad state tax incentives may also apply to robotics firms.
+          <strong>State and local rules decide where robots may operate.</strong> States license driverless vehicles and delivery robots. Massachusetts, New York and New York City have bills on weaponized or police robots, and San Mateo County requires a permit for autonomous robots at work. Each record quotes the text it describes.
         </p>
       </aside>
 
@@ -283,33 +285,7 @@
         <div class="kpi-card"><span class="kpi-label">Loading…</span><span class="kpi-value skeleton" style="height:22px;"></span></div>
       </div>
 
-      <h2 class="section-title">State policy themes</h2>
-      <div class="sp-theme-grid" id="sp-themes"></div>
-
-      <details class="collapsible-section" id="sec-onbooks" open>
-        <summary>
-          <h2 class="section-title">Already on the books</h2>
-          <p class="muted" style="font-size:13px;margin:-4px 0 10px;">State and local records tracked here.</p>
-        </summary>
-        <div class="table-wrap">
-          <table class="data-table" id="sp-onbooks-table">
-            <thead>
-              <tr>
-                <th>State</th>
-                <th>Program / law</th>
-                <th class="hide-mobile">Type</th>
-                <th class="hide-mobile">Status</th>
-                <th class="hide-mobile">Startup eligible</th>
-              </tr>
-            </thead>
-            <tbody id="sp-onbooks-tbody">
-              <tr><td colspan="5" class="muted center">Loading state records…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </details>
-
-      <div id="sp-empty" class="empty-state" hidden>No state or local records tracked yet.</div>
+      <div id="sp-body"><p class="muted">Loading state records…</p></div>
       <details class="collapsible-section" id="st-sec-commission">
         <summary>
           <h2 class="section-title">SCSP robotics commission findings</h2>
@@ -319,12 +295,26 @@
       </details>
     </section>
 
+    <section class="subtab-panel" id="panel-international" aria-label="International">
+      <p class="page-lede">National robotics policy outside the United States and China: strategies, laws, funding and standards, each with its targets quoted from the source. China's plans are on <a href="china.html#sec-china-plans">US vs China</a>.</p>
+      <div id="intl-body"><p class="muted-cell">Loading the records.</p></div>
+      <p class="muted">China's national and city plans, with their targets in the original Chinese, are on <a href="china.html#sec-china-plans">US vs China</a>.</p>
+    </section>
+
+    <section class="subtab-panel" id="panel-reports" aria-label="Reports">
+      <p class="page-lede">Published reports on robotics competitiveness and policy, newest first. The SCSP commission report is indexed page by page on the <a href="scsp-summit.html#report">summit page</a>.</p>
+      <div id="reports-body"><p class="muted-cell">Loading the reports.</p></div>
+    </section>
+
     <section class="subtab-panel" id="panel-potential" aria-label="Potential policies">
       <!--potential:start-->
-      <p>Proposals that reports, think tanks, trade groups, witnesses, members of Congress and officials have made and no government has adopted. Each is quoted from its source; this site adds none of its own. 81 proposals, captured 2026-11-02.</p>
+      <p>Proposals that reports, think tanks, trade groups, witnesses, members of Congress and officials have made and no government has adopted. Each is quoted from its source; this site adds none of its own. 97 proposals, captured 2026-11-02 to 2026-11-28.</p>
       <details class="collapsible-section" id="potential-national-strategy" open>
-        <summary><h2 class="section-title">National strategy</h2><p class="muted">6 proposals</p></summary>
+        <summary><h2 class="section-title">National strategy</h2><p class="muted">9 proposals</p></summary>
         <ul class="potential-list">
+          <li><strong>Adopt a comprehensive national robotics strategy covering the whole robotics ecosystem.</strong> <span class="potential-who">Trelysa Long, ITIF, The U.S. Humanoid Robot Industry Is Falling Behind (ITIF), 2026-07-14.</span> <q>that strengthens U.S. competitiveness across the entire robotics ecosystem</q> <a href="https://itif.org/publications/2026/07/14/the-u-s-humanoid-robot-industry-is-falling-behind/" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Launch a national robotics moonshot initiative.</strong> <span class="potential-who">Trelysa Long, ITIF, The U.S. Humanoid Robot Industry Is Falling Behind (ITIF), 2026-07-14.</span> <q>While large-scale investments such as a national robotics moonshot initiative would best position the United States to compete</q> <a href="https://itif.org/publications/2026/07/14/the-u-s-humanoid-robot-industry-is-falling-behind/" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>The White House should set a national physical AI and robotics strategy across the economic, security, infrastructure, health and labor agencies.</strong> <span class="potential-who">Sunny Cheung, Wilson Center, The Deployment Gap (Wilson Center), 2026-07-02.</span> <q>First, the White House should establish a national physical AI and robotics strategy spanning the relevant economic, security, infrastructure, health, and labor agencies.</q> <a href="https://www.wilsoncenter.org/microsite/4/node/130319" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Pass the National Commission on Robotics Act as a step toward a national robotics strategy.</strong> <span class="potential-who">Jason Fiorillo, Boston Dynamics, American Global Competitiveness at 250 (House E&amp;C CMT), Boston Dynamics written testimony, 2026-06-30.</span> <q>Pass the National Commission on Robotics Act, as a Step Towards a National Robotics Strategy</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119423" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Senate companion establishing an independent Commission on American Leadership in Robotics within Commerce (up to 18 members).</strong> <span class="potential-who">Sen. Dave McCormick with Sens. Hickenlooper, Young and Heinrich (S. 4686), S. 4686, National Commission on Robotics Act (introduced), 2026-06-04.</span> <q>the Secretary shall establish an independent commission to be known as the Commission on American Leadership in Robotics</q> <a href="https://www.govinfo.gov/content/pkg/BILLS-119s4686is/html/BILLS-119s4686is.htm" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Develop a coordinated national strategy for robotics and physical AI, supporting H.R. 7334.</strong> <span class="potential-who">Michael Robbins, AUVSI, DeepSeek and Unitree Robotics hearing (House Homeland Security), written testimony, 2026-03-17, p. 11.</span> <q>Congress should support the development of a coordinated national strategy for robotics and physical artificial intelligence.</q> <a href="https://docs.house.gov/committee/calendar/ByEvent.aspx?EventID=118982" target="_blank" rel="noopener">Source</a></li>
@@ -334,28 +324,33 @@
         </ul>
       </details>
       <details class="collapsible-section" id="potential-coordination">
-        <summary><h2 class="section-title">Coordination in government</h2><p class="muted">6 proposals</p></summary>
+        <summary><h2 class="section-title">Coordination in government</h2><p class="muted">8 proposals</p></summary>
         <ul class="potential-list">
           <li><strong>Interim steps while the robotics commission is pending: more hearings, public requests for information, or a special subcommittee to gather insight.</strong> <span class="potential-who">Jedidah Isler, Federation of American Scientists, American Global Competitiveness at 250 (House E&amp;C CMT), written testimony, 2026-06-30.</span> <q>standing up a special subcommittee to begin gathering insight</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119423" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Create a White House Office of Automation and Robotics (or similar central office) alongside a National Robotics Strategy Commission, to lead and update a national strategy.</strong> <span class="potential-who">Jeff Burnstein, Association for Advancing Automation (A3), Robots Made in America (House Science R&amp;T Subcommittee), A3 written statement, 2026-04-21.</span> <q>the establishment of a White House Office of Automation and Robotics or similar central office, in coordination with a multidisciplinary National Robotics Strategy Commission</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Create an expert body such as the proposed National Commission on Robotics.</strong> <span class="potential-who">Susan Helper, Case Western Reserve University, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21, p. 20.</span> <q>creation of an expert body such as the proposed National Commission on Robotics</q> <a href="https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-HelperS-20260421.pdf#page=20" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Establish a National Robotics Council to guide federal robotics policy.</strong> <span class="potential-who">AUVSI (Partnership for Robotics Competitiveness), Securing U.S. Leadership in Robotics and Physical AI (AUVSI PFRC white paper), 2026-02, p. 19.</span> <q>Congress and the Administration should establish a National Robotics Council to guide federal policy efforts</q> <a href="https://www.auvsi.org/wp-content/uploads/2026/02/AUVSI-PFRC-Whitepaper.pdf" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Work with allies on monitoring China&#x27;s AI progress.</strong> <span class="potential-who">William C. Hannas, Huey-Meei Chang, Valentin Weber and Daniel H. Chou, CSET, China&#x27;s Embodied AI: A Path to AGI (CSET), 2025-12, p. 22.</span> <q>allied collaboration in monitoring China’s AI progress as a basis for engagement and mitigation should also be promptly pursued</q> <a href="https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Embodied-AI.pdf#page=23" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Establish a centralized Federal Government Robotics Office to create, oversee and steer a national robotics strategy.</strong> <span class="potential-who">Association for Advancing Automation (A3), A3 comment on Commerce Section 232 robotics investigation (BIS-2025-0257-0200), 2025-10-17, p. 3.</span> <q>Establish a Federal Government Robotics Office.</q> <a href="https://www.automate.org/userassets/a3/a3uploads/A3-Section-232-Public-Comment.pdf" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Commerce should set up a federal advisory committee, mostly industry members, to advise on robotics industry needs and policy.</strong> <span class="potential-who">Robert D. Atkinson, Meghan Ostertag, Trelysa Long (ITIF), A Time to Act: Policies to Strengthen the US Robotics Industry, 2025-07-18.</span> <q>The Department of Commerce should establish a federal advisory committee to advise the government on the needs of the robotics industry</q> <a href="https://itif.org/publications/2025/07/18/time-to-act-policies-to-strengthen-us-robotics-industry/" target="_blank" rel="noopener">Source</a></li>
           <li><strong>OSTP should set up a cross-cutting robotics research working group, similar to the National Nanotechnology Initiative.</strong> <span class="potential-who">Robert D. Atkinson, Meghan Ostertag, Trelysa Long (ITIF), A Time to Act: Policies to Strengthen the US Robotics Industry, 2025-07-18.</span> <q>should establish a cross-cutting robotics research working group to coordinate and align all agency mission-oriented research related to robotics</q> <a href="https://itif.org/publications/2025/07/18/time-to-act-policies-to-strengthen-us-robotics-industry/" target="_blank" rel="noopener">Source</a></li>
         </ul>
       </details>
       <details class="collapsible-section" id="potential-supply-chain-trade">
-        <summary><h2 class="section-title">Supply chain and trade</h2><p class="muted">16 proposals</p></summary>
+        <summary><h2 class="section-title">Supply chain and trade</h2><p class="muted">19 proposals</p></summary>
         <ul class="potential-list">
+          <li><strong>Build a secure allied robotics supply chain.</strong> <span class="potential-who">Sunny Cheung, Wilson Center, The Deployment Gap (Wilson Center), 2026-07-02.</span> <q>Finally, the United States should build a secure allied robotics supply chain.</q> <a href="https://www.wilsoncenter.org/microsite/4/node/130319" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Stimulate domestic or friend-shored production of robot components (sensors, processors, actuators, ball screws) and identify reliable allied sources.</strong> <span class="potential-who">Jason Fiorillo, Boston Dynamics, American Global Competitiveness at 250 (House E&amp;C CMT), Boston Dynamics written testimony, 2026-06-30.</span> <q>the U.S. government should meaningfully stimulate the domestic or friend-shored production of essential components for advanced mobile robotics</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119423" target="_blank" rel="noopener">Source</a></li>
           <li><strong>National robotics strategy plus trade tools such as tariffs and anti-dumping measures and ally coordination for trusted supply chains.</strong> <span class="potential-who">Agility Robotics (CEO Peggy Johnson), Safeguarding America&#x27;s Humanoid Future: Six policy pillars (Agility paper), 2026-06-12.</span> <q>Federal policy should include the development of a national robotics strategy, leveraging trade tools such as tariffs and anti-dumping measures</q> <a href="https://www.agilityrobotics.com/research-analysis/safeguarding-americas-humanoid-future" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Use Defense Production Act Title III purchase guarantees for domestically made robotics hardware, and a Buy-American Robotics Preference for federally funded automation projects.</strong> <span class="potential-who">Evan Beard, Standard Bots, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21.</span> <q>a clear Buy-American Robotics Preference for federally funded automation projects</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Strengthen the US robotics industrial base and build secure allied supply chains for critical technologies.</strong> <span class="potential-who">Michael Robbins, AUVSI, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21, p. 12.</span> <q>Congress should prioritize strengthening the U.S. robotics industrial base and building secure allied supply chains for critical technologies.</q> <a href="https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-RobbinsM-20260421.pdf#page=12" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Bar executive agencies from procuring or operating unmanned ground vehicle systems made by covered foreign entities.</strong> <span class="potential-who">Rep. Elise Stefanik (H.R. 8189), H.R. 8189, American Security Robotics Act of 2026 (introduced), 2026-04-02.</span> <q>To prohibit executive agencies from procuring or operating certain unmanned ground vehicle systems, and for other purposes.</q> <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr8189ih/html/BILLS-119hr8189ih.htm" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Senate companion barring executive agencies from procuring or operating unmanned ground vehicle systems made by covered foreign entities.</strong> <span class="potential-who">Sen. Tom Cotton with Sen. Chuck Schumer (S. 4235), S. 4235, American Security Robotics Act of 2026 (introduced), 2026-03-26.</span> <q>To prohibit executive agencies from procuring or operating certain unmanned ground vehicle systems, and for other purposes.</q> <a href="https://www.govinfo.gov/content/pkg/BILLS-119s4235is/html/BILLS-119s4235is.htm" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Prohibit federal procurement of uncrewed ground vehicles (including robots) made in countries of concern, as a standalone bill and in the NDAA.</strong> <span class="potential-who">Michael Robbins, AUVSI, DeepSeek and Unitree Robotics hearing (House Homeland Security), written testimony, 2026-03-17, p. 12.</span> <q>we urge Congress to take up this measure again as a standalone bill as well as in this year’s National Defense Authorization Act</q> <a href="https://docs.house.gov/committee/calendar/ByEvent.aspx?EventID=118982" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Expand US robotics manufacturing and use federal procurement and demand signals to support trusted systems and domestic production of sensors, batteries, magnets and electronics.</strong> <span class="potential-who">Michael Robbins, AUVSI, DeepSeek and Unitree Robotics hearing (House Homeland Security), written testimony, 2026-03-17, p. 13.</span> <q>use federal procurement and demand signals to support trusted systems</q> <a href="https://docs.house.gov/committee/calendar/ByEvent.aspx?EventID=118982" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Reform CFIUS to a proactive technology-protection strategy covering the entire AI and robotics stack.</strong> <span class="potential-who">Rush Doshi, Georgetown University / Council on Foreign Relations, DeepSeek and Unitree Robotics hearing (House Homeland Security CIP Subcommittee), written testimony, 2026-03-17.</span> <q>secures the entire AI and robotics stack</q> <a href="https://docs.house.gov/committee/calendar/ByEvent.aspx?EventID=118982" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Prohibit federal agencies and contractors from procuring robotic systems or AI models from companies subject to PRC national security laws.</strong> <span class="potential-who">Rush Doshi, Georgetown University / Council on Foreign Relations, DeepSeek and Unitree Robotics hearing (House Homeland Security CIP Subcommittee), written testimony, 2026-03-17.</span> <q>prohibiting federal agencies and federal contractors from procuring robotic systems or AI models developed by companies subject to PRC national security laws</q> <a href="https://docs.house.gov/committee/calendar/ByEvent.aspx?EventID=118982" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Pursue domestic production alongside &quot;allied scale&quot; with partner countries.</strong> <span class="potential-who">Rush Doshi, Georgetown University / Council on Foreign Relations, DeepSeek and Unitree Robotics hearing (House Homeland Security CIP Subcommittee), written testimony, 2026-03-17.</span> <q>The answer to this dilemma is to pursue domestic production alongside “allied scale” with partners to rival China’s enormous scale in this sector.</q> <a href="https://www.congress.gov/119/meeting/house/118982/witnesses/HHRG-119-HM08-Wstate-DoshiPhDR-20260317.pdf" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Expand and codify prohibitions on federal procurement and use of PRC-origin or PRC-linked robotics platforms and components.</strong> <span class="potential-who">AUVSI (Partnership for Robotics Competitiveness), Securing U.S. Leadership in Robotics and Physical AI (AUVSI PFRC white paper), 2026-02, p. 20.</span> <q>Congress should expand and codify prohibitions on the procurement and use of PRC-origin or PRC-linked robotics platforms and components</q> <a href="https://www.auvsi.org/wp-content/uploads/2026/02/AUVSI-PFRC-Whitepaper.pdf" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Do not tariff countries whose robots and key components the US industry depends on; instead adopt a comprehensive national robotics strategy.</strong> <span class="potential-who">Association for Advancing Automation (A3), A3 comment on Commerce Section 232 robotics and industrial machinery investigation (BIS-2025-0257-0200), 2025-10-17, p. 1.</span> <q>not to impose tariffs on countries whose robots and key components are crucial to making the American robotics industry stronger</q> <a href="https://www.automate.org/userassets/a3/a3uploads/A3-Section-232-Public-Comment.pdf" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Commerce (through NTIA) convenes industry and government to identify supply chain challenges to American robotics and drone manufacturing.</strong> <span class="potential-who">White House (America&#x27;s AI Action Plan), Winning the Race: America&#x27;s AI Action Plan, 2025-07-23, p. 7.</span> <q>convene industry and government stakeholders to identify supply chain challenges to American robotics and drone manufacturing</q> <a href="https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf" target="_blank" rel="noopener">Source</a></li>
@@ -399,8 +394,10 @@
         </ul>
       </details>
       <details class="collapsible-section" id="potential-demonstrations-procurement">
-        <summary><h2 class="section-title">Federal buying and demonstrations</h2><p class="muted">8 proposals</p></summary>
+        <summary><h2 class="section-title">Federal buying and demonstrations</h2><p class="muted">10 proposals</p></summary>
         <ul class="potential-list">
+          <li><strong>Federal agencies should be early customers, buying and testing robots for hazardous or labor-constrained work.</strong> <span class="potential-who">Sunny Cheung, Wilson Center, The Deployment Gap (Wilson Center), 2026-07-02.</span> <q>Second, federal agencies should become early customers, procuring and testing robots for hazardous-material handling, infrastructure inspection, disaster response, logistics, laboratory automation, nuclear maintenance, wildfire management, and other dangerous or labor-constrained work.</q> <a href="https://www.wilsoncenter.org/microsite/4/node/130319" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Use milestone-based contracts, advance purchase commitments and challenge competitions to reward gains in reliability and cost.</strong> <span class="potential-who">Sunny Cheung, Wilson Center, The Deployment Gap (Wilson Center), 2026-07-02.</span> <q>Fourth, Washington should use milestone-based contracts, advance purchase commitments, and challenge competitions to reward improvements in reliability and cost.</q> <a href="https://www.wilsoncenter.org/microsite/4/node/130319" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Direct and fund federal agencies to adopt robots and run robotics challenges like the DOT Bots competition.</strong> <span class="potential-who">Jason Fiorillo, Boston Dynamics, American Global Competitiveness at 250 (House E&amp;C CMT), Boston Dynamics written testimony, 2026-06-30.</span> <q>Congress should, when working on reauthorization legislation and budgets, instruct and fund agencies to adopt robots</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119423" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Explore and quickly define federal procurement pathways for humanoid robotics and dual-use applications.</strong> <span class="potential-who">Agility Robotics (CEO Peggy Johnson), Safeguarding America&#x27;s Humanoid Future: Six policy pillars (Agility paper), 2026-06-12.</span> <q>Federal policy should explore and quickly define procurement pathways for humanoid robotics</q> <a href="https://www.agilityrobotics.com/research-analysis/safeguarding-americas-humanoid-future" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Make federal agencies early adopters of robotics by raising agency budgets for and acquisitions of robotics technologies.</strong> <span class="potential-who">Jeff Burnstein, A3, Robots Made in America (House Science R&amp;T Subcommittee), A3 written statement, 2026-04-21.</span> <q>increasing agency budgets for, and initiating acquisitions of, robotics technologies</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
@@ -412,11 +409,15 @@
         </ul>
       </details>
       <details class="collapsible-section" id="potential-research-data">
-        <summary><h2 class="section-title">Research and data</h2><p class="muted">8 proposals</p></summary>
+        <summary><h2 class="section-title">Research and data</h2><p class="muted">12 proposals</p></summary>
         <ul class="potential-list">
           <li><strong>Relaunch National Robotics Initiative-style research funding; create an Industrial Finance Corporation; raise NIST MEP and Manufacturing USA funding for automation.</strong> <span class="potential-who">Jeff Burnstein, A3, Robots Made in America (House Science R&amp;T Subcommittee), A3 written statement, 2026-04-21.</span> <q>The new national strategy should relaunch research funding initiatives resembling the prior National Robotics Initiative (NRI).</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Congress could fund small grants for researchers, engineers and labor representatives to co-design worker-augmenting robots.</strong> <span class="potential-who">Susan Helper, Case Western Reserve University, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21.</span> <q>Congress could fund small grants that bring together researchers, engineers, and labor representatives to design more of the kinds of robots</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Increase funding for the NIST Manufacturing USA program, including the ARM Institute.</strong> <span class="potential-who">Michael Robbins, AUVSI, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21, p. 13.</span> <q>Congress should increase funding for NIST’s Manufacturing USA program, including the ARM Institute</q> <a href="https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-RobbinsM-20260421.pdf#page=13" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Ask the national security apparatus to study risks of over-reliance on Chinese robotics data; make federal data AI-ready.</strong> <span class="potential-who">Max Fenkell, Scale AI, DeepSeek and Unitree Robotics hearing (House Homeland Security CIP Subcommittee), written testimony, 2026-03-17.</span> <q>Congress should immediately ask the National Security apparatus to study the risks associated with an over-reliance on Chinese robotics data.</q> <a href="https://docs.house.gov/committee/calendar/ByEvent.aspx?EventID=118982" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Develop a policy research agenda that separates real advances in physical AI from hype.</strong> <span class="potential-who">John VerWey, CSET, Physical AI: A Primer for Policymakers (CSET), 2026-02, p. 30.</span> <q>There is a need for a policy research agenda that develops mature analysis to cut through the hype, identify genuine advances, and characterize the potential depth of robotics adoption across economies.</q> <a href="https://cset.georgetown.edu/wp-content/uploads/CSET-Physical-AI.pdf#page=31" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Address the shortage of tactile sensors, kinematics and real-world data.</strong> <span class="potential-who">John VerWey, CSET, Physical AI: A Primer for Policymakers (CSET), 2026-02, p. 30.</span> <q>Policies that address (in particular) the acute lack of quality tactile sensors, kinematics, and real-world data would facilitate the development and adoption of robotics in these key sectors.</q> <a href="https://cset.georgetown.edu/wp-content/uploads/CSET-Physical-AI.pdf#page=31" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Set up a broad effort to monitor China&#x27;s AI progress.</strong> <span class="potential-who">William C. Hannas, Huey-Meei Chang, Valentin Weber and Daniel H. Chou, CSET, China&#x27;s Embodied AI: A Path to AGI (CSET), 2025-12, p. 21.</span> <q>What’s needed is a broad monitoring effort—modeled, perhaps, on China’s own prodigious efforts to mine data on foreign technology</q> <a href="https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Embodied-AI.pdf#page=22" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Invest through NSF, DOE and NIST in automated cloud-enabled labs across scientific fields.</strong> <span class="potential-who">White House (America&#x27;s AI Action Plan), Winning the Race: America&#x27;s AI Action Plan, 2025-07-23, p. 8.</span> <q>invest in automated cloud-enabled labs for a range of scientific fields</q> <a href="https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Speed up Census release of Annual Integrated Economic Survey data, which includes robotics, now nearly two years after collection.</strong> <span class="potential-who">Robert D. Atkinson, Meghan Ostertag, Trelysa Long (ITIF), A Time to Act: Policies to Strengthen the US Robotics Industry, 2025-07-18.</span> <q>The U.S. Census Bureau should accelerate the timeline for releasing data from the Annual Integrated Economic Survey</q> <a href="https://itif.org/publications/2025/07/18/time-to-act-policies-to-strengthen-us-robotics-industry/" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Select robotics as NSF TIP&#x27;s next major technology area and fund new robotics Industry-University Research Partnership and engineering research centers.</strong> <span class="potential-who">Robert D. Atkinson, Meghan Ostertag, Trelysa Long (ITIF), A Time to Act: Policies to Strengthen the US Robotics Industry, 2025-07-18.</span> <q>NSF’s Technology Innovation and Partnerships (TIP) program should select robotics for its next major technology area for support.</q> <a href="https://itif.org/publications/2025/07/18/time-to-act-policies-to-strengthen-us-robotics-industry/" target="_blank" rel="noopener">Source</a></li>
@@ -425,9 +426,10 @@
         </ul>
       </details>
       <details class="collapsible-section" id="potential-standards-testing">
-        <summary><h2 class="section-title">Standards and testing</h2><p class="muted">6 proposals</p></summary>
+        <summary><h2 class="section-title">Standards and testing</h2><p class="muted">7 proposals</p></summary>
         <ul class="potential-list">
           <li><strong>Direct NIST within 90 days to identify barriers to robotics data sharing, coordinate standards for humanoid and AI-enabled robots, promote robotics use via its Office of Advanced Manufacturing, and work with Education and Labor on curricula; Commerce to report annually on robotics adoption.</strong> <span class="potential-who">Sen. Mike Rounds with Sen. John Hickenlooper (S. 5310), S. 5310, Robotics Supply Chain Improvement Act (introduced), 2026-08-06.</span> <q>coordinate with the robotics industry to identify areas for the promulgation of useful standards</q> <a href="https://www.govinfo.gov/content/pkg/BILLS-119s5310is/html/BILLS-119s5310is.htm" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Set up shared real-world testing environments for robots.</strong> <span class="potential-who">Sunny Cheung, Wilson Center, The Deployment Gap (Wilson Center), 2026-07-02.</span> <q>Third, government should establish shared real-world testing environments.</q> <a href="https://www.wilsoncenter.org/microsite/4/node/130319" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Prioritize voluntary federal and industry standards for humanoids over prescriptive regulation, e.g. human-robot collaboration frameworks and workplace safety guidance.</strong> <span class="potential-who">Agility Robotics (CEO Peggy Johnson), Safeguarding America&#x27;s Humanoid Future: Six policy pillars (Agility paper), 2026-06-12.</span> <q>Federal policy should prioritize voluntary standards development at the federal level and industry bodies, rather than prescriptive regulation.</q> <a href="https://www.agilityrobotics.com/research-analysis/safeguarding-americas-humanoid-future" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Evaluate and encourage new robot standards and best practices for AI-powered robots working near people; government as convener of industry self-governance.</strong> <span class="potential-who">Jeff Burnstein, A3, Robots Made in America (House Science R&amp;T Subcommittee), A3 written statement, 2026-04-21.</span> <q>Government can act as the convener and facilitator of industry self-governance efforts, as it has done in other industries.</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
           <li><strong>NIST proposes a Baseline Performance Benchmark for humanoid robots: a low-footprint set of locomotion and manipulation tasks to compare minimum capabilities across manufacturers.</strong> <span class="potential-who">NIST Intelligent Systems Division, Humanoid Robot Baseline Performance Benchmark (NIST), 2026-04.</span> <q>The proposed Baseline Performance Benchmark is a low-footprint set of locomotion and manipulation tasks.</q> <a href="https://www.nist.gov/el/intelligent-systems-division-73500/humanoid-robot-baseline-performance-benchmark" target="_blank" rel="noopener">Source</a></li>
@@ -436,13 +438,14 @@
         </ul>
       </details>
       <details class="collapsible-section" id="potential-workforce">
-        <summary><h2 class="section-title">Workforce</h2><p class="muted">8 proposals</p></summary>
+        <summary><h2 class="section-title">Workforce</h2><p class="muted">9 proposals</p></summary>
         <ul class="potential-list">
           <li><strong>Reward employers who cut safety incidents through robotics deployment; support technician training and apprenticeships.</strong> <span class="potential-who">Agility Robotics (CEO Peggy Johnson), Safeguarding America&#x27;s Humanoid Future: Six policy pillars (Agility paper), 2026-06-12.</span> <q>Federal policy should properly reward employers who are able to decrease safety incidents through the proper deployment of robotics</q> <a href="https://www.agilityrobotics.com/research-analysis/safeguarding-americas-humanoid-future" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Streamline permitting and regulatory approvals for robot deployment and build the workforce to support it; establish robotics as a recognized pillar of US industrial policy.</strong> <span class="potential-who">Robots for America (industry coalition), Robots for America launches national coalition to advance U.S. robotics deployment policy (policy framework), 2026-05.</span> <q>Streamlining permitting and regulatory approvals Building the workforce needed to support deployment</q> <a href="https://www.robotics247.com/article/robots-for-america-launches-national-coalition-to-advance-u.s-robotics-deployment-policy" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Establish and expand government-funded STEM and robotics education and training programs, coordinating with and funding effective state programs.</strong> <span class="potential-who">Jeff Burnstein, A3, Robots Made in America (House Science R&amp;T Subcommittee), A3 written statement, 2026-04-21.</span> <q>The national strategy should develop and expand government- funded STEM and robotics education and training programs.</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Authorize a Center of Robotics and Manufacturing Excellence in every state offering robotics assessments, integration support and certified training to small and mid-sized manufacturers.</strong> <span class="potential-who">Evan Beard, Standard Bots, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21.</span> <q>Congress should authorize one Center of Robotics and Manufacturing Excellence in every state</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Resource NIST Manufacturing Extension Partnership centers to give hands-on robotics assessment and implementation support, possibly via competitively chosen national centers of excellence.</strong> <span class="potential-who">Susan Helper, Case Western Reserve University, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21.</span> <q>MEP should be explicitly resourced to provide hands -on robotics assessment and implementation support</q> <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119190" target="_blank" rel="noopener">Source</a></li>
+          <li><strong>Support a national robotics adoption initiative led through NIST and the Manufacturing Extension Partnership.</strong> <span class="potential-who">Michael Robbins, AUVSI, Robots Made in America (House Science R&amp;T Subcommittee), written testimony, 2026-04-21, p. 13.</span> <q>Congress should support a national robotics adoption initiative led through the National Institute of Standards and Technology (NIST) and the Manufacturing Extension Partnership</q> <a href="https://www.congress.gov/119/meeting/house/119190/witnesses/HHRG-119-SY15-Wstate-RobbinsM-20260421.pdf#page=13" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Charge NIST MEP with a robotics initiative to help all centers support small manufacturers adopting robots.</strong> <span class="potential-who">Robert D. Atkinson, Meghan Ostertag, Trelysa Long (ITIF), A Time to Act: Policies to Strengthen the US Robotics Industry, 2025-07-18.</span> <q>Charge NIST’s Manufacturing Extension Partnership (MEP) with creating a new robotics initiative</q> <a href="https://itif.org/publications/2025/07/18/time-to-act-policies-to-strengthen-us-robotics-industry/" target="_blank" rel="noopener">Source</a></li>
           <li><strong>NSF Advanced Technical Education should fund at least one center for robotics technician training.</strong> <span class="potential-who">Robert D. Atkinson, Meghan Ostertag, Trelysa Long (ITIF), A Time to Act: Policies to Strengthen the US Robotics Industry, 2025-07-18.</span> <q>NSF’s Advanced Technical Education (ATE) program should establish a center focused on technical training for robotics.</q> <a href="https://itif.org/publications/2025/07/18/time-to-act-policies-to-strengthen-us-robotics-industry/" target="_blank" rel="noopener">Source</a></li>
           <li><strong>Scale successful workforce programs such as the ARM Institute&#x27;s.</strong> <span class="potential-who">Special Competitive Studies Project (SCSP), Memorandum for President Trump on a National Robotics Strategy, 2025-02.</span> <q>The United States should scale successful workforce programs, such as that established by the Advanced Robotics for Manufacturing (ARM) Institute</q> <a href="https://www.scsp.ai/reports/memostothepresident/robotics" target="_blank" rel="noopener">Source</a></li>
@@ -640,6 +643,9 @@
           'dot': 'Department of Transportation (NHTSA, FRA, FMCSA, FAA)'
         };
         
+        // On a phone each agency's list ran to ~430px (12 rows, 5,171px); it ships
+        // closed there behind a count and open where the table has room.
+        const wide = window.matchMedia('(min-width: 761px)').matches;
         rdTbody.innerHTML = rdAgencies.map(a => {
           const sub = subtextMap[a.id] || a.full_name;
           const agencyPolicies = policies.filter(p => p.agency_responsible && p.agency_responsible.includes(a.id));
@@ -662,7 +668,7 @@
               <td class="col-applications">${RT.escapeHTML(a.applications) || '—'}</td>
               <td class="col-manufacturing">${RT.escapeHTML(a.manufacturing) || '—'}</td>
               <td>
-                ${programsList ? `<ul>${programsList}</ul>` : '—'}
+                ${programsList ? `<details class="agency-programs"${wide ? ' open' : ''}><summary>${[policyItems.length ? `${policyItems.length} tracked polic${policyItems.length === 1 ? 'y' : 'ies'}` : '', noteItems.length ? `${noteItems.length} note${noteItems.length === 1 ? '' : 's'}` : ''].filter(Boolean).join(', ')}</summary><ul>${programsList}</ul></details>` : '—'}
               </td>
             </tr>
           `;
@@ -822,7 +828,22 @@
   });
   </script>
   <script>
-  document.addEventListener('DOMContentLoaded', () => RT.initSubTabs('[data-subtabs]', { param: 'tab' }));
+  // International and Reports load only when a reader opens the tab.
+  document.addEventListener('DOMContentLoaded', () => {
+    const lazy = {
+      international: { el: '#intl-body', load: () => /* on demand */ RT.loadData('intl_policy'), render: RT.renderIntlPolicy },
+      reports: { el: '#reports-body', load: () => /* on demand */ RT.loadData('reports'), render: RT.renderReports },
+    };
+    const open = (id) => {
+      const t = lazy[id];
+      if (!t || t.done) return;
+      t.done = true;
+      const el = document.querySelector(t.el);
+      t.load().then((data) => { RT.paint(el, t.render(data) || '<p class="empty-state">No records yet.</p>'); RT.applyCollapsibleState(); RT.revealHashTarget(el); })
+        .catch((err) => { t.done = false; console.error(`${id} failed to load:`, err); RT.paint(el, '<p class="muted-cell">Could not load these records. Switch tabs and back to try again.</p>'); });
+    };
+    RT.initSubTabs('[data-subtabs]', { param: 'tab', onChange: open });
+  });
   </script>
   <script defer>
   document.addEventListener('DOMContentLoaded', async () => {
@@ -852,71 +873,11 @@
       </div>
     `).join('');
 
-    // ---------- Theme cards ----------
-    document.getElementById('sp-themes').innerHTML = statePolicy.map(t => {
-      const points = (t.key_points || []).map(p => `<li>${RT.escapeHTML(p)}</li>`).join('');
-      const states = (t.example_states || []).map(s => `<span class="pill outline">${RT.escapeHTML(s)}</span>`).join('');
-      const links = (t.sources || []).map(s => link(s)).join('');
-      return `
-        <article class="card sp-card">
-          <div class="row" style="gap:6px;">
-            <span class="pill dir-${RT.slug(t.direction)}">${RT.escapeHTML(t.direction)}</span>
-          </div>
-          <h3 class="card-title">${RT.escapeHTML(t.title)}</h3>
-          <p class="sp-summary">${RT.escapeHTML(t.summary)}</p>
-          ${states ? `<div class="sp-states">${states}</div>` : ''}
-          ${points || links ? `<details class="sp-more"><summary>Key points${links ? ' &amp; sources' : ''}</summary>
-            ${points ? `<ul class="sp-points">${points}</ul>` : ''}
-            ${links ? `<span class="sp-deeper-label">Go deeper</span><div class="sp-links">${links}</div>` : ''}
-          </details>` : ''}
-        </article>
-      `;
-    }).join('');
-
-    // ---------- "On the books" table ----------
-    const tbody = document.getElementById('sp-onbooks-tbody');
-    if (stateRecords.length) {
-      const sorted = RT.sortBy(stateRecords, p => p.state || '', 'asc');
-      tbody.innerHTML = sorted.map(p => `
-        <tr tabindex="0" role="link"
-            data-href="${RT.escapeHTML(p.full_text_url || RT.sourceURL((p.sources || [])[0]))}">
-          <td><strong class="mono">${RT.escapeHTML(p.state || '—')}</strong></td>
-          <td>${RT.escapeHTML(p.title)}<span class="secondary-line">${RT.escapeHTML(p.robotics_scope || '')}</span></td>
-          <td class="hide-mobile">${RT.escapeHTML(p.type || '—')}</td>
-          <td class="hide-mobile">${statusPill(p.status)}</td>
-          <td class="hide-mobile">${p.type !== 'Incentive Program' ? '—' : (p.startup_eligible ? '<span class="pill positive">Potentially eligible</span>' : '<span class="pill outline">Limited</span>')}</td>
-        </tr>
-      `).join('');
-      tbody.querySelectorAll('tr[data-href]').forEach(tr => {
-        const go = () => { window.location.href = tr.dataset.href; };
-        tr.addEventListener('click', go);
-        tr.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
-        });
-      });
-    } else {
-      tbody.innerHTML = '';
-      document.getElementById('sp-empty').hidden = false;
-    }
-
-    // ---------- helpers ----------
-    function link(s) {
-      const url = RT.sourceURL(s);
-      const label = (s && s.label) || url;
-      const external = /^https?:\/\//.test(url);
-      const attrs = external ? ' target="_blank" rel="noopener"' : '';
-      const arrow = external ? ' ↗' : ' →';
-      return `<a href="${RT.escapeHTML(url)}"${attrs}>${RT.escapeHTML(label)}${arrow}</a>`;
-    }
-    function statusPill(s) {
-      if (!s) return '';
-      const map = {
-        'Introduced': 'mixed', 'Committee': 'mixed', 'Passed House': 'positive',
-        'Passed Senate': 'positive', 'Signed': 'positive', 'In effect': 'positive',
-        'Expired': 'outline', 'Active': 'positive', 'In development': 'mixed', 'Draft': 'outline',
-      };
-      return `<span class="pill ${map[s] || 'outline'}">${RT.escapeHTML(s)}</span>`;
-    }
+    // ---------- Themes, each with its records ----------
+    RT.paint(document.getElementById('sp-body'), RT.renderStatePolicy(statePolicy, stateRecords) || '<div class="empty-state">No state or local records tracked yet.</div>');
+    RT.applyCollapsibleState();
+    // policies.html?tab=states#sp-<theme or record>: the target exists only now.
+    RT.revealHashTarget(document.getElementById('sp-body'));
   });
   </script>
   <script>
