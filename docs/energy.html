@@ -695,7 +695,14 @@
       chips.forEach((c) => c.removeAttribute('aria-current'));
       if (byId[id]) {
         byId[id].setAttribute('aria-current', 'true');
-        byId[id].scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+        // Centre the chip by scrolling the strip sideways only. scrollIntoView also
+        // scrolls the page, which pulled a phone reader back up to the wrapped,
+        // non-sticky nav each time a new section became active.
+        if (navEl.scrollWidth > navEl.clientWidth) {
+          const chip = byId[id].getBoundingClientRect();
+          const strip = navEl.getBoundingClientRect();
+          navEl.scrollTo({ left: navEl.scrollLeft + chip.left - strip.left - (strip.width - chip.width) / 2, behavior: 'smooth' });
+        }
       }
     };
     if ('IntersectionObserver' in window) {
