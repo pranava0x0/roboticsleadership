@@ -180,6 +180,14 @@ test('front page carries every theme, with figures and sources', () => {
   assert(read('index.html').includes('id="themes"'), 'index.html lost the #themes anchor news.html links to');
 });
 
+test('energy: the scroll-spy moves the chip strip sideways, never the page', () => {
+  // Under 540px the jump nav wraps and is not sticky. scrollIntoView on the
+  // active chip scrolled the page back up to it whenever a section changed.
+  const html = read('energy.html');
+  assert(!html.includes('.scrollIntoView('), 'energy.html calls scrollIntoView again');
+  assert(/navEl\.scrollWidth > navEl\.clientWidth/.test(html), 'energy scroll-spy lost its overflow check');
+});
+
 test('energy: collapsed sections still open for print', () => {
   const html = read('energy.html');
   assert(/beforeprint/.test(html) && /afterprint/.test(html), 'energy.html lost its print handler for collapsed sections');

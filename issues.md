@@ -4,6 +4,13 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-11-29 — energy.html — reading down the page on a phone scrolled it back up to the jump nav — Fixed
+- **Area:** `docs/energy.html` (scroll-spy), `scripts/layout-guards.test.js`.
+- **Description:** Under 540px the jump nav wraps and is no longer sticky, so its chips scroll off screen. The scroll-spy still called `scrollIntoView` on the chip of each section that became active, and that call scrolls the page as well as the strip. Scrolling into a new section pulled the page back up to the nav.
+- **Root cause:** code bug. The wrap came from the 2026-11-28 phone pass; the scroll-spy was written for a sticky strip and was not revisited.
+- **Fix:** the scroll-spy sets the strip's own `scrollLeft`, and only when the strip overflows. Checked in a browser: at 375px the page stays where the reader put it and the active chip still updates; at 640px the strip scrolls sideways to the active chip and the page does not move.
+- **Regression tests:** `layout-guards.test.js` (no `scrollIntoView` call on the energy page; the overflow check is present).
+
 ### 2026-11-28 — reports data — the FCC Covered List finding carried the 1260H quotation — Fixed
 - **Area:** `docs/data/reports.json` (`uscc-2026-annual-report-robotics`), `scripts/policy-deep.test.js`.
 - **Description:** The finding that the Covered List reaches the consumer market printed "adding Unitree and RoboSense." as its evidence. That phrase is from the sentence on DOD's Section 1260H list, a different restriction. Found in review of PR 326.
