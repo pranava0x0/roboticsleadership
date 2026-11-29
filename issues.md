@@ -4,6 +4,13 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-11-28 — reports data — the FCC Covered List finding carried the 1260H quotation — Fixed
+- **Area:** `docs/data/reports.json` (`uscc-2026-annual-report-robotics`), `scripts/policy-deep.test.js`.
+- **Description:** The finding that the Covered List reaches the consumer market printed "adding Unitree and RoboSense." as its evidence. That phrase is from the sentence on DOD's Section 1260H list, a different restriction. Found in review of PR 326.
+- **Root cause:** data bug. The research file had the right passage; its quotation ran across a line-break hyphen, and the step that prepared site records swapped in the neighbouring finding's quotation. The quote test passed because the phrase is in the source.
+- **Fix:** the finding now quotes the report's footnote on printed page 78 (PDF page 90). All 94 site quotations were compared with the research file's quotation for the same item; no other mismatch.
+- **Regression tests:** `policy-deep.test.js` (no two findings, recommendations or targets in one record share a quotation).
+
 ### 2026-11-28 — policies.html — shared links to a country, state theme or state record landed at the top — Fixed
 - **Area:** `docs/policies.html` (lazy International/Reports tabs, state themes), `docs/assets/app.js` (`revealHashTarget`).
 - **Description:** A URL a country chip produces, such as `policies.html?tab=international#intl-japan`, opened the right tab but did not scroll to the country on reload or when shared. State theme and record anchors (`#sp-...`) had the same fault. Found in review of PR 326.
