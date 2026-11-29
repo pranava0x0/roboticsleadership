@@ -1,0 +1,575 @@
+
+ ISO 25785-1 explained and what it means for humanoid robot safety
+Skip to content
+ Digital
+ Digital transformation
+ Digital transformation strategy
+ Digitization and digitalization
+ Digital business
+ Verticals in transformation
+ Transformation in construction
+ Transformation in retail
+ Commercial real estate transformation
+ Transformation in manufacturing
+ Transformation in healthcare
+ Transformation in financial services
+ Transportation & logistics
+ Transformation of automotive industry
+ Transformation in oil and gas
+ Insurance industry transformation
+Industry 4.0
+ Industry 4.0
+ Industrial IoT
+ Smart manufacturing
+ Logistics 4.0
+ Digital twins
+ Quality 4.0
+ Industry 5.0
+ Operational technology
+IoT
+ IoT
+ IoT technology
+ IoT technology
+ IoT platforms
+ Wireless IoT
+ LPWAN
+ Smart sensors
+ IT and OT
+ IoT in practice
+ IoT examples
+ Smart cities
+ IoT in healthcare
+ IoT in manufacturing
+ Smart buildings
+ IoT in retail
+ Smart office
+ Smart home
+ Internet of Everything
+ Blockchain and IoT
+Cloud
+ Cloud computing
+ Hybrid cloud
+ Multi-cloud
+ Public cloud spending
+ Cloud data
+Data
+ Big data
+ Data management
+ Unstructured data
+ DIKW
+ Data lakes
+ DataOps
+ BDaaS
+ Data breach
+Marketing
+ Marketing and sales
+ Digital marketing
+ Marketing technology
+ Customer data platforms
+ Marketing automation
+ Content marketing
+ Conversion optimization
+ Email marketing
+ Social media marketing
+ Search engine optimization
+ Word of mouth
+CX
+ Customer experience
+ Customer-centricity
+ Customer experience management
+ Customer journey mapping
+ Customer loyalty
+Cybersecurity
+ What is cybersecurity?
+ Cyber resilience
+ TPRM
+ CNAPP
+ Attack surface management
+ EU DORA
+AI
+ AI business guide
+ AI in sales
+ Agentic AI
+ AI trends 2025
+ AI and robotics
+ AI adoption barriers
+ How LLMs work
+ ChatGPT usage
+AI in Europe
+ EU AI Act impact check
+ EU AI Act timeline
+ Compliance and regulation
+ Digital
+ Digital transformation
+ Digital transformation strategy
+ Digitization and digitalization
+ Digital business
+ Verticals in transformation
+ Transformation in construction
+ Transformation in retail
+ Commercial real estate transformation
+ Transformation in manufacturing
+ Transformation in healthcare
+ Transformation in financial services
+ Transportation & logistics
+ Transformation of automotive industry
+ Transformation in oil and gas
+ Insurance industry transformation
+Industry 4.0
+ Industry 4.0
+ Industrial IoT
+ Smart manufacturing
+ Logistics 4.0
+ Digital twins
+ Quality 4.0
+ Industry 5.0
+ Operational technology
+IoT
+ IoT
+ IoT technology
+ IoT technology
+ IoT platforms
+ Wireless IoT
+ LPWAN
+ Smart sensors
+ IT and OT
+ IoT in practice
+ IoT examples
+ Smart cities
+ IoT in healthcare
+ IoT in manufacturing
+ Smart buildings
+ IoT in retail
+ Smart office
+ Smart home
+ Internet of Everything
+ Blockchain and IoT
+Cloud
+ Cloud computing
+ Hybrid cloud
+ Multi-cloud
+ Public cloud spending
+ Cloud data
+Data
+ Big data
+ Data management
+ Unstructured data
+ DIKW
+ Data lakes
+ DataOps
+ BDaaS
+ Data breach
+Marketing
+ Marketing and sales
+ Digital marketing
+ Marketing technology
+ Customer data platforms
+ Marketing automation
+ Content marketing
+ Conversion optimization
+ Email marketing
+ Social media marketing
+ Search engine optimization
+ Word of mouth
+CX
+ Customer experience
+ Customer-centricity
+ Customer experience management
+ Customer journey mapping
+ Customer loyalty
+Cybersecurity
+ What is cybersecurity?
+ Cyber resilience
+ TPRM
+ CNAPP
+ Attack surface management
+ EU DORA
+AI
+ AI business guide
+ AI in sales
+ Agentic AI
+ AI trends 2025
+ AI and robotics
+ AI adoption barriers
+ How LLMs work
+ ChatGPT usage
+AI in Europe
+ EU AI Act impact check
+ EU AI Act timeline
+ Compliance and regulation
+ Digital
+ Digital transformation
+ Digital transformation strategy
+ Digitization and digitalization
+ Digital business
+ Verticals in transformation
+ Transformation in construction
+ Transformation in retail
+ Commercial real estate transformation
+ Transformation in manufacturing
+ Transformation in healthcare
+ Transformation in financial services
+ Transportation & logistics
+ Transformation of automotive industry
+ Transformation in oil and gas
+ Insurance industry transformation
+Industry 4.0
+ Industry 4.0
+ Industrial IoT
+ Smart manufacturing
+ Logistics 4.0
+ Digital twins
+ Quality 4.0
+ Industry 5.0
+ Operational technology
+IoT
+ IoT
+ IoT technology
+ IoT technology
+ IoT platforms
+ Wireless IoT
+ LPWAN
+ Smart sensors
+ IT and OT
+ IoT in practice
+ IoT examples
+ Smart cities
+ IoT in healthcare
+ IoT in manufacturing
+ Smart buildings
+ IoT in retail
+ Smart office
+ Smart home
+ Internet of Everything
+ Blockchain and IoT
+Cloud
+ Cloud computing
+ Hybrid cloud
+ Multi-cloud
+ Public cloud spending
+ Cloud data
+Data
+ Big data
+ Data management
+ Unstructured data
+ DIKW
+ Data lakes
+ DataOps
+ BDaaS
+ Data breach
+Marketing
+ Marketing and sales
+ Digital marketing
+ Marketing technology
+ Customer data platforms
+ Marketing automation
+ Content marketing
+ Conversion optimization
+ Email marketing
+ Social media marketing
+ Search engine optimization
+ Word of mouth
+CX
+ Customer experience
+ Customer-centricity
+ Customer experience management
+ Customer journey mapping
+ Customer loyalty
+Cybersecurity
+ What is cybersecurity?
+ Cyber resilience
+ TPRM
+ CNAPP
+ Attack surface management
+ EU DORA
+AI
+ AI business guide
+ AI in sales
+ Agentic AI
+ AI trends 2025
+ AI and robotics
+ AI adoption barriers
+ How LLMs work
+ ChatGPT usage
+AI in Europe
+ EU AI Act impact check
+ EU AI Act timeline
+ Compliance and regulation
+ Facebook-f
+ Linkedin
+ X-twitter
+ Zoeken
+ Menu
+ 18 September — 2026 
+ Tom Cuylaerts 
+ ISO 25785-1 explained and what it means for humanoid robot safety
+ AI, Robots 
+ ISO 25785-1 is the first international safety standard written specifically for industrial mobile robots with actively controlled stability. That technical phrase covers the humanoid robots now entering warehouses, factories and logistics facilities, along with quadrupeds and balancing wheeled platforms. The working draft appeared in May 2025 and it closes a gap that existing robot safety standards never addressed. Machines that walk, balance continuously and can fall over need their own rules.
+What is ISO 25785-1
+The full designation of ISO 25785-1 describes safety requirements for industrial mobile robots with actively controlled stability, covering legged, wheeled or other forms of locomotion. Part 1 of the standard deals with the robots themselves. The working group behind it is led by a United States delegation that includes the Association for Advancing Automation, Agility Robotics and Boston Dynamics. That industry involvement keeps the standard close to the realities of actual deployments.
+Actively controlled stability is the core concept. It means the robot needs continuous power and active control input to remain upright. Sensors detect tilt and actuators correct it hundreds of times per second. Remove power and the machine becomes unstable and falls. A conventional wheeled autonomous mobile robot stays exactly where it is when you switch it off. A humanoid does not. That single difference is why a separate standard exists.
+The working group deliberately kept the word humanoid out of the title. The technical framing achieves three things at once. It covers every dynamically balanced robot rather than only bipedal humanoids, it includes quadrupedal machines such as Boston Dynamics Spot and wheeled balancing platforms, and it avoids endless debate about what qualifies as humanoid.
+Scope and exclusions of the standard
+ISO 25785-1 applies to robots with any number of legs, wheels or other mobility types that travel on ground surfaces with varying elevations in industrial environments and that could become unstable without power. The exclusions are just as informative as the scope. The standard does not address:
+severe environmental conditions such as extreme temperatures or freezer applications
+strong magnetic fields
+climbing vertical surfaces
+underground operations
+specific hygienic requirements
+corrosive or explosive atmospheres
+ionizing radiation and other hazardous radiation
+loads that inherently create dangerous situations
+The gap ISO 25785-1 fills
+The new work item proposal behind the standard states the problem plainly. No ISO safety standard, published or in development, existed for industrial mobile robots with actively controlled stability. ISO 3691-4 covers driverless industrial trucks and explicitly excludes these machines. ISO 10218 parts 1 and 2 cover industrial robots and their integration, and the 2025 revision shifted attention from hardware to the safety of the complete collaborative application. Even so, ISO 10218 assumes a robot that will not tip over. ISO 13482 covers personal care robots outside industrial settings. Stability itself, as a hazard, fell between all of them.
+A parallel effort reinforces the point. The IEEE Robotics and Automation Society formed a Humanoid Study Group led by Aaron Prather of ASTM International, bringing together more than sixty experts from industry, academia and regulators. Their workstreams cover classification of humanoids by capability and application, quantifiable stability metrics with test methods, and guidance for safe human robot interaction. Both groups reached the same conclusion. Standards written for bolted down arms and statically stable wheeled robots do not fit machines that walk.
+Core safety requirements in ISO 25785-1
+Fall risk and stability
+The central concern is tipping. A falling humanoid weighing 70 kilograms or more can seriously injure a worker, a hazard that simply does not exist with stationary arms or wheeled platforms. The draft therefore calls for defined safe operating parameters for stability, fall detection, controlled descent capability, test protocols under rated load, attention to how payloads affect balance and recovery procedures after instability events.
+Fall zone planning becomes concrete here. A robot 1.7 meters tall walking at 1.5 meters per second can land anywhere within roughly two meters, depending on speed, load and floor angle. Facilities should calculate that zone from manufacturer specifications, mark it on the floor and keep workers out of it during operation. Floor conditions matter too. Oil residue, expansion joints and unexpected friction coefficients have already caused falls in real deployments.
+Power loss behavior
+The standard addresses what happens when a robot loses power. Requirements point toward controlled descent rather than collapse, audible and visual warnings before power loss where possible, clear space around the robot and defined stability behavior when an emergency stop is triggered. Many manufacturers already use a zero energy pose in which the robot drops to a kneeling position, sharply reducing fall height and impact force.
+Contact forces and safety zones
+For contact with people, the draft builds on the biomechanical force and pressure limits from ISO/TS 15066, now integrated into ISO 10218-2:2025. Expect maximum permissible impact forces, requirements for compliant joints and soft materials, and speed reduction near people. The zoning model distinguishes collaborative zones where humans and robots work together, restricted zones with extra safeguards, exclusion zones that people must never enter during operation, and dynamic zoning where parameters shift with robot activity.
+Timeline and current status
+As of early 2026, ISO 25785-1 remains a working draft. The working group held its most recent session in Barcelona in October 2025. Industry experts estimate 18 to 36 months from the May 2025 draft to a ratified standard, which points to a Draft International Standard during 2026 and final publication in late 2026 or 2027. Conformity assessment and certification pathways follow after that. The practical consequence is significant. Volume deployment of humanoids working collaboratively alongside people is unlikely before 2027. Note also that the final standard will assume level ground, so slopes above five degrees may require stability analysis specific to your site.
+What ISO 25785-1 means for manufacturers and employers
+For manufacturers, the draft creates visible design obligations around fall mitigation, force limitation and emergency stop integration, plus documentation covering risk assessment, operator training and maintenance protocols. Deploying before ratification means operating in a gray zone. If an injury occurs, the draft already serves as evidence of what the industry recognized as reasonable care.
+For employers, the obligations exist today. OSHA’s General Duty Clause, Section 5(a)(1), requires a workplace “free from recognized hazards”, and a falling robot qualifies as a recognized hazard whether or not the standard is final. Inspectors reference ANSI/A3 R15.06-2025, the United States adoption of ISO 10218. One practical wrinkle deserves attention. Classic lockout and tagout means cutting power, yet a biped without power falls over, which makes maintenance more dangerous. OSHA accepts Control of Hazardous Energy procedures as an alternative, where the robot stays powered in a locked safe mode with frozen joints and active balance, provided you document this in your energy control program.
+Preparing before the ink dries
+Waiting for ratification is the most common mistake. The hazards exist now, so apply the draft’s principles alongside ISO 10218:2025. Calculate and mark fall zones, write energy control procedures, train operators on robot behavior and log every incident and near miss. One more pressure point is emerging from outside the standards world. Insurers already audit deployments against consensus standards, and the first insurance product designed exclusively for humanoid robots launched in China in 2025, combining property and third party liability cover. Documented alignment with ISO 25785-1 principles will translate into smoother certification, better premiums and a stronger legal position the moment the standard becomes binding.
+ humanoid 
+ Facebook 
+ X/Twitter 
+ LinkedIn 
+ E-mail 
+Never miss an article again
+ Get the latest industry news, understand why it matters, and learn how to apply it in your work — all in just 5 minutes a day.
+ Email 
+ Join free
+ PrevPrevious articleHow AI could shape economic growth in 2030 according to Anthropic 
+ Next articleHow to collaborate with AI without losing control of your workNext 
+ In this article 
+ Do you like this article? Share it with others.
+ Facebook 
+ X/Twitter 
+ LinkedIn 
+ E-mail 
+ Recommended for you
+ AI, Enterprise AI & Data 
+ llama.cpp 1.0 gives local AI a version contract, just as the team behind it is set to become part of Nvidia
+ 27 November 2026 
+ Tom Cuylaerts 
+ AI, Enterprise AI & Data 
+ DeepL Aure v2 halves the wait in live voice translation, but speaks only four of the EU’s 24 languages
+ 27 November 2026 
+ Tom Cuylaerts 
+ AI, Enterprise AI & Data 
+ Claude artifacts now install as desktop apps, and IT teams have a new kind of software to govern
+ 27 November 2026 
+ Tom Cuylaerts 
+ AI 
+ Xpeng’s X-World 1.6 turns real streets into repeatable driving tests, and Europe will ask who tests the simulator
+ 25 November 2026 
+ Tom Cuylaerts 
+ AI, Compliance and regulation 
+ Google moves AI agents off the Workspace APIs, and the small print matters more than the migration
+ 25 November 2026 
+ Tom Cuylaerts 
+ AI, Cloud 
+ Google Workspace API usage tiers are here, and AI agents on the REST API have until 1 February to move
+ 25 November 2026 
+ Tom Cuylaerts 
+ i-SCOOP provides publications, educational resources, training, hands-on consulting and services regarding digital marketing, digital business, digital transformation, information management and big data, Industry 4.0, and customer experience.
+ About
+ Marketing
+ Marketing & sales
+ Digital marketing
+ Marketing technology
+ Customer data platforms
+ Marketing automation
+ Content marketing
+ Conversion optimization 
+ Email marketing
+ Social media marketing
+ Search engine optimization
+ Word of mouth 
+ Data
+ Big data & analytics
+ Data management
+ Unstructured data
+ DIKW model
+ Data lakes
+ DataOps
+ Big Data as a Service
+ Data breach
+ Industry 4.0
+ Industrial IoT
+ Smart manufacturing
+ Logistics 4.0 
+ Digital twins
+ Quality 4.0
+ Industry 5.0
+ Operational technology
+ Artificial intelligence
+ Business guide
+ AI in sales
+ Agentic AI
+ AI trends
+ AI and robotics
+ AI adoption barriers
+ Internet of Things (IoT)
+ IoT technology
+ IT and OT
+ IoT in practice
+ Internet of Everything
+ Blockchain and IoT
+ Cloud
+ Cloud computing
+ Hybrid cloud
+ Multi-cloud
+ Public cloud spending
+ Cloud data
+ Cybersecurity
+ What is cybersecurity?
+ Cyber resilience
+ Third-party risk management
+ CNAPP adoption
+ Attack surface management
+ EU DORA
+ Digital transformation
+ Strategy
+ Digitization & digitalization
+ Digital business
+ Verticals in transformation
+ Customer experience (CX)
+ Customer-centricity
+ Customer experience mgmt.
+ Customer journey mapping
+ Customer loyalty
+ Highlights
+ Latest articles
+ Top AI trends for 2025
+ IT spending 2025
+ Newsletter
+ Get the latest industry news, understand why it matters, and learn how to apply it in your work — all in just 5 minutes a day.
+ Email 
+ Join free
+ © 2026 i-SCOOP - Powered by Edge.be nv
+ Privacy policy
+ Cookie policy
+ Facebook-f
+ Linkedin
+ X-twitter
+ Manage your privacy
+ To provide the best experiences, we and our partners use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us and our partners to process personal data such as browsing behavior or unique IDs on this site and show (non-) personalized ads. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+Click below to consent to the above or make granular choices. Your choices will be applied to this site only. You can change your settings at any time, including withdrawing your consent, by using the toggles on the Cookie Policy, or by clicking on the manage consent button at the bottom of the screen.
+ Functional
+ Functional
+ Always active 
+ The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+ Preferences
+ Preferences
+ The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+ Statistics
+ Statistics
+ The technical storage or access that is used exclusively for statistical purposes.
+ The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+ Marketing
+ Marketing
+ The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+ Statistics
+ Marketing
+ Features
+ Always active
+ Always active
+ Manage options
+ Manage services
+ Manage {vendor_count} vendors
+ Read more about these purposes
+ Allow
+ Deny
+ Manage options
+ Save preferences
+ Manage options
+ {title}
+ {title}
+ {title}
+ Manage consent
+ Search ...
+ All categories
+ AI
+ All
+ Banking, insurance, finance
+ Belgium
+ Blockchain
+ Branding
+ Business and management
+ Business optimization
+ Business process management
+ Change management
+ Cloud
+ Community management
+ Compliance and regulation
+ Contact center
+ Content management
+ Content marketing
+ CRM
+ Customer engagement
+ Customer loyalty
+ Customer service
+ CX
+ Cybersecurity
+ Data in action
+ Demand generation
+ Digital marketing
+ Digital technologies
+ DX
+ E&C
+ Eco
+ Email marketing
+ Enterprise AI & Data
+ Events
+ Facility management
+ Healthcare and pharmaceutical
+ Human business
+ Human resources
+ ICT
+ Industrie 4.0
+ Information management
+ Internet of Everything
+    IoT News
+ Interviews
+ Leadership
+ Lorev
+ Major25
+ Manufacturing
+ Marketing
+ Marketing optimization
+ Marketing ROI
+ Media and publishing
+ Mobile
+ News
+ Opinion
+ Research
+ Robots
+ Sales
+ Search engine marketing
+ Siwehunles
+ Smart buildings
+ Smart cities
+ Smart data
+ Social business
+ Social collaboration
+ Startups
+ Top
+ Top20
+ Top50
+ Uncategorized
+ Vertical industries
+    Logistics
+    Retail industry
+ Word of mouth
+ Workplace
+ Results
+ View all results 
+ Suggestions

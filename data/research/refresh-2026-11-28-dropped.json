@@ -1,0 +1,195 @@
+{
+ "date": "2026-11-28",
+ "note": "Scraper candidates from the local run (cutoff 2026-11-25) plus the two candidates unique to the open auto/news-2026-11-26 PR. Kept and rewritten: GXO 2027 rollout, AgiBot G2 at Longcheer, AA-Robotics-Sim.",
+ "dropped": [
+  {
+   "id": "hn-50654562",
+   "title": "Show HN: 44% chance of a catastrophe that kills over 10% of humanity by 2100",
+   "source_url": "https://doomanalysis.com/",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50663842",
+   "title": "HumanFish: Predicting Who Wins a Human Chess Game",
+   "source_url": "https://humanfish.vercel.app/methodology",
+   "date": "2026-11-27",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50675765",
+   "title": "Planetary Boundaries: The safe operating space for humanity",
+   "source_url": "https://www.stockholmresilience.org/research/planetary-boundaries.html",
+   "date": "2026-11-28",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50676483",
+   "title": "The Last Man: In 1826, Mary Shelley imagined humanity's end in the 21st century",
+   "source_url": "https://blue-continuum.com/the-last-man",
+   "date": "2026-11-28",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50654035",
+   "title": "Robots will have a staggering economic impact",
+   "source_url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+   "date": "2026-11-26",
+   "reason": "The Economist leader of 2026-11-26: opinion on the economic effect of robots, paywalled, no new fact to record"
+  },
+  {
+   "id": "hn-50654226",
+   "title": "Humanoid robots are coming–sooner than you think",
+   "source_url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+   "date": "2026-11-26",
+   "reason": "The Economist briefing of 2026-11-26 on humanoid robots: press analysis behind a paywall; the events it covers are tracked from their own sources"
+  },
+  {
+   "id": "hn-50657826",
+   "title": "Autonomous killer robot ban delayed by at least two more years",
+   "source_url": "https://www.swissinfo.ch/eng/international-geneva/geneva-ai-weapons-summit-delivers-modest-deal-what-comes-next/92441199",
+   "date": "2026-11-26",
+   "reason": "deduplicated: the Geneva CCW outcome is tracked as un-ccw-autonomous-weapons-2028-2026-11 (2026-11-21)"
+  },
+  {
+   "id": "hn-50659354",
+   "title": "Show HN: Play with VST/CLAP instruments and effects in the browser",
+   "source_url": "https://vst.run/",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50660493",
+   "title": "Show HN: Shirudo.today: Virtual eBPF patching on stock Linux",
+   "source_url": "https://shirudo.today/blog/launch.html",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50660560",
+   "title": "Show HN: Turkey Trot",
+   "source_url": "https://turkey-trot.replit.app/",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50661032",
+   "title": "OEMpocalypse Part 2: Rooting Samsung Flagships via Knox DualDAR",
+   "source_url": "https://calif.io/research/oempocalypse-part-2",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50665747",
+   "title": "A new form of memory helps robots learn complex skills",
+   "source_url": "https://www.csail.mit.edu/news/new-form-memory-helps-robots-learn-complex-skills",
+   "date": "2026-11-27",
+   "reason": "MIT CSAIL Workspace Models article is dated 2026-11-10, outside the window; a lab research note with no deployment or release"
+  },
+  {
+   "id": "hn-50666724",
+   "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+   "source_url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+   "date": "2026-11-27",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50668024",
+   "title": "Show HN: Open-source ESP32 desk body for a local AI assistant",
+   "source_url": "https://www.bobebot.com/body",
+   "date": "2026-11-27",
+   "reason": "hobby desk-assistant hardware (Show HN), not industry news"
+  },
+  {
+   "id": "hn-50669385",
+   "title": "Open Historical Map",
+   "source_url": "https://www.openhistoricalmap.org/",
+   "date": "2026-11-27",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50672164",
+   "title": "China could use robot dogs to guard its lunar bases, study suggests",
+   "source_url": "https://www.independent.co.uk/space/china-robot-dogs-moon-lunar-base-b3030293.html",
+   "date": "2026-11-27",
+   "reason": "press write-up of a study proposing robot dogs for lunar bases; speculative, no program or order"
+  },
+  {
+   "id": "hn-50674516",
+   "title": "Researchers make leg support robot that syncs with user's steps",
+   "source_url": "https://www.asahi.com/ajw/articles/17004201",
+   "date": "2026-11-28",
+   "reason": "Asahi item on a Japanese walking-assist research prototype; no product, order or policy"
+  },
+  {
+   "id": "hn-50675813",
+   "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
+   "source_url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+   "date": "2026-11-28",
+   "reason": "2012 blog post on Asimov, matched on the word robot"
+  },
+  {
+   "id": "hn-50678121",
+   "title": "Xpeng Says Its Humanoid Robot Will Cost the Same as an EV",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-11-26/xpeng-says-its-humanoid-robot-will-cost-the-same-as-an-ev",
+   "date": "2026-11-28",
+   "reason": "Bloomberg (paywalled) on XPeng pricing IRON like an EV; the AI Day event is tracked as xpeng-iron-production-jan-2027-2026-11 and no price figure was readable at a primary"
+  },
+  {
+   "id": "hn-50678971",
+   "title": "Tiny Robots Deliver Treatments to the Brain",
+   "source_url": "https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain",
+   "date": "2026-11-28",
+   "reason": "Caltech medical microrobots research; outside the robotics-industry scope of the site"
+  },
+  {
+   "id": "hn-50679527",
+   "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+   "source_url": "https://roboticoverlords.org/tinyhat/",
+   "date": "2026-11-28",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50680560",
+   "title": "Can Robots Make a $1M House Cost $80K? [video]",
+   "source_url": "https://www.youtube.com/watch?v=Vzm5keHro_Q",
+   "date": "2026-11-28",
+   "reason": "YouTube video on construction robots; no primary fact to record"
+  },
+  {
+   "id": "hn-50681893",
+   "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+   "source_url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+   "date": "2026-11-28",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50682041",
+   "title": "Connect to a livestream and make a robot toss balls",
+   "source_url": "https://balltoss.comma.ai/",
+   "date": "2026-11-28",
+   "reason": "comma.ai interactive demo; not news"
+  },
+  {
+   "id": "rss-at-xpeng-ai-day-2026-he-xiaope-800",
+   "title": "At XPeng AI Day 2026, He Xiaopeng Says the Brain and Body Must Evolve Together",
+   "source_url": "https://pandaily.com/xpeng-ai-day-2026-he-xiaopeng-brain-and-body-must-evolve-together",
+   "date": "2026-11-28",
+   "reason": "deduplicated: Pandaily recap and Q&A of the 2026-11-25 XPeng AI Day, tracked as xpeng-iron-production-jan-2027-2026-11; Pandaily rate-limited the full read"
+  },
+  {
+   "id": "hn-50653994",
+   "title": "UK to launch first licensing scheme for knife sales",
+   "source_url": "https://www.theguardian.com/uk-news/2026/nov/25/uk-knife-sales-licensing-scheme",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50654326",
+   "title": "The Definition of the Right to Protest",
+   "source_url": "https://netpol.org/definition-protest/",
+   "date": "2026-11-26",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  }
+ ]
+}

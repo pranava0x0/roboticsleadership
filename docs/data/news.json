@@ -1,5 +1,332 @@
 [
   {
+    "id": "openharmony-robooh-2-release-2026-11",
+    "date": "2026-11-28",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "OpenHarmony releases RoboOH 2.0, an open-source operating system for robots that works with ROS 2 and LeRobot",
+    "source": "NetEase",
+    "source_type": "Secondary",
+    "source_url": "https://www.163.com/news/article/LCRCVIKK00019UD6.html",
+    "summary": "The OpenHarmony project released RoboOH 2.0 at its 2026 technology conference in Nanjing. The release has two parts: RoboMaestro, a runtime and scheduler for embodied agents, and RoboFrame, a layer that hides hardware and control differences across quadruped, wheeled, biped and rotor robots. It interoperates with ROS 2, micro-ROS and LeRobot. The coverage lists four adapted machines, including Songyan Dynamics' N2 humanoid and a CETC quadruped, and describes the system as a domestically controlled base for China's embodied AI. It gives no adoption or shipment numbers. The project's own release page was not found; the account here comes from NetEase and Tencent reposts of the announcement.",
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "openharmony",
+      "robooh",
+      "operating-system",
+      "open-source",
+      "ros-2",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.163.com/news/article/LCRCVIKK00019UD6.html",
+        "label": "NetEase (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261128A0D2L400",
+        "label": "Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "tesla-emag-cartel-office-filing-2026-11",
+    "date": "2026-11-27",
+    "category": "Supply Chain",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Germany's cartel office lists a Tesla purchase of EMAG assets for merger review",
+    "source": "Teslarati",
+    "source_type": "Secondary",
+    "source_url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+    "summary": "Teslarati, citing Reuters, reports that the Bundeskartellamt's list of pending merger reviews shows an asset acquisition by Tesla involving EMAG, case B5-132/26, dated Nov 23. The listing gives no price and does not say which assets. ABC Money, citing German trade press, describes the scope as EMAG's precision-production machines, electrochemical machining and laser processing, with about 220 employees, the same headcount Stuttgarter Zeitung reported earlier in the week. EMAG builds the turning, grinding and gear-cutting machines used for robot joint gears. Tesla has not commented, and the agency's list could not be opened to check the entry directly.",
+    "themes": [
+      "us-supply-chain"
+    ],
+    "companies": [
+      "tesla-optimus"
+    ],
+    "policies": [],
+    "tags": [
+      "tesla",
+      "optimus",
+      "emag",
+      "germany",
+      "merger-review",
+      "actuators"
+    ],
+    "sources": [
+      {
+        "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+        "label": "Teslarati"
+      },
+      {
+        "url": "https://www.abcmoney.co.uk/2026/11/tesla-emag-acquisition-filing-is-narrower-than-it-looks/",
+        "label": "ABC Money"
+      },
+      {
+        "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
+        "label": "Electrek, Nov 25"
+      }
+    ]
+  },
+  {
+    "id": "xpeng-hong-kong-humanoid-rd-centre-2026-11",
+    "date": "2026-11-27",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "XPeng opens a Hong Kong research centre for humanoid robots and dates IRON's first overseas showroom work to the second half of 2027",
+    "source": "XPeng",
+    "source_type": "Press Release",
+    "source_url": "https://markets.businessinsider.com/news/stocks/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition-1036804638",
+    "summary": "At the Guangzhou auto show XPeng announced a Hong Kong R&D centre, its ninth worldwide, for humanoid robotics and general-purpose intelligence, covering whole-body control, mobile manipulation and world models. Its release repeats that IRON humanoids start showroom assignments in XPeng's China stores in the first quarter of 2027 and adds that overseas deployment begins in its showrooms abroad in the second half of 2027. XPeng said several IRON units worked its booth as receptionists and guides. Sina Tech counted eight on the stand and gives the robot 76 degrees of freedom. The release names no unit numbers or prices.",
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "companies": [
+      "xpeng-robotics"
+    ],
+    "policies": [],
+    "tags": [
+      "xpeng",
+      "iron",
+      "hong-kong",
+      "humanoid",
+      "guangzhou-auto-show"
+    ],
+    "sources": [
+      {
+        "url": "https://markets.businessinsider.com/news/stocks/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition-1036804638",
+        "label": "XPeng release via GlobeNewswire"
+      },
+      {
+        "url": "https://finance.sina.com.cn/tech/roll/2026-11-28/doc-inkahvkx0504406.shtml",
+        "label": "Sina Tech (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "rss-gxo-doubling-down-on-robotics-49",
+    "date": "2026-11-27",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "GXO plans a phased U.S. rollout of warehouse robots in 2027 and does not name the suppliers",
+    "source": "The Robot Report",
+    "source_type": "News",
+    "source_url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+    "summary": "GXO Logistics said it will add pallet-moving mobile robots, robot arms, AI vision and sortation systems across U.S. sites in phases during 2027, without saying whose machines it will buy or how many. The Robot Report sets the plan beside GXO's existing work: a letter of intent for up to 1,000 Apptronik Apollo humanoids over four years, and Agility's Digit, which has moved more than 100,000 totes at GXO's Flowery Branch, Georgia site. In August GXO's chief executive said humanoids had not yet paid back their cost.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [
+      "apptronik",
+      "agility-robotics"
+    ],
+    "policies": [],
+    "tags": [
+      "gxo",
+      "warehouse",
+      "logistics",
+      "amr",
+      "humanoid"
+    ],
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+        "label": "The Robot Report"
+      }
+    ]
+  },
+  {
+    "id": "goldman-unitree-sell-initiation-2026-11",
+    "date": "2026-11-27",
+    "category": "Competitive",
+    "sentiment": "Mixed",
+    "confidence": "Medium",
+    "title": "Goldman Sachs starts coverage of Unitree at Sell, forecasting its share of humanoid shipments falls from 36% to 6% by 2035",
+    "source": "Sina Finance",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahkvc0584606.shtml",
+    "summary": "Sina Finance and Tencent News report that Goldman Sachs began covering Unitree with a Sell rating and a RMB 347.1 price target, about 48% below the RMB 666 close on Nov 26. The note is not public. As reported, Goldman forecasts 75,000 humanoid shipments worldwide in 2026 and 6.5 million in 2035, and weights Unitree's share down from 36% in 2025 to 6% in 2035, with the average humanoid price falling from RMB 133,000 to RMB 90,000. Unitree's shares rose 19.9% on Nov 27. J.P. Morgan set a RMB 1,060 target three days earlier, so two banks reading the same company differ by a factor of three.",
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "tags": [
+      "unitree",
+      "goldman-sachs",
+      "analyst-forecast",
+      "humanoid",
+      "star-market"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahkvc0584606.shtml",
+        "label": "Sina Finance (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261128A0E6P600",
+        "label": "Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "korea-kats-manipulation-dataset-standard-2026-11",
+    "date": "2026-11-27",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "South Korea opens a 60-day comment period on a draft national standard for robot-manipulation training datasets",
+    "source": "EBN",
+    "source_type": "Secondary",
+    "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733181",
+    "summary": "The Korean Agency for Technology and Standards gave notice on November 27 of a draft Korean Standard, \"Datasets for robot manipulation learning\", with 60 days for comment. Korean press reports say it sets requirements for planning, collecting, pre-processing and storing robot training data, requires sensor streams and robot state and action data to be kept in time order, and standardizes metadata so one robot's data can be reused on another. The draft came from the Intelligent Robot Standards Forum, whose members include LG Electronics, Samsung Electronics, HD Hyundai Robotics and Doosan Robotics. The agency aims to finalize it in the first half of 2027 and to follow with a data-quality standard it intends to propose internationally. The agency's notice itself was not located; EBN and Electimes carry the same details.",
+    "themes": [
+      "policy-momentum",
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "south-korea",
+      "kats",
+      "standards",
+      "training-data",
+      "manipulation"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733181",
+        "label": "EBN (Korean)"
+      },
+      {
+        "url": "https://www.electimes.com/news/articleView.html?idxno=375358",
+        "label": "Electimes (Korean)"
+      }
+    ]
+  },
+  {
+    "id": "rss-agibot-s-g2-moves-from-quality-110",
+    "date": "2026-11-27",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "AgiBot says its G2 robot now installs speaker boxes on Longcheer's Nanchang phone line",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/agibot-g2-longcheer-nanchang-speaker-box-installation",
+    "summary": "AgiBot said on Nov 27 that its wheeled G2 robot has moved from loading parts for quality checks to installing speaker boxes in-line at Longcheer Technology's Nanchang factory. The company gave no success rate, cycle time or unit count for the new task. The 99.99% figure quoted in coverage belongs to the inspection-loading work AgiBot livestreamed in June.",
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "tags": [
+      "agibot",
+      "g2",
+      "longcheer",
+      "electronics-assembly",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/agibot-g2-longcheer-nanchang-speaker-box-installation",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "robbyant-lingbot-map-2-navi-2026-11",
+    "date": "2026-11-27",
+    "category": "Research",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Ant Group's Robbyant open-sources LingBot-Map 2.0 and LingBot-Navi for long-range mapping and navigation",
+    "source": "Robbyant",
+    "source_type": "Press Release",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/robbyant-open-sources-lingbot-map-081000995.html",
+    "summary": "Robbyant, Ant Group's embodied-AI unit, released code, weights and technical reports for two models, plus a dataset of 511 captured real-world scenes. LingBot-Map 2.0 lets the model correct its spatial memory without reprocessing images; on a 5.2 km urban route of nearly 19,000 frames, Robbyant reports average trajectory error falling from 31.12 m in the April 2026 version to 4.72 m. LingBot-Navi builds on it, keeps spatial memory across missions and runs on the robot; Robbyant reports 68.60% success on a subset of GOAT-Bench. Every figure is Robbyant's own and has not been independently replicated.",
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "robbyant",
+      "ant-group",
+      "lingbot",
+      "navigation",
+      "open-source",
+      "spatial-memory"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/robbyant-open-sources-lingbot-map-081000995.html",
+        "label": "Robbyant release via Business Wire"
+      },
+      {
+        "url": "https://github.com/Robbyant/lingbot-navi",
+        "label": "LingBot-Navi repository"
+      },
+      {
+        "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/",
+        "label": "Robotics & Automation News"
+      }
+    ]
+  },
+  {
+    "id": "volvo-hexagon-aeon-ghent-2026-11",
+    "date": "2026-11-26",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "Volvo Cars trains Hexagon's AEON humanoids at its Ghent plant, aiming for production work from mid-2027",
+    "source": "Volvo Cars",
+    "source_type": "Press Release",
+    "source_url": "https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/",
+    "summary": "Volvo Cars said AEON humanoids from Hexagon's robotics division are being trained at Ghent, Belgium, the first Volvo plant to try them. Volvo staff teach the robot by imitation learning, and the first task is placing components into two fixtures. More units arrive for a factory pilot in the first half of 2027, and Volvo's aim is production use from mid-2027. AEON is 1.65 metres tall, weighs 60 kilograms, moves on wheels at up to 2.4 metres per second and carries 10 kilograms. The release gives no unit count or contract value.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "volvo",
+      "hexagon",
+      "aeon",
+      "humanoid",
+      "automotive",
+      "belgium"
+    ],
+    "sources": [
+      {
+        "url": "https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/",
+        "label": "Volvo Cars release"
+      },
+      {
+        "url": "https://thenextweb.com/news/volvo-humanoid-robots-hexagon-aeon-ghent",
+        "label": "The Next Web"
+      }
+    ]
+  },
+  {
     "id": "ustr-301-excess-capacity-robotics-2026-11",
     "date": "2026-11-25",
     "category": "Policy",
@@ -280,6 +607,68 @@
       {
         "url": "https://www.yzwb.net/news/ch/202611/t20261125_415719.html",
         "label": "Yangtse Evening Post"
+      }
+    ]
+  },
+  {
+    "id": "hn-50671036",
+    "date": "2026-11-25",
+    "category": "Research",
+    "sentiment": "Mixed",
+    "confidence": "Medium",
+    "title": "A benchmark has language models write the control code for a simulated humanoid; the best completes 61 of 100 episodes",
+    "source": "Artificial Analysis",
+    "source_type": "Research",
+    "source_url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+    "summary": "Artificial Analysis published AA-Robotics-Sim v0.1, in which a language model working as a coding agent writes the controller for a simulated Unitree G1 with 29 joints. Each of ten tasks allows five practice episodes, then ten scored scenes. GPT-6.2 Astra scored 71.0 and completed 61 of 100 episodes; GPT-6.2 Sol (Max) scored 62.6 with 51, Claude Fable 5.2 57.5 with 43, and GPT-6.2 Sol (Xhigh) 53.7 with 41. No model loaded a dishwasher reliably: six dishes went in across 100 episodes. The test runs in simulation only and is the publisher's own.",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "benchmark",
+      "simulation",
+      "language-models",
+      "unitree-g1",
+      "artificial-analysis"
+    ],
+    "sources": [
+      {
+        "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+        "label": "Artificial Analysis"
+      }
+    ]
+  },
+  {
+    "id": "tianjin-robot-finance-measures-2026-11",
+    "date": "2026-11-24",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Tianjin's financial regulator issues measures to finance robot makers, including leasing robots instead of selling them",
+    "source": "Sina Finance",
+    "source_type": "Secondary",
+    "source_url": "https://cj.sina.com.cn/articles/view/5953190046/162d6789e06703yc1d",
+    "summary": "The Tianjin Municipal Local Financial Administration Bureau issued measures for financial support of the city's intelligent-robot industry, which carry out Tianjin's 2026-2028 robot action plan. The text directs lessors to try \"rent instead of sell\" and leveraged leasing for robots, proposes studying a municipal robot fund, sets up a listing-readiness list for robot firms, and covers R&D loans, bonds and REITs for robot parks, insurance for R&D losses and pilot lines, and factoring for parts suppliers and exporters. The text read commits no specific sums. It is reproduced in full by a Sina Finance account; the bureau's own site did not load.",
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "tianjin",
+      "china",
+      "industrial-policy",
+      "leasing",
+      "robot-finance"
+    ],
+    "sources": [
+      {
+        "url": "https://cj.sina.com.cn/articles/view/5953190046/162d6789e06703yc1d",
+        "label": "Sina Finance repost of the measures (Chinese)"
       }
     ]
   },

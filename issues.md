@@ -4,6 +4,34 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-11-29 — energy.html — reading down the page on a phone scrolled it back up to the jump nav — Fixed
+- **Area:** `docs/energy.html` (scroll-spy), `scripts/layout-guards.test.js`.
+- **Description:** Under 540px the jump nav wraps and is no longer sticky, so its chips scroll off screen. The scroll-spy still called `scrollIntoView` on the chip of each section that became active, and that call scrolls the page as well as the strip. Scrolling into a new section pulled the page back up to the nav.
+- **Root cause:** code bug. The wrap came from the 2026-11-28 phone pass; the scroll-spy was written for a sticky strip and was not revisited.
+- **Fix:** the scroll-spy sets the strip's own `scrollLeft`, and only when the strip overflows. Checked in a browser: at 375px the page stays where the reader put it and the active chip still updates; at 640px the strip scrolls sideways to the active chip and the page does not move.
+- **Regression tests:** `layout-guards.test.js` (no `scrollIntoView` call on the energy page; the overflow check is present).
+
+### 2026-11-28 — reports data — the FCC Covered List finding carried the 1260H quotation — Fixed
+- **Area:** `docs/data/reports.json` (`uscc-2026-annual-report-robotics`), `scripts/policy-deep.test.js`.
+- **Description:** The finding that the Covered List reaches the consumer market printed "adding Unitree and RoboSense." as its evidence. That phrase is from the sentence on DOD's Section 1260H list, a different restriction. Found in review of PR 326.
+- **Root cause:** data bug. The research file had the right passage; its quotation ran across a line-break hyphen, and the step that prepared site records swapped in the neighbouring finding's quotation. The quote test passed because the phrase is in the source.
+- **Fix:** the finding now quotes the report's footnote on printed page 78 (PDF page 90). All 94 site quotations were compared with the research file's quotation for the same item; no other mismatch.
+- **Regression tests:** `policy-deep.test.js` (no two findings, recommendations or targets in one record share a quotation).
+
+### 2026-11-28 — policies.html — shared links to a country, state theme or state record landed at the top — Fixed
+- **Area:** `docs/policies.html` (lazy International/Reports tabs, state themes), `docs/assets/app.js` (`revealHashTarget`).
+- **Description:** A URL a country chip produces, such as `policies.html?tab=international#intl-japan`, opened the right tab but did not scroll to the country on reload or when shared. State theme and record anchors (`#sp-...`) had the same fault. Found in review of PR 326.
+- **Root cause:** code bug. `initSubTabs` looks the fragment up at load, before the tab's fetch (or the page's own data load) has created the target, and nothing looked again after the paint.
+- **Fix:** both paint paths call `RT.revealHashTarget(container)` after `applyCollapsibleState`. `revealHashTarget` takes an optional container, so a hash aimed elsewhere on the page is not consumed by a late paint, and it opens the sub-tab a hidden target sits in (`policies.html#sp-state-weaponized-police-robots` now opens the States tab).
+- **Regression tests:** `layout-guards.test.js` (policies reveals after each late paint).
+
+### 2026-11-28 — policies.html — an open program list's summary shrank to 28px on phones — Fixed
+- **Area:** `docs/assets/styles.css` (`.agency-programs[open] > summary`).
+- **Description:** Opening an agency's program list or a state theme's "Key points and sources" shrank the control that closes it from 44px to 28px. Found in review of PR 326.
+- **Root cause:** code bug. The 28px rule was written to save height in the desktop agencies table and was not scoped to desktop.
+- **Fix:** the rule sits inside `@media (hover: hover) and (pointer: fine)`; a touch screen keeps 44px in both states (measured 44 / 44 on a phone, 44 / 28 on desktop).
+- **Regression tests:** `layout-guards.test.js` (same test).
+
 ### 2026-11-24 — news data — eight stories were stored twice under different ids — Fixed
 - **Area:** `scripts/scraper-news.js` (`makeId`), `docs/data/news.json`, `scripts/validate.js`.
 - **Description:** Eight `source_url`s each had two news records: five Robot Report RSS items with ids differing only in the trailing number (`rss-hirebotics-adds-line-tracking-715` / `-455`), and three scraped records next to the curated record for the same story (`hn-49719258` beside `ubtech-liuzhou-humanoid-factory-2026-09`). Each showed twice in the news feed and its counts.
@@ -309,15 +337,6 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 - **Fix:** added `${RT.archiveLink(n.archive_url)}` next to the "Read original →" link in the dashboard's recent-news template.
 - **Regression test:** in `uat.md` as "Dashboard — archive-link parity with news.html." A UAT pass diffs `count(.archive-link in #recent-news)` against the count of recent-news records with `archive_url`.
 - **Lesson:** the news-card template is duplicated between `index.html` and `news.html`. Future changes to it should touch both — or, better, extract a `renderNewsCard()` helper into `app.js` so the next divergence is impossible. Tracked in backlog.
-
-### 2026-07-16 — energy.html — Prime Mover nav chip counted DOM nodes that did not exist yet
-
-- **Status:** Fixed (code review of the Prime Mover section, before merge).
-- **Root cause:** code bug (benign) — `renderEnergy()` set the chip count from `document.querySelectorAll('#prime-mover .rfi-q').length`, but `renderPrimeMover()` (which populates `#pm-questions`) runs *later* in the same synchronous task. The expression always evaluated to `0`. No user-visible symptom, because `apply('full')` overwrote the chip with the correct count before paint — the line read as if it derived the count while doing nothing.
-- **Repro:** log the value at assignment time in `renderEnergy()` — it is `0` on every load, for every variant.
-- **Fix:** dropped the dead query; `renderPrimeMover()` owns the count and already re-derives it from `PM_VARIANTS` on load and on every variant switch. Verified in-browser: chip reads 32 on load, 7 after "Lean", 32 back on "Full".
-- **Regression test:** indirect — `scripts/energy.test.js` § 7 now asserts every variant is wired to a real button and that counts derive from `PM_VARIANTS` (the data), which is the invariant the dead line pretended to uphold. The ordering rule itself is documented in CLAUDE.md § Project-specific.
-- **Lesson:** in the inline-data pages (no `fetch`, everything synchronous), script order *is* the dependency graph. Counting rendered DOM from an earlier IIFE is always a bug; derive from the data.
 
 ### 2026-05-17 — CI scrapers pushed raw scraper output directly to main
 

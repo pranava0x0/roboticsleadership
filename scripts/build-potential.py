@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data/research/potential-policies-2026-11-02/proposals.jsonl"
 PAGE = ROOT / "docs/policies.html"
 START, END = "<!--potential:start-->", "<!--potential:end-->"
-CAPTURED = "2026-11-02"
+CAPTURED = "2026-11-02 to 2026-11-28"
 
 AREAS = [
     ("national-strategy", "National strategy"),

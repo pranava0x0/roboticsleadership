@@ -47,6 +47,13 @@
       -webkit-overflow-scrolling: touch;
       padding-bottom: 2px;
     }
+    /* Thirteen chips on one row put the last one five sideways swipes away on a
+       phone. There the row wraps and scrolls with the page: pinned, it would
+       cover a quarter of the screen. */
+    @media (max-width: 540px) {
+      .e-jumpnav { position: static; padding: 0 0 10px; border-bottom: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+      .e-jumpnav-track { flex-wrap: wrap; overflow-x: visible; gap: 6px; }
+    }
     .e-jumpnav-track::-webkit-scrollbar { height: 6px; }
     .e-jumpnav-track::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
     .e-chip {
@@ -174,54 +181,6 @@
     .e-cand-meta { font-size: 11.5px; color: var(--text-muted); margin: 0; }
     .e-cand-foot { display: flex; align-items: center; gap: 10px; margin-top: 1px; flex-wrap: wrap; }
 
-    /* ---- Project Prime Mover — draft inquiry ---- */
-    .rfi-frame { margin-top: 14px; border: 1px solid var(--border-strong); border-radius: var(--radius-card); background: var(--surface); overflow: hidden; }
-    .rfi-head { padding: 20px 22px 16px; border-bottom: 1px solid var(--border); }
-    .rfi-disclaimer { margin: 0; font-size: 13px; color: var(--text-muted); }
-    .rfi-doc-title { font-family: var(--font-serif); font-size: 19px; font-weight: 700; line-height: 1.3; margin: 8px 0 0; }
-    .rfi-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px 18px; margin: 14px 0 0; }
-    .rfi-meta dt { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-faint); font-weight: 700; margin: 0 0 2px; }
-    .rfi-meta dd { margin: 0; font-size: 13px; color: var(--text); }
-    .rfi-body { padding: 18px 22px 20px; }
-    .rfi-body > p { font-size: 13.5px; color: var(--text-muted); line-height: 1.6; }
-    .rfi-body h3 { font-size: 15px; margin: 22px 0 8px; }
-    .rfi-audience { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; }
-    .rfi-audience li { font-size: 12px; font-weight: 600; color: var(--text-muted); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; }
-    .rfi-note { border: 1px dashed var(--border-strong); border-radius: var(--radius-card); padding: 12px 14px; margin: 14px 0 4px; font-size: 13px; color: var(--text-muted); line-height: 1.6; }
-    .rfi-note strong { color: var(--text); }
-    .rfi-cat { border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); margin: 10px 0; }
-    .rfi-cat summary { display: flex; align-items: baseline; gap: 10px; padding: 12px 14px; cursor: pointer; list-style: none; }
-    .rfi-cat summary::-webkit-details-marker { display: none; }
-    /* Supply our own marker — hiding the native one without a replacement leaves a
-       collapsed category looking like an inert row. Mirrors details.collapsible-section. */
-    .rfi-cat summary::before { content: "▶"; flex: 0 0 auto; font-size: 10px; color: var(--text-muted); transition: transform 120ms; }
-    .rfi-cat[open] summary::before { transform: rotate(90deg); }
-    .rfi-cat summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: inherit; }
-    .rfi-cat-letter { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; font-size: 13px; color: var(--accent); flex: 0 0 auto; }
-    .rfi-cat-title { font-family: var(--font-serif); font-weight: 700; font-size: 15.5px; margin: 0; }
-    .rfi-cat-count { margin-left: auto; font-size: 11.5px; color: var(--text-faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .rfi-cat-sub { margin: 0; padding: 0 14px 10px; font-size: 12.5px; color: var(--text-muted); }
-    .rfi-qs { list-style: none; margin: 0; padding: 4px 14px 14px; display: grid; gap: 9px; }
-    .rfi-q { display: flex; gap: 10px; align-items: baseline; font-size: 13.5px; line-height: 1.55; color: var(--text); scroll-margin-top: 76px; }
-    .rfi-qid { flex: 0 0 auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 6px; padding: 1px 6px; }
-    .rfi-disclaimer { font-size: 12px; color: var(--text-faint); margin: 18px 0 0; line-height: 1.6; }
-    .rfi-qhead { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .rfi-qhead h3 { margin: 22px 0 8px; }
-    .rfi-variants { display: flex; gap: 6px; flex-wrap: wrap; margin: 22px 0 8px 0; margin-left: auto; }
-    .rfi-vbtn { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-muted); font-size: 12.5px; font-weight: 600; font-family: inherit; cursor: pointer; transition: color 120ms, border-color 120ms, background 120ms; }
-    .rfi-vbtn:hover { color: var(--text); border-color: var(--border-strong); }
-    .rfi-vbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-    .rfi-vbtn[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
-    .rfi-vbtn .rfi-vn { font-variant-numeric: tabular-nums; color: var(--text-faint); font-weight: 500; }
-    .rfi-vbtn[aria-pressed="true"] .rfi-vn { color: inherit; }
-    .rfi-variant-note { font-size: 12.5px; color: var(--text-muted); margin: 0 0 10px; }
-    .rfi-checklist { border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); padding: 12px 14px; margin: 10px 0; }
-    .rfi-checklist[hidden] { display: none; }
-    .rfi-checklist-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 600; color: var(--text); }
-    .rfi-checklist-title span { font-weight: 400; color: var(--text-faint); font-size: 12px; }
-    .rfi-checklist ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px 16px; }
-    .rfi-checklist li { font-size: 13px; color: var(--text-muted); }
-    .rfi-checklist li::before { content: '☐ '; color: var(--accent); }
   </style>
   <!--jsonld:start-->
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pranava0x0.github.io/roboticsleadership/#website","name":"Robotics Leadership Tracker","url":"https://pranava0x0.github.io/roboticsleadership/","inLanguage":"en","creator":{"@type":"Person","name":"Pranava Raparla","url":"https://pranavaraparla.com"}},{"@type":"WebPage","@id":"https://pranava0x0.github.io/roboticsleadership/energy.html#webpage","name":"Robotics for Energy · Robotics Tracker","description":"Robotics for Energy — how robots and automation are deployed across power plants, the grid, nuclear cleanup, solar, wind, geothermal, mining, data centers, space-based power, and energy-materials R&D.","url":"https://pranava0x0.github.io/roboticsleadership/energy.html","inLanguage":"en","isPartOf":{"@id":"https://pranava0x0.github.io/roboticsleadership/#website"}}]}</script>
@@ -319,108 +278,6 @@
         <p class="muted" style="font-size:13px;margin:-4px 0 10px;">Featured above, not yet in <a href="companies.html">Companies</a>.</p>
       </summary>
       <div class="e-cand-grid" id="cand-grid"></div>
-    </details>
-
-    <!-- Project Prime Mover — draft national inquiry (unofficial concept) -->
-    <details class="collapsible-section e-section" id="prime-mover" aria-label="Project Prime Mover — draft inquiry">
-      <summary>
-        <div class="e-section-head">
-          <h2 class="section-title">Project Prime Mover</h2>
-          <span class="pill warning">Draft — for discussion</span>
-        </div>
-      </summary>
-      <p class="e-section-sub">
-        An unofficial concept for a DOE inquiry into which energy tasks justify a robot trial.
-      </p>
-
-      <div class="rfi-frame">
-        <div class="rfi-head">
-          <p class="rfi-disclaimer">Draft concept. Not an official DOE document.</p>
-          <p class="rfi-doc-title">Project Prime Mover: Robotics for Inspection, Production, and Laboratory Work</p>
-          <dl class="rfi-meta">
-            <div><dt>Issuing office (concept)</dt><dd>U.S. Department of Energy (lead) · Office of Science and Technology Policy (contributing)</dd></div>
-            <div><dt>Status</dt><dd>Unofficial draft for discussion</dd></div>
-            <div><dt>Response window</dt><dd>60 days from issuance</dd></div>
-            <div><dt>Revision</dt><dd>24 September 2026 · No official docket</dd></div>
-          </dl>
-        </div>
-        <div class="rfi-body">
-          <p>
-            Proposed purpose: identify tasks where robotics could reduce hazardous exposure, increase accepted production, or shorten experimental turnaround. Ask respondents to document one operating task or failed deployment before recommending a program. The proposed DOE lead would use responses to select mission trials, refer rule-specific barriers to the responsible regulator, and identify research gaps. An RFI response is neither an award application nor a promise of purchase. No submission channel is open for this unofficial draft. DOE selected <a href="https://www.energy.gov/science/articles/doe-announces-four-national-laboratory-led-selections-advance-robotics-and">four autonomous-science robotics testbeds</a> in October 2026; their planned benchmarks and facilities are existing work this inquiry could examine before proposing new capabilities.
-          </p>
-
-          <h3>Who should respond</h3>
-          <ul class="rfi-audience">
-            <li>Energy asset owners &amp; operators</li>
-            <li>Robotics &amp; autonomy developers</li>
-            <li>Manufacturers &amp; EPC firms</li>
-            <li>Labor organizations</li>
-            <li>Universities &amp; national laboratories</li>
-            <li>Investors</li>
-            <li>Standards bodies</li>
-            <li>State energy offices</li>
-          </ul>
-
-          <div class="rfi-note">
-            <strong>How to answer.</strong> Label responses with revision date, draft name, and question ID: <strong>2026-09-24 · <span id="pm-note-draft">Full</span> · B2</strong>. Answer only where you have evidence; suggest 500 words per question plus a table. IDs are scoped to the draft and revision. Mark statements as measured, estimated, or proposed. State unknowns and disclose vendor, operator, funder, or worker-representative interests.
-          </div>
-          <h3>Start with one task and one site</h3>
-          <p>Attach a task record to any deployment claim. Use a site alias in a public response. Separate laboratory demonstrations, paid pilots, routine operations, and repeat orders; identify teleoperation and vendor support in each.</p>
-          <ul>
-            <li><strong>Work:</strong> asset type, task, operating envelope, customer role, dates, shifts, attempted tasks, and accepted results. Include rejected parts and aborted runs.</li>
-            <li><strong>Baseline:</strong> current method, crew hours, inspection coverage or first-pass yield, outage hours, and cost per accepted unit. Compare the same workload and quality requirements.</li>
-            <li><strong>Robot:</strong> hardware/software version, autonomous hours, remote and on-site interventions per 100 operating hours, downtime, recovery time, and safety events.</li>
-            <li><strong>Economics:</strong> equipment, tooling, integration, qualification, training, service, consumables, and decommissioning costs; use rate assumed and the threshold for a repeat purchase.</li>
-            <li><strong>Evidence:</strong> measurement method, sample size, uncertainty, independent verification, and release rights. Report measured exposure separately from claims about injuries avoided.</li>
-          </ul>
-          <div class="rfi-note"><strong>Public response boundary.</strong> Do not include classified information, facility vulnerabilities, personal records, or confidential commercial data here. A real notice would need agency-approved handling instructions before requesting protected attachments. Public summaries can use ranges and redacted task records.</div>
-          <h3>Three missions to test first</h3>
-          <p>Part of this draft concept, not a DOE selection. These missions offer a named buying decision and measurable work. Respondents may propose a different task with equivalent evidence.</p>
-          <div class="card-grid cols-3">
-            <article class="card"><h4 class="card-title" style="font-size:15px;">Inspect without sending a worker in</h4><p class="card-sub" style="font-size:13px;">Tank, pipe, and vessel inspection. DOE documents <a href="https://www.energy.gov/em/articles/hanford-uses-innovative-robotic-system-inspect-bottom-waste-storage-tanks">robotic tank inspection at Hanford</a>. Ask an asset owner for required defect detection, coverage, retrieval method, exposure, and cost per accepted inspection. First test: seeded defects in a representative mock-up. No field trial without a recovery plan.</p></article>
-            <article class="card"><h4 class="card-title" style="font-size:15px;">Produce accepted energy-equipment parts</h4><p class="card-sub" style="font-size:13px;">Weld, finish, or tend machines for a defined part family. Start through <a href="https://www.nist.gov/mep/robotics-and-manufacturing-automation">MEP automation support</a>. Ask the plant for drawing tolerances, changeover frequency, rework, integration hours, and cost per accepted part. Compare conventional automation with learned control; the buyer sets the acceptance test.</p></article>
-            <article class="card"><h4 class="card-title" style="font-size:15px;">Handle laboratory samples reliably</h4><p class="card-sub" style="font-size:13px;">Transfer and prepare samples under a lab's approved protocol. Ask for traceability errors, contamination, human interventions, and reproducible results per shift. Start with nonhazardous surrogates. Retain manual fallback; faster handling matters only if the experiment remains valid.</p></article>
-          </div>
-          <h3>What responses must let DOE decide</h3>
-          <p><strong>Within 90 days after the response window closes, proposed:</strong> publish a task shortlist, an evidence-gap register, and referrals naming the responsible agency. For each shortlisted task identify a willing host, an acceptance authority, a funding/authority review, and the missing evidence before a trial. Publish reasons for deferring tasks. Missing reliability evidence goes to R&amp;D; proven economics with a financing gap goes to lenders; a citation-specific barrier goes to its regulator.</p>
-          <p><strong>Agency roles:</strong> propose DOE Environmental Management for cleanup inspection and DOE Office of Science for laboratory tasks, subject to office agreement and mission authority. NIST/MEP would support manufacturing assessment; NIST would support measurement. OSTP would coordinate cross-agency referrals. DOE does not control private plants, mines, utility procurement, or other agencies' waivers.</p>
-
-          <div class="rfi-qhead">
-            <h3>Questions</h3>
-            <div class="rfi-variants" role="group" aria-label="Choose a draft length">
-              <button type="button" class="rfi-vbtn" data-variant="full" aria-pressed="true">Full <span class="rfi-vn"></span></button>
-              <button type="button" class="rfi-vbtn" data-variant="tight" aria-pressed="false">Tightened <span class="rfi-vn"></span></button>
-              <button type="button" class="rfi-vbtn" data-variant="core" aria-pressed="false">Core <span class="rfi-vn"></span></button>
-              <button type="button" class="rfi-vbtn" data-variant="lean" aria-pressed="false">Lean <span class="rfi-vn"></span></button>
-            </div>
-          </div>
-          <p class="rfi-variant-note" id="pm-variant-note"></p>
-          <div id="pm-questions"></div>
-          <div class="rfi-checklist" id="pm-checklist" hidden>
-            <p class="rfi-checklist-title">Engagement interest <span>— a checkbox block on the response form</span></p>
-            <ul>
-              <li>Regional listening sessions</li>
-              <li>Technical workshops with universities / national labs</li>
-              <li>Hosting site visits or demonstrations</li>
-              <li>Contributing to shared testbeds</li>
-              <li>Joining an energy-robotics consortium</li>
-              <li>Piloting pooled-data governance</li>
-            </ul>
-          </div>
-
-          <h3>Engagement tracks</h3>
-          <p>Beyond written responses, the inquiry proposes three tracks so the roadmap draws on site visits and workshops as well as written filings:</p>
-          <div class="card-grid cols-3">
-            <article class="card"><h4 class="card-title" style="font-size:15px;">Regional listening sessions</h4><p class="card-sub" style="font-size:13px;">Operators and workers review the same task record. Output: disputed baseline assumptions, staffing effects, and conditions for a trial.</p></article>
-            <article class="card"><h4 class="card-title" style="font-size:15px;">Technical workshops</h4><p class="card-sub" style="font-size:13px;">Labs and independent evaluators turn proposed tasks into test protocols. Output: acceptance metrics, withheld test cases, data rights, and an estimated test cost.</p></article>
-            <article class="card"><h4 class="card-title" style="font-size:15px;">Site visits &amp; demonstrations</h4><p class="card-sub" style="font-size:13px;">At consenting sites: inspect logs, observe a full work cycle including recovery, and compare claims with the task record. A demonstration alone cannot establish long-run reliability.</p></article>
-          </div>
-
-          <p class="rfi-disclaimer">
-            Unofficial draft authored for this tracker as a policy concept — not a Department of Energy document and not affiliated with DOE. Drafted 2026-07-16; revised 2026-09-24. Proposed missions and deadlines are part of this draft concept, not announced programs.
-          </p>
-        </div>
-      </div>
     </details>
 
     <p class="muted" style="font-size:12.5px;margin-top:40px;">
@@ -666,19 +523,7 @@
       const s = SECTIONS[id];
       return `<a class="e-chip" href="#${id}" data-target="${id}">${s.nav}<span class="e-chip-n">${s.items.length}</span></a>`;
     }).join('');
-    // Prime Mover chip (draft inquiry section, static content below #sections)
-    const pmChip = document.createElement('a');
-    pmChip.className = 'e-chip';
-    pmChip.href = '#prime-mover';
-    pmChip.dataset.target = 'prime-mover';
-    pmChip.textContent = 'Prime Mover';
-    const pmN = document.createElement('span');
-    pmN.className = 'e-chip-n';
-    // Count is left empty here and filled by renderPrimeMover() below, which owns
-    // the question data and reruns on every variant switch.
-    pmChip.appendChild(pmN);
-    navEl.appendChild(pmChip);
-    // Shortlist chip: the candidates <details> sits below Prime Mover; the hash opens it.
+    // Shortlist chip: the candidates <details> sits below the sections; the hash opens it.
     navEl.insertAdjacentHTML('beforeend', '<a class="e-chip" href="#sec-candidates" data-target="sec-candidates">Shortlist</a>');
 
     // Build sections, grouped inside a wrapper per cluster (so the cluster
@@ -842,7 +687,7 @@
     const chips = Array.from(navEl.querySelectorAll('.e-chip'));
     const byId = Object.fromEntries(chips.map((c) => [c.dataset.target, c]));
     const sections = order.map((id) => document.getElementById(id)).filter(Boolean)
-      .concat(document.getElementById('prime-mover') || [], document.getElementById('sec-candidates') || []);
+      .concat(document.getElementById('sec-candidates') || []);
     let current = null;
     const setActive = (id) => {
       if (id === current) return;
@@ -850,7 +695,14 @@
       chips.forEach((c) => c.removeAttribute('aria-current'));
       if (byId[id]) {
         byId[id].setAttribute('aria-current', 'true');
-        byId[id].scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+        // Centre the chip by scrolling the strip sideways only. scrollIntoView also
+        // scrolls the page, which pulled a phone reader back up to the wrapped,
+        // non-sticky nav each time a new section became active.
+        if (navEl.scrollWidth > navEl.clientWidth) {
+          const chip = byId[id].getBoundingClientRect();
+          const strip = navEl.getBoundingClientRect();
+          navEl.scrollTo({ left: navEl.scrollLeft + chip.left - strip.left - (strip.width - chip.width) / 2, behavior: 'smooth' });
+        }
       }
     };
     if ('IntersectionObserver' in window) {
@@ -861,235 +713,6 @@
       }, { rootMargin: '-76px 0px -65% 0px', threshold: 0 });
       sections.forEach((s) => io.observe(s));
     }
-  })();
-
-  /* ============================================================
-     Project Prime Mover — four toggleable drafts of the inquiry.
-     Single source of truth for questions; button counts and the
-     jump-nav chip derive from this data.
-     Each cat: { letter, title, sub, qs: [[id, text], ...] }
-     ============================================================ */
-  const PM_VARIANTS = {
-    full: {
-      label: "Full",
-      note: "The complete instrument — every sub-topic gets its own ask. Longest to answer, finest-grained to process.",
-      checklist: false,
-      cats: [
-        { letter: "A", title: "Applications & operational evidence", sub: "Where robots work today and what they deliver. Feeds roadmap chapter 1 — Applications atlas.", qs: [
-          ["A1", "Provide one task record for a robot in routine use: site type, operating dates, attempted and accepted tasks, uptime, human interventions, and cost per accepted result versus the prior method. What can an independent evaluator verify?"],
-          ["A2", "For one technically successful but uneconomic trial, provide installed cost, utilization, recurring support, and the buyer's payback requirement. At what cost per accepted inspection, part, or sample would that buyer place a repeat order?"],
-          ["A3", "Choose one manual hazardous task. Quantify worker-hours exposed, access constraints, required sensing or manipulation, and safe retrieval after robot failure. Which requirement has defeated previous automation attempts?"],
-          ["A4", "Identify one energy-equipment production bottleneck: part family, annual accepted-unit demand, queue time, and constrained operation. How much throughput could robotics add after tooling, inspection, and downstream capacity are accounted for?"],
-          ["A5", "For one laboratory workflow, report sample preparation and transfer steps, traceability errors, contamination, interventions, and reproducible results per shift. Which steps can first be tested with nonhazardous surrogates?"],
-        ]},
-        { letter: "B", title: "Deployment blockers", sub: "What stands between pilots and fleets. Feeds roadmap chapter 2 — Barrier register.", qs: [
-          ["B1", "Describe one stalled purchase. Allocate delay and cost among integration, qualification, reliability, financing, and procurement; name the party able to remove the binding barrier. What evidence shows the purchase would then proceed?"],
-          ["B2", "For one qualification requirement, cite the standard and edition or contract clause, the approving body, elapsed time, and test cost. Which evidence could be reused at a second site, and what must remain site-specific?"],
-          ["B3", "Cite the exact rule, jurisdiction, and decision authority blocking one task. Distinguish a legal prohibition from an insurer or customer requirement. What interpretation, waiver, or rule change is requested, and what safety evidence supports it?"],
-          ["B4", "For one robot deployment, describe what telemetry must leave the site, who accesses it, retention, and remote-control privileges. Could local inference and redacted logs meet the task? Quantify the performance and cost tradeoff without exposing vulnerabilities."],
-          ["B5", "Name an existing facility that could reproduce your task and the missing test capability. Estimate test days, cost, and expected reduction in site qualification time. Why would adapting that facility be insufficient before proposing a new testbed?"],
-        ]},
-        { letter: "C", title: "Workforce & labor", sub: "Augmentation, displacement, and the skills pipeline. Feeds roadmap chapter 3 — Workforce plan.", qs: [
-          ["C1", "For the task record, compare staffing before and after deployment, including contractors and remote operators. Separate reassignment, vacancies, overtime reduction, and layoffs; give observation dates rather than projected jobs."],
-          ["C2", "Which task needs a scarce welder, inspector, electrician, or millwright today? Record hours per accepted unit before and after robotics, including programming, recovery, and rework. Does automation move the shortage to another trade?"],
-          ["C3", "Describe one technician or teleoperator role: duties, staffing per shift or fleet, wage range, time to independent work, and practical qualification test. Include outsourced demonstration-data collection and remote assistance."],
-          ["C4", "Provide one worker-transition example with paid training hours, completion, placements, wage change, and retention at six months. Who pays, and what happens to workers whose original task disappears?"],
-          ["C5", "Identify a labor-agreement provision that enabled or delayed a deployment. How were job classification, monitoring, remote operation, retraining, and stop-work authority resolved? Provide publishable terms, not personal records."],
-        ]},
-        { letter: "D", title: "Supply chain & industrial base", sub: "Components, concentration, and onshoring. Feeds roadmap chapter 4 — Industrial-base assessment.", qs: [
-          ["D1", "For one limiting component, provide function, manufacturing country, supplier ownership, qualified alternatives, lead time, and annual demand. Separate reducer, motor, magnet, drive, sensor, and compute exposure; mark unknown lower-tier origin."],
-          ["D2", "For that component, compare second-source qualification with new domestic capacity: tooling cost, minimum economic volume, delivered price, and qualification months. What buyer commitment exists beyond a forecast or letter of interest?"],
-          ["D3", "Identify the specific tariff classification, control, or purchasing clause affecting a product and the effective date. Quantify incremental cost or delay and distinguish an enacted restriction from an investigation or proposal."],
-          ["D4", "Model a 90-day loss of the component or vendor support named above. How many systems stop, when do spares run out, and what recovery time follows? Compare inventory, redesign, second sourcing, and new capacity costs."],
-        ]},
-        { letter: "E", title: "Innovation & R&D investment", sub: "Costed work, customer contribution, and stop criteria. Feeds roadmap chapter 5 — R&D portfolio.", qs: [
-          ["E1", "Choose one failure mode industry cannot yet solve: contact force, deformation, radiation tolerance, navigation, or recovery. State current measured performance, a 12-month research target, an independent test, and why the result cannot be funded by the customer alone."],
-          ["E2", "Name a lab capability, task fixture, or dataset needed for that test, expected access days, and acceptable IP terms. What existing capability could be reused, and who would reproduce the result at a second site?"],
-          ["E3", "For one proposed project, provide a costed work package, customer contribution, financing shortfall, and payment milestones. Explain why a commercial purchase or existing loan cannot fund it and what evidence would end public support."],
-          ["E4", "Identify a task where conventional automation or a normal commercial purchase already works. Which proposed subsidy, exclusive data arrangement, or vendor-specific test would crowd out that option?"],
-        ]},
-        { letter: "F", title: "Data, benchmarks & evaluation", sub: "Data rights and reproducible acceptance tests. Feeds roadmap chapter 6 — Data, standards & security annex.", qs: [
-          ["F1", "Describe one shareable dataset: task, hours or attempts, sensors, calibration, failures, and reuse rights. Who owns worker recordings and derived demonstrations, how is consent handled, and which fields require controlled access?"],
-          ["F2", "Propose a purchase acceptance test with unseen parts or conditions, attempts, accepted results, intervention definition, downtime accounting, and uncertainty. How would a buyer detect cherry-picked runs or undisclosed teleoperation?"],
-          ["F3", "For one proposed simulator or digital twin, identify the physical failure it should predict and field data available to validate it. What error would disqualify it for the decision, and which physical tests remain necessary?"],
-        ]},
-        { letter: "G", title: "Standards, safety & security", sub: "Rules that make deployment safe and repeatable. Feeds roadmap chapter 6 — Data, standards & security annex.", qs: [
-          ["G1", "For one task, identify the hazard, applicable standard and edition, and an unresolved test requirement. Specify who approves operation, triggers a stop, retrieves a failed robot, and authorizes restart after an update."],
-          ["G2", "Describe testable requirements for authenticated updates, access revocation, disconnected operation, event logs, and rollback. Which party maintains them through the service life, including supplier failure? Keep site-specific attack details out of public responses."],
-          ["G3", "Propose a minimum incident record: task, operating hours, software version, event severity, intervention, and corrective action. Who reports and reviews it, on what timetable, and what can be aggregated without identifying workers or sensitive sites?"],
-        ]},
-        { letter: "H", title: "Engagement & partnerships", sub: "Who shows up, and in what structure. Feeds roadmap chapter 7 — Engagement calendar.", qs: [
-          ["H1", "Which mission could your organization support, with what staff time and decision-maker participation? Name a region, earliest available month, and the task record you can discuss publicly."],
-          ["H2", "Describe an existing consortium's test or dataset that members reused. Provide access fees, IP terms, independent oversight, and a reason to extend it rather than establish a duplicate organization."],
-          ["H3", "For a proposed host site, state available test days, equipment, staff, cost contribution, and acceptance authority. Identify unresolved access, liability, and data-rights terms; distinguish interest from an authorized commitment."],
-        ]},
-      ],
-    },
-    tight: {
-      label: "Tightened",
-      note: "20 evidence requests across 7 categories. Engagement uses a checklist; include concrete contributions with your response.",
-      checklist: true,
-      cats: [
-        { letter: "A", title: "Applications & operational evidence", sub: "Where robots work today and what they deliver. Feeds roadmap chapter 1 — Applications atlas.", qs: [
-          ["A1", "Provide one task record for a robot in routine use: site type, operating dates, attempted and accepted tasks, uptime, human interventions, and cost per accepted result versus the prior method. What can an independent evaluator verify?"],
-          ["A2", "For one technically successful but uneconomic trial, provide installed cost, utilization, recurring support, and the buyer's payback requirement. At what cost per accepted inspection, part, or sample would that buyer place a repeat order?"],
-          ["A3", "Choose one manual hazardous task. Quantify worker-hours exposed, access constraints, required sensing or manipulation, and safe retrieval after robot failure. Which requirement has defeated previous automation attempts?"],
-        ]},
-        { letter: "B", title: "Deployment blockers", sub: "What stands between pilots and fleets — certification, regulation, data rules. Feeds roadmap chapter 2 — Barrier register.", qs: [
-          ["B1", "Describe one stalled purchase. Allocate delay and cost among integration, qualification, reliability, financing, and procurement; name the party able to remove the binding barrier. What evidence shows the purchase would then proceed?"],
-          ["B2", "For one qualification requirement, cite the standard and edition or contract clause, the approving body, elapsed time, and test cost. Which evidence could be reused at a second site, and what must remain site-specific?"],
-          ["B3", "Cite the exact rule, jurisdiction, and decision authority blocking one task. Distinguish a legal prohibition from an insurer or customer requirement. What interpretation, waiver, or rule change is requested, and what safety evidence supports it?"],
-          ["B4", "For one robot deployment, describe what telemetry must leave the site, who accesses it, retention, and remote-control privileges. Could local inference and redacted logs meet the task? Quantify the performance and cost tradeoff without exposing vulnerabilities."],
-        ]},
-        { letter: "C", title: "Workforce & labor", sub: "Scarce trades, new roles, missing pipelines. Feeds roadmap chapter 3 — Workforce plan.", qs: [
-          ["C1", "Which task needs a scarce welder, inspector, electrician, or millwright today? Record hours per accepted unit before and after robotics, including programming, recovery, and rework. Does automation move the shortage to another trade?"],
-          ["C2", "Describe one technician or teleoperator role: duties, staffing per shift or fleet, wage range, time to independent work, and practical qualification test. Include outsourced demonstration-data collection and remote assistance."],
-          ["C3", "Provide one worker-transition example with paid training hours, completion, placements, wage change, and retention at six months. Who pays, and what happens to workers whose original task disappears?"],
-        ]},
-        { letter: "D", title: "Supply chain & industrial base", sub: "Components, concentration, and onshoring. Feeds roadmap chapter 4 — Industrial-base assessment.", qs: [
-          ["D1", "For one limiting component, provide function, manufacturing country, supplier ownership, qualified alternatives, lead time, and annual demand. Separate reducer, motor, magnet, drive, sensor, and compute exposure; mark unknown lower-tier origin."],
-          ["D2", "For that component, compare second-source qualification with new domestic capacity: tooling cost, minimum economic volume, delivered price, and qualification months. What buyer commitment exists beyond a forecast or letter of interest?"],
-          ["D3", "Model a 90-day loss of the component or vendor support named above. How many systems stop, when do spares run out, and what recovery time follows? Compare inventory, redesign, second sourcing, and new capacity costs."],
-        ]},
-        { letter: "E", title: "Innovation & R&D investment", sub: "Costed work, customer contribution, and stop criteria. Feeds roadmap chapter 5 — R&D portfolio.", qs: [
-          ["E1", "Choose one failure mode industry cannot yet solve: contact force, deformation, radiation tolerance, navigation, or recovery. State current measured performance, a 12-month research target, an independent test, and why the result cannot be funded by the customer alone."],
-          ["E2", "Name a lab capability, task fixture, or dataset needed for that test, expected access days, and acceptable IP terms. What existing capability could be reused, and who would reproduce the result at a second site?"],
-          ["E3", "For one proposed project, provide a costed work package, customer contribution, financing shortfall, and payment milestones. Explain why a commercial purchase or existing loan cannot fund it and what evidence would end public support."],
-          ["E4", "Identify a task where conventional automation or a normal commercial purchase already works. Which proposed subsidy, exclusive data arrangement, or vendor-specific test would crowd out that option?"],
-        ]},
-        { letter: "F", title: "Data, benchmarks & evaluation", sub: "The training-data and acceptance evidence for physical AI. Feeds roadmap chapter 6 — Data, standards & security annex.", qs: [
-          ["F1", "Describe one shareable dataset: task, hours or attempts, sensors, calibration, failures, and reuse rights. Who owns worker recordings and derived demonstrations, how is consent handled, and which fields require controlled access?"],
-          ["F2", "Propose a purchase acceptance test with unseen parts or conditions, attempts, accepted results, intervention definition, downtime accounting, and uncertainty. How would a buyer detect cherry-picked runs or undisclosed teleoperation?"],
-        ]},
-        { letter: "G", title: "Standards, safety & security", sub: "Standards, cyber, and incident reporting in one ask. Feeds roadmap chapter 6 — Data, standards & security annex.", qs: [
-          ["G1", "For one task, identify the hazard, applicable standard and edition, and an unresolved test requirement. Specify who approves operation, triggers a stop, retrieves a failed robot, and authorizes restart after an update."],
-        ]},
-      ],
-    },
-    core: {
-      label: "Core",
-      note: "12 evidence requests across 6 categories. Use the shared task record; engagement uses a checklist.",
-      checklist: true,
-      cats: [
-        { letter: "A", title: "Applications", sub: "What is deployed and what is nearly economic. Roadmap chapter 1 — Applications atlas.", qs: [
-          ["A1", "Provide one task record for a robot in routine use: site type, operating dates, attempted and accepted tasks, uptime, human interventions, and cost per accepted result versus the prior method. What can an independent evaluator verify?"],
-          ["A2", "For one technically successful but uneconomic trial, provide installed cost, utilization, recurring support, and the buyer's payback requirement. At what cost per accepted inspection, part, or sample would that buyer place a repeat order?"],
-        ]},
-        { letter: "B", title: "Deployment blockers", sub: "What stands between pilots and fleets. Roadmap chapter 2 — Barrier register.", qs: [
-          ["B1", "Describe one stalled purchase. Allocate delay and cost among integration, qualification, reliability, financing, and procurement; name the party able to remove the binding barrier. What evidence shows the purchase would then proceed?"],
-          ["B2", "Cite the exact rule, jurisdiction, and decision authority blocking one task. Distinguish a legal prohibition from an insurer or customer requirement. What interpretation, waiver, or rule change is requested, and what safety evidence supports it?"],
-        ]},
-        { letter: "C", title: "Workforce", sub: "Scarce trades, new roles, missing pipelines. Roadmap chapter 3 — Workforce plan.", qs: [
-          ["C1", "Which task needs a scarce welder, inspector, electrician, or millwright today? Record hours per accepted unit before and after robotics, including programming, recovery, and rework. Does automation move the shortage to another trade?"],
-          ["C2", "Provide one worker-transition example with paid training hours, completion, placements, wage change, and retention at six months. Who pays, and what happens to workers whose original task disappears?"],
-        ]},
-        { letter: "D", title: "Supply chain", sub: "Concentration and onshoring. Roadmap chapter 4 — Industrial-base assessment.", qs: [
-          ["D1", "For one limiting component, provide function, manufacturing country, supplier ownership, qualified alternatives, lead time, and annual demand. Separate reducer, motor, magnet, drive, sensor, and compute exposure; mark unknown lower-tier origin."],
-          ["D2", "For that component, compare second-source qualification with new domestic capacity: tooling cost, minimum economic volume, delivered price, and qualification months. What buyer commitment exists beyond a forecast or letter of interest?"],
-        ]},
-        { letter: "E", title: "R&D & capital", sub: "Costed work, customer contribution, and stop criteria. Roadmap chapter 5 — R&D portfolio.", qs: [
-          ["E1", "Choose one failure mode industry cannot yet solve: contact force, deformation, radiation tolerance, navigation, or recovery. State current measured performance, a 12-month research target, an independent test, and why the result cannot be funded by the customer alone."],
-          ["E2", "For one proposed project, provide a costed work package, customer contribution, financing shortfall, and payment milestones. Explain why a commercial purchase or existing loan cannot fund it and what evidence would end public support."],
-        ]},
-        { letter: "F", title: "Acceptance evidence", sub: "Data, benchmarks, standards, and security as one layer. Roadmap chapter 6 — Trust annex.", qs: [
-          ["F1", "Describe one shareable dataset: task, hours or attempts, sensors, calibration, failures, and reuse rights. Who owns worker recordings and derived demonstrations, how is consent handled, and which fields require controlled access?"],
-          ["F2", "Propose a purchase acceptance test with unseen parts or conditions, attempts, accepted results, intervention definition, downtime accounting, and uncertainty. How would a buyer detect cherry-picked runs or undisclosed teleoperation?"],
-        ]},
-      ],
-    },
-    lean: {
-      label: "Lean",
-      note: "Seven evidence requests, one per roadmap chapter. Use the shared task record to keep the response short.",
-      checklist: false,
-      cats: [
-        { letter: "1", title: "Applications", sub: "Roadmap chapter 1 — Applications atlas.", qs: [
-          ["Q1", "Give one operating or failed task record: baseline, accepted output, cost, interventions, observation period, and repeat-purchase threshold. Distinguish autonomous work from remote assistance."],
-        ]},
-        { letter: "2", title: "Deployment blockers", sub: "Roadmap chapter 2 — Barrier register.", qs: [
-          ["Q2", "Document one stalled purchase, the binding barrier, its cost and delay, and the party able to resolve it. Cite the exact rule or requirement if regulation is the barrier."],
-        ]},
-        { letter: "3", title: "Workforce", sub: "Roadmap chapter 3 — Workforce plan.", qs: [
-          ["Q3", "Compare task staffing, paid training, wages, and worker exposure before and after deployment, including remote operators and contractors. What measured outcome should determine continued support?"],
-        ]},
-        { letter: "4", title: "Supply chain", sub: "Roadmap chapter 4 — Industrial-base assessment.", qs: [
-          ["Q4", "Identify one component whose loss would stop operations, its manufacturing origin, qualified alternatives, and replacement lead time. Compare the cost of spares, second sourcing, and domestic production."],
-        ]},
-        { letter: "5", title: "R&D & capital", sub: "Roadmap chapter 5 — R&D portfolio.", qs: [
-          ["Q5", "Submit one costed research or deployment work package with a buyer, independent acceptance test, customer contribution, and stop criterion. Why is federal support needed instead of a commercial purchase?"],
-        ]},
-        { letter: "6", title: "Acceptance evidence", sub: "Roadmap chapter 6 — Trust annex.", qs: [
-          ["Q6", "Specify the evidence needed to approve this task: test attempts, failure and intervention logs, data rights, safety approval, cybersecurity checks, and retesting after updates. Which evidence can another site reuse?"],
-        ]},
-        { letter: "7", title: "Engagement", sub: "Roadmap chapter 7 — Engagement calendar.", qs: [
-          ["Q7", "State the site access, test days, staff, or funding your organization could contribute, who can authorize it, and unresolved IP or liability terms. Separate interest from commitment."],
-        ]},
-      ],
-    },
-  };
-
-  (function renderPrimeMover() {
-    // Guard every node apply() writes to, not just `host` — it mutates the DOM before
-    // touching noteEl/checkEl, so a missing one would throw mid-render and strand the
-    // section with fresh questions but a stale note, checklist, and pressed button.
-    const host = document.getElementById('pm-questions');
-    const noteEl = document.getElementById('pm-variant-note');
-    const checkEl = document.getElementById('pm-checklist');
-    const draftEl = document.getElementById('pm-note-draft');
-    const btns = Array.from(document.querySelectorAll('.rfi-vbtn'));
-    if (!host || !noteEl || !checkEl || !btns.length) return;
-    const qCount = (v) => v.cats.reduce((n, c) => n + c.qs.length, 0);
-    btns.forEach((b) => {
-      const v = PM_VARIANTS[b.dataset.variant];
-      const n = b.querySelector('.rfi-vn');
-      if (v && n) n.textContent = qCount(v);
-      b.setAttribute('aria-controls', 'pm-questions');
-    });
-    const el = (tag, cls, text) => {
-      const node = document.createElement(tag);
-      if (cls) node.className = cls;
-      if (text != null) node.textContent = text;
-      return node;
-    };
-    function apply(id) {
-      const v = PM_VARIANTS[id];
-      if (!v) return;
-      host.replaceChildren();
-      // `list-style: none` + `display: grid/flex` strips list semantics in WebKit —
-      // role="list" keeps VoiceOver announcing the count and item positions.
-      const listRole = (node) => { node.setAttribute('role', 'list'); return node; };
-      v.cats.forEach((cat, i) => {
-        const det = el('details', 'rfi-cat');
-        if (i === 0) det.open = true;
-        const sum = el('summary');
-        sum.append(
-          el('span', 'rfi-cat-letter', cat.letter),
-          el('span', 'rfi-cat-title', cat.title),
-          el('span', 'rfi-cat-count', `${cat.qs.length} question${cat.qs.length === 1 ? '' : 's'}`),
-        );
-        det.append(sum, el('p', 'rfi-cat-sub', cat.sub));
-        const ol = listRole(el('ol', 'rfi-qs'));
-        cat.qs.forEach(([qid, text]) => {
-          const li = el('li', 'rfi-q');
-          li.setAttribute('role', 'listitem');
-          li.id = 'pm-' + qid.toLowerCase();
-          li.append(el('span', 'rfi-qid', qid), el('span', null, text));
-          ol.appendChild(li);
-        });
-        det.appendChild(ol);
-        host.appendChild(det);
-      });
-      noteEl.textContent = v.note;
-      checkEl.hidden = !v.checklist;
-      // Question IDs are scoped to the draft — A1..H3 are reused across drafts for
-      // materially different questions, so an answer tagged only "E2" is ambiguous.
-      // Name the active draft in the labeling instruction.
-      if (draftEl) draftEl.textContent = v.label;
-      btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.variant === id)));
-      const chipN = document.querySelector('#jumpnav .e-chip[data-target="prime-mover"] .e-chip-n');
-      if (chipN) chipN.textContent = qCount(v);
-    }
-    btns.forEach((b) => b.addEventListener('click', () => apply(b.dataset.variant)));
-    apply('full');
   })();
   </script>
 </body>
