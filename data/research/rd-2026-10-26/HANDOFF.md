@@ -15,7 +15,6 @@ See the brief in the session transcript; key ones: Argon 87% ERQA vendor-reporte
 
 ## Left
 1. Verify/finish the R&D page build (above) and review it (375px, dark mode, JS off).
-2. Rename Draft EO → "Proposed policy investment areas": `docs/physical-ai-action-plan.html` title/meta/og/h1-strap/footer line, nav label on all 12 pages (short label e.g. "Investment areas"), `docs/llms.txt:55`, `README.md:18`, `docs/energy.html:343` link text, `docs/policies.html:275`; body keeps EO form; link it from policies.html as a section; keep `#eo-*` ids (interaction tasks use them).
-3. SEO: no page has JSON-LD today — add WebSite + Dataset (per data file) + Article/WebPage JSON-LD, refresh llms.txt (add rd.json, R&D page, rename EO line), sitemap lastmod.
-4. CLAUDE.md learning note (X export technique is in REFRESH.md; add the "one window per batch, save between" lesson to CLAUDE.md agents section).
-5. `npm test`, validate, bake check, interaction-cost; commit (no AI trailers); push; PR; 2–3 review rounds (Claude /code-review + Codex bot); merge.
+2. SEO: no page has JSON-LD today — add WebSite + Dataset (per data file) + Article/WebPage JSON-LD, refresh llms.txt (add rd.json, R&D page), sitemap lastmod.
+3. CLAUDE.md learning note (X export technique is in REFRESH.md; add the "one window per batch, save between" lesson to CLAUDE.md agents section).
+4. `npm test`, validate, bake check, interaction-cost; commit (no AI trailers); push; PR; 2–3 review rounds (Claude /code-review + Codex bot); merge.
