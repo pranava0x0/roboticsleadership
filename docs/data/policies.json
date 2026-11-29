@@ -3071,7 +3071,7 @@
     "status_as_of": "2026-11-28",
     "bill_number": "H.5444 (formerly H.1978, H.4637)",
     "sponsor": "Reps. Sabadosa and Duffy",
-    "summary": "H.5444 adds G.L. c.269 s.20 making it unlawful for any person to knowingly manufacture, modify, sell, transfer, possess or operate a robotic device equipped or mounted with a weapon, with a 2.5 to 5 year state prison term for a first offense. It also bars using a robotic device to threaten, criminally harass or physically restrain a person, and exempts the US Department of Defense, the National Guard and defense contractors working within their contracts. The House passed it 155-1 on 2026-05-20 and it was referred to Senate Ways and Means on 2026-05-21; the page shows no later action.",
+    "summary": "H.5444 adds G.L. c.269 s.20 making it unlawful for any person to knowingly manufacture, modify, sell, transfer, possess or operate a robotic device equipped or mounted with a weapon, with a 2.5 to 5 year state prison term for a first offense. It also bars using a robotic device to threaten, criminally harass or physically restrain a person, and exempts the US Department of Defense, the National Guard and defense contractors working within their contracts. The House passed it 155-1 on 2026-05-20 and it was referred to Senate Ways and Means on 2026-05-21; the bill history shows no later action, and the bill is not among the 2026 session laws listed through chapter 272, approved 2026-11-17.",
     "robotics_scope": "Defines 'robotic device' as any device capable of locomotion, navigation, movement or flight operating at a distance from its operator, so it reaches legged, wheeled and aerial robots including humanoids.",
     "estimated_budget_usd": null,
     "beneficiaries": [],
@@ -3097,6 +3097,14 @@
       {
         "url": "https://malegislature.gov/Bills/194/H4637",
         "label": "MA Legislature H.4637 committee draft"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H5444/BillHistory",
+        "label": "MA Legislature H.5444 history"
+      },
+      {
+        "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2026",
+        "label": "MA session laws, 2026 acts"
       }
     ],
     "confidence": "High",
@@ -3232,32 +3240,40 @@
   },
   {
     "id": "ca-sanmateo-county-humanoid-permit-ordinance",
-    "title": "San Mateo County, California — permit ordinance for commercial autonomous robots",
+    "title": "San Mateo County, California — Ordinance 4926, permit for commercial autonomous robots",
     "type": "Regulation",
     "level": "City",
     "state": "CA",
-    "introduced_date": "2026-08-11",
-    "status": "Introduced",
+    "introduced_date": "2026-09-15",
+    "status": "In effect",
     "status_as_of": "2026-11-28",
-    "bill_number": null,
+    "bill_number": "Ordinance 4926 (Ordinance Code chapter 5.140)",
     "sponsor": "Supervisor Ray Mueller",
-    "summary": "On 2026-09-15 the Board of Supervisors voted 4-0 on an ordinance requiring a permit for businesses in unincorporated county areas that use robots with cameras or sensors, operating at least partly without human control near the public or workers, and powered by rechargeable lithium-ion batteries. Applicants must supply manufacturer, safety record and recall information, an Economic Impact Assessment and a Workforce Mitigation Plan offering redeployment at equal pay, 60 days' notice plus severance, or payment of a County Automation Impact Fee into a Workforce Retraining Fund. Businesses also pay a fee to help fire agencies buy equipment and train. The county says the ordinance returns to the Board for final adoption and would take effect 30 days later.",
+    "summary": "The Board of Supervisors adopted Ordinance 4926 on 2026-09-29, after a 4-0 first-reading vote on 2026-09-15. It adds chapter 5.140 to the County Ordinance Code and says it takes effect 30 days after adoption, which is 2026-10-29. A business in the unincorporated county needs a permit from Code Compliance, covering each robot and each location, before it operates a mobile, autonomous AI-controlled robot commercially. The county's release says applicants must supply manufacturer, safety record and recall information, an Economic Impact Assessment and a Workforce Mitigation Plan offering redeployment at equal pay, 60 days' notice plus severance, or payment of a County Automation Impact Fee into a Workforce Retraining Fund, and that businesses pay a fee to help fire agencies buy equipment and train.",
     "robotics_scope": "Directly regulates commercial deployment of humanoid and other autonomous AI-controlled robots in workplaces, including displacement-mitigation requirements.",
     "estimated_budget_usd": null,
     "beneficiaries": [],
     "agency_responsible": [],
     "startup_eligible": false,
     "application_url": null,
-    "full_text_url": "https://www.smcgov.org/ceo/news/san-mateo-county-supervisors-pass-new-public-safety-worker-protections-autonomous-robots",
-    "quote": "The ordinance applies to businesses in unincorporated San Mateo County and does not prohibit the use of AI-controlled robots.",
-    "quote_where": "County press release, 2026-09-15, paragraph 2",
+    "full_text_url": "https://sanmateocounty.legistar1.com/sanmateocounty/attachments/3cb984df-fe0a-4620-9981-abb6b4e7c524.docx",
+    "quote": "No Covered Establishment shall operate a Covered Robot or allow operation of a Commercial Autonomous AI-Controlled Robot on its premises without a current and valid Covered Robot Permit issued by Code Compliance",
+    "quote_where": "Ordinance 4926, section 5.140.030",
     "sources": [
       {
         "url": "https://www.smcgov.org/ceo/news/san-mateo-county-supervisors-pass-new-public-safety-worker-protections-autonomous-robots",
         "label": "San Mateo County press release, Sept 15, 2026"
+      },
+      {
+        "url": "https://webapi.legistar.com/v1/sanmateocounty/matters/95235",
+        "label": "San Mateo County legislative record, matter 26-789"
+      },
+      {
+        "url": "https://sanmateocounty.legistar1.com/sanmateocounty/attachments/3cb984df-fe0a-4620-9981-abb6b4e7c524.docx",
+        "label": "Ordinance text as adopted"
       }
     ],
-    "confidence": "Medium",
+    "confidence": "High",
     "state_theme": "state-workforce-automation",
     "tags": [
       "workforce-and-warehouse"
@@ -3266,7 +3282,8 @@
       "policy-momentum",
       "industrial-deployments"
     ],
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-28",
+    "introduced_date_basis": "first reading, as recorded by the county"
   },
   {
     "id": "ct-pa25-1-foreign-drone-ban",
@@ -3405,7 +3422,7 @@
     "status_as_of": "2026-11-28",
     "bill_number": "H.5576",
     "sponsor": "House Committee on Ways and Means",
-    "summary": "The House-engrossed economic development bill includes item 7002-8084, $25,000,000 for a competitive program run by the Massachusetts Technology Park Corporation giving capital grants for robotics R&D, incubation, testing, training, workforce development and commercialization to nonprofits, universities and businesses. The House passed it 148-2 on 2026-07-08. The Senate substituted its own text (S.3178) on 2026-07-24, the House non-concurred on 2026-07-30 and both chambers appointed a conference committee; no later action appears on the page.",
+    "summary": "The House-engrossed economic development bill includes item 7002-8084, $25,000,000 for a competitive program run by the Massachusetts Technology Park Corporation giving capital grants for robotics R&D, incubation, testing, training, workforce development and commercialization to nonprofits, universities and businesses. The House passed it 148-2 on 2026-07-08. The Senate substituted its own text (S.3178) on 2026-07-24, the House non-concurred on 2026-07-30 and both chambers appointed a conference committee. The bill history shows no conference report, and no 2026 session law listed through chapter 272, approved 2026-11-17, cites the bill, so the $25 million item has no enacted version in the records read.",
     "robotics_scope": "Appropriates state money specifically for robotics R&D, testing and workforce programs.",
     "estimated_budget_usd": 25000000,
     "beneficiaries": [],
@@ -3427,6 +3444,14 @@
       {
         "url": "https://malegislature.gov/Bills/194/H5562",
         "label": "MA Legislature H.5562 bill history"
+      },
+      {
+        "url": "https://malegislature.gov/Bills/194/H5576/BillHistory",
+        "label": "MA Legislature H.5576 history"
+      },
+      {
+        "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2026",
+        "label": "MA session laws, 2026 acts"
       }
     ],
     "confidence": "High",
@@ -3730,9 +3755,9 @@
     "introduced_date": "2026-07-29",
     "status": "Committee",
     "status_as_of": "2026-11-28",
-    "bill_number": "S.10671",
+    "bill_number": "S.10671 / A.11693",
     "sponsor": "Sen. Mayer, with Sens. Gonzalez and May",
-    "summary": "The bill adds Education Law section 3039. It requires each school district, charter school and BOCES to adopt a written policy on humanoid robots in schools, and the policy must prohibit using an AI-enabled humanoid robot in an instructional capacity, defined as leading instruction, tutoring, grading, or other duties of a certified teacher or assistant. It takes effect 90 days after becoming law. It was ordered printed and committed to the Rules Committee on 2026-07-29.",
+    "summary": "The bill adds Education Law section 3039. It requires each school district, charter school and BOCES to adopt a written policy on humanoid robots in schools, and the policy must prohibit using an AI-enabled humanoid robot in an instructional capacity, defined as leading instruction, tutoring, grading, or other duties of a certified teacher or assistant. It takes effect 90 days after becoming law. It was ordered printed and committed to the Rules Committee on 2026-07-29. Its Assembly companion, A.11693, was referred to the Education Committee on 2026-09-02.",
     "robotics_scope": "Defines a humanoid robot in state law and bars AI-enabled ones from instructional roles in schools.",
     "estimated_budget_usd": null,
     "beneficiaries": [],
@@ -3746,6 +3771,14 @@
       {
         "url": "https://legislation.nysenate.gov/pdf/bills/2025/S10671",
         "label": "NY Senate bill text, S.10671"
+      },
+      {
+        "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10671&term=2025&Summary=Y&Actions=Y&Text=Y",
+        "label": "NY Assembly page for S.10671, actions"
+      },
+      {
+        "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11693&term=2025&Summary=Y&Actions=Y&Text=N",
+        "label": "NY Assembly A.11693 actions"
       }
     ],
     "confidence": "High",
@@ -3770,7 +3803,7 @@
     "status_as_of": "2026-11-28",
     "bill_number": "A.3719",
     "sponsor": "M. of A. Burke",
-    "summary": "The bill would add Tax Law section 209-A, a corporate tax surcharge equal to the state and local wage-based taxes (income tax, unemployment insurance, local occupational taxes) tied to an employee's final year of employment, where the employee was displaced because the position was replaced by technology. Technology is defined to include machinery, AI algorithms and computer applications. It was referred to the Ways and Means Committee on introduction; later actions were not read on an official status page.",
+    "summary": "The bill would add Tax Law section 209-A, a corporate tax surcharge equal to the state and local wage-based taxes (income tax, unemployment insurance, local occupational taxes) tied to an employee's final year of employment, where the employee was displaced because the position was replaced by technology. Technology is defined to include machinery, AI algorithms and computer applications. It was referred to the Ways and Means Committee on 2025-01-30 and again on 2026-01-07, and the Assembly page lists no Senate companion.",
     "robotics_scope": "Robot-tax proposal; reaches robots only as 'machinery' among replacement technologies.",
     "estimated_budget_usd": null,
     "beneficiaries": [],
@@ -3784,12 +3817,188 @@
       {
         "url": "https://legislation.nysenate.gov/pdf/bills/2025/A3719",
         "label": "NY bill text, A.3719"
+      },
+      {
+        "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A03719&term=2025&Summary=Y&Actions=Y&Text=Y",
+        "label": "NY Assembly A.3719 summary and actions"
       }
     ],
-    "confidence": "Medium",
+    "confidence": "High",
     "state_theme": "state-workforce-automation",
     "tags": [
       "workforce-and-warehouse"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ca-sb951-technological-displacement-notice",
+    "title": "California — SB 951, layoff notices must say when AI or automation is the cause",
+    "type": "Bill",
+    "level": "State",
+    "state": "CA",
+    "introduced_date": "2026-02-02",
+    "status": "Signed",
+    "status_as_of": "2026-11-28",
+    "bill_number": "SB 951 (Chapter 860, Statutes of 2026)",
+    "sponsor": "Sen. Reyes; coauthors Asms. Bauer-Kahan and Lowenthal",
+    "summary": "SB 951 amends the Cal-WARN Act. An employer giving the required 60-day notice of a mass layoff, relocation or termination that is caused in whole or in substantial part by an AI system or other automated technology must also state the number, occupation and location of the jobs lost to it, the job functions being automated and the type of technology, and must head the notice \"This notice is for a technology displacement\". The Employment Development Department must publish a summary of these notices and a quarterly statewide total, and report to the Legislature by 2028-01-01 on how AI is changing hiring. The Governor approved the bill on 2026-09-30.",
+    "robotics_scope": "Covers layoffs caused by an AI system \"or other automated technology\"; the text does not name robots, so physical automation is reached by the general term.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB951",
+    "quote": "An employer required to give notice of a mass layoff, relocation, or termination caused in whole or in substantial part by an AI system or other automated technology replacing or automating employment positions shall additionally include in the notice all of the following information:",
+    "quote_where": "SB 951, Labor Code section 1401(d)(1)",
+    "sources": [
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB951",
+        "label": "California Legislature, SB 951 chaptered text"
+      },
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB951",
+        "label": "SB 951 status"
+      },
+      {
+        "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger/",
+        "label": "California Governor release, Sept 30, 2026"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-workforce-automation",
+    "tags": [
+      "workforce-and-warehouse"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ca-sb93-weaponized-robotic-devices",
+    "title": "California — SB 93, ban on operating a robot mounted with a weapon",
+    "type": "Bill",
+    "level": "State",
+    "state": "CA",
+    "introduced_date": "2025-01-22",
+    "status": "Expired",
+    "status_as_of": "2026-11-28",
+    "bill_number": "SB 93",
+    "sponsor": "Sen. Weber Pierson",
+    "summary": "SB 93 would have added Penal Code section 18722, making it an infraction, with a fine of $100 to $2,000, to operate a robotic device equipped or mounted with a weapon. It exempted government employees acting in their jobs, organizations developing robots for government use, robot competitions, film props and university research, and said it did not regulate how government buys or uses robots. The Senate Appropriations Committee held it on 2025-05-23, and it was returned to the Secretary of the Senate under Joint Rule 56 on 2026-02-02. The Legislature's status page lists it as \"Inactive Bill - Died\".",
+    "robotics_scope": "Defines a robotic device as a mechanical device capable of locomotion, navigation, flight or movement that operates at a distance from its operator, including mobile robots, unmanned ground vehicles and unmanned aircraft.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB93",
+    "quote": "It shall be unlawful for a person to operate a robotic device equipped or mounted with a weapon.",
+    "quote_where": "SB 93 as amended 2025-04-03, Penal Code section 18722(b)",
+    "sources": [
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB93",
+        "label": "California Legislature, SB 93 text"
+      },
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB93",
+        "label": "SB 93 status"
+      }
+    ],
+    "confidence": "High",
+    "state_theme": "state-weaponized-police-robots",
+    "tags": [
+      "weaponized-and-police-robots"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ga-hb986-personal-delivery-devices",
+    "title": "Georgia — HB 986, faster sidewalk delivery robots with a warning sound",
+    "type": "Bill",
+    "level": "State",
+    "state": "GA",
+    "introduced_date": "2026-05-11",
+    "introduced_date_basis": "signing date as given by bill trackers; the Governor's list carries no date",
+    "status": "Signed",
+    "status_as_of": "2026-11-28",
+    "bill_number": "HB 986",
+    "sponsor": "Reps. Jones, Hilton, Huddleston, Townsend and Barrett",
+    "summary": "HB 986 is on the Governor's list of legislation signed in 2026. The text as passed by both chambers raises the speed limit for a personal delivery device on a sidewalk, shared use path, safety zone or crosswalk from four to seven miles per hour, keeps 20 miles per hour for bike lanes and roadways, and requires the device to make a sound when it is moving within six feet of a vehicle, a pedestrian or a person in a wheelchair. The act number and effective date were not shown on the pages read.",
+    "robotics_scope": "Directly regulates sidewalk and roadway delivery robots.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/246698",
+    "quote": "A personal delivery device shall emit a sound when approaching in motion and within six feet of a vehicle, person on foot, or individual in a wheelchair.",
+    "quote_where": "HB 986 as passed, Code section 40-6-321",
+    "sources": [
+      {
+        "url": "https://www.legis.ga.gov/api/legislation/document/20252026/246698",
+        "label": "Georgia General Assembly, HB 986 as passed"
+      },
+      {
+        "url": "https://gov.georgia.gov/executive-action/legislation/signed-legislation/2026",
+        "label": "Governor's 2026 signed legislation list"
+      }
+    ],
+    "confidence": "Medium",
+    "state_theme": "state-delivery-robots",
+    "tags": [
+      "delivery-robots"
+    ],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "last_updated": "2026-11-28"
+  },
+  {
+    "id": "ca-sanjose-delivery-robot-rules",
+    "title": "San Jose, California — proposed delivery robot chapter and permit fees",
+    "type": "Regulation",
+    "level": "City",
+    "state": "CA",
+    "introduced_date": "2026-10-06",
+    "introduced_date_basis": "City Council agenda date",
+    "status": "Introduced",
+    "status_as_of": "2026-11-28",
+    "bill_number": "Council file 26-1033 (Municipal Code chapter 11.91)",
+    "sponsor": "San Jose City Council",
+    "summary": "Item 26-1033 on the City Council's 2026-10-06 agenda proposed an ordinance adding chapter 11.91, on personal delivery devices, to the Municipal Code, with a fee resolution setting an annual permit of $200 per device and a pilot permit of $250 per device for devices that use the roadway. The attached ordinance is marked draft and dated 2026-09-24. The city's legislative record lists the item as \"Agenda Ready\" and shows no vote or minutes as of 2026-11-28. San Jose Spotlight reported on 2026-10-09 that the council approved the package unanimously.",
+    "robotics_scope": "Directly regulates sidewalk and roadway delivery robots, including permit fees.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "full_text_url": "https://webapi.legistar.com/v1/sanjose/matters/16329",
+    "quote": "Approve an ordinance adding Chapter 11.91 to Title 11 of the San José Municipal Code relating to the regulation of Personal Delivery Devices.",
+    "quote_where": "City Council agenda, 2026-10-06, item 26-1033",
+    "sources": [
+      {
+        "url": "https://webapi.legistar.com/v1/sanjose/matters/16329",
+        "label": "San Jose legislative record, file 26-1033"
+      },
+      {
+        "url": "https://sanjosespotlight.com/san-jose-sets-rules-for-delivery-robots/",
+        "label": "San Jose Spotlight, Oct 9, 2026"
+      }
+    ],
+    "confidence": "Medium",
+    "state_theme": "state-delivery-robots",
+    "tags": [
+      "delivery-robots"
     ],
     "themes": [
       "policy-momentum",
