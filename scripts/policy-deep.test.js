@@ -81,7 +81,11 @@ test('renderIntlPolicy prints every record, one block per country, first one ope
     for (const s of r.sources) assert(html.includes(RT.escapeHTML(s.url)), `${r.id} source link missing`);
   }
   assert(!/undefined|\bnull\b|NaN/.test(html), 'a missing field leaked into the page');
-  assert(html.includes('As reported in the press'), 'press-sourced records lost their note');
+  // The note belongs to a record with no primary source, and to no other.
+  const pressOnly = { ...intl[0], sources: intl[0].sources.map((s) => ({ ...s, primary: false })) };
+  assert(RT.renderIntlPolicy([pressOnly]).includes('As reported in the press'), 'a press-sourced record lost its note');
+  const withPrimary = intl.filter((r) => r.sources.some((s) => s.primary));
+  assert(!RT.renderIntlPolicy(withPrimary).includes('As reported in the press'), 'a record with a government source carries the press note');
 });
 
 test('renderReports prints every report newest first and links quotes to their PDF page', () => {

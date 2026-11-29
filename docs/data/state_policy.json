@@ -8,13 +8,17 @@
       "Pennsylvania Act 106 of 2020 establishes rules for qualifying personal delivery devices, including operation and insurance requirements.",
       "Louisiana Act 437, signed May 29, 2026, lets a business run a device in any pedestrian or nonpedestrian area if it yields to traffic and follows local rules.",
       "Kentucky HB 741 would cap devices at 10 mph in pedestrian areas and 500 pounds and require $100,000 of liability insurance; the bill page shows no action after its March 4, 2026 committee referral.",
-      "Philadelphia Bill 260526 proposes a $1,000 fee per sidewalk delivery by an autonomous unit; the city lists it in committee as of October 26, 2026."
+      "Philadelphia Bill 260526 proposes a $1,000 fee per sidewalk delivery by an autonomous unit; the city lists it in committee as of October 26, 2026.",
+      "Georgia HB 986, on the Governor's 2026 signed list, raises the sidewalk speed limit for a delivery device from four to seven miles per hour and requires a warning sound within six feet of a person or vehicle.",
+      "San Jose's council agenda for October 6, 2026 proposed a delivery-device chapter with a $200 annual permit per device; the city's record shows no vote as of November 28, 2026."
     ],
     "example_states": [
       "PA",
       "LA",
       "KY",
-      "NY"
+      "NY",
+      "GA",
+      "CA"
     ],
     "sources": [
       {
@@ -24,6 +28,14 @@
       {
         "url": "https://phila.legistar.com/LegislationDetail.aspx?From=RSS&FullText=1&GUID=CE66787D-5BD4-467C-8259-4E1CCF17F7C6&ID=8029006",
         "label": "Philadelphia Bill 260526 status and text"
+      },
+      {
+        "url": "https://www.legis.ga.gov/api/legislation/document/20252026/246698",
+        "label": "Georgia HB 986 as passed"
+      },
+      {
+        "url": "https://webapi.legistar.com/v1/sanjose/matters/16329",
+        "label": "San Jose council file 26-1033"
       }
     ],
     "short": "Delivery robots"
@@ -62,16 +74,18 @@
     "short": "Weaponized robots",
     "title": "Weaponized and police robots",
     "direction": "Accelerating",
-    "summary": "Bills in Massachusetts and New York would make it unlawful to mount a weapon on a robot, and a New York City bill would bar the police department from using armed robots. None had been enacted as of November 28, 2026.",
+    "summary": "Bills in Massachusetts and New York would make it unlawful to mount a weapon on a robot, and a New York City bill would bar the police department from using armed robots. A California bill with a similar ban did not leave the Senate Appropriations Committee. None had been enacted as of November 28, 2026.",
     "key_points": [
-      "Massachusetts H.5444 passed the House 155-1 on May 20, 2026 and was referred to Senate Ways and Means the next day; the bill page shows no later action.",
+      "Massachusetts H.5444 passed the House 155-1 on May 20, 2026 and was referred to Senate Ways and Means the next day; the bill history shows no later action and it is not among the 2026 session laws.",
       "The Massachusetts text exempts the Department of Defense, the National Guard and defense contractors working within their contracts.",
       "New York A.399 covers ground robots and uncrewed aircraft and reaches people acting under color of law; it sits in the Assembly Codes Committee.",
-      "New York City Int. 871 excepts a device used solely to deactivate explosives."
+      "New York City Int. 871 excepts a device used solely to deactivate explosives.",
+      "California SB 93 would have made operating a weapon-mounted robot an infraction with a fine of $100 to $2,000; it was held in Senate Appropriations on May 23, 2025 and the Legislature lists it as an inactive bill."
     ],
     "example_states": [
       "MA",
-      "NY"
+      "NY",
+      "CA"
     ],
     "sources": [
       {
@@ -81,6 +95,10 @@
       {
         "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A399&term=2025&Summary=Y&Actions=Y&Text=Y",
         "label": "New York A.399"
+      },
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB93",
+        "label": "California SB 93 status"
       }
     ]
   },
@@ -89,12 +107,13 @@
     "short": "Robots at work",
     "title": "Robots at work: permits, limits and worker protections",
     "direction": "Accelerating",
-    "summary": "A California county would require a permit to use autonomous robots in a business, and two New York bills would bar AI humanoid robots from teaching and add a tax surcharge when technology replaces a worker. None of the three was in force on the records read as of November 28, 2026.",
+    "summary": "San Mateo County, California requires a permit to use autonomous robots in a business, and California now requires a layoff notice to say when AI or automation is the cause. Two New York bills would bar AI humanoid robots from teaching and add a tax surcharge when technology replaces a worker; both were in committee as of November 28, 2026.",
     "key_points": [
-      "San Mateo County supervisors voted 4-0 on September 15, 2026 at first reading; the ordinance covers unincorporated areas, does not prohibit robots, and returns to the Board for final adoption.",
-      "Its applicants would file an economic impact assessment and a plan offering redeployment at equal pay, notice and severance, or payment of a county automation fee into a retraining fund.",
+      "San Mateo County supervisors adopted Ordinance 4926 on September 29, 2026. It covers unincorporated areas and does not prohibit robots, and its text says it takes effect 30 days after adoption.",
+      "The county's release says applicants file an economic impact assessment and a plan offering redeployment at equal pay, notice and severance, or payment of a county automation fee into a retraining fund.",
+      "California SB 951, approved September 30, 2026, adds to a Cal-WARN layoff notice the jobs lost to AI or other automated technology, the job functions automated and the type of technology.",
       "New York S.10671 defines a humanoid robot in state law and would have every school district adopt a policy barring AI-enabled ones from leading instruction, tutoring or grading.",
-      "New York A.3719 would set its surcharge at the wage-based taxes tied to the displaced worker's final year."
+      "New York A.3719 would set its surcharge at the wage-based taxes tied to the displaced worker's final year; it was referred to Ways and Means again on January 7, 2026."
     ],
     "example_states": [
       "CA",
@@ -108,6 +127,14 @@
       {
         "url": "https://legislation.nysenate.gov/pdf/bills/2025/S10671",
         "label": "New York S.10671 text"
+      },
+      {
+        "url": "https://webapi.legistar.com/v1/sanmateocounty/matters/95235",
+        "label": "San Mateo County legislative record"
+      },
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB951",
+        "label": "California SB 951 text"
       }
     ]
   },
@@ -210,7 +237,7 @@
     "summary": "Massachusetts and Pennsylvania put state money into shared robotics facilities, and networks in both states connect companies, researchers and training programs. The entries describe what each offers without ranking the clusters.",
     "key_points": [
       "Massachusetts awarded $6,571,823 in RoboBench grants on August 20, 2026 to Boston University, MassRobotics, UMass Amherst and Worcester Polytechnic Institute.",
-      "The Massachusetts House passed $25 million for robotics capital grants on July 8, 2026; the bill went to a conference committee on July 30 and the bill page shows no later action.",
+      "The Massachusetts House passed $25 million for robotics capital grants on July 8, 2026; the bill went to a conference committee on July 30, and the bill history shows no conference report as of November 28, 2026.",
       "Pennsylvania granted $1.5 million toward a Physical AI Accelerator in Carnegie Mellon's Robotics Innovation Center, according to the university.",
       "The Pittsburgh Robotics Network and MassRobotics run membership, challenge and training programs, including the Jumpstart fellowship for high-school students."
     ],

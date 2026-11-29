@@ -186,14 +186,38 @@
     "country": "Japan",
     "issuer": "METI / NEDO",
     "title": "NEDO Multimodal Foundation Model Development Project for AI Robots and Physical AI (Noetra and AIST selected)",
-    "title_original": null,
-    "lang": null,
+    "title_original": "AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業",
+    "lang": "ja",
     "type": "Funding programme",
-    "issued_date": "2026-06",
+    "issued_date": "2026-06-30",
     "status": "In effect",
     "applies_from": "2026-04-01",
-    "summary": "METI and NEDO selected Noetra (backed by Sony, SoftBank, NEC and Honda) and AIST for a physical-AI foundation model project. Trade press reports 387.3 billion yen of initial government funding for FY2026 and up to 1 trillion yen over five years. No METI or NEDO page stating the amounts was found.",
+    "summary": "METI and NEDO announced on 2026-06-30 that Noetra and the research institute AIST were selected for a project, running from fiscal 2026 to fiscal 2030, to build a Japanese multimodal foundation model for AI robots. METI's April 2026 outline of the project gives a draft fiscal 2026 budget of 387.3 billion yen. NEDO's call capped each proposal's fiscal 2026 budget at 383.4 billion yen, and its award notice says contracts cover fiscal 2026 and 2027 only. A five-year total of up to 1 trillion yen is reported in the trade press and appears in none of the government texts read.",
     "targets": [
+      {
+        "text": "Noetra and AIST were selected, and research and development of a domestic multimodal foundation model begins.",
+        "quote": "Noetra株式会社と国立研究開発法人産業総合技術研究所（産総研）が採択され、国産マルチモーダル基盤モデルの研究開発が始動する",
+        "quote_lang": "ja",
+        "where": "METI release, 30 June 2026, section 1"
+      },
+      {
+        "text": "Draft fiscal 2026 budget of 387.3 billion yen, a new item.",
+        "quote": "令和８年度予算（案）3,873億円（新規）",
+        "quote_lang": "ja",
+        "where": "METI project outline, 13 April 2026, PDF p.6"
+      },
+      {
+        "text": "Each proposal's fiscal 2026 budget is, in principle, 383.4 billion yen or less.",
+        "quote": "提案１件当たりの2026 年度予算額は、原則として3,834 億円以下とします。",
+        "quote_lang": "ja",
+        "where": "NEDO call for proposals, 24 March 2026, section 1(2)"
+      },
+      {
+        "text": "Contracts are signed for fiscal 2026 and 2027 only.",
+        "quote": "本決定に基づき2026年、2027年度分のみについて契約を締結します。",
+        "quote_lang": "ja",
+        "where": "NEDO award notice, 30 June 2026, section 3"
+      },
       {
         "text": "Noetra plans a reasoning foundation model from FY2026, an omni-modal model by FY2028, and 'Real-world Native AI' by FY2030.",
         "quote": "By FY2028, it aims to develop an omni-modal foundation model capable of seamlessly processing text, images, video and audio.",
@@ -201,21 +225,40 @@
         "where": "SoftBank news release, roadmap paragraph"
       },
       {
-        "text": "Initial government funding of 387.3 billion yen for the fiscal year ending 31 March 2027, with a reported plan for up to 1 trillion yen over five years.",
+        "text": "Press report, not in a government text read: up to 1 trillion yen over five years.",
         "quote": "the government reportedly plans to provide Noetra with up to JPY1 trillion ($6.15 billion) in financial aid over the next five years",
         "quote_lang": "en",
         "where": "Light Reading article"
       }
     ],
     "budget": {
-      "amount": 1000000000000,
+      "amount": 387300000000,
       "currency": "JPY",
-      "period": "FY2026-FY2030 (reported ceiling; 387.3bn yen FY2026 initial)",
-      "usd_approx": 6150000000,
-      "fx_note": "USD figure as printed by Light Reading (about 162.6 JPY/USD implied); not independently converted"
+      "period": "fiscal 2026 draft budget (METI, April 2026)",
+      "usd_approx": null
     },
-    "translation": "official",
+    "translation": "ours",
     "sources": [
+      {
+        "url": "https://www.meti.go.jp/press/2026/06/20260630005/20260630005.html",
+        "label": "METI release, 30 June 2026",
+        "primary": true
+      },
+      {
+        "url": "https://www.nedo.go.jp/koubo/CD3_100431.html",
+        "label": "NEDO award notice",
+        "primary": true
+      },
+      {
+        "url": "https://www.nedo.go.jp/content/800051828.pdf",
+        "label": "NEDO call for proposals",
+        "primary": true
+      },
+      {
+        "url": "https://www.meti.go.jp/policy/policy_management/ebpm/kensyo_shinario/260413_multimodal.pdf",
+        "label": "METI project outline",
+        "primary": true
+      },
       {
         "url": "https://www.softbank.jp/en/sbnews/entry/20260727_01",
         "label": "SoftBank Corp. news release (Noetra launch)",
@@ -227,7 +270,7 @@
         "primary": false
       }
     ],
-    "confidence": "Medium",
+    "confidence": "High",
     "captured_at": "2026-11-28"
   },
   {
@@ -279,25 +322,31 @@
     "issued_date": "2026-08-27",
     "status": "Announced",
     "applies_from": "2027-01-01",
-    "summary": "Ahead of the 2027 budget announcement, the Ministry of Planning and Budget set out 2.3 trillion won of support for domestic humanoids through 2030, starting with a proposed 600 billion won in 2027. It includes government purchases of domestic robots and a component-localization target. The figures are as reported by Yonhap, and the 2027 budget needs National Assembly approval.",
+    "summary": "The Ministry of Planning and Budget said on 2026-08-27 that the government will put 600 billion won into humanoids in 2027 and 2.3 trillion won through 2030, or 2.7 trillion won counting private matching investment. The plan includes government purchases of Korean-made humanoids and a target for locally made components. The same release gives a separate 2.8 trillion won through 2030 for physical-AI demonstrations in eight sectors, which is why some press reports print about 5 trillion won. The 2027 figures are a budget proposal and need National Assembly approval.",
     "targets": [
       {
-        "text": "Raise localization of key humanoid components from 45% to 80%, with mass-production systems tailored to 10 major industries.",
-        "quote": "raise the localization rate of key components from the current 45 percent to 80 percent",
-        "quote_lang": "en",
-        "where": "Yonhap/Korea Times, para 4"
+        "text": "600 billion won in 2027 and 2.3 trillion won in total through 2030 (2.7 trillion won with private matching investment) to grow the humanoid industry.",
+        "quote": "정부는 2027년 6000억 원, 2030년까지 총 2조 3000억 원(민간 매칭투자 포함 2조 7000억 원)을 투입해 휴머노이드 생태계를 키운다.",
+        "quote_lang": "ko",
+        "where": "Korea Policy Briefing, 27 Aug 2026"
       },
       {
-        "text": "Government buys 250 domestic humanoids in 2027 and 1,080 through 2030 for universities and public research institutes; about 5,000 robots including non-humanoids.",
-        "quote": "The government will purchase 250 domestically developed humanoid robots in 2027 and a total of 1,080 through 2030",
-        "quote_lang": "en",
-        "where": "para 5"
+        "text": "Buy 250 Korean-made humanoids in 2027 and 1,080 through 2030, and supply them to universities and state research institutes.",
+        "quote": "국산 휴머노이드를 2027년 250대, 2030년까지 1080대를 사들여 대학과 국책연구기관 등에 보급하고",
+        "quote_lang": "ko",
+        "where": "same release"
       },
       {
-        "text": "Complete full-stack humanoid technology, including a home-grown robot operating system, by 2031.",
-        "quote": "Korea aims to complete its full-stack humanoid technology by 2031, including the development of a homegrown robot operating system",
-        "quote_lang": "en",
-        "where": "final paragraph"
+        "text": "By 2030, mass production of humanoids specialized for 10 industries, and locally made key components raised from about 45% to 80%.",
+        "quote": "2030년까지 10대 업종별 특화 휴머노이드 양산 체제를 갖추고, 현재 45% 수준인 핵심부품 국산화율을 80%까지 끌어올리는 것이 목표다.",
+        "quote_lang": "ko",
+        "where": "same release"
+      },
+      {
+        "text": "A Korean humanoid operating system linking the robot's brain, body and chips by 2031, completing the full stack.",
+        "quote": "로봇의 두뇌·몸체·반도체를 잇는 휴머노이드 운영체제(OS)도 2031년까지 국산화해 풀스택을 완성한다.",
+        "quote_lang": "ko",
+        "where": "same release"
       }
     ],
     "budget": {
@@ -305,17 +354,60 @@
       "currency": "KRW",
       "period": "through 2030 (600bn won proposed for 2027)",
       "usd_approx": 1660000000,
-      "fx_note": "USD figure as printed in article (about 1,386 KRW/USD implied, Aug 2026)"
+      "fx_note": "USD figure as printed by the Korea Times (about 1,386 KRW/USD implied, Aug 2026)"
     },
-    "translation": "official",
+    "translation": "ours",
     "sources": [
+      {
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970725",
+        "label": "Korea Policy Briefing (Ministry of Planning and Budget), 27 Aug 2026",
+        "primary": true
+      },
       {
         "url": "https://www.koreatimes.co.kr/business/tech-science/20260827/korea-to-spend-166-bil-won-through-2030-on-full-stack-humanoid-development",
         "label": "Korea Times / Yonhap, 27 Aug 2026",
         "primary": false
       }
     ],
-    "confidence": "Medium",
+    "confidence": "High",
+    "captured_at": "2026-11-28"
+  },
+  {
+    "id": "kr-k-humanoid-alliance-2025",
+    "country": "South Korea",
+    "issuer": "Ministry of Trade, Industry and Energy (now MOTIR)",
+    "title": "K-Humanoid Alliance",
+    "title_original": "K-휴머노이드 연합 출범",
+    "lang": "ko",
+    "type": "Alliance",
+    "issued_date": "2025-04-10",
+    "status": "Launched",
+    "applies_from": null,
+    "summary": "The ministry launched the K-Humanoid Alliance on 2025-04-10 with about 40 Korean companies and universities, organized in six expert groups. Its release says more than 1 trillion won of public and private investment is expected by 2030 through research, funds and acquisitions. That is an expectation, not a budget line.",
+    "targets": [
+      {
+        "text": "Investment of more than 1 trillion won is expected by 2030.",
+        "quote": "이를 통해 ’30년까지 1조원 이상의 투자가 기대된다.",
+        "quote_lang": "ko",
+        "where": "Ministry release, 10 April 2025, lead paragraph"
+      },
+      {
+        "text": "About 40 of the country's leading companies and universities joined.",
+        "quote": "40개에 달하는 국내 최고의 기업들과 학교들이 대거 동참했다.",
+        "quote_lang": "ko",
+        "where": "same release"
+      }
+    ],
+    "budget": null,
+    "translation": "ours",
+    "sources": [
+      {
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170404/view",
+        "label": "Ministry release, 10 April 2025",
+        "primary": true
+      }
+    ],
+    "confidence": "High",
     "captured_at": "2026-11-28"
   },
   {
@@ -428,7 +520,7 @@
     "issued_date": "2025-05-15",
     "status": "In effect",
     "applies_from": null,
-    "summary": "Taiwan's Cabinet approved a five-year plan in May 2025 to lift professional service robot production value from NT$4 billion to NT$50 billion. President Lai opened the National Center for AI Robotics in Tainan on 10 April 2026. A reported NT$20 billion for 2026-2029 is not confirmed here.",
+    "summary": "Taiwan's Cabinet approved a five-year plan in May 2025 to lift professional service robot production value from NT$4 billion to NT$50 billion. President Lai opened the National Center for AI Robotics in Tainan on 10 April 2026. On 5 June 2026 the Premier said the government expects to put NT$20 billion into its Smart Robotics Industry Promotion Plan over 2026 to 2029, half from the science and technology budget and half from the National Development Fund. The first two items are as reported by Taiwan's Central News Agency; the 2026 figure comes from the Executive Yuan's release on the Premier's visit, not from the plan document.",
     "targets": [
       {
         "text": "Raise production value of professional service robots from NT$4 billion to NT$50 billion over five years.",
@@ -441,11 +533,27 @@
         "quote": "President Lai Ching-te (賴清德) officially opened the National Center for AI Robotics (NCAIR) on Friday",
         "quote_lang": "en",
         "where": "Focus Taiwan (CNA), 10 Apr 2026, lead paragraph"
+      },
+      {
+        "text": "The National Science and Technology Council and the Ministry of Economic Affairs expect to invest NT$20 billion in the Smart Robotics Industry Promotion Plan over 2026 to 2029: NT$10 billion from the science and technology budget and NT$10 billion from the National Development Fund.",
+        "quote": "國家科學及技術委員會與經濟部合作推出「智慧機器人產業推動方案」，2026至2029年預計投入200億元，包括科技預算100億元、國發基金100億元",
+        "quote_lang": "zh",
+        "where": "Executive Yuan release, 5 June 2026, paragraph 5"
       }
     ],
-    "budget": null,
-    "translation": "official",
+    "budget": {
+      "amount": 20000000000,
+      "currency": "TWD",
+      "period": "2026-2029, expected; NT$10 billion science and technology budget and NT$10 billion National Development Fund",
+      "usd_approx": null
+    },
+    "translation": "ours",
     "sources": [
+      {
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/70937847-76db-42c7-8c57-51dbb65d02b6",
+        "label": "Executive Yuan release, 5 June 2026",
+        "primary": true
+      },
       {
         "url": "https://focustaiwan.tw/business/202505150021",
         "label": "Focus Taiwan: Cabinet approves smart robotics industry development plan",
