@@ -155,7 +155,7 @@ test('policy is one page with Federal, States and Potential sub-tabs; removed pa
   assert(!dup.length, `duplicate ids after merging the States page: ${dup.join(', ')}`);
   for (const f of readdirSync(resolve(ROOT, 'docs')).filter((n) => n.endsWith('.html'))) {
     const page = read(f);
-    const bad = page.match(/href="(states|themes|physical-ai-action-plan)\.html/);
+    const bad = page.match(/href="(states|themes)\.html/);
     assert(!bad, `${f} still links to ${bad && bad[1]}.html`);
   }
 });

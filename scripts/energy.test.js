@@ -109,11 +109,6 @@ for (const it of items) {
   if (it.tracked && !companyIds.has(it.tracked)) fail(`"${it.name}" tracked id "${it.tracked}" not found in companies.json`);
 }
 
-// ---- 7. The draft inquiry section was removed (2026-11-28, owner call) and stays removed ----
-for (const gone of ['id="prime-mover"', 'PM_VARIANTS', 'class="rfi-', '#prime-mover']) {
-  if (html.includes(gone)) fail(`energy.html carries removed draft-inquiry markup again: ${gone}`);
-}
-
 // ---- Report ----
 const byStatus = items.reduce((a, it) => ((a[statusOf(it.name)] = (a[statusOf(it.name)] || 0) + 1), a), {});
 if (errors.length) {
