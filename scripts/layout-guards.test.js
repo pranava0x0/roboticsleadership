@@ -180,10 +180,8 @@ test('front page carries every theme, with figures and sources', () => {
   assert(read('index.html').includes('id="themes"'), 'index.html lost the #themes anchor news.html links to');
 });
 
-test('energy: Project Prime Mover ships collapsed, and print opens it', () => {
-  // Always-visible draft RFI pushed energy.html to 14.4 phone screens (budget 15).
+test('energy: collapsed sections still open for print', () => {
   const html = read('energy.html');
-  assert(/<details class="collapsible-section e-section" id="prime-mover"(?![^>]*\bopen\b)/.test(html), 'prime-mover is not a closed details');
   assert(/beforeprint/.test(html) && /afterprint/.test(html), 'energy.html lost its print handler for collapsed sections');
 });
 

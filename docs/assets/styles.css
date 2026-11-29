@@ -2034,7 +2034,7 @@ table, .kpi-value, .kpi-sub, .chart text { font-variant-numeric: tabular-nums; }
 /* ============================================================
    Event brief (scsp-summit.html)
    ============================================================ */
-/* In-page index (summit, draft EO), pinned under the site header so every section stays one tap away. */
+/* In-page index (summit, Section 232), pinned under the site header so every section stays one tap away. */
 .jump-nav {
   position: sticky; top: var(--header-h); z-index: 20;
   display: flex; gap: 6px; margin: 18px 0 4px; padding: 8px 0;
