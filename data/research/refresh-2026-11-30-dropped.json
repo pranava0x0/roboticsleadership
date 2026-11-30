@@ -1,0 +1,111 @@
+{
+ "date": "2026-11-30",
+ "note": "Scraper candidates from the local run (news cutoff 2026-11-26, policy cutoff 2026-11-20; the policy scraper found none). Kept and rewritten: UBTech Walker S3 (Pandaily). Sweep and X items not authored are listed in backlog.md (2026-11-30). The open auto/news-2026-11-26 PR's candidates were logged on 2026-11-28.",
+ "dropped": [
+  {
+   "id": "hn-50691189",
+   "title": "Free Extension to Detect AI_created Colab Notebooks",
+   "source_url": "https://chromewebstore.google.com/detail/humanomics/klegbojcjoobdkbnagdlikpdpdplnpai",
+   "date": "2026-11-29",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50683229",
+   "title": "Emu68 Hatcher: Build ready-to-run SD cards with pre-configured Workbenchs",
+   "source_url": "https://github.com/rootrootde/emu68-hatcher",
+   "date": "2026-11-28",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50683777",
+   "title": "Flight of the Bug Bots",
+   "source_url": "https://www.science.org/content/article/when-will-insect-size-robots-be-able-fly-beyond-lab",
+   "date": "2026-11-29",
+   "reason": "research explainer on insect-size robots, no new event"
+  },
+  {
+   "id": "hn-50683941",
+   "title": "How $1T in US Defense funding is reshaping hardware innovation in SF",
+   "source_url": "https://robotsandstartups.substack.com/p/how-1-trillion-in-us-defense-funding",
+   "date": "2026-11-29",
+   "reason": "Substack opinion on defense funding in SF, no primary event"
+  },
+  {
+   "id": "hn-50688233",
+   "title": "ETH robot hiked 10 km down from the Matterhorn alone",
+   "source_url": "https://roboticsweekly.news/stories/eth-anymal-matterhorn-autonomous-hike-vlm-risk-map",
+   "date": "2026-11-29",
+   "reason": "ETH research demo (ANYmal on the Matterhorn), not industry or policy news"
+  },
+  {
+   "id": "hn-50689530",
+   "title": "Robotaxis, Safety Engineering – Interview with Phil Koopman",
+   "source_url": "https://cacm.acm.org/practice/interviews-in-practice-an-in-depth-discussion-with-phil-koopman/",
+   "date": "2026-11-29",
+   "reason": "interview on robotaxi safety; AV scope still open in backlog"
+  },
+  {
+   "id": "hn-50689742",
+   "title": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
+   "source_url": "https://www.youtube.com/watch?v=oHVWdP_qSEE",
+   "date": "2026-11-29",
+   "reason": "YouTube video on Tesla's suit against its former Optimus hand lead; no filing or new event in it"
+  },
+  {
+   "id": "hn-50691141",
+   "title": "Build an ARR Stack with Rootless Containers in 5 Steps",
+   "source_url": "https://putorius.net/build-an-arr-stack-with-podman-rootless-containers-in-5-easy-steps.html",
+   "date": "2026-11-29",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50691201",
+   "title": "Hyoid Bone",
+   "source_url": "https://en.wikipedia.org/wiki/Hyoid_bone",
+   "date": "2026-11-29",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50691323",
+   "title": "Robot Data Pipelines: Filtering, Autolabeling, and Training Processors",
+   "source_url": "https://www.ghussein.org/blog/inside-robotic-systems/robot-data-pipelines",
+   "date": "2026-11-29",
+   "reason": "engineering blog post, no event"
+  },
+  {
+   "id": "hn-50692592",
+   "title": "The End of Robot Learning and the Last Research Agenda",
+   "source_url": "https://vedder.io/misc/end_of_robot_learning.html",
+   "date": "2026-11-29",
+   "reason": "essay on robot learning research (discourse, logged in the X notes)"
+  },
+  {
+   "id": "hn-50694178",
+   "title": "Show HN: Brokenbox-a local environment to practice troubleshooting",
+   "source_url": "https://brokenbox.org",
+   "date": "2026-11-30",
+   "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+  },
+  {
+   "id": "hn-50696827",
+   "title": "SK Telecom to roll out standalone 5G for robots, factories",
+   "source_url": "https://www.techinasia.com/news/sk-telecom-roll-standalone-5g-robots-factories",
+   "date": "2026-11-30",
+   "reason": "SK Telecom standalone 5G for robots: telecom network rollout, one outlet, no robot deployment figures"
+  },
+  {
+   "id": "hn-50697134",
+   "title": "A little robot for your website, with a brain of his own",
+   "source_url": "https://github.com/erdemozkan/boxnib",
+   "date": "2026-11-30",
+   "reason": "website mascot widget, not robotics industry"
+  },
+  {
+   "id": "rss-knowin-shows-foldable-knowin-x-940",
+   "title": "KNOWIN Shows Foldable KNOWIN-X1 Home Robot at Hi-Tech Fair, Plans 2027 Production",
+   "source_url": "https://pandaily.com/knowin-x1-foldable-home-robot-hi-tech-fair-mass-production-plan",
+   "date": "2026-11-30",
+   "reason": "product show and a 2027 production plan; KNOWIN's $41M round is already tracked and the show adds no new figure"
+  }
+ ]
+}
