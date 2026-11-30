@@ -1911,6 +1911,13 @@ button, [role="button"], a.btn {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+/* At 375px the five options wrapped to three 44px rows (132px on every page);
+   tighter padding fits them in two (88px) without shrinking the tap target. */
+@media (max-width: 540px) {
+  .theme-picker { gap: 0; }
+  .theme-picker legend { margin-right: 2px; }
+  .theme-option { padding: 0 5px; gap: 4px; }
+}
 
 /* Numbers line up in columns where they are compared; body copy keeps
    proportional figures (global "tnum" widened hyphens in Inter/Jakarta). */
