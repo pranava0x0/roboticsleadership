@@ -1,5 +1,294 @@
 [
   {
+    "id": "epicland-unitree-partnership-2026-11",
+    "date": "2026-11-30",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Dongfeng-Huawei car brand Epicland announces a three-stage deal with Unitree, from showrooms to factories",
+    "source": "CnEVPost",
+    "source_type": "Secondary",
+    "source_url": "https://cnevpost.com/2026/11/30/epicland-partners-unitree-deploy-robots-showrooms/",
+    "summary": "Epicland announced the agreement on Nov 29, and it was presented at the Sichuan robot industry conference in Chengdu the next day. Unitree robots go into Epicland showrooms as greeters and sales guides first, then the two plan joint \"vehicle-robot\" products, then smart-factory upgrades. No timeline, model, unit count or value was disclosed.",
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "tags": [
+      "unitree",
+      "epicland",
+      "dongfeng",
+      "huawei",
+      "china",
+      "automotive"
+    ],
+    "sources": [
+      {
+        "url": "https://cnevpost.com/2026/11/30/epicland-partners-unitree-deploy-robots-showrooms/",
+        "label": "CnEVPost"
+      },
+      {
+        "url": "https://news.ifeng.com/c/8yTaTYAMU0s",
+        "label": "Red Star News via ifeng (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "sichuan-robot-conference-demand-list-2026-11",
+    "date": "2026-11-30",
+    "category": "Policy",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Sichuan publishes a 196-item robot demand list and opens a robot evaluation centre in Chengdu",
+    "source": "Red Star News via ifeng",
+    "source_type": "Secondary",
+    "source_url": "https://news.ifeng.com/c/8yTaNH397p4",
+    "summary": "At the provincial robot industry conference run by Sichuan's industry department, SASAC and Chengdu, officials released 30 application scenarios and a list of 196 demands from home care to transport, and nine projects were announced, including Unitree's deal with Epicland and a police-robot plant. The China Industrial Internet Research Institute opened what it calls the country's first evaluation centre to test and certify embodied-AI robots.",
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "tags": [
+      "china",
+      "sichuan",
+      "chengdu",
+      "provincial-policy",
+      "testing",
+      "standards"
+    ],
+    "sources": [
+      {
+        "url": "https://news.ifeng.com/c/8yTaNH397p4",
+        "label": "Red Star News via ifeng (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-mobed-first-delivery-korad-2026-11",
+    "date": "2026-11-30",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Hyundai and Kia deliver the first production MobED robot, to Korea's radioactive-waste agency",
+    "source": "Chosun Biz",
+    "source_type": "Secondary",
+    "source_url": "https://biz.chosun.com/en/en-industry/2026/11/30/UXWSTFHS3VE6DJLYYLFHKPPWDA/",
+    "summary": "The wheeled MobED platform, with height-adjustable wheels and in-wheel motors, will patrol the Korea Radioactive Waste Agency's Gyeongju site with a thermal camera and gas sensors, according to Korean press reports of the handover. Battery-equipment maker A-PRO and logistics platform Dever have also decided to adopt it, and Hyundai plans a \"MobED Alliance\" of module makers. No unit count or price was given.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "hyundai",
+      "kia",
+      "korea",
+      "mobile-robot",
+      "inspection"
+    ],
+    "sources": [
+      {
+        "url": "https://biz.chosun.com/en/en-industry/2026/11/30/UXWSTFHS3VE6DJLYYLFHKPPWDA/",
+        "label": "Chosun Biz"
+      },
+      {
+        "url": "https://www.mt.co.kr/index.php/en/industry/2026/11/30/2026113010513623070",
+        "label": "Money Today"
+      },
+      {
+        "url": "https://biz.heraldcorp.com/article/10953474",
+        "label": "Herald Business"
+      }
+    ]
+  },
+  {
+    "id": "chery-geleximco-vietnam-robot-plant-2026-11",
+    "date": "2026-11-29",
+    "category": "Supply Chain",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Chery and Vietnam's Geleximco start building a 12,000-a-year robot plant beside their new car factory",
+    "source": "Economic Observer via Tencent News",
+    "source_type": "Secondary",
+    "source_url": "https://news.qq.com/rain/a/20261130A09ADV00",
+    "summary": "At the Hung Yen opening of their Omoda and Jaecoo car plant, the partners broke ground on a robot plant (about $16 million in phase one, due November 2027, designed for 6,000 humanoids and 6,000 quadrupeds a year) and a $75 million power-chip packaging plant, according to Vietnamese figures relayed by the Economic Observer. These are plans, not output.",
+    "themes": [
+      "china-scale",
+      "us-supply-chain"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "chery",
+      "aimoga",
+      "vietnam",
+      "factory",
+      "humanoid",
+      "quadruped"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261130A09ADV00",
+        "label": "Economic Observer via Tencent News (Chinese)"
+      },
+      {
+        "url": "https://www.msn.com/en-us/news/other/vietnam-china-jv-launches-autos-factory-starts-building-chip-robotics-plants/ar-AA2ivETj",
+        "label": "MSN (English wire)"
+      }
+    ]
+  },
+  {
+    "id": "ubtech-walker-s3-2026-11",
+    "date": "2026-11-29",
+    "category": "Competitive",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "UBTech launches Walker S3, an industrial humanoid it says uses over 93% domestic parts",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/ubtech-walker-s3-industrial-humanoid-2070-tops-eight-hour-runtime",
+    "summary": "UBTech released Walker S3 on Nov 29 for sorting, material handling, machine loading and inspection. The company lists 1.74 m, 59.3 kg, 51 degrees of freedom, 2,070 TOPS of onboard compute and eight-hour shifts with hot-swapped batteries, per Pandaily and TechNode; Pandaily also reports a claimed domestic supply-chain share above 93%. These are launch claims, and the company has not said how many are deployed.",
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "companies": [
+      "ubtech"
+    ],
+    "policies": [],
+    "tags": [
+      "ubtech",
+      "humanoid",
+      "china",
+      "walker-s3",
+      "domestic-supply-chain"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/ubtech-walker-s3-industrial-humanoid-2070-tops-eight-hour-runtime",
+        "label": "Pandaily"
+      },
+      {
+        "url": "https://technode.com/2026/11/30/ubtech-unveils-walker-s3-humanoid-with-eight-hour-battery-life/",
+        "label": "TechNode"
+      }
+    ]
+  },
+  {
+    "id": "engineai-awaken-hi-bfm-models-2026-11",
+    "date": "2026-11-29",
+    "category": "Research",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "EngineAI releases two robot foundation models and says it will open-source one model's weights",
+    "source": "EngineAI (PR Newswire, syndicated)",
+    "source_type": "Primary",
+    "source_url": "https://www.wvgazettemail.com/online_features/press_releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem/article_6c2ab715-b41b-5fbb-abcd-18282f4e54c4.html",
+    "summary": "Awaken-HI is a humanoid vision-language-action model pre-trained on 50,000 hours of human whole-body motion; EngineAI reports 90% success on unseen instruction combinations. EngineAI-BFM is a behaviour model for whole-body motion and dexterous work; EngineAI says it will open-source its weights and its RSI motion agent. The release puts the partner fund tracked on Nov 25 at $150 million, jointly with Henan Investment Group and other industry-chain funds.",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "companies": [
+      "engineai"
+    ],
+    "policies": [],
+    "tags": [
+      "engineai",
+      "china",
+      "vla",
+      "open-weights",
+      "foundation-model"
+    ],
+    "sources": [
+      {
+        "url": "https://www.wvgazettemail.com/online_features/press_releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem/article_6c2ab715-b41b-5fbb-abcd-18282f4e54c4.html",
+        "label": "EngineAI release (syndicated)"
+      },
+      {
+        "url": "https://biz.heraldcorp.com/article/10954384",
+        "label": "Herald Business"
+      }
+    ]
+  },
+  {
+    "id": "guangxiang-pre-a-primavera-2026-11",
+    "date": "2026-11-29",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Tsinghua spin-out Guangxiang raises a Pre-A of several hundred million yuan for automotive-line robots",
+    "source": "Sohu (company release)",
+    "source_type": "Secondary",
+    "source_url": "https://www.sohu.com/a/1108249725_121608821",
+    "summary": "Primavera Capital led the round, with Songhe Capital and three other funds; the amount was not disclosed, and it is Guangxiang's fourth round in about a year. Its Phi-Bot X1 does mobile inspection and loading at flexible car-assembly stations. The company says it has pilots and orders at several global luxury and new-energy automakers, none named, and over 99% pick success; those figures are its own.",
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "guangxiang",
+      "china",
+      "funding",
+      "automotive",
+      "tsinghua"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1108249725_121608821",
+        "label": "Sohu, company release (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261130A0BE1T00",
+        "label": "Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "huaxiang-agibot-assembler-targets-2026-11",
+    "date": "2026-11-28",
+    "category": "Supply Chain",
+    "sentiment": "Mixed",
+    "confidence": "Medium",
+    "title": "AgiBot's contract assembler Huaxiang targets 5,000 humanoids this year on robot revenue of RMB 30M in H1",
+    "source": "Bullet Finance via Sina",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkafyfq5093044.shtml",
+    "summary": "Ningbo Huaxiang said on Nov 24 it expects to make about 5,000 humanoids, 200,000 joint modules and 500 quadrupeds in 2026. Its robot revenue was RMB 29.99 million (about $4.2 million) in the first half, 0.29% of sales, while group revenue fell 20.8% in the first three quarters and its shares are down about 40% this year, per Bullet Finance's read of its filings. The unit numbers are targets, not shipments.",
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "tags": [
+      "huaxiang",
+      "agibot",
+      "china",
+      "contract-manufacturing",
+      "humanoid",
+      "actuators"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkafyfq5093044.shtml",
+        "label": "Bullet Finance via Sina (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "openharmony-robooh-2-release-2026-11",
     "date": "2026-11-28",
     "category": "Competitive",
@@ -32,6 +321,41 @@
       {
         "url": "https://news.qq.com/rain/a/20261128A0D2L400",
         "label": "Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "paxini-wuhan-data-factory-2026-11",
+    "date": "2026-11-27",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "PaXini opens a Wuhan robot-data factory with 220 collection stations and about 700 staff",
+    "source": "Jiemian via Sina",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaesne5451894.shtml",
+    "summary": "The tactile-sensor maker's site records touch, vision, pose and motion from people using five- and three-finger devices, independent of any one robot body. It joins earlier sites in Tianjin, Suqian and Zigong in a cluster PaXini calls the world’s largest; that ranking is its own. The same day it started an initiative for a Central China embodied-AI consortium of about 30 members, including China Telecom and Sugon.",
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "paxini",
+      "china",
+      "wuhan",
+      "training-data",
+      "tactile"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaesne5451894.shtml",
+        "label": "Jiemian via Sina (Chinese)"
+      },
+      {
+        "url": "https://www.sohu.com/a/1107330053_121423427",
+        "label": "Sohu (Chinese)"
       }
     ]
   },
@@ -288,6 +612,108 @@
       {
         "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/",
         "label": "Robotics & Automation News"
+      }
+    ]
+  },
+  {
+    "id": "samsung-humanoid-board-demo-2026-11",
+    "date": "2026-11-26",
+    "category": "Competitive",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Samsung's board saw a 90-minute humanoid demo, and its own plants will be the first users, Korean press reports",
+    "source": "Kukmin Daily",
+    "source_type": "Secondary",
+    "source_url": "https://www.kmib.co.kr/en/article/20261129501544",
+    "summary": "Citing industry sources, Kukmin Daily says Samsung's directors watched whole-body control and hand manipulation at its Seoul R&D campus on Nov 26, and that the company has settled on a CES 2027 debut. The fingers reportedly borrow machining from Galaxy foldable hinges, with an actuator on each joint. Samsung has published no specification or price; the Nov 24 Chosun Biz report covers the Gumi production plan.",
+    "themes": [
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "samsung",
+      "korea",
+      "humanoid",
+      "ces-2027"
+    ],
+    "sources": [
+      {
+        "url": "https://www.kmib.co.kr/en/article/20261129501544",
+        "label": "Kukmin Daily"
+      },
+      {
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
+        "label": "Bloomberg (headline)"
+      }
+    ]
+  },
+  {
+    "id": "korea-actuator-standard-ks-b-7331-2026-11",
+    "date": "2026-11-26",
+    "category": "Supply Chain",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "LG, HD Hyundai, Doosan and Yujin agree to build robot actuators to one Korean national standard",
+    "source": "Korea Herald",
+    "source_type": "Secondary",
+    "source_url": "https://www.koreaherald.com/article/10951901",
+    "summary": "The four makers plan to adopt KS B 7331, a standard Korea's standards agency set on Sept 11 for describing an actuator module's performance and interfaces; it lets buyers compare joints rather than making them interchangeable. LG plans mass production of its Axium actuators by the end of December and sales to other makers from 2027. Observer reports LG's wheeled CLOiD has run a first trial on its Clarksville, Tennessee washer line.",
+    "themes": [
+      "us-supply-chain",
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "korea",
+      "lg",
+      "actuators",
+      "standards",
+      "doosan",
+      "hd-hyundai",
+      "tennessee"
+    ],
+    "sources": [
+      {
+        "url": "https://www.koreaherald.com/article/10951901",
+        "label": "Korea Herald"
+      },
+      {
+        "url": "https://observer.com/2026/11/koo-kwang-mo-lg-nvidia-factory-robots-tennessee/",
+        "label": "Observer"
+      }
+    ]
+  },
+  {
+    "id": "nsk-humanoid-actuators-2026-11",
+    "date": "2026-11-26",
+    "category": "Supply Chain",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "Japan's NSK widens its humanoid joint actuators to three sizes and targets ¥100 billion a year in robot sales by 2036",
+    "source": "NSK (Nikkei Press Release)",
+    "source_type": "Primary",
+    "source_url": "https://www.nikkei.com/article/DGXZRSP715788_W6A121C2000000/",
+    "summary": "The bearing maker added small and large rotary and linear actuators to the medium size it showed in 2025, plus a quasi-direct-drive rotary unit, sized from wrists to hips and quadruped legs. It will show them at RoboNext in Osaka on Dec 2-4, ship samples in sequence and aims to launch by fiscal 2027. NSK's stated target is about ¥100 billion (roughly $650 million) a year of robot-business sales in fiscal 2036.",
+    "themes": [
+      "us-supply-chain",
+      "cost-trajectory"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "nsk",
+      "japan",
+      "actuators",
+      "humanoid",
+      "bearings"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nikkei.com/article/DGXZRSP715788_W6A121C2000000/",
+        "label": "NSK release via Nikkei Press Release (Japanese)"
       }
     ]
   },
