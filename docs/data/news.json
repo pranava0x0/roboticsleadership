@@ -5,11 +5,11 @@
     "category": "Deployment",
     "sentiment": "Positive",
     "confidence": "Medium",
-    "title": "Dongfeng-Huawei car brand Epicland signs a three-stage deal with Unitree, from showrooms to factories",
+    "title": "Dongfeng-Huawei car brand Epicland announces a three-stage deal with Unitree, from showrooms to factories",
     "source": "CnEVPost",
     "source_type": "Secondary",
     "source_url": "https://cnevpost.com/2026/11/30/epicland-partners-unitree-deploy-robots-showrooms/",
-    "summary": "Signed at the Sichuan robot industry conference in Chengdu, the agreement puts Unitree robots in Epicland showrooms as greeters and sales guides first, then covers joint \"vehicle-robot\" products, then smart-factory upgrades using Unitree's industrial machines. No timeline, model, unit count or value was disclosed. It follows XPeng's IRON working its own car-show booth.",
+    "summary": "Epicland announced the agreement on Nov 29, and it was presented at the Sichuan robot industry conference in Chengdu the next day. Unitree robots go into Epicland showrooms as greeters and sales guides first, then the two plan joint \"vehicle-robot\" products, then smart-factory upgrades. No timeline, model, unit count or value was disclosed.",
     "themes": [
       "china-scale",
       "industrial-deployments"
@@ -47,7 +47,7 @@
     "source": "Red Star News via ifeng",
     "source_type": "Secondary",
     "source_url": "https://news.ifeng.com/c/8yTaNH397p4",
-    "summary": "At the provincial robot industry conference run by Sichuan's industry department, SASAC and Chengdu, officials released 30 application scenarios and a list of 196 demands from home care to transport, and nine projects were signed, including Unitree's deal with Epicland and a police-robot plant. The China Industrial Internet Research Institute opened what it calls the country's first evaluation centre to test and certify embodied-AI robots.",
+    "summary": "At the provincial robot industry conference run by Sichuan's industry department, SASAC and Chengdu, officials released 30 application scenarios and a list of 196 demands from home care to transport, and nine projects were announced, including Unitree's deal with Epicland and a police-robot plant. The China Industrial Internet Research Institute opened what it calls the country's first evaluation centre to test and certify embodied-AI robots.",
     "themes": [
       "china-scale",
       "policy-momentum"
@@ -119,7 +119,7 @@
     "source": "Economic Observer via Tencent News",
     "source_type": "Secondary",
     "source_url": "https://news.qq.com/rain/a/20261130A09ADV00",
-    "summary": "At the Hung Yen opening of their Omoda and Jaecoo car plant, the partners broke ground on a robot plant (about $16 million in phase one, due November 2027, designed for 6,000 humanoids and 6,000 quadrupeds a year) and a $75 million power-chip packaging plant, according to Vietnamese figures relayed by the Economic Observer. These are plans, not output. It puts Chinese-designed robot assembly in a country with its own U.S. tariff schedule.",
+    "summary": "At the Hung Yen opening of their Omoda and Jaecoo car plant, the partners broke ground on a robot plant (about $16 million in phase one, due November 2027, designed for 6,000 humanoids and 6,000 quadrupeds a year) and a $75 million power-chip packaging plant, according to Vietnamese figures relayed by the Economic Observer. These are plans, not output.",
     "themes": [
       "china-scale",
       "us-supply-chain"
@@ -155,7 +155,7 @@
     "source": "Pandaily",
     "source_type": "Secondary",
     "source_url": "https://pandaily.com/ubtech-walker-s3-industrial-humanoid-2070-tops-eight-hour-runtime",
-    "summary": "UBTech released Walker S3 on Nov 29 for sorting, material handling, machine loading and inspection. The company lists 1.74 m, 59.3 kg, 51 degrees of freedom, 2,070 TOPS of onboard compute, eight-hour shifts with 30-second hot-swapped batteries, and a domestic supply-chain share above 93%. These are launch claims reported by Pandaily and TechNode from Chinese outlets; the company has not said how many are deployed.",
+    "summary": "UBTech released Walker S3 on Nov 29 for sorting, material handling, machine loading and inspection. The company lists 1.74 m, 59.3 kg, 51 degrees of freedom, 2,070 TOPS of onboard compute and eight-hour shifts with hot-swapped batteries, per Pandaily and TechNode; Pandaily also reports a claimed domestic supply-chain share above 93%. These are launch claims, and the company has not said how many are deployed.",
     "themes": [
       "china-scale",
       "physical-ai"
@@ -188,11 +188,11 @@
     "category": "Research",
     "sentiment": "Positive",
     "confidence": "Medium",
-    "title": "EngineAI releases two robot foundation models and says it will open-source the weights",
+    "title": "EngineAI releases two robot foundation models and says it will open-source one model's weights",
     "source": "EngineAI (PR Newswire, syndicated)",
     "source_type": "Primary",
     "source_url": "https://www.wvgazettemail.com/online_features/press_releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem/article_6c2ab715-b41b-5fbb-abcd-18282f4e54c4.html",
-    "summary": "Awaken-HI is a humanoid vision-language-action model pre-trained on 50,000 hours of human whole-body motion; EngineAI reports 90% success on unseen instruction combinations. EngineAI-BFM is a behaviour model for whole-body motion and dexterous work. The release puts the partner fund tracked on Nov 25 at $150 million, jointly with Henan Investment Group and other industry-chain funds.",
+    "summary": "Awaken-HI is a humanoid vision-language-action model pre-trained on 50,000 hours of human whole-body motion; EngineAI reports 90% success on unseen instruction combinations. EngineAI-BFM is a behaviour model for whole-body motion and dexterous work; EngineAI says it will open-source its weights and its RSI motion agent. The release puts the partner fund tracked on Nov 25 at $150 million, jointly with Henan Investment Group and other industry-chain funds.",
     "themes": [
       "china-scale",
       "foundation-models"
@@ -220,7 +220,7 @@
     ]
   },
   {
-    "id": "guangxiang-pre-a-springhill-2026-11",
+    "id": "guangxiang-pre-a-primavera-2026-11",
     "date": "2026-11-29",
     "category": "Funding",
     "sentiment": "Positive",
@@ -229,7 +229,7 @@
     "source": "Sohu (company release)",
     "source_type": "Secondary",
     "source_url": "https://www.sohu.com/a/1108249725_121608821",
-    "summary": "Springhill Capital led the round, its fourth in about a year, with Songhe Capital and three other funds; the amount was not disclosed. Guangxiang's Phi-Bot X1 does mobile inspection and loading at flexible car-assembly stations. The company says it has paid pilots and orders at several global luxury and new-energy automakers, none named, and over 99% pick success; those figures are its own.",
+    "summary": "Primavera Capital led the round, with Songhe Capital and three other funds; the amount was not disclosed, and it is Guangxiang's fourth round in about a year. Its Phi-Bot X1 does mobile inspection and loading at flexible car-assembly stations. The company says it has pilots and orders at several global luxury and new-energy automakers, none named, and over 99% pick success; those figures are its own.",
     "themes": [
       "china-scale",
       "industrial-deployments"
@@ -334,7 +334,7 @@
     "source": "Jiemian via Sina",
     "source_type": "Secondary",
     "source_url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaesne5451894.shtml",
-    "summary": "The tactile-sensor maker's site records touch, vision, pose and motion from people using five- and three-finger devices, independent of any one robot body. It joins earlier sites in Tianjin, Suqian and Zigong in a cluster PaXini calls the world’s largest; that ranking is its own. About 30 partners, including China Telecom and Sugon, joined a Central China embodied-AI alliance it launched the same day.",
+    "summary": "The tactile-sensor maker's site records touch, vision, pose and motion from people using five- and three-finger devices, independent of any one robot body. It joins earlier sites in Tianjin, Suqian and Zigong in a cluster PaXini calls the world’s largest; that ranking is its own. The same day it started an initiative for a Central China embodied-AI consortium of about 30 members, including China Telecom and Sugon.",
     "themes": [
       "china-scale",
       "physical-ai"
