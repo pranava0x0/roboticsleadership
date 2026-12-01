@@ -1,5 +1,370 @@
 [
   {
+    "id": "china-legged-robot-export-controls-2026-11",
+    "date": "2026-11-30",
+    "category": "Policy",
+    "sentiment": "Negative",
+    "confidence": "High",
+    "title": "China will require export licences for heavy or fast legged robots, their joints, and legged-robot software from Dec 29",
+    "source": "Ministry of Commerce and General Administration of Customs",
+    "source_type": "Primary",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+    "summary": "Announcement No. 63 adds legged robots, their joints, and legged-robot software and know-how to China's dual-use export control list. A legged robot needs a licence if it passes any one of seven tests, such as 80 kg with battery, 20 km/h (25 km/h on wheels), 15 km of range or a radio or satellite link. Joints built for those robots need one above 200 N·m and 100 N·m/kg. One- and two-legged robots are outside the hardware list, but the software and technology items, from training systems to dexterous hands, cover humanoids too. The ministry cites reconnaissance and bomb-disposal uses. Unitree fell about 8% on Dec 1; Citi puts its overseas revenue at 40%.",
+    "themes": [
+      "china-scale",
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "companies": [
+      "unitree",
+      "deep-robotics",
+      "ubtech"
+    ],
+    "policies": [],
+    "tags": [
+      "china",
+      "export-controls",
+      "mofcom",
+      "dual-use",
+      "quadrupeds",
+      "humanoids",
+      "actuators",
+      "trade"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+        "label": "Announcement 2026 No. 63, MOFCOM (Chinese)"
+      },
+      {
+        "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+        "label": "Commerce ministry spokesperson Q&A (Chinese)"
+      },
+      {
+        "url": "https://www.msn.com/en-us/technology/robotics/china-imposes-export-controls-on-certain-robots-unitree-shares-plunge/ar-AA2iAZQd",
+        "label": "Reuters via MSN"
+      },
+      {
+        "url": "https://www.msn.com/en-us/money/markets/china-restricts-exports-of-humanoid-robots-and-underlying-tech/ar-AA2iAjXY",
+        "label": "CNBC via MSN"
+      }
+    ]
+  },
+  {
+    "id": "agibot-round-rmb60b-valuation-2026-11",
+    "date": "2026-11-30",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "AgiBot has closed a round of several billion yuan at a valuation above RMB 60 billion, with China's national AI fund among investors, Caijing reports",
+    "source": "Caijing via Sohu",
+    "source_type": "Secondary",
+    "source_url": "https://www.sohu.com/a/1108859503_115571",
+    "summary": "Caijing reports that AgiBot recently completed the round; AgiBot had not responded when the story ran. In October the round was reported as nearing RMB 1 to 1.5 billion at about RMB 50 billion. The new investor list includes the national AI industry investment fund, Guotai Haitong and Fosun alongside earlier backers Hillhouse, Tencent and BYD. AgiBot has disclosed 2025 revenue of RMB 1.05 billion and about RMB 2.0 billion for the first half of 2026. The same report counts 33 embodied-AI deals in October, down from 60 in September.",
+    "themes": [
+      "china-scale"
+    ],
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "tags": [
+      "agibot",
+      "funding",
+      "valuation",
+      "china",
+      "state-funds"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1108859503_115571",
+        "label": "Caijing via Sohu (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "xpeng-iron-price-margin-2026-11",
+    "date": "2026-11-30",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "XPeng's CEO puts IRON's price above RMB 300,000 at about a 50% margin and says 98% of units go to outside customers",
+    "source": "Bloomberg via The Straits Times",
+    "source_type": "Secondary",
+    "source_url": "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end",
+    "summary": "He Xiaopeng told Bloomberg that IRON will cost above RMB 300,000 (about $42,000 at 7.1 yuan to the dollar), on a par with XPeng's high-end GX car, at a margin of about 50%, nearly four times the car business. About 98% of planned units go to outside businesses, first as retail assistants and museum guides, which he called better economics than factory work for now. He expects the robot business to out-earn cars within three to five years; that is his forecast, and XPeng reported a third-quarter loss.",
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "companies": [
+      "xpeng-robotics"
+    ],
+    "policies": [],
+    "tags": [
+      "xpeng",
+      "iron",
+      "humanoids",
+      "pricing",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end",
+        "label": "Bloomberg via The Straits Times"
+      }
+    ]
+  },
+  {
+    "id": "pia-agibot-siemens-amberg-2026-11",
+    "date": "2026-11-30",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "PIA Automation tests an AgiBot humanoid feeding relay parts at Siemens' Amberg plant, aiming for deployment readiness in the first half of 2027",
+    "source": "PIA Automation release via Yahoo Finance",
+    "source_type": "Primary",
+    "source_url": "https://finance.yahoo.com/news/pia-automation-tests-ai-powered-130200371.html",
+    "summary": "In a proof of concept at Siemens' electronics plant in Germany, PIA's I-Bot 2.0, supplied by AgiBot (which the release calls PIA's joint-venture partner), carries a container of contacts and housings to a feeder and empties it on a six-minute cycle. PIA says the robot still largely needs individual programming like a conventional industrial robot, and that six-axis arms carry more and work faster. Next it will be tied to the line controller. No unit count, price or Siemens statement was given.",
+    "themes": [
+      "industrial-deployments",
+      "china-scale"
+    ],
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "tags": [
+      "agibot",
+      "pia-automation",
+      "siemens",
+      "germany",
+      "humanoids",
+      "factory"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/news/pia-automation-tests-ai-powered-130200371.html",
+        "label": "PIA Automation release via Yahoo Finance"
+      }
+    ]
+  },
+  {
+    "id": "cnpc-unitree-jv-approved-2026-11",
+    "date": "2026-11-30",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "China's market regulator clears the CNPC-Unitree robot joint venture, set up in Xiong'an with RMB 48 million of capital",
+    "source": "International Finance News via Sohu",
+    "source_type": "Secondary",
+    "source_url": "https://m.sohu.com/a/1108452724_632979",
+    "summary": "The State Administration for Market Regulation listed the venture among cases approved without conditions, and registry data show it was incorporated on Nov 30. CNPC's Kunlun Manufacturing holds 40% and Kunlun Capital 20%, with Unitree and Fanjie Intelligence at 20% each. Energy Foresight reports it will target inspection and emergency response at oil and gas sites, refineries and filling stations. Kunlun Capital took about RMB 136 million of Unitree's August share placement.",
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "tags": [
+      "unitree",
+      "cnpc",
+      "state-owned",
+      "joint-venture",
+      "china",
+      "inspection"
+    ],
+    "sources": [
+      {
+        "url": "https://m.sohu.com/a/1108452724_632979",
+        "label": "International Finance News via Sohu (Chinese)"
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5371332269180911.html",
+        "label": "Registry data via Sina (Chinese)"
+      },
+      {
+        "url": "https://eu.36kr.com/en/p/4092428527425415",
+        "label": "36Kr (Energy Foresight)"
+      }
+    ]
+  },
+  {
+    "id": "china-most-robot-ethics-guidelines-2026-11",
+    "date": "2026-11-30",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "China's science ministry issues ethics guidelines for robot R&D that require human override and bar optimising for emotional attachment",
+    "source": "Ministry of Science and Technology",
+    "source_type": "Primary",
+    "source_url": "https://www.most.gov.cn/kjbgz/202611/t20261130_197735.html",
+    "summary": "The guidelines, written by the AI ethics subcommittee of the National Science and Technology Ethics Committee, are for reference by research institutions and carry no penalty. Developers must keep humans able to intervene in and finally control a robot's decisions, with a way to pause or stop it, and scale risk assessment to its autonomy. A robot must carry an easily recognised mark that it is a robot and must not pass itself off as a person. Robots for children, older people or disabled people need a separate risk review, and companion robots must offer a way out and must not be tuned to lengthen use.",
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "china",
+      "most",
+      "ethics",
+      "safety",
+      "human-oversight",
+      "companion-robots",
+      "guidelines"
+    ],
+    "sources": [
+      {
+        "url": "https://www.most.gov.cn/kjbgz/202611/t20261130_197735.html",
+        "label": "Ministry of Science and Technology notice (Chinese)"
+      },
+      {
+        "url": "https://www.most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
+        "label": "Guidelines text, PDF (Chinese)"
+      },
+      {
+        "url": "https://www.sohu.com/a/1108511882_123753",
+        "label": "China News Service via Sohu (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "embo-cortex-model-2026-11",
+    "date": "2026-11-30",
+    "category": "Research",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Embo publishes Cortex, a 35-billion-parameter humanoid model it says gets better at a predictable rate as training compute grows",
+    "source": "Embo",
+    "source_type": "Primary",
+    "source_url": "https://embo.com/cortex",
+    "summary": "Cortex is one transformer pretrained on internet video and post-trained on data from Embo's own humanoids. It runs in the cloud at 30 Hz and hands poses to a controller that keeps the robot balanced. Embo says it does more than 40 household skills, most at over 100 completions an hour, and that average task success follows a power law over a 400-fold range of training compute. All tests ran in Embo's own environment; no weights, customers or price were released. Interesting Engineering reports success rates from 24% to 100% by task.",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "companies": [
+      "embo"
+    ],
+    "policies": [],
+    "tags": [
+      "embo",
+      "foundation-models",
+      "scaling",
+      "humanoids",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://embo.com/cortex",
+        "label": "Embo"
+      },
+      {
+        "url": "https://interestingengineering.com/ai-robotics/new-humanoid-brain-with-35-billion-parameters",
+        "label": "Interesting Engineering"
+      }
+    ]
+  },
+  {
+    "id": "leju-ipo-suspended-kuavo-sales-2026-11",
+    "date": "2026-11-30",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Leju's Shenzhen IPO review has been on hold since Sept 30; its filing shows 577 Kuavo humanoids sold in 2025 at an average RMB 308,100",
+    "source": "Nandu Wancai via Weibo",
+    "source_type": "Secondary",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405371061335621852",
+    "summary": "The ChiNext review shows Leju's application as suspended because the prospectus financials lapsed; bankers quoted call it procedural, and Leju must update its figures within three months. The filing reports 2025 revenue of RMB 258 million, up from RMB 55.5 million, with a net loss of RMB 69.8 million. Kuavo sales were 577 units, about 18 times 2024, while the average price fell 25.6% from RMB 413,900. Leju seeks RMB 2.6 billion.",
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "leju",
+      "ipo",
+      "humanoids",
+      "china",
+      "pricing",
+      "shipments"
+    ],
+    "sources": [
+      {
+        "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405371061335621852",
+        "label": "Nandu Wancai via Weibo (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "lg-cloid-bipedal-ces-2027-2026-11",
+    "date": "2026-11-30",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "LG will show CLOiD on two legs for the first time at CES on Jan 5, 2027",
+    "source": "LG Electronics",
+    "source_type": "Primary",
+    "source_url": "https://www.prnewswire.com/news-releases/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027-302953276.html",
+    "summary": "LG's CES invitation says CLOiD will appear in a bipedal form at its Jan 5 press event in Las Vegas; the CES 2026 version was an upper body on a wheeled base. The Korea Times, citing unnamed sources, reports three sizes in development and a robotics research hub in Santa Clara. The release gives no specifications, price or sales date. Samsung's first humanoid is also due at the same show.",
+    "themes": [
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "lg",
+      "cloid",
+      "humanoids",
+      "korea",
+      "ces"
+    ],
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027-302953276.html",
+        "label": "LG Electronics via PR Newswire"
+      },
+      {
+        "url": "https://www.koreatimes.co.kr/amp/business/companies/20261201/lg-to-unveil-bipedal-humanoid-robot-at-ces-2027",
+        "label": "The Korea Times"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-500m-fund-physical-ai-2026-11",
+    "date": "2026-11-30",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "Venture firm Chemistry closes a $500 million second fund with physical AI and robotics as one of three focus areas",
+    "source": "Fortune",
+    "source_type": "Secondary",
+    "source_url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+    "summary": "The firm, founded two years ago by partners from Bessemer, a16z and Index, raised $350 million for its first fund, whose bets include Travis Kalanick's Atoms. The new fund targets physical AI and robotics, biology and drug discovery, and compute. No new robotics portfolio companies were named.",
+    "themes": [
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "venture-capital",
+      "funds",
+      "physical-ai",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+        "label": "Fortune"
+      }
+    ]
+  },
+  {
     "id": "epicland-unitree-partnership-2026-11",
     "date": "2026-11-30",
     "category": "Deployment",
@@ -106,6 +471,41 @@
       {
         "url": "https://biz.heraldcorp.com/article/10953474",
         "label": "Herald Business"
+      }
+    ]
+  },
+  {
+    "id": "rhos-ant-group-pre-a-2026-11",
+    "date": "2026-11-29",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Ant Group leads a Pre-A in RhOS, a Shanghai Jiao Tong spin-out founded in June, after two rounds worth several hundred million yuan",
+    "source": "Jushenhome",
+    "source_type": "Secondary",
+    "source_url": "https://www.jushenhome.com/news/2724",
+    "summary": "RhOS, founded by SJTU associate professor Li Yonglu, raised an angel round led by Vision Plus Capital and a Pre-A led by Ant Group; the total was not disclosed beyond several hundred million yuan. The money goes to a fast-reacting physical model meant to sit under a language model, to a rig that records vision, touch and force, and to hiring. Its data pass rate above 70% and cost 30% to 40% below the norm are company figures.",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "rhos",
+      "ant-group",
+      "funding",
+      "china",
+      "robot-data"
+    ],
+    "sources": [
+      {
+        "url": "https://www.jushenhome.com/news/2724",
+        "label": "Jushenhome (Chinese)"
+      },
+      {
+        "url": "https://autonews.gasgoo.com/articles/market-industry/seeds-sjtu-associate-professor-launches-startup-raises-hundreds-of-millions-in-two-rounds-2127659305935233025",
+        "label": "Gasgoo"
       }
     ]
   },

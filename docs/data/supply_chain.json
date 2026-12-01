@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-01",
     "captured_at": "2026-06-12",
     "method": "Selected robot counts, reducers, lidar and Marion refinery records checked 2026-10-26 against IFR, manufacturers and company disclosures; other records retain earlier capture dates. Shares are estimates for their stated market and year."
   },
@@ -151,12 +151,14 @@
       "chokepoints": [
         { "text": "Tesla's volume actuator orders are concentrated in two Chinese suppliers (Sanhua, Tuopu)", "source": "https://eu.36kr.com/en/p/3510288514980998" },
         { "text": "Every actuator motor needs NdFeB magnets — pulling the materials chokepoint into every joint", "source": "https://stockhead.com.au/resources/how-the-dawn-of-the-robot-age-could-send-rare-earth-demand-ballistic/" },
-        { "text": "U.S. in-house lines (Tesla, Figure) are single-customer and can't supply the broader ecosystem", "source": "https://www.figure.ai/news/botq" }
+        { "text": "U.S. in-house lines (Tesla, Figure) are single-customer and can't supply the broader ecosystem", "source": "https://www.figure.ai/news/botq" },
+        { "text": "From Dec 29, 2026, China requires an export licence for integrated joints built for its controlled legged robots above 200 N·m and 100 N·m/kg", "source": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html" }
       ],
       "sources": [
         { "url": "https://eu.36kr.com/en/p/3510288514980998", "label": "36Kr — Sanhua" },
         { "url": "https://advisor.morganstanley.com/john.howard/documents/field/j/jo/john-howard/The_Humanoid_100_-_Mapping_the_Humanoid_Robot_Value_Chain.pdf", "label": "Morgan Stanley Humanoid 100" },
-        { "url": "https://www.figure.ai/news/botq", "label": "Figure BotQ" }
+        { "url": "https://www.figure.ai/news/botq", "label": "Figure BotQ" },
+        { "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html", "label": "MOFCOM Announcement 2026 No. 63 (Chinese)" }
       ]
     },
     {
