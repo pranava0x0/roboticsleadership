@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-01",
+  "note": "Scraper candidates from the local run (news cutoff 2026-11-27, policy cutoff 2026-11-21; the policy scraper found none). The open auto/news-2026-11-30 PR (#328) carries the same ids, a subset of this list. None kept as scraped; the export-control story was authored from the MOFCOM text.",
+  "dropped": [
+    {
+      "id": "hn-50702815",
+      "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
+      "source_url": "https://github.com/trina-app/community-humanizer",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50705677",
+      "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+      "source_url": "https://humandex.ai/hn",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50707618",
+      "title": "Humanity Is No Longer Replacing Itself, and No Market Will Fix It",
+      "source_url": "https://www.promarket.org/2026/11/30/humanity-is-no-longer-replacing-itself-and-no-market-will-fix-it/",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50699113",
+      "title": "Record-Setting Robot Can Solve a Rubik's Cube Faster Than You Can Blink (2025)",
+      "source_url": "https://www.smithsonianmag.com/smart-news/this-record-setting-robot-can-solve-a-rubiks-cube-faster-than-you-can-blink-180986669/",
+      "date": "2026-11-30",
+      "reason": "2025 article about a Rubik's cube robot; not industry news"
+    },
+    {
+      "id": "hn-50699146",
+      "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+      "source_url": "https://nylon.grandtheorem.com/",
+      "date": "2026-11-30",
+      "reason": "hobby SDK Show HN; not industry news"
+    },
+    {
+      "id": "hn-50699147",
+      "title": "How Immutable Is Your Immutable Root of Trust?",
+      "source_url": "https://danielmangum.com/posts/how-immutable-rot/",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50699576",
+      "title": "Auditing our own software KVM for zero telemetry on macOS and non-rooted Android",
+      "source_url": "https://ew.4ier.icu/en/traffic-audit/",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50700421",
+      "title": "China imposes export controls on certain legged and wheel-legged robots robots",
+      "source_url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
+      "date": "2026-11-30",
+      "reason": "covered by the authored record china-legged-robot-export-controls-2026-11, which cites the MOFCOM announcement"
+    },
+    {
+      "id": "hn-50701931",
+      "title": "What Are Agent Swarms?",
+      "source_url": "https://www.philschmid.de/what-are-agent-swarms",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50702311",
+      "title": "Show HN: Glass MCP 2.0, with headless support for all platforms",
+      "source_url": "https://github.com/fixed-width/glass",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50704054",
+      "title": "Show HN: Hisn (fortress) – a rootless, daemonless sandbox for harness agents",
+      "source_url": "https://github.com/treeol/hisn",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50704614",
+      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+      "source_url": "https://github.com/vicotrbb/cubebot",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50705420",
+      "title": "Show HN: Robotype – visual touch typing tutor",
+      "source_url": "https://robotype.vercel.app/",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50706478",
+      "title": "Samsung Will Reportedly Reveal Its First Humanoid Robot at CES",
+      "source_url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "date": "2026-11-30",
+      "reason": "already tracked: Samsung humanoid at CES 2027 (Chosun Biz record)"
+    },
+    {
+      "id": "hn-50706613",
+      "title": "China Put Export Controls on Robot Dogs: How Unitree Prices Could Be Affected",
+      "source_url": "https://www.botsylvania.com/news/china-just-put-export-controls-on-robot-dogs-how-u-s-unitree-prices-and-shipping-could-be-affected",
+      "date": "2026-11-30",
+      "reason": "covered by the authored record china-legged-robot-export-controls-2026-11 (blog post on Unitree pricing)"
+    },
+    {
+      "id": "hn-50706614",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "source_url": "https://usb2shell.com/",
+      "date": "2026-11-30",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)"
+    },
+    {
+      "id": "hn-50707931",
+      "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+      "source_url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
+      "date": "2026-11-30",
+      "reason": "advocacy essay (EFF) on police drone and robot bills; names no bill or new action"
+    },
+    {
+      "id": "hn-50709161",
+      "title": "AI helps a robot dog go on a solo hike in the Swiss Alps",
+      "source_url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+      "date": "2026-12-01",
+      "reason": "university research feature (robot dog hike); no industry or policy angle"
+    },
+    {
+      "id": "hn-50709270",
+      "title": "China controls export of 'legged' robots with possible military use",
+      "source_url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19",
+      "date": "2026-12-01",
+      "reason": "covered by the authored record china-legged-robot-export-controls-2026-11 (FT, paywalled)"
+    },
+    {
+      "id": "rss-inside-seres-super-factories-a-696",
+      "title": "Inside Seres' Super Factories: A Chongqing Tour of Assembly and Range-Extenders",
+      "source_url": "https://pandaily.com/inside-seres-super-factories-longxing-range-extenders",
+      "date": "2026-11-30",
+      "reason": "car factory tour; no robot figures"
+    },
+    {
+      "id": "rss-limx-dynamics-launches-skill-s-117",
+      "title": "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV",
+      "source_url": "https://pandaily.com/limx-dynamics-skill-store-skill-studio-rnv",
+      "date": "2026-12-01",
+      "reason": "LimX skill store launch; Pandaily page returned no text, no second source this run (lead in backlog)"
+    },
+    {
+      "id": "rss-can-robots-help-america-build-516",
+      "title": "Can robots help America build nuclear reactors faster?",
+      "source_url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+      "date": "2026-11-30",
+      "reason": "feature article; no new event"
+    },
+    {
+      "id": "rss-why-humanoids-need-more-than-p-291",
+      "title": "Why humanoids need more than position feedback",
+      "source_url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "date": "2026-11-30",
+      "reason": "sponsored technical explainer; no new event"
+    },
+    {
+      "id": "rss-china-imposes-export-controls-675",
+      "title": "China imposes export controls on robotics",
+      "source_url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "date": "2026-11-30",
+      "reason": "covered by the authored record china-legged-robot-export-controls-2026-11"
+    },
+    {
+      "id": "rss-massrobotics-aws-nvidia-seekin-473",
+      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+      "source_url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+      "date": "2026-11-30",
+      "reason": "startup accelerator call for applications; not tracked"
+    },
+    {
+      "id": "rss-how-generative-bionics-built-a-1",
+      "title": "How Generative Bionics built a humanoid robot in six months",
+      "source_url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+      "date": "2026-12-01",
+      "reason": "feature on an Italian humanoid start-up; no new event"
+    }
+  ]
+}

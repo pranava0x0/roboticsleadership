@@ -2294,7 +2294,6 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .s232-sources { margin: 0 0 12px; padding-left: 1.2rem; font-size: 14px; line-height: 1.6; }
 .s232-sources a, .s232-page .data-table a { overflow-wrap: anywhere; }
 .s232-page .kpi-value { font-size: 18px; }
-.front-focus { margin: 4px 0 22px; max-width: 72ch; font-size: 15px; line-height: 1.55; color: var(--text-muted); }
 .s232-page .data-table td { vertical-align: top; }
 .s232-page .data-table tbody tr:hover { background: none; cursor: auto; }
 .s232-page tr[id] { scroll-margin-top: calc(var(--header-h) + 72px); }

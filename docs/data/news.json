@@ -1,5 +1,93 @@
 [
   {
+    "id": "china-legged-robot-export-controls-2026-11",
+    "date": "2026-11-30",
+    "category": "Policy",
+    "sentiment": "Negative",
+    "confidence": "High",
+    "title": "China will require export licences for heavy or fast legged robots, their joints, and legged-robot software from Dec 29",
+    "source": "Ministry of Commerce and General Administration of Customs",
+    "source_type": "Primary",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+    "summary": "Announcement No. 63 adds legged robots, their joints, and legged-robot software and know-how to China's dual-use export control list. A legged robot needs a licence if it passes any one of seven tests, such as 80 kg with battery, 20 km/h (25 km/h on wheels), 15 km of range or a radio or satellite link. Joints built for those robots need one above 200 N·m and 100 N·m/kg. One- and two-legged robots are outside the hardware list, but the software and technology items, from training systems to dexterous hands, cover humanoids too. The ministry cites reconnaissance and bomb-disposal uses. Unitree fell about 8% on Dec 1; Citi puts its overseas revenue at 40%.",
+    "themes": [
+      "china-scale",
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "companies": [
+      "unitree",
+      "deep-robotics",
+      "ubtech"
+    ],
+    "policies": [],
+    "tags": [
+      "china",
+      "export-controls",
+      "mofcom",
+      "dual-use",
+      "quadrupeds",
+      "humanoids",
+      "actuators",
+      "trade"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+        "label": "Announcement 2026 No. 63, MOFCOM (Chinese)"
+      },
+      {
+        "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+        "label": "Commerce ministry spokesperson Q&A (Chinese)"
+      },
+      {
+        "url": "https://www.msn.com/en-us/technology/robotics/china-imposes-export-controls-on-certain-robots-unitree-shares-plunge/ar-AA2iAZQd",
+        "label": "Reuters via MSN"
+      },
+      {
+        "url": "https://www.msn.com/en-us/money/markets/china-restricts-exports-of-humanoid-robots-and-underlying-tech/ar-AA2iAjXY",
+        "label": "CNBC via MSN"
+      }
+    ]
+  },
+  {
+    "id": "china-most-robot-ethics-guidelines-2026-11",
+    "date": "2026-11-30",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "China's science ministry issues ethics guidelines for robot R&D that require human override and bar optimising for emotional attachment",
+    "source": "China News Service via Sohu",
+    "source_type": "Secondary",
+    "source_url": "https://www.sohu.com/a/1108511882_123753",
+    "summary": "The guidelines, written by the AI ethics subcommittee of the National Science and Technology Ethics Committee and posted by the science ministry, set five principles for developing embodied-AI robots. Developers must keep humans able to intervene in and finally control a robot's decisions, and scale risk assessment to its autonomy. Robots for children, older people or disabled people need a separate risk review, and companion robots must offer a way to end the relationship and must not be tuned to lengthen use. A major capability change triggers a new risk assessment. The text is guidance; no penalty is attached.",
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "china",
+      "most",
+      "ethics",
+      "safety",
+      "human-oversight",
+      "companion-robots",
+      "guidelines"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1108511882_123753",
+        "label": "China News Service via Sohu (Chinese)"
+      },
+      {
+        "url": "https://finance.sina.com.cn/tech/digi/2026-11-30/doc-inkappxf0021882.shtml",
+        "label": "Sina Tech (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "epicland-unitree-partnership-2026-11",
     "date": "2026-11-30",
     "category": "Deployment",
