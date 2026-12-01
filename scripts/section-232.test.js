@@ -73,7 +73,8 @@ test('each dated row shows the date in its data-date', () => {
 test('the 180-day update date is the one stated everywhere', () => {
   const due = addDays('2026-10-28', 180);
   assert.equal(due, '2027-04-26');
-  for (const f of [PAGE, 'index.html']) assert(read(f).includes('Apr 26, 2027') || read(f).includes('April 26, 2027'), `${f} lacks the update date`);
+  // index.html's 232 aside was retired on 2026-12-01 (backlog date); the nav link remains.
+  assert(read(PAGE).includes('Apr 26, 2027') || read(PAGE).includes('April 26, 2027'), `${PAGE} lacks the update date`);
   const policies = JSON.parse(read('data/policies.json'));
   const rec = policies.find((p) => p.id === 'proc-2026-10-28-robotics-232');
   assert(rec, 'policy record missing');
