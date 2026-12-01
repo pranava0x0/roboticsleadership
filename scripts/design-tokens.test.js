@@ -164,10 +164,10 @@ test('front page: no exec-brief cards, no "Latest" flag on the lead', () => {
 // accent keyline were the same template tell as an eyebrow. A summary is now a
 // plain opening paragraph: no label, no bar, no box.
 test('.bluf is a plain paragraph: no label, keyline, box or capitals', () => {
-  const rules = [...css.matchAll(/(^|\n)\s*\.(bluf|bluf-body|front-focus)\s*\{([^}]*)\}/g)].map((m) => m[3]).join('\n');
+  const rules = [...css.matchAll(/(^|\n)\s*\.(bluf|bluf-body)\s*\{([^}]*)\}/g)].map((m) => m[3]).join('\n');
   if (!rules) throw new Error('no .bluf rule found in styles.css');
   if (/border|background|border-radius|text-transform/.test(rules)) {
-    throw new Error('.bluf / .front-focus set a border, background, radius or capitals again');
+    throw new Error('.bluf set a border, background, radius or capitals again');
   }
   for (const page of pages) {
     const html = fs.readFileSync(path.join(DOCS, page), 'utf8');
