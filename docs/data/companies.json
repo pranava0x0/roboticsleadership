@@ -7301,11 +7301,11 @@
       "component"
     ],
     "primary_use_case": "high-dexterity robotic hands (22 DoF) for researchers and robotics companies doing contact-rich manipulation",
-    "flagship_product": "ProHand 1.0",
+    "flagship_product": "Pro-1 two-armed research robot (ProHand Gen 2)",
     "deployments": [],
-    "headcount": 10,
-    "headcount_date": "2026-06",
-    "target_price_usd": null,
+    "headcount": 25,
+    "headcount_date": "2026-12",
+    "target_price_usd": 65000,
     "open_source": false,
     "us_manufactured": true,
     "defense_contracts": false,
@@ -7334,9 +7334,13 @@
       },
       {
         "url": "https://www.proception.ai"
+      },
+      {
+        "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+        "label": "The Robot Report, Pro-1 launch"
       }
     ],
-    "last_updated": "2026-06-30",
+    "last_updated": "2026-12-02",
     "themes": [
       "physical-ai",
       "cost-trajectory"

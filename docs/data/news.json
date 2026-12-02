@@ -1,5 +1,321 @@
 [
   {
+    "id": "fda-autonomous-robot-devices-workshop-2026-12",
+    "date": "2026-12-02",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "FDA holds a two-day workshop on autonomous and remotely operated medical robots; comments on its discussion paper are open to Jan 5",
+    "source": "U.S. Food and Drug Administration",
+    "source_type": "Primary",
+    "source_url": "https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation",
+    "summary": "FDA's device center runs a hybrid workshop on Dec 2 and 3 on robotic medical devices that act without user intervention or are controlled from outside the room. Its November discussion paper defines both terms, lists remote ultrasound, autonomous blood draws and robots that find and stop internal bleeding as examples, and asks 15 questions on benefits, risks and mitigations. The paper says it is not draft guidance. Comments go to docket FDA-2026-N-13135 until Jan 5, 2027.",
+    "themes": [
+      "policy-momentum"
+    ],
+    "companies": [],
+    "policies": [
+      "fda-autonomous-teleop-robot-discussion-paper-2026-11"
+    ],
+    "tags": [
+      "fda",
+      "medical-robotics",
+      "autonomy",
+      "teleoperation",
+      "comment-period"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation",
+        "label": "FDA workshop page"
+      },
+      {
+        "url": "https://www.fda.gov/media/196129/download",
+        "label": "FDA discussion paper (PDF)"
+      },
+      {
+        "url": "https://www.regulations.gov/docket/FDA-2026-N-13135",
+        "label": "Docket FDA-2026-N-13135"
+      }
+    ]
+  },
+  {
+    "id": "beijing-legged-robot-export-licence-guide-2026-12",
+    "date": "2026-12-01",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Beijing publishes how its firms apply for China's new legged-robot export licences: a 3-day city check, then up to 45 working days at the ministry",
+    "source": "Beijing Youth Daily via Sina Finance",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatexq9602754.shtml",
+    "summary": "The city's commerce and industry bureaus issued a guide to Announcement No. 63, which takes effect Dec 29. It says the measure is export control, not an export ban, and repeats the seven hardware tests, from 80 kg with battery to a 30 cm climb, with higher speed, range and jump limits for wheel-legged robots. Firms can ask MOFCOM whether an item is covered; licences cover one batch, last about six months, and well-run compliance programmes can get a general licence of up to three years. Beijing Youth Daily reproduced the guide; the bureaus' own posting was not found.",
+    "themes": [
+      "china-scale",
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "tags": [
+      "china",
+      "export-controls",
+      "beijing",
+      "licensing",
+      "quadrupeds"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatexq9602754.shtml",
+        "label": "Beijing Youth Daily via Sina Finance (Chinese)"
+      },
+      {
+        "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+        "label": "Announcement 2026 No. 63, MOFCOM (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "ustr-greer-boston-robotics-tour-2026-12",
+    "date": "2026-12-01",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "U.S. Trade Representative Greer will tour Amazon's robotics hub and Boston Dynamics this week",
+    "source": "Office of the U.S. Trade Representative",
+    "source_type": "Primary",
+    "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-travel-boston-tour-advanced-robotics-facilities-and-meet-students-and-faculty",
+    "summary": "USTR says Ambassador Jamieson Greer will visit Amazon's robotics innovation and manufacturing hub in Westborough and Boston Dynamics' Waltham headquarters, then speak at Harvard. The release announces no policy. The visit comes while the Section 232 robotics proclamation's negotiations and USTR's Section 301 excess-capacity proposals, which name robotics, are both pending.",
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [
+      "proc-2026-10-28-robotics-232"
+    ],
+    "tags": [
+      "ustr",
+      "trade",
+      "section-232",
+      "section-301",
+      "boston-dynamics",
+      "amazon"
+    ],
+    "sources": [
+      {
+        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-travel-boston-tour-advanced-robotics-facilities-and-meet-students-and-faculty",
+        "label": "USTR press release"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-gtc-dc-robot-safety-arpa-h-2026-12",
+    "date": "2026-12-01",
+    "category": "Competitive",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "At GTC Washington, NVIDIA says its IGX Thor robot chip is certified to IEC 61508 and announces an ARPA-H medical-robotics collaboration",
+    "source": "NVIDIA",
+    "source_type": "Primary",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+    "summary": "TÜV Rheinland certified the IGX Thor system-on-a-chip for IEC 61508 functional safety. Agility is building it into Digit's human-detection system; NVIDIA says GXO reports more than 100,000 containers moved by Digit at its Georgia SPANX site. ARPA-H teams in the Autonomous Interventions and Robotics programme get NVIDIA's Isaac for Healthcare simulation tools; no amounts were given. SafeWorld and NVIDIA also opened a public robot-safety benchmark.",
+    "themes": [
+      "physical-ai",
+      "industrial-deployments",
+      "policy-momentum"
+    ],
+    "companies": [
+      "agility-robotics",
+      "boston-dynamics",
+      "skild-ai",
+      "safeworld"
+    ],
+    "tags": [
+      "nvidia",
+      "gtc",
+      "functional-safety",
+      "iec-61508",
+      "arpa-h",
+      "medical-robotics"
+    ],
+    "sources": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+        "label": "NVIDIA press release"
+      },
+      {
+        "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+        "label": "NVIDIA blog: robot partners"
+      },
+      {
+        "url": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark",
+        "label": "The Next Web: SafeWorld benchmark"
+      }
+    ],
+    "policies": []
+  },
+  {
+    "id": "terrafirma-series-b-290m-2026-12",
+    "date": "2026-12-01",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "TerraFirma raises $290 million at a $2.9 billion valuation for remotely piloted construction machines",
+    "source": "Business Wire via 01net",
+    "source_type": "Primary",
+    "source_url": "https://www.01net.it/terrafirma-raises-290-million-series-b-led-by-felicis-to-grow-its-robotic-construction-operations/",
+    "summary": "Felicis led the Series B, five months after a $100 million Series A. The Austin company does earthworks itself as the contractor: pilots at its Texas mission control supervise retrofitted excavators, bulldozers and loaders. It says the fleet is 80 machines on more than 16 projects across three continents, staff grew from 53 in June to 166 in November, and it expects over $90 million of earned revenue in 2026.",
+    "themes": [
+      "industrial-deployments",
+      "physical-ai"
+    ],
+    "companies": [],
+    "tags": [
+      "terrafirma",
+      "construction",
+      "funding",
+      "series-b",
+      "teleoperation",
+      "felicis"
+    ],
+    "sources": [
+      {
+        "url": "https://www.01net.it/terrafirma-raises-290-million-series-b-led-by-felicis-to-grow-its-robotic-construction-operations/",
+        "label": "Business Wire release via 01net"
+      },
+      {
+        "url": "https://www.forbes.com/sites/annatong/2026/12/01/this-startup-turning-gamers-into-bulldozer-operators-raised-290-million/",
+        "label": "Forbes"
+      }
+    ],
+    "policies": []
+  },
+  {
+    "id": "sunrise-robotics-series-a-40m-2026-12",
+    "date": "2026-12-01",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "Slovenia's Sunrise Robotics raises $40 million for AI robot work cells in European factories",
+    "source": "Tech.eu",
+    "source_type": "Secondary",
+    "source_url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+    "summary": "Atomico led the Series A, a mix of equity and debt, with Plural, Seedcamp, Tapestry, Speedinvest and Jaguar Land Rover's InMotion Ventures. Sunrise sells cells that load machines and position parts, trained on a virtual copy of each customer's line before installation. The 60-person company will add cells at existing customers and move beyond electronics manufacturing.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "tags": [
+      "sunrise-robotics",
+      "europe",
+      "funding",
+      "series-a",
+      "work-cells",
+      "atomico"
+    ],
+    "sources": [
+      {
+        "url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+        "label": "Tech.eu"
+      },
+      {
+        "url": "https://www.marketscreener.com/news/heliad-sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-wo-ce7851dfdb81f32d",
+        "label": "Heliad release via MarketScreener"
+      }
+    ],
+    "policies": []
+  },
+  {
+    "id": "cenotian-pre-seed-48m-2026-12",
+    "date": "2026-12-01",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "Cenotian raises $48 million to pay up front for factory-robot projects in Europe and the U.S.",
+    "source": "The Next Web",
+    "source_type": "Secondary",
+    "source_url": "https://thenextweb.com/news/cenotian-48m-pre-seed-robot-financing",
+    "summary": "Plural led the pre-seed, which mixes equity and debt in an undisclosed split. The London and Dublin firm, founded in April, finances automation projects so machine builders do not carry the cost, using AI-assisted underwriting reviewed by specialists. Its pitch cites IFR data: 295,000 industrial robots installed in China in 2024 against 67,800 in the EU.",
+    "themes": [
+      "industrial-deployments",
+      "cost-trajectory"
+    ],
+    "companies": [],
+    "tags": [
+      "cenotian",
+      "financing",
+      "europe",
+      "automation",
+      "pre-seed"
+    ],
+    "sources": [
+      {
+        "url": "https://thenextweb.com/news/cenotian-48m-pre-seed-robot-financing",
+        "label": "The Next Web"
+      },
+      {
+        "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/",
+        "label": "Tech.eu"
+      }
+    ],
+    "policies": []
+  },
+  {
+    "id": "rss-proception-takes-hands-first-a-752",
+    "title": "Proception starts shipping Pro-1, a $65,000 two-armed research robot built around its $50,000 hands",
+    "date": "2026-12-01",
+    "source": "The Robot Report",
+    "source_type": "News",
+    "source_url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+    "summary": "Pro-1 is an upper torso on a manually moved stand with two of Proception's tendon-driven ProHand Gen 2 hands, which sell alone for $50,000. It has 59 degrees of freedom, 20 in each hand, and each arm carries 5 kg. An NVIDIA Jetson Orin runs joint control; policy inference runs off-board. The Mountain View company has 25 staff and $11 million in seed funding, and settled Tesla's trade-secret suit in June.",
+    "category": "Competitive",
+    "companies": [
+      "proception"
+    ],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "proception",
+      "dexterous-hands",
+      "research-robot",
+      "pricing"
+    ]
+  },
+  {
+    "id": "rss-there-s-a-lot-of-open-source-r-440",
+    "title": "Robotics data is the second most shared dataset type on Hugging Face in 2026, its open-source report says",
+    "date": "2026-12-01",
+    "source": "TechCrunch",
+    "source_type": "News",
+    "source_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "summary": "Hugging Face's semi-annual State of Open Source report ranks robotics data second among dataset categories on the platform this year, behind only text generation, as people upload telemetry from their own robots for training physical-AI models. TechCrunch reported the figure; the counts behind it are in the report.",
+    "category": "Research",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "hugging-face",
+      "open-source",
+      "robot-data",
+      "datasets"
+    ]
+  },
+  {
     "id": "china-legged-robot-export-controls-2026-11",
     "date": "2026-11-30",
     "category": "Policy",
@@ -473,6 +789,37 @@
         "label": "Herald Business"
       }
     ]
+  },
+  {
+    "id": "westlake-robotics-a2-round-2026-11",
+    "date": "2026-11-30",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Hangzhou's Westlake Robotics closes an A2 round, its sixth financing of 2026, and reports nearly RMB 100 million in orders",
+    "source": "NetEase via Sina Finance",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/stock/t/2026-11-30/doc-inkapuez3184530.shtml",
+    "summary": "The Westlake University spin-out did not give the amount. Investors include Haiyuan Capital, Westlake Science and Innovation Investment and Zhongshan Venture Capital. The company makes the Westlake o1 humanoid and the WR1 model, which pairs a world model with a vision-language-action model, and sells into education, data collection and power-line inspection. The order figure is the company's own.",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "companies": [],
+    "tags": [
+      "westlake-robotics",
+      "china",
+      "humanoids",
+      "funding",
+      "hangzhou"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/stock/t/2026-11-30/doc-inkapuez3184530.shtml",
+        "label": "NetEase via Sina Finance (Chinese)"
+      }
+    ],
+    "policies": []
   },
   {
     "id": "rhos-ant-group-pre-a-2026-11",
