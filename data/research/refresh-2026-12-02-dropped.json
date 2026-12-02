@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-02",
+  "note": "Scraper candidates from the local run (news cutoff 2026-11-28, policy cutoff 2026-11-22; the policy scraper found none). The open auto/news-2026-12-02 PR (#331) carries the same 16 ids. Kept and rewritten: Proception Pro-1 and the Hugging Face open-source data item.",
+  "dropped": [
+    {
+      "id": "hn-50712743",
+      "title": "Earth just shattered a worrying temperature record–mere days after setting it",
+      "source_url": "https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50712743",
+        "title": "Earth just shattered a worrying temperature record–mere days after setting it",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/",
+        "summary": "Earth just shattered a worrying temperature record–mere days after setting it",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50713508",
+      "title": "Robot parts, software, China export rules",
+      "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "date": "2026-12-01",
+      "reason": "covered by china-legged-robot-export-controls-2026-11 (MOFCOM text)",
+      "record": {
+        "id": "hn-50713508",
+        "title": "Robot parts, software, China export rules",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "summary": "Robot parts, software, China export rules",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50714483",
+      "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+      "source_url": "https://www.literal-labs.ai/demos/whittle/",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50714483",
+        "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.literal-labs.ai/demos/whittle/",
+        "summary": "I'm Leon, the CTO of Literal Labs, and have been tinkering with AI models for over a decade. We have just released Whittle 9B, a ternary LLM that is significantly easier and cheaper to deploy tha",
+        "category": "Research",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50714734",
+      "title": "Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs",
+      "source_url": "https://github.com/nanxstats/automata-mono",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50714734",
+        "title": "Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/nanxstats/automata-mono",
+        "summary": "Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50716029",
+      "title": "China restricts exports of humanoid robots – and underlying tech",
+      "source_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "date": "2026-12-01",
+      "reason": "covered by china-legged-robot-export-controls-2026-11 (MOFCOM text)",
+      "record": {
+        "id": "hn-50716029",
+        "title": "China restricts exports of humanoid robots – and underlying tech",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+        "summary": "China restricts exports of humanoid robots – and underlying tech",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50717239",
+      "title": "Memory Modification on Android Without Root: Inside APK-Medit",
+      "source_url": "https://www.coldedgetrainings.com/blog/memory-modification-android-without-root-apk-medit",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50717239",
+        "title": "Memory Modification on Android Without Root: Inside APK-Medit",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.coldedgetrainings.com/blog/memory-modification-android-without-root-apk-medit",
+        "summary": "Memory Modification on Android Without Root: Inside APK-Medit",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50717769",
+      "title": "Show HN: Dial of Doom – AI predictions about the future",
+      "source_url": "https://dialofdoom.com/",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50717769",
+        "title": "Show HN: Dial of Doom – AI predictions about the future",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://dialofdoom.com/",
+        "summary": "I built a fun/terrifying site that asks the top 7 models their predictions for the future.  The site gives their predictions for 8 potential outcomes and graphs the data.It also asks for their pr",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50718429",
+      "title": "Experiments in adding spatiotemporal memory to agents",
+      "source_url": "https://mcinerney.ai/writings/i-gave-a-robot-a-memory/",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50718429",
+        "title": "Experiments in adding spatiotemporal memory to agents",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://mcinerney.ai/writings/i-gave-a-robot-a-memory/",
+        "summary": "Experiments in adding spatiotemporal memory to agents",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50718448",
+      "title": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+      "source_url": "https://sidequestpays.com/",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50718448",
+        "title": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://sidequestpays.com/",
+        "summary": "hello hacker news,today i'm launching sidequest, a service that lets AI agents dispatch real people to complete tasks for them. think uber, but the customer is your AI.i started out trying to sel",
+        "category": "Deployment",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50721020",
+      "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+      "source_url": "https://github.com/Avazbek22/DevProjex",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50721020",
+        "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/Avazbek22/DevProjex",
+        "summary": "Hi HN, I'm the author. DevProjex is a local MCP server (plus a desktop app, a terminal UI and a CLI on the same engine) that gives coding agents such as Claude Code, Codex and Cursor a cheaper wa",
+        "category": "Policy",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50721885",
+      "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+      "source_url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50721885",
+        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+        "summary": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50722072",
+      "title": "Show HN: Dial AI Coding Agent",
+      "source_url": "https://dial.rootatlas.dev/",
+      "date": "2026-12-01",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50722072",
+        "title": "Show HN: Dial AI Coding Agent",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://dial.rootatlas.dev/",
+        "summary": "Hi HN — I’m building Dial, an open-source coding agent for working in real repositories. I wanted an agent that could make changes without making its work hard to inspect or reverse.What makes Dial di",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50722672",
+      "title": "SafeWorld and Nvidia launch safety benchmark for AI-powered robots",
+      "source_url": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark",
+      "date": "2026-12-01",
+      "reason": "merged into nvidia-gtc-dc-robot-safety-arpa-h-2026-12",
+      "record": {
+        "id": "hn-50722672",
+        "title": "SafeWorld and Nvidia launch safety benchmark for AI-powered robots",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark",
+        "summary": "SafeWorld and Nvidia launch safety benchmark for AI-powered robots",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-top-10-robotics-stories-of-nov-772",
+      "title": "Top 10 robotics stories of November 2026",
+      "source_url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "date": "2026-12-01",
+      "reason": "monthly roundup of stories already tracked",
+      "record": {
+        "id": "rss-top-10-robotics-stories-of-nov-772",
+        "title": "Top 10 robotics stories of November 2026",
+        "date": "2026-12-01",
+        "source": "The Robot Report",
+        "source_type": "News",
+        "source_url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+        "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. \nThe post Top 10 robotics stories of November 2026 appeared first on The Robot Report.",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    }
+  ]
+}
