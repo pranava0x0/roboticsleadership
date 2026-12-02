@@ -1,5 +1,55 @@
 [
   {
+    "id": "fda-autonomous-teleop-robot-discussion-paper-2026-11",
+    "title": "FDA discussion paper: benefit and risk of robotic medical devices with autonomous or remote teleoperation capabilities",
+    "type": "Regulation",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2026-11-06",
+    "status": "Draft",
+    "bill_number": "FDA-2026-N-13135",
+    "sponsor": "FDA (CDRH)",
+    "summary": "A request for feedback, not draft guidance. It defines autonomy as a robotic device performing tasks and making decisions from its own sensing without user intervention, and remote teleoperation as control by a user who is not in the room. It asks 15 questions on terminology, benefits, risks and mitigations, and set up a public workshop on Dec 2 and 3, 2026. Comments are due Jan 5, 2027.",
+    "full_text_url": "https://www.fda.gov/media/196129/download",
+    "robotics_scope": "Autonomous and remotely teleoperated robotic medical devices, including robotically assisted surgical devices, remote ultrasound and autonomous blood draws",
+    "estimated_budget_usd": null,
+    "beneficiaries": [
+      "Medical robot makers",
+      "Hospitals",
+      "Patients"
+    ],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "tags": [
+      "federal",
+      "fda",
+      "medical-robotics",
+      "autonomy",
+      "teleoperation",
+      "discussion-paper"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fda.gov/media/196129/download",
+        "label": "FDA discussion paper (PDF)"
+      },
+      {
+        "url": "https://www.regulations.gov/docket/FDA-2026-N-13135",
+        "label": "Docket FDA-2026-N-13135"
+      },
+      {
+        "url": "https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation",
+        "label": "FDA workshop page"
+      }
+    ],
+    "last_updated": "2026-12-02",
+    "comment_deadline": "2027-01-05"
+  },
+  {
     "id": "fedreg-2026-23529",
     "title": "Commerce interim final rule: Addressing Remote Access to Advanced Semiconductors",
     "type": "Regulation",
@@ -2585,7 +2635,7 @@
     "state": "N/A",
     "introduced_date": "2026-10-28",
     "status": "In effect",
-    "bill_number": "Proclamation",
+    "bill_number": "Proclamation 11077",
     "sponsor": "Executive Office of the President",
     "summary": "The President concurred with Commerce that imports of robotics, industrial machinery and their parts threaten to impair national security, and directed Commerce and the U.S. Trade Representative to negotiate agreements with trading partners. No tariff, quota or fee was imposed. An update on the talks is due within 180 days, by April 26, 2027; the text reserves tariffs, duties, quotas, fees and a program to incentivize U.S. production. Published in the Federal Register on November 2, 2026 as Proclamation 11077 (91 FR 69199).",
     "full_text_url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
