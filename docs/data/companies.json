@@ -318,10 +318,25 @@
         ],
         "url": "https://finance.yahoo.com/news/exclusive-chinese-robot-maker-agibot-092020928.html",
         "confidence": "reported"
+      },
+      {
+        "date": "2026-11",
+        "round": "Funding round",
+        "amount_usd": null,
+        "valuation_usd": 8800000000,
+        "investors": [
+          "National AI Industry Investment Fund",
+          "Guotai Haitong",
+          "Huangpu River Capital",
+          "Fosun"
+        ],
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkarsvy7443171.shtml",
+        "confidence": "reported",
+        "notes": "Caijing reported on 2026-12-01 a round of billions of yuan at a valuation above RMB 60 billion (at least $8.8 billion at USD/CNY 6.7855); AgiBot had not confirmed it. In mid-October the round was reported at RMB 1 billion to 1.5 billion at about RMB 50 billion."
       }
     ],
     "total_funding_usd": 500000000,
-    "latest_valuation_usd": 2070000000,
+    "latest_valuation_usd": 8800000000,
     "robot_types": [
       "humanoid"
     ],
@@ -372,7 +387,7 @@
         "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026"
       }
     ],
-    "last_updated": "2026-10-26",
+    "last_updated": "2026-12-03",
     "themes": [
       "china-scale"
     ],
