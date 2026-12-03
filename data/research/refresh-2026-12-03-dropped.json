@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-03",
+  "note": "Scraper candidates from the local run (news cutoff 2026-11-29, policy cutoff 2026-11-23; the policy scraper found none). Kept and rewritten: Enchanted Tools liquidation and Cognex closing RealSense. No auto/news PR was open.",
+  "dropped": [
+    {
+      "id": "hn-50732835",
+      "title": "HumanFish: Predicting Who Wins a Human Chess Game",
+      "source_url": "https://humanfish.vercel.app/",
+      "date": "2026-12-02",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50732835",
+        "title": "HumanFish: Predicting Who Wins a Human Chess Game",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://humanfish.vercel.app/",
+        "summary": "HumanFish: Predicting Who Wins a Human Chess Game",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50727714",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "date": "2026-12-02",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50727714",
+        "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+        "summary": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50729515",
+      "title": "Objections to \"AI\"",
+      "source_url": "https://eugenrochko.com/robots",
+      "date": "2026-12-02",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50729515",
+        "title": "Objections to \"AI\"",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://eugenrochko.com/robots",
+        "summary": "Objections to \"AI\"",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50729794",
+      "title": "Neodymium Magnets Define the Modern Robot Boom",
+      "source_url": "https://spectrum.ieee.org/the-men-who-made-the-magnet-that-made-the-modern-world",
+      "date": "2026-12-02",
+      "reason": "IEEE Spectrum history feature on the magnet inventors, not a dated event",
+      "record": {
+        "id": "hn-50729794",
+        "title": "Neodymium Magnets Define the Modern Robot Boom",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://spectrum.ieee.org/the-men-who-made-the-magnet-that-made-the-modern-world",
+        "summary": "Neodymium Magnets Define the Modern Robot Boom",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50730469",
+      "title": "From robots to reactors, MADSci is the engine powering tomorrows autonomous labs",
+      "source_url": "https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html",
+      "date": "2026-12-02",
+      "reason": "lab-automation software feature, not robotics industry or policy",
+      "record": {
+        "id": "hn-50730469",
+        "title": "From robots to reactors, MADSci is the engine powering tomorrows autonomous labs",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html",
+        "summary": "From robots to reactors, MADSci is the engine powering tomorrows autonomous labs",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50730708",
+      "title": "From Robot-Use to Robot-Dev Agents",
+      "source_url": "https://cleo.blog/",
+      "date": "2026-12-02",
+      "reason": "research blog post, no company, deployment or policy event",
+      "record": {
+        "id": "hn-50730708",
+        "title": "From Robot-Use to Robot-Dev Agents",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://cleo.blog/",
+        "summary": "From Robot-Use to Robot-Dev Agents",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50731693",
+      "title": "Japanese humanoid robot could help in hospitals and factories",
+      "source_url": "https://getconnectedmedia.com/omakase-robotics-d1-hospital-factory-robot/",
+      "date": "2026-12-02",
+      "reason": "Omakase D1 humanoid on an aggregator site with no company release; below the bar for one source",
+      "record": {
+        "id": "hn-50731693",
+        "title": "Japanese humanoid robot could help in hospitals and factories",
+        "date": "2026-12-02",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://getconnectedmedia.com/omakase-robotics-d1-hospital-factory-robot/",
+        "summary": "Japanese humanoid robot could help in hospitals and factories",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50738821",
+      "title": "Show HN: InfraQuine – Self-replicating AWS Infra plus App that fits in a QR code",
+      "source_url": "https://tn5pccgxedjlvjdjcftiahbawa0ipfpc.lambda-url.ap-southeast-2.on.aws/",
+      "date": "2026-12-03",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50738821",
+        "title": "Show HN: InfraQuine – Self-replicating AWS Infra plus App that fits in a QR code",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://tn5pccgxedjlvjdjcftiahbawa0ipfpc.lambda-url.ap-southeast-2.on.aws/",
+        "summary": "My quine, InfraQuine contains its own source code at an infra level (AWS only). The QR holds the entire infra and app setup, and can deploy the copy of itself when you click \"spawn\" (copies ",
+        "category": "Deployment",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50740828",
+      "title": "UProot: Rootless Linux containers on Termux without ptrace or Libc",
+      "source_url": "https://github.com/wahyuzero/uproot",
+      "date": "2026-12-03",
+      "reason": "off-topic Hacker News keyword match (not about robotics industry, policy or deployments)",
+      "record": {
+        "id": "hn-50740828",
+        "title": "UProot: Rootless Linux containers on Termux without ptrace or Libc",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/wahyuzero/uproot",
+        "summary": "UProot: Rootless Linux containers on Termux without ptrace or Libc",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50741011",
+      "title": "Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence",
+      "source_url": "https://roboclockai.github.io/",
+      "date": "2026-12-03",
+      "reason": "research benchmark paper, not an industry or policy event",
+      "record": {
+        "id": "hn-50741011",
+        "title": "Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://roboclockai.github.io/",
+        "summary": "Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-safeworld-collaborates-with-nv-726",
+      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+      "source_url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+      "date": "2026-12-02",
+      "reason": "minor vendor partnership (safety-test tooling) with no figures; NVIDIA GTC DC tie-ins already covered by the 12-02 records",
+      "record": {
+        "id": "rss-safeworld-collaborates-with-nv-726",
+        "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+        "date": "2026-12-02",
+        "source": "The Robot Report",
+        "source_type": "News",
+        "source_url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+        "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots.\nThe post SafeWorld collaborates with NVIDIA to further safety test...",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    }
+  ]
+}
