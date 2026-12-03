@@ -1,5 +1,286 @@
 [
   {
+    "id": "korea-lg-robot-data-factory-strategy-2026-12",
+    "date": "2026-12-03",
+    "category": "Policy",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "title": "Korea's industry ministry and LG open a shared robot data factory and aim to release 60,000 hours of robot motion data free to Korean firms by 2030",
+    "source": "Global Economic (g-enews)",
+    "source_type": "News",
+    "source_url": "https://www.g-enews.com/article/Industry/2026/12/2026120310225299727fa31d75c_1",
+    "summary": "LG opens part of its Seoul data factory so robot startups and universities can record data across 30 standard processes in nine industries, including logistics, electronics and machinery. The ministry published a Robot Data Strategy covering standards, collection, use and sharing on the same day, and signed an MoU with LG. The ministry says US big tech and the Chinese government are spending heavily on robot data while Korean data stays scattered and incompatible.",
+    "themes": [
+      "policy-momentum",
+      "foundation-models"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "korea",
+      "lg",
+      "robot-data",
+      "data-factory",
+      "motie"
+    ],
+    "sources": [
+      {
+        "url": "https://www.g-enews.com/article/Industry/2026/12/2026120310225299727fa31d75c_1",
+        "label": "Global Economic (Korean)"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-ulsan-ev-plant-atlas-2026-12",
+    "date": "2026-12-03",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "Hyundai's chairman says the new Ulsan EV plant has no set number of Atlas humanoids planned, as Atlas is still being tested and trained",
+    "source": "Chosun Biz",
+    "source_type": "News",
+    "source_url": "https://biz.chosun.com/en/en-industry/2026/12/03/7XJWOAMLSJG5DKSTFDKJKNV3LM/",
+    "summary": "Chung Eui-sun spoke at the completion ceremony for Hyundai's first new Korean car plant in 30 years, a 2.6 trillion won site that can build 200,000 EVs a year. He said stamping, body and paint are already more than 95% automated and assembly automation is under way. \"We first need to make a perfect Atlas robot and conduct further tests internally,\" he said. Vice Chairman Chang Jae-hoon said humanoids go into factories only after the environment and safety are assessed.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [],
+    "tags": [
+      "hyundai",
+      "atlas",
+      "boston-dynamics",
+      "korea",
+      "automotive",
+      "humanoids"
+    ],
+    "sources": [
+      {
+        "url": "https://biz.chosun.com/en/en-industry/2026/12/03/7XJWOAMLSJG5DKSTFDKJKNV3LM/",
+        "label": "Chosun Biz"
+      },
+      {
+        "url": "https://www.mt.co.kr/en/industry/2026/12/03/2026120313443973052",
+        "label": "Money Today"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-estate-humanoid-logistics-2026-12",
+    "date": "2026-12-03",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "Mitsubishi Estate tests wheeled and two-legged humanoids for truck loading at its logistics centres and aims for about 100 in use in the early 2030s",
+    "source": "NHK World",
+    "source_type": "News",
+    "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261203de85686/",
+    "summary": "The Japanese property company says the robots judge the weight and shape of each item before loading it, a task it calls hard to mechanise. It plans to pair them with self-driving trucks and cites a severe labour shortage in logistics. NHK did not name the robots' maker.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "japan",
+      "logistics",
+      "humanoids",
+      "mitsubishi-estate",
+      "labor-shortage"
+    ],
+    "sources": [
+      {
+        "url": "https://www3.nhk.or.jp/nhkworld/news/20261203de85686/",
+        "label": "NHK World"
+      }
+    ]
+  },
+  {
+    "id": "miit-nine-mandatory-humanoid-standards-2026-12",
+    "date": "2026-12-02",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "MIIT proposes nine mandatory national standards for humanoid robots, from electrical safety to ethics design and a data recorder; comments run Dec. 3-9",
+    "source": "Ministry of Industry and Information Technology",
+    "source_type": "Government",
+    "source_url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html",
+    "summary": "The notice lists nine standards to be written over 18 months: electrical safety, mechanical safety, charger safety, electromagnetic compatibility, ethics design, cryptography, protection of sensitive personal information, a data recording system and whole-machine management. All nine would be mandatory national standards; the five humanoid standards MIIT issued on Nov. 16 were industry standards. UBTech, AgiBot and Unitree sit on most drafting groups. Per CCTV, the ethics item would require a robot to show it is a robot while on, ask before intimate contact and carry a tamper-proof unique code. This is the project list for comment, not the standard text.",
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "companies": [
+      "ubtech",
+      "agibot",
+      "unitree"
+    ],
+    "policies": [],
+    "tags": [
+      "miit",
+      "standards",
+      "humanoids",
+      "ethics",
+      "data",
+      "china",
+      "comment-period"
+    ],
+    "sources": [
+      {
+        "url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html",
+        "label": "MIIT notice (Chinese)"
+      },
+      {
+        "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b832f7923a304758a897f33b2128c9f4.pdf",
+        "label": "MIIT attachment 1: the nine project items (PDF, Chinese)"
+      },
+      {
+        "url": "https://finance.sina.com.cn/tech/digi/2026-12-02/doc-inkauhku6757212.shtml",
+        "label": "IT Home via Sina, from CCTV (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "china-humanoid-robot-soldier-airshow-2026-12",
+    "date": "2026-12-02",
+    "category": "Geopolitics",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "CCTV shows a humanoid \"robot soldier\" working with quadruped \"robot wolves\" at a Chinese ordnance test ground before Airshow China",
+    "source": "Global Times",
+    "source_type": "News",
+    "source_url": "https://www.globaltimes.cn/page/202612/1375547.shtml",
+    "summary": "Footage CCTV's military channel released on Dec. 2 showed the armored humanoid crawling and placing a demolition charge, and signalling three quadrupeds forward through a communications node that links unmanned platforms. The prototypes are assigned to combat engineering, chemical defence and reconnaissance, and a smaller new quadruped is shown carrying explosive payloads. A spokesperson for China North Industries Group (Norinco) described the robot's optical and radar sensing. All capability claims come from state media and a demonstration, not a fielded unit.",
+    "themes": [
+      "defense-procurement",
+      "china-scale"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "china",
+      "military",
+      "humanoids",
+      "quadrupeds",
+      "norinco",
+      "airshow-china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.globaltimes.cn/page/202612/1375547.shtml",
+        "label": "Global Times"
+      },
+      {
+        "url": "https://www.globaltimes.cn/page/202612/1375543.shtml",
+        "label": "Global Times (first report)"
+      }
+    ]
+  },
+  {
+    "id": "dyna-robotics-talks-3b-valuation-2026-12",
+    "date": "2026-12-02",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Dyna Robotics is in talks to raise $300 million at a $3 billion valuation, with DCVC expected to be one of the leads, Business Insider reports",
+    "source": "Business Insider",
+    "source_type": "News",
+    "source_url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
+    "summary": "The round has not closed and terms could change; Dyna declined to comment. The Bay Area company, which builds stationary arms, wheeled humanoids and the models that run them, was valued at more than $600 million after its $120 million Series A in 2025. The report cites Crunchbase: robotics and physical-AI companies have raised $97.3 billion in 2026, against $47.4 billion in all of 2025.",
+    "themes": [
+      "physical-ai",
+      "foundation-models"
+    ],
+    "companies": [
+      "dyna-robotics"
+    ],
+    "policies": [],
+    "tags": [
+      "dyna-robotics",
+      "funding",
+      "valuation",
+      "dcvc",
+      "reported"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
+        "label": "Business Insider"
+      }
+    ]
+  },
+  {
+    "id": "enchanted-tools-liquidation-2026-12",
+    "date": "2026-12-02",
+    "category": "Funding",
+    "sentiment": "Negative",
+    "confidence": "High",
+    "title": "French service-robot maker Enchanted Tools enters judicial liquidation after failing to close a funding round; bids are due Dec. 11",
+    "source": "The Robot Report",
+    "source_type": "News",
+    "source_url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+    "summary": "The company behind the Mirokaï wheeled service robot says several strategic investors were committed but the round did not close, and it did not say how much it sought. It will keep operating through mid-December while it looks for a buyer for the team, technology and products. It says unnamed customers were ready to deploy Mirokaï after trials. Its last disclosed raise was a €15 million seed round in 2022.",
+    "themes": [
+      "physical-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "enchanted-tools",
+      "france",
+      "europe",
+      "liquidation",
+      "service-robots"
+    ],
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+        "label": "The Robot Report"
+      },
+      {
+        "url": "https://www.frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+        "label": "FrenchWeb (French)"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-robotics-u1-open-source-2026-12",
+    "date": "2026-12-02",
+    "category": "Research",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "title": "Xiaomi open-sources Xiaomi-Robotics-U1, a 34B model that generates and edits a robot's head and wrist camera views for training data",
+    "source": "TechNode",
+    "source_type": "News",
+    "source_url": "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/",
+    "summary": "One model both generates multi-camera scenes from the robot's state and edits them from text instructions. Xiaomi says that adding its edited data raised average success in unseen settings from 11.1% to 82.2% across five real-robot tasks. These are Xiaomi's own figures.",
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "xiaomi",
+      "open-source",
+      "world-model",
+      "training-data",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/",
+        "label": "TechNode"
+      },
+      {
+        "url": "https://news.ifeng.com/c/8yYQAUAuKlo",
+        "label": "Ifeng (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "fda-autonomous-robot-devices-workshop-2026-12",
     "date": "2026-12-02",
     "category": "Policy",
@@ -36,6 +317,41 @@
       {
         "url": "https://www.regulations.gov/docket/FDA-2026-N-13135",
         "label": "Docket FDA-2026-N-13135"
+      }
+    ]
+  },
+  {
+    "id": "cognex-completes-realsense-2026-12",
+    "date": "2026-12-01",
+    "category": "Funding",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "title": "Cognex closes its roughly $500 million cash purchase of RealSense, 17 months after the depth-camera maker left Intel",
+    "source": "The Robot Report",
+    "source_type": "News",
+    "source_url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+    "summary": "The deal announced on Sept. 22 has closed, putting the 3D depth cameras used on many AMRs, quadrupeds and humanoids inside a US industrial machine-vision company. RealSense spun out of Intel in July 2025 and had been preparing for a possible IPO in 2028. CEO Nadav Orbach told The Robot Report the team was nearly shut down inside Intel before the spinout.",
+    "themes": [
+      "physical-ai",
+      "us-supply-chain"
+    ],
+    "companies": [],
+    "policies": [],
+    "tags": [
+      "cognex",
+      "realsense",
+      "acquisition",
+      "perception",
+      "depth-cameras"
+    ],
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+        "label": "The Robot Report"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/articles/cognex-completes-acquisition-realsense-130000598.html",
+        "label": "Cognex release via Yahoo Finance"
       }
     ]
   },
@@ -311,6 +627,42 @@
       "open-source",
       "robot-data",
       "datasets"
+    ]
+  },
+  {
+    "id": "intuitive-india-plant-tamil-nadu-2026-11",
+    "date": "2026-11-30",
+    "category": "Supply Chain",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "title": "Intuitive signs a ₹820 crore (about $88 million) MoU with Tamil Nadu for its first India plant, to make robotic surgical systems",
+    "source": "The Hindu",
+    "source_type": "News",
+    "source_url": "https://www.thehindu.com/news/national/tamil-nadu/us-medtech-major-intuitive-to-set-up-first-india-manufacturing-unit-in-tamil-nadu/article71760441.ece",
+    "summary": "The state government signed the MoU in Chennai for a unit at the SIPCOT Medical Devices Park in Oragadam. It would be the da Vinci maker's first manufacturing site in India. Intuitive has not published its own release, and reports differ on the period over which the money is spent.",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "companies": [
+      "intuitive-surgical"
+    ],
+    "policies": [],
+    "tags": [
+      "intuitive",
+      "surgical-robots",
+      "india",
+      "manufacturing",
+      "da-vinci"
+    ],
+    "sources": [
+      {
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/us-medtech-major-intuitive-to-set-up-first-india-manufacturing-unit-in-tamil-nadu/article71760441.ece",
+        "label": "The Hindu"
+      },
+      {
+        "url": "https://www.massdevice.com/intuitive-surgical-invests-88-million-to-build-manufacturing-facility-in-india",
+        "label": "MassDevice"
+      }
     ]
   },
   {
