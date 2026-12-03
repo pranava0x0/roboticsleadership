@@ -2291,6 +2291,11 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .s232-timeline .faint { display: block; margin-top: 3px; font-size: 12px; }
 .s232-timeline td:first-child { white-space: normal; min-width: 5.5em; }
 .s232-timeline tr.s232-next td { background: var(--accent-soft); }
+/* On a phone the "Computed" pill and default cell padding left the What column 162px of 349. */
+@media (max-width: 540px) {
+  .s232-timeline th, .s232-timeline td { padding-left: 6px; padding-right: 6px; }
+  .s232-timeline .pill { font-size: 11px; padding: 1px 5px; letter-spacing: 0; }
+}
 .s232-sources { margin: 0 0 12px; padding-left: 1.2rem; font-size: 14px; line-height: 1.6; }
 .s232-sources a, .s232-page .data-table a { overflow-wrap: anywhere; }
 .s232-page .kpi-value { font-size: 18px; }
