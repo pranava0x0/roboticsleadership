@@ -464,6 +464,15 @@
     "flagship_product": "Digit 5",
     "deployments": [
       {
+        "customer": "U.S. Air Force, via Asylon Robotics (SBIR Direct-to-Phase II)",
+        "location": "Robins AFB, GA, USA",
+        "robot_count": null,
+        "start_date": null,
+        "status": "planned",
+        "use_case": "aircraft inspection with drones and quadrupeds; 18-month SBIR contract awarded Dec 2026",
+        "source_url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+      },
+      {
         "customer": "Amazon",
         "location": "Spanaway, WA, USA",
         "robot_count": null,
@@ -573,7 +582,7 @@
         "url": "https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/"
       }
     ],
-    "last_updated": "2026-11-16",
+    "last_updated": "2026-12-04",
     "themes": [
       "cost-trajectory",
       "industrial-deployments",
@@ -4982,6 +4991,15 @@
     "flagship_product": "Memo skill-learning home robot (trained on ~10M household episodes via Skill Capture Glove; first deliveries targeted Thanksgiving 2026)",
     "deployments": [
       {
+        "customer": "20 beta homes",
+        "use_case": "laundry folding (1,860 garments over 121 missions; company figures)",
+        "status": "pilot",
+        "location": "USA",
+        "robot_count": null,
+        "start_date": null,
+        "source_url": "https://www.sunday.ai/blog/beta"
+      },
+      {
         "customer": "500+ data-collection homes",
         "use_case": "skill-capture data program",
         "status": "pilot",
@@ -5015,7 +5033,7 @@
       "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/",
       "https://theaiinsider.tech/2025/11/20/sunday-emerges-from-stealth-with-35m-for-household-robot-called-memo/"
     ],
-    "last_updated": "2026-06-12",
+    "last_updated": "2026-12-04",
     "themes": [
       "foundation-models",
       "cost-trajectory"

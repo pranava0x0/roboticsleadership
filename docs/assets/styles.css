@@ -1731,6 +1731,17 @@ a.kpi-card:hover {
     line-clamp: 3;
     overflow: hidden;
   }
+  /* The top row wrapped on 13 of 20 cards at 375px (2026-12-04), mostly
+     because of a 139px "Medium confidence" pill. That pill now sits in the
+     footer beside "Read original", and the top row stays on one line: the
+     date never shrinks, and a long source name ends in an ellipsis (its full
+     name is the span's title). Feed 4,764 -> 4,475px. */
+  .feed-card { min-width: 0; }
+  .feed-card .top-row { flex-wrap: nowrap; white-space: nowrap; min-width: 0; }
+  .feed-card .top-row > .pill { flex: 0 0 auto; }
+  .feed-card .top-row .row-end { display: flex; gap: 6px; min-width: 0; overflow: hidden; }
+  .feed-card .top-row .row-end > span:first-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .feed-card .top-row .row-end > .tnum { flex: 0 0 auto; }
   .feed-card .summary[role="button"] { cursor: pointer; }
   .feed-card .summary[role="button"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 }

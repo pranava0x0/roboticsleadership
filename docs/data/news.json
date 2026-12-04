@@ -1,5 +1,232 @@
 [
   {
+    "id": "tesla-optimus-shareholder-meeting-2026-12",
+    "date": "2026-12-03",
+    "title": "Musk tells Tesla shareholders Optimus could reach buyers in about a year, with a useful robot made at scale around Q4 2027",
+    "summary": "At Tesla's Dec 3 shareholder meeting, Elon Musk said people asking when they can have an Optimus would get one \"probably in about a year\", and that he expects a very useful robot made at scale in roughly the fourth quarter of 2027. He said the Fremont line, converted from Model S and X production, is ultimately meant to build a million units a year, and that the AI5 chip reserved for Optimus should reach volume production in the second quarter of 2027. He put Optimus at about 80% of Tesla's long-term revenue and called durable hands and scaling manufacturing the hard problems. Forbes reports Fremont is building hundreds of units a week, mostly kept for internal use.",
+    "category": "Competitive",
+    "source": "Forbes",
+    "source_type": "Secondary",
+    "source_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/04/elon-musk-teases-launch-date-for-optimus-orders-in-shareholder-meeting/",
+    "companies": [
+      "tesla-optimus"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "tesla",
+      "optimus",
+      "humanoid",
+      "manufacturing",
+      "timeline"
+    ],
+    "sources": [
+      {
+        "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/04/elon-musk-teases-launch-date-for-optimus-orders-in-shareholder-meeting/",
+        "label": "Forbes"
+      },
+      {
+        "url": "https://www.gizbot.com/news/elon-musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026-130081.html",
+        "label": "Gizbot"
+      }
+    ]
+  },
+  {
+    "id": "agility-asylon-air-force-sbir-2026-12",
+    "date": "2026-12-03",
+    "title": "Asylon wins an Air Force SBIR contract to put Agility's Digit into aircraft inspections at Robins Air Force Base",
+    "summary": "Asylon Robotics received an SBIR Direct-to-Phase II contract, which the companies call multi-million-dollar, to integrate Digit into its DroneIQ platform at the Warner Robins Air Logistics Complex in Georgia over 18 months. One operator would direct Asylon's drones and quadrupeds plus Digit, which takes the hands-on inspection tasks; the program targets cutting task time by up to 50%. The Robot Report calls it Digit's first work outside logistics and Agility's first new deployment since its November Nasdaq listing. The exact value was not disclosed.",
+    "category": "Deployment",
+    "source": "The Robot Report",
+    "source_type": "Secondary",
+    "source_url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+    "companies": [
+      "agility-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "agility",
+      "asylon",
+      "air-force",
+      "sbir",
+      "humanoid",
+      "defense"
+    ],
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+        "label": "The Robot Report"
+      },
+      {
+        "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/03/agilitys-digit-humanoid-robot-joins-the-air-force-to-inspect-aircraft/",
+        "label": "Forbes"
+      }
+    ]
+  },
+  {
+    "id": "sunday-memo-beta-homes-2026-12",
+    "date": "2026-12-03",
+    "title": "Sunday Robotics says Memo folded 1,860 garments in 20 homes with a remote operator in control for 0.2% of task time",
+    "summary": "Sunday's report on its beta says Memo folded 1,860 garments over 121 missions in 20 homes across several weeks, run by one model with no per-home training, and that a remote operator was in control for 0.2% of task time. The company reports zero hardware failures and calls it the largest in-home manipulation deployment so far. All figures are Sunday's own; no outside party has checked them.",
+    "category": "Deployment",
+    "source": "Sunday Robotics",
+    "source_type": "Primary",
+    "source_url": "https://www.sunday.ai/blog/beta",
+    "companies": [
+      "sunday-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "sunday",
+      "memo",
+      "home-robot",
+      "deployment"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sunday.ai/blog/beta",
+        "label": "Sunday Robotics"
+      }
+    ]
+  },
+  {
+    "id": "foundation-cofounder-fired-loan-2026-12",
+    "date": "2026-12-03",
+    "title": "CNBC: Foundation's CEO fired co-founder Mike LeBlanc after LeBlanc pressed for repayment of a $4.6M company loan; LeBlanc has sued",
+    "summary": "According to people CNBC spoke with, Sankaet Pathak fired LeBlanc on Nov. 25 after LeBlanc pushed him to repay the 2025 loan, used to buy a Sausalito home, to ease the company's cash crunch, and cut four staff in Los Angeles on Nov. 30. LeBlanc filed a wrongful-termination suit in Los Angeles Superior Court on Dec. 3. A third co-founder, Tribe Capital's Arjun Sethi, has also left. Foundation paid a month of back wages but missed another payroll for most workers on Nov. 30, and is still seeking a bridge loan and Base Group's proposed $150M investment.",
+    "category": "Funding",
+    "source": "CNBC",
+    "source_type": "Secondary",
+    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement"
+    ],
+    "sentiment": "Negative",
+    "confidence": "Medium",
+    "tags": [
+      "foundation",
+      "humanoid",
+      "defense",
+      "governance",
+      "payroll"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+        "label": "CNBC"
+      }
+    ]
+  },
+  {
+    "id": "mp-materials-robotics-magnets-2026-12",
+    "date": "2026-12-03",
+    "title": "MP Materials says robot makers are asking for magnets made outside China since Beijing's new robot export controls",
+    "summary": "At a Dec. 3 investor event, CFO Ryan Corbett said China's controls on robots and components such as actuators have raised interest from robotics customers in rare-earth magnets sourced elsewhere, saying the risk of relying on China as a single point of failure is too high. He named robotics and data centres as possible growth markets. He gave no robotics order figures.",
+    "category": "Supply Chain",
+    "source": "MarketBeat via Yahoo Finance",
+    "source_type": "Secondary",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "mp-materials",
+      "rare-earths",
+      "magnets",
+      "supply-chain",
+      "export-controls"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html",
+        "label": "MarketBeat via Yahoo Finance"
+      }
+    ]
+  },
+  {
+    "id": "tencent-apexio-open-source-2026-12",
+    "date": "2026-12-03",
+    "title": "Tencent open-sources Hy-Embodied-Apexio-1.0, a layered robot architecture that calls a large model only when needed",
+    "summary": "Tencent Robotics X, Futian Laboratory and the Tencent Hy team released code and checkpoints on Dec. 3. An always-on tier perceives and acts, a 4-billion-parameter HY-Embodied-0.5 model handles fast reasoning, and any OpenAI-compatible model can be plugged in for slow planning. In Tencent's own trials it matched a five-second polling baseline at 95% success while sending about 74% fewer tokens a minute to the planner. These are the company's figures, not independent tests.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/tencent-hy-embodied-apexio-1-0-open-source",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "tencent",
+      "open-source",
+      "embodied-ai",
+      "china",
+      "models"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/tencent-hy-embodied-apexio-1-0-open-source",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "lexiang-pre-a-plus-2026-12",
+    "date": "2026-12-03",
+    "title": "Suzhou's Lexiang closes a Pre-A+ of several hundred million yuan, its fifth round since its December 2024 founding, taking total funding past RMB 1 billion",
+    "summary": "Lexiang (乐享科技), founded in December 2024, makes small humanoid and home robots; this is its fifth round, and says it has started volume deliveries of a small humanoid. The round size was not disclosed; cumulative funding is above RMB 1 billion (about $140M). Investors named include Suzhou Venture, Wuzhong Venture and Zhuopu Capital, with local-government funds prominent. The money goes to delivery capacity, an entry-level product and R&D.",
+    "category": "Funding",
+    "source": "Sohu (from 投资界)",
+    "source_type": "Secondary",
+    "source_url": "https://www.sohu.com/a/1110344336_439726",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "china",
+      "humanoid",
+      "home-robot"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1110344336_439726",
+        "label": "投资界 via Sohu (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "korea-lg-robot-data-factory-strategy-2026-12",
     "date": "2026-12-03",
     "category": "Policy",
@@ -98,6 +325,74 @@
     ]
   },
   {
+    "id": "stretch-50-million-boxes-2026-12",
+    "date": "2026-12-02",
+    "title": "Boston Dynamics says Stretch has unloaded more than 50 million boxes and now handles about 800,000 a week",
+    "summary": "Boston Dynamics said on Dec. 2 that Stretch had passed 50 million boxes unloaded, 485,000 metric tons of cargo. Units at customer sites in North America and Europe now handle about 800,000 boxes a week, at up to 1,000 an hour. Named users are DHL, Maersk, DSV, CEVA Logistics, Gap, Asics and Puma. The company did not give a unit count.",
+    "category": "Deployment",
+    "source": "The Korea Herald",
+    "source_type": "Secondary",
+    "source_url": "https://biz.heraldcorp.com/article/10957473",
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "boston-dynamics",
+      "stretch",
+      "logistics",
+      "deployment"
+    ],
+    "sources": [
+      {
+        "url": "https://biz.heraldcorp.com/article/10957473",
+        "label": "The Korea Herald"
+      },
+      {
+        "url": "https://www.afp.com/en/external-communications/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+        "label": "Boston Dynamics release (AFP)"
+      }
+    ]
+  },
+  {
+    "id": "applied-impact-robotics-series-a-2026-12",
+    "date": "2026-12-02",
+    "title": "Applied Impact Robotics raises a $5M Series A for a robot that inspects the floors of crude-oil tanks while they stay in service",
+    "summary": "The Sterling, Virginia company's robot reads floor thickness by ultrasound inside in-service crude storage tanks, so a tank does not have to be drained and cleaned for inspection. Chrysalix led, with Cottonwood Technology Fund, Virginia Innovation Partnership Corp., SoundBoard and the Charlottesville Angel Network. No customers were named.",
+    "category": "Funding",
+    "source": "Pulse 2.0",
+    "source_type": "Secondary",
+    "source_url": "https://pulse2.com/applied-impact-robotics-raises-5-million-series-a-to-commercialize-oil-tank-inspection-robots/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "inspection",
+      "energy",
+      "oil-and-gas"
+    ],
+    "sources": [
+      {
+        "url": "https://pulse2.com/applied-impact-robotics-raises-5-million-series-a-to-commercialize-oil-tank-inspection-robots/",
+        "label": "Pulse 2.0"
+      },
+      {
+        "url": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019/",
+        "label": "Robotics & Automation News"
+      }
+    ]
+  },
+  {
     "id": "miit-nine-mandatory-humanoid-standards-2026-12",
     "date": "2026-12-02",
     "category": "Policy",
@@ -107,7 +402,7 @@
     "source": "Ministry of Industry and Information Technology",
     "source_type": "Government",
     "source_url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html",
-    "summary": "The notice lists nine standards to be written over 18 months: electrical safety, mechanical safety, charger safety, electromagnetic compatibility, ethics design, cryptography, protection of sensitive personal information, a data recording system and whole-machine management. All nine would be mandatory national standards; the five humanoid standards MIIT issued on Nov. 16 were industry standards. UBTech, AgiBot and Unitree sit on most drafting groups. Per CCTV, the ethics item would require a robot to show it is a robot while on, ask before intimate contact and carry a tamper-proof unique code. This is the project list for comment, not the standard text.",
+    "summary": "The notice lists nine standards to be written over 18 months: electrical safety, mechanical safety, charger safety, electromagnetic compatibility, ethics design, cryptography, protection of sensitive personal information, a data recording system and whole-machine management. All nine would be mandatory national standards; the five humanoid standards MIIT issued on Nov. 16 were industry standards. UBTech, AgiBot and Unitree sit on most drafting groups. Per CCTV, the ethics item would require a robot to show it is a robot while on, ask before intimate contact and carry a tamper-proof unique code; the BBC adds a one-click switch to turn off emotional modes. This is the project list for comment, not the standard text.",
     "themes": [
       "policy-momentum",
       "china-scale"
@@ -139,6 +434,10 @@
       {
         "url": "https://finance.sina.com.cn/tech/digi/2026-12-02/doc-inkauhku6757212.shtml",
         "label": "IT Home via Sina, from CCTV (Chinese)"
+      },
+      {
+        "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+        "label": "BBC"
       }
     ]
   },
