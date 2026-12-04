@@ -629,9 +629,8 @@
         <div class="top-row">
           <span class="pill cat-${catSlug}">${escapeHTML(n.category)}</span>
           ${sentimentPill}
-          ${conf}
           <span class="row-end">
-            <span>${escapeHTML(n.source)}</span>
+            <span title="${escapeHTML(n.source)}">${escapeHTML(n.source)}</span>
             <span class="sep"></span>
             <span class="tnum">${escapeHTML(formatDate(n.date))}</span>
             <span class="faint">· ${escapeHTML(relativeDate(n.date))}</span>
@@ -640,7 +639,7 @@
         <h3><a href="${titleLink}"${titleTarget}>${escapeHTML(n.title)}</a></h3>
         ${summaryBlock}
         <div class="footer-row">
-          ${companyPills}${policyPills}
+          ${companyPills}${policyPills}${conf}
           <span class="row-end">
             <a href="${escapeHTML(safeURL(n.source_url))}" target="_blank" rel="noopener">Read original</a>
             ${archiveLink(n.archive_url)}
