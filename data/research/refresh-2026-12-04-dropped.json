@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-04",
+  "note": "Local scraper run (news --days=4, policy --days=10): 19 news and 1 policy candidates. Kept and rewritten: the Air Force/Agility SBIR story and Foundation's co-founder dispute. The open auto/news PR (#334) carried one candidate, the Section 301 Federal Register notice, logged here as a duplicate.",
+  "kept": {
+    "rss-u-s-air-force-to-test-agility-766": "agility-asylon-air-force-sbir-2026-12",
+    "hn-50753181": "foundation-cofounder-fired-loan-2026-12",
+    "rss-tencent-formally-open-sources-406": "tencent-apexio-open-source-2026-12"
+  },
+  "dropped": [
+    {
+      "id": "fedreg-news-2026-24549",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "date": "2026-12-03",
+      "reason": "duplicate: Federal Register publication of the USTR Section 301 China notice already tracked as ustr-301-excess-capacity-robotics-2026-11; citation added to the policy row",
+      "record": {
+        "id": "fedreg-news-2026-24549",
+        "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+        "date": "2026-12-03",
+        "source": "Federal Register",
+        "source_type": "Government",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+        "summary": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors a...",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "federal-register",
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50747812",
+      "title": "Humanity Has Reached Its Upper Bound in Math",
+      "source_url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+      "date": "2026-12-03",
+      "reason": "off-topic or general-interest Hacker News keyword match",
+      "record": {
+        "id": "hn-50747812",
+        "title": "Humanity Has Reached Its Upper Bound in Math",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+        "summary": "Humanity Has Reached Its Upper Bound in Math",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50754393",
+      "title": "Before They Were Dinosaurs: How Humanity Discovered the Deep Past",
+      "source_url": "https://lifework.marioishikawa.com/before-they-were-dinosaurs/",
+      "date": "2026-12-04",
+      "reason": "off-topic or general-interest Hacker News keyword match",
+      "record": {
+        "id": "hn-50754393",
+        "title": "Before They Were Dinosaurs: How Humanity Discovered the Deep Past",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://lifework.marioishikawa.com/before-they-were-dinosaurs/",
+        "summary": "Before They Were Dinosaurs: How Humanity Discovered the Deep Past",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50745774",
+      "title": "Good Product Development Teams Have Messy Boundaries",
+      "source_url": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/",
+      "date": "2026-12-03",
+      "reason": "off-topic or general-interest Hacker News keyword match",
+      "record": {
+        "id": "hn-50745774",
+        "title": "Good Product Development Teams Have Messy Boundaries",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/",
+        "summary": "Good Product Development Teams Have Messy Boundaries",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50745831",
+      "title": "Robotics Cost Curves",
+      "source_url": "https://robotics-cost-curves.vercel.app/",
+      "date": "2026-12-03",
+      "reason": "discussion: hobby cost-curve site, no new data",
+      "record": {
+        "id": "hn-50745831",
+        "title": "Robotics Cost Curves",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://robotics-cost-curves.vercel.app/",
+        "summary": "Robotics Cost Curves",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50749834",
+      "title": "GPT-6.2 Astra still strongest in Vision",
+      "source_url": "https://roboflow.com/blog/introducing-object-detection-v2-in-roboflow-playground",
+      "date": "2026-12-03",
+      "reason": "off-topic: model leaderboard",
+      "record": {
+        "id": "hn-50749834",
+        "title": "GPT-6.2 Astra still strongest in Vision",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://roboflow.com/blog/introducing-object-detection-v2-in-roboflow-playground",
+        "summary": "GPT-6.2 Astra still strongest in Vision",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50750359",
+      "title": "Infinite Hands: Healthcare's Robotics Moment",
+      "source_url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+      "date": "2026-12-03",
+      "reason": "opinion: a16z essay on healthcare robotics",
+      "record": {
+        "id": "hn-50750359",
+        "title": "Infinite Hands: Healthcare's Robotics Moment",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+        "summary": "Infinite Hands: Healthcare's Robotics Moment",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50751120",
+      "title": "Open-Source Robots Reshaping the Industry",
+      "source_url": "https://www.botsylvania.com/news/from-desktop-companions-to-humanoids-7-open-source-robots-reshaping-the-industry",
+      "date": "2026-12-03",
+      "reason": "low significance: general open-source robots overview",
+      "record": {
+        "id": "hn-50751120",
+        "title": "Open-Source Robots Reshaping the Industry",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.botsylvania.com/news/from-desktop-companions-to-humanoids-7-open-source-robots-reshaping-the-industry",
+        "summary": "Open-Source Robots Reshaping the Industry",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50751332",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "source_url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+      "date": "2026-12-03",
+      "reason": "duplicate: BBC report on MIIT's humanoid ethics standard, already tracked as miit-nine-mandatory-humanoid-standards-2026-12 (BBC added as a source)",
+      "record": {
+        "id": "hn-50751332",
+        "title": "China seeks to regulate relationships between humans and robots",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+        "summary": "China seeks to regulate relationships between humans and robots",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50751923",
+      "title": "Robot gun dog sent into combat against gangs",
+      "source_url": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/",
+      "date": "2026-12-03",
+      "reason": "lead: Telegraph on armed robot dogs against gangs in Haiti; paywalled and blocked to curl, no second source found this run",
+      "record": {
+        "id": "hn-50751923",
+        "title": "Robot gun dog sent into combat against gangs",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/",
+        "summary": "Robot gun dog sent into combat against gangs",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50752450",
+      "title": "China proposes rules to stop people falling in love with humanoid robots",
+      "source_url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+      "date": "2026-12-03",
+      "reason": "duplicate: Independent report on the same MIIT ethics standard (miit-nine-mandatory-humanoid-standards-2026-12)",
+      "record": {
+        "id": "hn-50752450",
+        "title": "China proposes rules to stop people falling in love with humanoid robots",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+        "summary": "China proposes rules to stop people falling in love with humanoid robots",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50756193",
+      "title": "A new form of memory helps robots learn complex skills",
+      "source_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "date": "2026-12-04",
+      "reason": "research press item without a named lab or paper in the record",
+      "record": {
+        "id": "hn-50756193",
+        "title": "A new form of memory helps robots learn complex skills",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+        "summary": "A new form of memory helps robots learn complex skills",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50756403",
+      "title": "Domino: A robot dog I designed and built from scratch",
+      "source_url": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
+      "date": "2026-12-04",
+      "reason": "hobby project (Show HN robot dog)",
+      "record": {
+        "id": "hn-50756403",
+        "title": "Domino: A robot dog I designed and built from scratch",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
+        "summary": "Domino: A robot dog I designed and built from scratch",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50756875",
+      "title": "The script has flipped: AI writes the logic, a compiler derives the plumbing",
+      "source_url": "https://cube-root.com/articles/the-script-has-flipped.html",
+      "date": "2026-12-04",
+      "reason": "off-topic or general-interest Hacker News keyword match",
+      "record": {
+        "id": "hn-50756875",
+        "title": "The script has flipped: AI writes the logic, a compiler derives the plumbing",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://cube-root.com/articles/the-script-has-flipped.html",
+        "summary": "The script has flipped: AI writes the logic, a compiler derives the plumbing",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-poke-aurora-leads-robocurve-ro-860",
+      "title": "Poke-Aurora Leads Robocurve RoboDojo-RC Tier 1 Among Tested Robot Models",
+      "source_url": "https://pandaily.com/pokebot-poke-aurora-robocurve-robodojo-rc",
+      "date": "2026-12-04",
+      "reason": "low significance: leaderboard ranking post",
+      "record": {
+        "id": "rss-poke-aurora-leads-robocurve-ro-860",
+        "title": "Poke-Aurora Leads Robocurve RoboDojo-RC Tier 1 Among Tested Robot Models",
+        "date": "2026-12-04",
+        "source": "Pandaily",
+        "source_type": "News",
+        "source_url": "https://pandaily.com/pokebot-poke-aurora-robocurve-robodojo-rc",
+        "summary": "PokeBot’s Poke-Aurora, a model released about a month ago, led tested robot models on Robocurve’s RoboDojo-RC Tier 1 board, a third-party real-robot evaluation.",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-e-con-systems-launches-the-dar-280",
+      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+      "source_url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+      "date": "2026-12-03",
+      "reason": "low significance: edge compute product launch from a component vendor",
+      "record": {
+        "id": "rss-e-con-systems-launches-the-dar-280",
+        "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+        "date": "2026-12-03",
+        "source": "The Robot Report",
+        "source_type": "News",
+        "source_url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+        "summary": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.\nThe post e-con Systems launches the Darsi Ultra edge AI compute platform...",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "fedreg-2026-24549",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "date": "2026-12-03",
+      "reason": "duplicate of policy ustr-301-excess-capacity-proposed-action-2026-11 (FR citation 91 FR 78284 added to that row)",
+      "record": {
+        "id": "fedreg-2026-24549",
+        "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+        "type": "Regulation",
+        "level": "Federal",
+        "state": "N/A",
+        "introduced_date": "2026-12-03",
+        "status": "Introduced",
+        "bill_number": "2026-24549",
+        "sponsor": "Trade Representative, Office of United States",
+        "summary": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action include additional duties on all products of China except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
+        "full_text_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+        "robotics_scope": "Federal Register publication",
+        "estimated_budget_usd": null,
+        "beneficiaries": [],
+        "agency_responsible": [
+          "Trade Representative, Office of United States"
+        ],
+        "startup_eligible": false,
+        "application_url": null,
+        "tags": [
+          "federal-register",
+          "federal"
+        ],
+        "themes": [],
+        "sources": [
+          {
+            "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+          }
+        ],
+        "last_updated": "2026-12-04",
+        "_requires_curator_review": true
+      }
+    }
+  ]
+}
