@@ -92,6 +92,8 @@ test('front page loads the trimmed news payload, never the whole archive', () =>
   // 2026-11-19: KPIs, six ranked companies and pill names need ~10 KB, not companies + policies (~95 KB gzip).
   assert(!/loadData\('(companies|policies)'\)|href="data\/(companies|policies)\.json"/.test(index), 'index.html fetches all of companies.json or policies.json');
   assert(/RT\.loadFrontSummary\(\)/.test(index), 'index.html does not use loadFrontSummary()');
+  // 2026-12-05: the edge board reads summary.edge, not all of us_china.json.
+  assert(!/loadData\('us_china'\)|href="data\/us_china\.json"/.test(index), 'index.html fetches all of us_china.json for the edge board');
 });
 
 test('companies and policies paint without the news archive; news.json loads only when a detail sheet opens (2026-11-15, B1)', () => {
