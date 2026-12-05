@@ -225,6 +225,9 @@ ok(index.includes('href="companies.html?sort=funding-desc"'), 'baked KPI cards k
   eq(k.value, RT2.formatUSD(0), 'a year with no rounds shows zero, not the bake year\'s sum');
   eq(RT2.renderLeadStory(front.lead, fs2.companies, fs2.policies), RT2.renderLeadStory(front.lead, cos, pols), 'lead story is identical from front-summary.json');
   eq(RT2.renderTopStories(front.top, fs2.companies), RT2.renderTopStories(front.top, cos), 'top stories are identical from front-summary.json');
+  const uc2 = JSON.parse(readFileSync(resolve(DOCS, 'data/us_china.json'), 'utf8'));
+  eq(RT2.renderEdgeBoard(fs2.edge), RT2.renderEdgeBoard(uc2), 'edge board is identical from front-summary.json');
+  eq(RT2.frontSummaryPayload(cos, pols, null).edge, null, 'a missing us_china.json gives edge: null, so index keeps the baked board');
 }
 
 // ---------- Committed pages must stay un-baked ----------

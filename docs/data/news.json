@@ -1,5 +1,148 @@
 [
   {
+    "id": "machina-mach-hammer-huntsville-2026-12",
+    "date": "2026-12-04",
+    "title": "Machina plans a 200,000 sq ft defense factory in Huntsville with up to 50 robotic cells, the first of at least three plants for 2027",
+    "summary": "Machina announced MACH-HAMMER at the Reagan National Defense Forum: the main U.S. site for its defense subsidiary, Machina Bellator, making structures for missiles, munitions, hypersonics, maritime platforms and UAVs. The plant would hold up to 50 RoboCraftsman cells, each combining robotic sheet-metal forming with machining, welding and composites. The company expects it to be substantially operational by mid-2027, pending final city approval, and says at least three new factories will open in 2027 in the U.S. and with international partners. The release gives no production volumes or cost.",
+    "category": "Supply Chain",
+    "source": "Machina (Business Wire)",
+    "source_type": "Primary",
+    "source_url": "https://finance.yahoo.com/technology/articles/machina-open-three-factories-2027-140000538.html",
+    "companies": [
+      "machina-labs"
+    ],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "machina",
+      "defense",
+      "factory",
+      "alabama",
+      "manufacturing"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/articles/machina-open-three-factories-2027-140000538.html",
+        "label": "Machina release (Business Wire via Yahoo Finance)"
+      },
+      {
+        "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+        "label": "Breaking Defense"
+      },
+      {
+        "url": "https://www.al.com/news/huntsville/2026/12/california-firm-building-200000-square-foot-factory-in-huntsville.html",
+        "label": "AL.com"
+      }
+    ]
+  },
+  {
+    "id": "miit-advanced-manufacturing-clusters-robotics-2026-12",
+    "date": "2026-12-04",
+    "title": "China's industry ministry names 16 national manufacturing clusters for 2026, three of them for robots and three for AI",
+    "summary": "MIIT's 2026 list of national advanced manufacturing clusters includes robotics clusters in Hangzhou-Ningbo-Shaoxing-Taizhou, Nanjing-Suzhou-Changzhou-Wuxi and Shenzhen-Dongguan-Foshan, and AI clusters in Shanghai, Shenzhen-Guangzhou-Shaoguan and Hangzhou-Ningbo. Provincial industry departments are told to give the clusters planning and policy support, and MIIT says it will assess each cluster's progress and adjust the list over time. The notice names no funding amounts. The list was read through China News Service and IT Home reports of MIIT's announcement.",
+    "category": "Policy",
+    "source": "China News Service (Eastmoney)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612043947651759.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "miit",
+      "china",
+      "industrial-policy",
+      "clusters",
+      "zhejiang",
+      "jiangsu",
+      "guangdong"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612043947651759.html",
+        "label": "China News Service via Eastmoney (Chinese)"
+      },
+      {
+        "url": "https://tech.ifeng.com/c/8yZrtQmxyOr",
+        "label": "IT Home via ifeng (Chinese), cluster list by field"
+      }
+    ]
+  },
+  {
+    "id": "weiyi-hong-kong-ipo-2026-12",
+    "date": "2026-12-04",
+    "title": "Industrial robot-AI firm Weiyi lists in Hong Kong after cutting its raise to HK$450M from a planned HK$800M",
+    "summary": "Changzhou-based Weiyi Intelligent Manufacturing (3275.HK), which sells factory inspection and production robots run by its own AI models, priced at HK$12.07 and raised HK$450 million (about US$58 million) after postponing an October listing that had sought up to HK$800 million at HK$16.63 to 21.46; its only cornerstone investor withdrew. Shares opened 90% above the offer at HK$22.98 and closed at HK$13.55, a market value of HK$5.05 billion. The prospectus shows revenue of RMB 800 million in 2025 and a profit of RMB 5.07 million. The company plans direct sales in the U.S., Europe and Japan.",
+    "category": "Funding",
+    "source": "Leidian (Sina Tech)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/tech/csj/2026-12-04/doc-inkayqip1891863.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "ipo",
+      "hong-kong",
+      "china",
+      "industrial-ai",
+      "weiyi"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/tech/csj/2026-12-04/doc-inkayqip1891863.shtml",
+        "label": "Leidian via Sina Tech (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "counterpoint-q3-2026-humanoid-shipments-2026-12",
+    "date": "2026-12-03",
+    "title": "Counterpoint: humanoid shipments passed 16,000 in Q3 2026, and all five leading vendors were Chinese",
+    "summary": "Counterpoint Research counts more than 16,000 humanoids shipped worldwide in Q3, bringing 2026 past 38,000. AgiBot led with 28.8%, followed by Unitree (26.1%), UBTECH (19.8%), Booster Robotics (5.3%) and Galbot (5.0%); the five held 85% of shipments. Service uses such as theme parks, retail and reception supplied most of the growth, and Counterpoint expects factory and logistics volumes to grow more visibly in the first half of 2027. No U.S. vendor is named in the release.",
+    "category": "Competitive",
+    "source": "Counterpoint Research",
+    "source_type": "Primary",
+    "source_url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+    "companies": [
+      "agibot",
+      "unitree",
+      "ubtech",
+      "galbot"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "humanoid",
+      "shipments",
+      "market-share",
+      "china",
+      "counterpoint"
+    ],
+    "sources": [
+      {
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+        "label": "Counterpoint Research"
+      }
+    ]
+  },
+  {
     "id": "tesla-optimus-shareholder-meeting-2026-12",
     "date": "2026-12-03",
     "title": "Musk tells Tesla shareholders Optimus could reach buyers in about a year, with a useful robot made at scale around Q4 2027",
@@ -321,6 +464,39 @@
       {
         "url": "https://www3.nhk.or.jp/nhkworld/news/20261203de85686/",
         "label": "NHK World"
+      }
+    ]
+  },
+  {
+    "id": "autonomous-warfare-command-milestones-2026-12",
+    "date": "2026-12-02",
+    "title": "Pentagon memo: Autonomous Warfare Command's first commander to be nominated by Jan 7, with Congress consulted on its authorities by Dec 31",
+    "summary": "A Nov 30 memo from Project Agincourt's chief executive Owen West and chief operating officer Max Strasiser, obtained by DefenseScoop, sets target dates for the planned four-star command: guidance to the services on robotics career fields and ratings by Dec 4, talks with Congress on acquisition and service-like authorities by Dec 31, a commander nomination to the President by Jan 7, 2027, and initial operating capability by Oct 1, 2027. If Congress does not legislate, the memo says, the defense secretary can delegate available authorities. The Senate's FY2027 NDAA text proposed a different structure (tracked Nov 18).",
+    "category": "Policy",
+    "source": "DefenseScoop",
+    "source_type": "Secondary",
+    "source_url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/",
+    "companies": [],
+    "policies": [
+      "ndaa-fy2027-sec917-rascom"
+    ],
+    "themes": [
+      "defense-procurement",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "dod",
+      "autonomous-warfare-command",
+      "project-agincourt",
+      "drones",
+      "defense"
+    ],
+    "sources": [
+      {
+        "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/",
+        "label": "DefenseScoop"
       }
     ]
   },

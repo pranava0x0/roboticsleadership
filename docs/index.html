@@ -153,13 +153,14 @@
     // news-recent.json (latest 60 + count), not the whole archive.
     // KPIs, the ranked companies and the pill names come from the derived
     // front-summary.json, not the whole companies and policies files.
-    const [summary, themes, recent, trend, uc] = await Promise.all([
+    // The edge board's fields ride in front-summary.json too, not all of us_china.json.
+    const [summary, themes, recent, trend] = await Promise.all([
       RT.loadFrontSummary(),
       RT.loadData('themes'),
       RT.loadNewsRecent(),
       RT.loadInstallTrend().catch(() => null),
-      RT.loadData('us_china').catch(() => null),
     ]);
+    const uc = summary.edge;
 
     // Every block below is also rendered at deploy time by scripts/render-static.js
     // from these same RT.* functions, so this re-render reproduces what already
