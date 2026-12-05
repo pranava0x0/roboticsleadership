@@ -1135,9 +1135,12 @@
   // falls back to building the same payload from the full files.
   // The edge board reads only each section's id and title and each measure's name
   // and edge call: about 2 KB of the 23 KB us_china.json (added 2026-12-05).
+  // Null when us_china.json is missing, so a failed fetch leaves the baked board in
+  // place instead of painting an empty one over it.
   function edgeBoardPayload(uc) {
+    if (!uc || !Array.isArray(uc.sections)) return null;
     return {
-      sections: ((uc && uc.sections) || []).map((s) => ({
+      sections: uc.sections.map((s) => ({
         id: s.id, title: s.title, metrics: (s.metrics || []).map((m) => ({ metric: m.metric, edge: m.edge })),
       })),
     };
