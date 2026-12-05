@@ -1133,7 +1133,16 @@
   // data/front-summary.json (gitignored) with this function: the KPIs computed from
   // the full files, plus only the fields the front page reads. loadFrontSummary()
   // falls back to building the same payload from the full files.
-  function frontSummaryPayload(companies, policies) {
+  // The edge board reads only each section's id and title and each measure's name
+  // and edge call: about 2 KB of the 23 KB us_china.json (added 2026-12-05).
+  function edgeBoardPayload(uc) {
+    return {
+      sections: ((uc && uc.sections) || []).map((s) => ({
+        id: s.id, title: s.title, metrics: (s.metrics || []).map((m) => ({ metric: m.metric, edge: m.edge })),
+      })),
+    };
+  }
+  function frontSummaryPayload(companies, policies, uc) {
     // Year-to-date funding is summed per year so the browser can pick its own
     // year: a page baked on Dec 31 must not label Jan 1 with last year's total.
     const fundingByYear = {};
@@ -1147,6 +1156,7 @@
         id: c.id, name: c.name, hq: c.hq, primary_use_case: c.primary_use_case, latest_valuation_usd: c.latest_valuation_usd,
       })),
       policies: (policies || []).map((x) => ({ id: x.id, title: x.title, bill_number: x.bill_number })),
+      edge: edgeBoardPayload(uc),
     };
   }
   // The baked KPIs with the funding card recomputed for the reader's current year.
@@ -1160,8 +1170,8 @@
     try {
       return await loadData('front-summary');
     } catch (err) {
-      const [companies, policies] = await Promise.all([loadData('companies'), loadData('policies')]);
-      return frontSummaryPayload(companies, policies);
+      const [companies, policies, uc] = await Promise.all([loadData('companies'), loadData('policies'), loadData('us_china').catch(() => null)]);
+      return frontSummaryPayload(companies, policies, uc);
     }
   }
 
@@ -1919,6 +1929,7 @@
     installTrendPayload,
     loadInstallTrend,
     frontSummaryPayload,
+    edgeBoardPayload,
     frontKPIs,
     loadFrontSummary,
     newsResultCount,
