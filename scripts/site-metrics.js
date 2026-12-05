@@ -88,7 +88,7 @@ for (const p of pages) {
       continue;
     }
     if (rel === 'data/front-summary.json' && !fs.existsSync(f)) {
-      const buf = Buffer.from(JSON.stringify(loadRT().frontSummaryPayload(JSON.parse(read(path.join(DOCS, 'data/companies.json'))), JSON.parse(read(path.join(DOCS, 'data/policies.json'))))));
+      const buf = Buffer.from(JSON.stringify(loadRT().frontSummaryPayload(JSON.parse(read(path.join(DOCS, 'data/companies.json'))), JSON.parse(read(path.join(DOCS, 'data/policies.json'))), JSON.parse(read(path.join(DOCS, 'data/us_china.json'))))));
       raw += buf.length; zipped += gz(buf); parts.data += buf.length;
       continue;
     }
