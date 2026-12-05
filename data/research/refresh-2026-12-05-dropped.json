@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-05",
+  "note": "Local scraper run (news --days=4, policy --days=10): 17 news and 0 policy candidates, none kept. The open auto/news PR (#336) carried 10 candidates, all among the 17 under the same ids.",
+  "kept": {},
+  "dropped": [
+    {
+      "id": "hn-50759107",
+      "title": "Collecting (2004)",
+      "source_url": "https://archive.swarthmore.edu/www1/Humanities/tkitao1/collecting.html",
+      "date": "2026-12-04",
+      "reason": "off-topic: Swarthmore humanities page matched \"human*\"",
+      "record": {
+        "id": "hn-50759107",
+        "title": "Collecting (2004)",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://archive.swarthmore.edu/www1/Humanities/tkitao1/collecting.html",
+        "summary": "Collecting (2004)",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50761128",
+      "title": "'Gulags in the sky': The crime against humanity the US isn't talking about",
+      "source_url": "https://www.inquirer.com/opinion/us-ice-flight-colombia-deportees-inhumane-conditions-violence-20261203.html",
+      "date": "2026-12-04",
+      "reason": "off-topic: deportation-flight opinion piece matched \"human*\"",
+      "record": {
+        "id": "hn-50761128",
+        "title": "'Gulags in the sky': The crime against humanity the US isn't talking about",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.inquirer.com/opinion/us-ice-flight-colombia-deportees-inhumane-conditions-violence-20261203.html",
+        "summary": "'Gulags in the sky': The crime against humanity the US isn't talking about",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50765067",
+      "title": "Stop Comparing Slop and Calling It 'Humanities'",
+      "source_url": "https://quinndaedal.com/blog/2026/12/03/stop-comparing-slop/",
+      "date": "2026-12-04",
+      "reason": "off-topic: essay on AI writing and the humanities",
+      "record": {
+        "id": "hn-50765067",
+        "title": "Stop Comparing Slop and Calling It 'Humanities'",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://quinndaedal.com/blog/2026/12/03/stop-comparing-slop/",
+        "summary": "Stop Comparing Slop and Calling It 'Humanities'",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50746858",
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "source_url": "https://github.com/gitkb/meta",
+      "date": "2026-12-03",
+      "reason": "off-topic: git worktree tool",
+      "record": {
+        "id": "hn-50746858",
+        "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+        "date": "2026-12-03",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/gitkb/meta",
+        "summary": "Hi HN, I'm Matt. Back in April 2012 (nearly 15 years and 110 npm releases ago), I wrote `meta` in Node.js (formerly mateodelnorte/meta) to make multi-repo setups feel like a monorepo. It pic",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50759861",
+      "title": "AI Is Turning Sex Dolls into Romantic Companions",
+      "source_url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+      "date": "2026-12-04",
+      "reason": "off-topic for the US-China thesis: companion sex dolls feature",
+      "record": {
+        "id": "hn-50759861",
+        "title": "AI Is Turning Sex Dolls into Romantic Companions",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+        "summary": "AI Is Turning Sex Dolls into Romantic Companions",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50760103",
+      "title": "Ukraine's robot missions and Russian war casualties both reach record highs",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "date": "2026-12-04",
+      "reason": "off-thesis: Ukraine battlefield ground robots (no US or China industry angle); the site tracks US-China robotics",
+      "record": {
+        "id": "hn-50760103",
+        "title": "Ukraine's robot missions and Russian war casualties both reach record highs",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+        "summary": "Ukraine's robot missions and Russian war casualties both reach record highs",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50760868",
+      "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
+      "source_url": "https://www.parseable.com/blog/total-tokens-to-root-cause",
+      "date": "2026-12-04",
+      "reason": "off-topic: observability cost benchmark",
+      "record": {
+        "id": "hn-50760868",
+        "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.parseable.com/blog/total-tokens-to-root-cause",
+        "summary": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50761898",
+      "title": "Universal Robots Puts Inbolt 3D Vision on the CB7 Controller",
+      "source_url": "https://www.ctrltechdaily.com/universal-robots-inbolt-native-3d-vision-cb7-controller/",
+      "date": "2026-12-04",
+      "reason": "minor product integration (Inbolt 3D vision on UR CB7); same story as the Robot Report candidate, neither kept",
+      "record": {
+        "id": "hn-50761898",
+        "title": "Universal Robots Puts Inbolt 3D Vision on the CB7 Controller",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.ctrltechdaily.com/universal-robots-inbolt-native-3d-vision-cb7-controller/",
+        "summary": "Universal Robots Puts Inbolt 3D Vision on the CB7 Controller",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50762996",
+      "title": "Show HN: Bellswithfriends.com",
+      "source_url": "https://bellswithfriends.com",
+      "date": "2026-12-04",
+      "reason": "off-topic: game site",
+      "record": {
+        "id": "hn-50762996",
+        "title": "Show HN: Bellswithfriends.com",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://bellswithfriends.com",
+        "summary": "Hi All!  A year ago my wife bought a standard kids 8 bell set for our children to play hand bells with simple songs.  We quickly ran out of YouTube videos of songs after one playing session.  So this ",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50767305",
+      "title": "Amazon FAR announces new base robotics model, FAR-1",
+      "source_url": "https://far.amazon/blog/far-1-base/",
+      "date": "2026-12-04",
+      "reason": "duplicate: Amazon FAR-1 already tracked (12-04 record from the same far.amazon page)",
+      "record": {
+        "id": "hn-50767305",
+        "title": "Amazon FAR announces new base robotics model, FAR-1",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://far.amazon/blog/far-1-base/",
+        "summary": "Amazon FAR announces new base robotics model, FAR-1",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50767621",
+      "title": "I create a livestream where you control a $4k robot",
+      "source_url": "https://www.youtube.com/watch?v=XCT6hM58xFM",
+      "date": "2026-12-04",
+      "reason": "off-topic: livestream of a hobby robot",
+      "record": {
+        "id": "hn-50767621",
+        "title": "I create a livestream where you control a $4k robot",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.youtube.com/watch?v=XCT6hM58xFM",
+        "summary": "I create a livestream where you control a $4k robot",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50768780",
+      "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent",
+      "source_url": "https://github.com/asakin/pi-tva-toolbox",
+      "date": "2026-12-05",
+      "reason": "off-topic: coding-agent tool",
+      "record": {
+        "id": "hn-50768780",
+        "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/asakin/pi-tva-toolbox",
+        "summary": "The four tools (installable together as `pi-tva-toolbox` or individually):1. pi-pluck - Hide matching turns, temporarilly, from the model's context window without rewriting or deleting the sessio",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50771137",
+      "title": "Datasets For Robotics",
+      "source_url": "https://eyro.si/",
+      "date": "2026-12-05",
+      "reason": "low signal: dataset directory landing page, no news event",
+      "record": {
+        "id": "hn-50771137",
+        "title": "Datasets For Robotics",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://eyro.si/",
+        "summary": "Datasets For Robotics",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-xiaomi-open-sources-xiaomi-rob-169",
+      "title": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
+      "source_url": "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing",
+      "date": "2026-12-05",
+      "reason": "duplicate: Xiaomi-Robotics-U1 already tracked as xiaomi-robotics-u1-open-source-2026-12 (12-02)",
+      "record": {
+        "id": "rss-xiaomi-open-sources-xiaomi-rob-169",
+        "title": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
+        "date": "2026-12-05",
+        "source": "Pandaily",
+        "source_type": "News",
+        "source_url": "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing",
+        "summary": "Xiaomi open-sourced Xiaomi-Robotics-U1, a 34B autoregressive multi-view generation and editing model under Apache-2.0, with ScanAR and official XR-1 OOD success from 11.1% to 82.2%.",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-inbolt-3d-vision-runs-on-unive-673",
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+      "source_url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+      "date": "2026-12-04",
+      "reason": "minor product integration (Inbolt 3D vision on UR Gen 7 controller)",
+      "record": {
+        "id": "rss-inbolt-3d-vision-runs-on-unive-673",
+        "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+        "date": "2026-12-04",
+        "source": "The Robot Report",
+        "source_type": "News",
+        "source_url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+        "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. \nThe post Inbolt 3D vision runs on Universal Robots’ Gen 7 controlle...",
+        "category": "Deployment",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-put-the-right-intelligence-in-946",
+      "title": "Put the right intelligence in the right place",
+      "source_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "date": "2026-12-04",
+      "reason": "sponsored/opinion column, no news event",
+      "record": {
+        "id": "rss-put-the-right-intelligence-in-946",
+        "title": "Put the right intelligence in the right place",
+        "date": "2026-12-04",
+        "source": "The Robot Report",
+        "source_type": "News",
+        "source_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+        "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution.\nThe post Put the right intelligence in the right place appeared first on...",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-video-friday-the-robot-you-ll-216",
+      "title": "Video Friday: The Robot You’ll Want to Hug",
+      "source_url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "date": "2026-12-04",
+      "reason": "weekly video roundup, no single news event",
+      "record": {
+        "id": "rss-video-friday-the-robot-you-ll-216",
+        "title": "Video Friday: The Robot You’ll Want to Hug",
+        "date": "2026-12-04",
+        "source": "IEEE Spectrum",
+        "source_type": "News",
+        "source_url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
+        "category": "Policy",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    }
+  ]
+}
