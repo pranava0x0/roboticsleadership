@@ -38,8 +38,8 @@
   {
     "id": "amazon-far-1-base-model-2026-12",
     "date": "2026-12-04",
-    "title": "Amazon's robotics lab releases FAR-1, a 62B-parameter perception model it says already runs about 500 production robots",
-    "summary": "Amazon FAR (Frontier AI & Robotics) introduced FAR-1 as the base model for all of its robot capabilities: a 1B vision encoder with 1B of decoders and a 60B mixture-of-experts transformer that takes and outputs text, images, segmentation and depth. Amazon says its fast mode answers at about 5 Hz, that FAR-1 powers about 500 robots in production with Amazon Robotics, and that it will scale that deployment by an order of magnitude next year. Benchmark claims are Amazon's own.",
+    "title": "Amazon's robotics lab releases FAR-1, a 62B-parameter base model it says already runs about 500 production robots",
+    "summary": "Amazon FAR (Frontier AI & Robotics) introduced FAR-1 as the base model for all of its robot capabilities: a 1B vision encoder with 1B of decoders and a 60B mixture-of-experts transformer that takes and outputs text, images, segmentation and depth. Amazon benchmarks it against a real-time budget of about 5 Hz and says a 34-token answer from a fresh camera image takes under 200 ms. It says FAR-1 powers about 500 robots in production with Amazon Robotics, and that it will scale that deployment by an order of magnitude next year. Benchmark claims are Amazon's own.",
     "category": "Research",
     "source": "Amazon FAR",
     "source_type": "Primary",
@@ -147,8 +147,8 @@
   {
     "id": "mushiny-series-c-suzhou-2026-12",
     "date": "2026-12-04",
-    "title": "Suzhou warehouse-robot maker Mushiny closes a Series C of several hundred million yuan led by Suzhou Industrial Park's state-linked fund",
-    "summary": "Mushiny (牧星智能), founded in Suzhou Industrial Park in 2016, closed a Series C of \"several hundred million\" yuan led by the park's Yuanfeng Capital, with Suzhou Venture Capital and Suzhou Industrial Investment following; all three are local government-linked funds. The company says the money goes to a new R&D centre and factory in the park, its 3D Sorter sorting robot and supply-chain capacity, and that it serves more than 500 customers in over 20 countries with about half its revenue overseas. The exact amount was not disclosed; a $30M figure in English coverage does not appear in the Chinese release.",
+    "title": "Suzhou warehouse-robot maker Mushiny closes a Series C of several hundred million yuan led by a Suzhou Industrial Park fund",
+    "summary": "Mushiny (牧星智能), founded in Suzhou Industrial Park in 2016, closed a Series C of \"several hundred million\" yuan led by the park's Yuanfeng Capital, which the post describes as park state capital investing as industrial capital, with Suzhou Venture Capital and Suzhou Industrial Investment following. The company says the money goes to a new R&D centre and factory in the park, its 3D Sorter sorting robot and supply-chain capacity, and that it serves more than 500 customers in over 20 developed markets with about half its revenue overseas. The exact amount was not disclosed; a $30M figure in English coverage does not appear in the Chinese release.",
     "category": "Funding",
     "source": "Shangdao Venture (商道创投网)",
     "source_type": "Press Release",
@@ -170,7 +170,7 @@
     "sources": [
       {
         "url": "https://www.shangdaovc.cn/h-nd-14980.html",
-        "label": "Shangdao Venture, company-sourced release (Chinese)"
+        "label": "Shangdao Venture member post, citing the company (Chinese)"
       },
       {
         "url": "https://dealroom.co/news/179043-mushiny-raises-30m-series-c-to-scale-sorting-robots-in-suzhou",
@@ -316,7 +316,7 @@
     "id": "jj-monarch-urology-us-launch-2026-12",
     "date": "2026-12-03",
     "title": "Johnson & Johnson launches its MONARCH robotic platform for urology in the U.S., with first kidney-stone cases at UCI Health",
-    "summary": "J&J said the MONARCH Platform for Urology, cleared by the FDA for both endoscopic and percutaneous access to the urinary tract, is commercially available in the U.S. and that the first commercial cases were done at UCI Health. The system combines ureteroscopy, percutaneous access, flexible instruments and fluid management; kidney-stone surgery is its first application. It follows Medtronic's Hugo clearance for general surgery in November.",
+    "summary": "J&J said the MONARCH Platform for Urology, cleared by the FDA for both endoscopic and percutaneous access to the urinary tract, is commercially available in the U.S. and that the first commercial cases were done at UCI Health. The system combines ureteroscopy, percutaneous access, flexible instruments and fluid management; kidney-stone surgery is its first application.",
     "category": "Deployment",
     "source": "Johnson & Johnson (Business Wire)",
     "source_type": "Press Release",
@@ -349,7 +349,7 @@
     "id": "counterpoint-q3-2026-humanoid-shipments-2026-12",
     "date": "2026-12-03",
     "title": "Counterpoint: humanoid shipments passed 16,000 in Q3 2026, and all five leading vendors were Chinese",
-    "summary": "Counterpoint Research counts more than 16,000 humanoids shipped worldwide in Q3, bringing 2026 past 38,000. AgiBot led with 28.8%, followed by Unitree (26.1%), UBTECH (19.8%), Booster Robotics (5.3%) and Galbot (5.0%); the five held 85% of shipments. Service uses such as theme parks, retail and reception supplied most of the growth, and Counterpoint expects factory and logistics volumes to grow more visibly in the first half of 2027. No U.S. vendor is named in the release.",
+    "summary": "Counterpoint Research counts more than 16,000 humanoids shipped worldwide in Q3, bringing 2026 past 38,000. AgiBot led with 28.8%, followed by Unitree (26.1%), UBTECH (19.8%), Booster Robotics (5.3%) and Galbot (5.0%); the five held 85% of shipments. Service uses such as theme parks and retail supplied most of the growth, and Counterpoint expects factory and logistics volumes to grow more visibly in the first half of 2027. No U.S. vendor is named in the release.",
     "category": "Competitive",
     "source": "Counterpoint Research",
     "source_type": "Primary",
@@ -1887,8 +1887,8 @@
   {
     "id": "youibot-hkex-hearing-2026-11",
     "date": "2026-11-29",
-    "title": "Hefei's Youibot, a mobile-manipulation robot maker, passes its Hong Kong listing hearing with RMB 340M of 2025 revenue and a RMB 384M loss",
-    "summary": "Youibot (优艾智合) passed the HKEX main-board hearing under Chapter 18C on Nov 29, with CICC as sole sponsor; the price range had not been published. Its post-hearing pack shows revenue rising from RMB 108M in 2023 to RMB 340M in 2025 while the annual loss grew to RMB 384M, net liabilities of RMB 2.08B at June 30, 2026 (mostly preferred shares that convert on listing) and cash of RMB 185M. It has three plants (Huzhou, Hefei, Shenzhen) that built 1,368 units in 2025 against capacity of 1,900. Frost & Sullivan, hired for the filing, ranks it first among Chinese industrial mobile-manipulation robot makers with a 12.7% share.",
+    "title": "Hefei's Youibot, a mobile-manipulation robot maker, publishes its Hong Kong post-hearing pack showing RMB 340M of 2025 revenue and a RMB 384M loss",
+    "summary": "Youibot (优艾智合) has passed the HKEX main-board hearing under Chapter 18C and published its post-hearing information pack on Nov 29, with CICC as sole sponsor; the price range had not been published. Its post-hearing pack shows revenue rising from RMB 108M in 2023 to RMB 340M in 2025 while the annual loss grew to RMB 384M, net liabilities of RMB 2.08B at June 30, 2026 (mostly preferred shares that convert on listing) and cash of RMB 185M. It has three plants (Huzhou, Hefei, Shenzhen) that built 1,368 units in 2025 against capacity of 1,900. Frost & Sullivan, hired for the filing, ranks it first among Chinese industrial mobile-manipulation robot makers with a 12.7% share.",
     "category": "Funding",
     "source": "Cailian Press via iFeng (财联社)",
     "source_type": "News",
