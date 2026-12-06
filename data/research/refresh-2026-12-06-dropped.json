@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-06",
+  "note": "Local scraper run (news --days=4, policy --days=10): 12 news and 0 policy candidates, none kept as scraped. The open auto/news PR (#338) carried 6 candidates, all among the 12 under the same ids.",
+  "kept": {},
+  "dropped": [
+    {
+      "id": "hn-50772160",
+      "title": "Helpful, Honest, and Harmless Robots",
+      "source_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "date": "2026-12-05",
+      "reason": "off-topic for the thesis: AI-lab alignment post on robot behaviour norms, no US-China or industry fact",
+      "record": {
+        "id": "hn-50772160",
+        "title": "Helpful, Honest, and Harmless Robots",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+        "summary": "Helpful, Honest, and Harmless Robots",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50773951",
+      "title": "Baemin wants its delivery robots on Woowa's 'dung calls'",
+      "source_url": "https://heavytechasia.com/baemin-wants-its-delivery-robots-on-woowas-dung-calls/",
+      "date": "2026-12-05",
+      "reason": "Korean delivery-robot item (Baemin/Woowa), not US or China; trade-press only",
+      "record": {
+        "id": "hn-50773951",
+        "title": "Baemin wants its delivery robots on Woowa's 'dung calls'",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://heavytechasia.com/baemin-wants-its-delivery-robots-on-woowas-dung-calls/",
+        "summary": "Baemin wants its delivery robots on Woowa's 'dung calls'",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50774178",
+      "title": "Humanoid robots are coming–sooner than you think",
+      "source_url": "https://economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+      "date": "2026-12-05",
+      "reason": "Economist briefing dated 2026-11-26, paywalled; no new fact beyond tracked shipment and funding records",
+      "record": {
+        "id": "hn-50774178",
+        "title": "Humanoid robots are coming–sooner than you think",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+        "summary": "Humanoid robots are coming–sooner than you think",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50774701",
+      "title": "Show HN: Howsure – how many robot tests are enough to trust the result?",
+      "source_url": "https://github.com/elanklatif-boop/howsure",
+      "date": "2026-12-05",
+      "reason": "Show HN statistics tool for robot test counts; not news",
+      "record": {
+        "id": "hn-50774701",
+        "title": "Show HN: Howsure – how many robot tests are enough to trust the result?",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/elanklatif-boop/howsure",
+        "summary": "Show HN: Howsure – how many robot tests are enough to trust the result?",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50776509",
+      "title": "ROS2 X OpenTelemetry: End-to-End Telemetry for Robotics",
+      "source_url": "https://github.com/szobov/ros-opentelemetry",
+      "date": "2026-12-05",
+      "reason": "Show HN ROS2 telemetry library; not news",
+      "record": {
+        "id": "hn-50776509",
+        "title": "ROS2 X OpenTelemetry: End-to-End Telemetry for Robotics",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/szobov/ros-opentelemetry",
+        "summary": "ROS2 X OpenTelemetry: End-to-End Telemetry for Robotics",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50777569",
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "source_url": "https://github.com/olegantonyan/discfw",
+      "date": "2026-12-05",
+      "reason": "off-topic: audio player firmware",
+      "record": {
+        "id": "hn-50777569",
+        "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://github.com/olegantonyan/discfw",
+        "summary": "This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately.discfw is new rootfs built in buildroot on top of stock kernel. Among improvements to",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50778118",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "source_url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "date": "2026-12-05",
+      "reason": "replaced by curated record darpa-triage-challenge-final-2026-12 (same Ars Technica article, written up)",
+      "record": {
+        "id": "hn-50778118",
+        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+        "summary": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50778333",
+      "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
+      "source_url": "https://www.basenor.com/blogs/news/musk-endorses-autonomous-airstream-concept-built-on-tesla-robovan",
+      "date": "2026-12-05",
+      "reason": "Airstream concept on Tesla Robovan: autonomous-vehicle concept, out of scope",
+      "record": {
+        "id": "hn-50778333",
+        "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.basenor.com/blogs/news/musk-endorses-autonomous-airstream-concept-built-on-tesla-robovan",
+        "summary": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50778581",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "source_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "date": "2026-12-05",
+      "reason": "off-topic: LLM instruction-following evaluation",
+      "record": {
+        "id": "hn-50778581",
+        "title": "“I know better than you”: Evaluating silent instruction overrides",
+        "date": "2026-12-05",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+        "summary": "“I know better than you”: Evaluating silent instruction overrides",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "hn-50780604",
+      "title": "China announces new humanoid robot soldier as arms race with U.S. expands [video]",
+      "source_url": "https://www.youtube.com/watch?v=9GuQpwsdQU0",
+      "date": "2026-12-06",
+      "reason": "YouTube video of NORINCO humanoid; already tracked as the 2026-12-02 CCTV robot-soldier record",
+      "record": {
+        "id": "hn-50780604",
+        "title": "China announces new humanoid robot soldier as arms race with U.S. expands [video]",
+        "date": "2026-12-06",
+        "source": "Hacker News",
+        "source_type": "Community",
+        "source_url": "https://www.youtube.com/watch?v=9GuQpwsdQU0",
+        "summary": "China announces new humanoid robot soldier as arms race with U.S. expands [video]",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Low",
+        "tags": [
+          "hacker-news",
+          "community"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-horizon-robotics-releases-holo-266",
+      "title": "Horizon Robotics Releases HoloMotion-2 Whole-Body Control Model With G1 Validation",
+      "source_url": "https://pandaily.com/horizon-robotics-holomotion-2-holobrain-unitree-g1-validation",
+      "date": "2026-12-06",
+      "reason": "HoloMotion-2 released Dec 1; figures are Horizon benchmark claims with code and weights pending; held as a lead (12-03 backlog)",
+      "record": {
+        "id": "rss-horizon-robotics-releases-holo-266",
+        "title": "Horizon Robotics Releases HoloMotion-2 Whole-Body Control Model With G1 Validation",
+        "date": "2026-12-06",
+        "source": "Pandaily",
+        "source_type": "News",
+        "source_url": "https://pandaily.com/horizon-robotics-holomotion-2-holobrain-unitree-g1-validation",
+        "summary": "Horizon Robotics released HoloMotion-2 for whole-body control, jointly validated with open HoloBrain-0.5 on a Unitree G1; HoloMotion-2 code and weights were still pending at report time.",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    },
+    {
+      "id": "rss-how-to-choose-the-right-percep-381",
+      "title": "How to choose the right perception for mobile robots",
+      "source_url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "date": "2026-12-05",
+      "reason": "vendor how-to column (Orbbec), not news",
+      "record": {
+        "id": "rss-how-to-choose-the-right-percep-381",
+        "title": "How to choose the right perception for mobile robots",
+        "date": "2026-12-05",
+        "source": "The Robot Report",
+        "source_type": "News",
+        "source_url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+        "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.\nThe post How to choose the right perception for mobile robo...",
+        "category": "Competitive",
+        "companies": [],
+        "policies": [],
+        "themes": [],
+        "sentiment": "Neutral",
+        "confidence": "Medium",
+        "tags": [
+          "rss-import"
+        ],
+        "_requires_curator_review": true
+      }
+    }
+  ]
+}
