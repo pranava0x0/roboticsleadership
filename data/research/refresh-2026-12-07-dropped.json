@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-07",
+ "note": "Local scraper run (news --days=4, policy --days=10): 10 news and 0 policy candidates, none kept as scraped. The open auto/news PR (#340) carried 4 candidates, all among the 10 under the same ids.",
+ "kept": {},
+ "dropped": [
+  {
+   "id": "hn-50782917",
+   "title": "Physical Intelligence Wins the Robot Olympics: Deep Dive",
+   "source_url": "https://generalrobots.substack.com/p/physical-intelligence-wins-the-olympics",
+   "date": "2026-12-06",
+   "reason": "blog deep-dive on a past benchmark event (substack), no new fact",
+   "record": {
+    "id": "hn-50782917",
+    "title": "Physical Intelligence Wins the Robot Olympics: Deep Dive",
+    "date": "2026-12-06",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://generalrobots.substack.com/p/physical-intelligence-wins-the-olympics",
+    "summary": "Physical Intelligence Wins the Robot Olympics: Deep Dive",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50784025",
+   "title": "Humanoid Robot Cage Match: Now with Wolverine Claws [video]",
+   "source_url": "https://www.youtube.com/watch?v=LxiPE6gcVyY",
+   "date": "2026-12-06",
+   "reason": "video of an exhibition fight, no industry or policy fact",
+   "record": {
+    "id": "hn-50784025",
+    "title": "Humanoid Robot Cage Match: Now with Wolverine Claws [video]",
+    "date": "2026-12-06",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://www.youtube.com/watch?v=LxiPE6gcVyY",
+    "summary": "Humanoid Robot Cage Match: Now with Wolverine Claws [video]",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50784033",
+   "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+   "source_url": "https://rootbar.app/",
+   "date": "2026-12-06",
+   "reason": "off-topic: macOS window utility",
+   "record": {
+    "id": "hn-50784033",
+    "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+    "date": "2026-12-06",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://rootbar.app/",
+    "summary": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50786310",
+   "title": "Robotic dog designed to scare off bears",
+   "source_url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+   "date": "2026-12-06",
+   "reason": "Japanese bear-deterrent robot dog from October; not US or China, old event",
+   "record": {
+    "id": "hn-50786310",
+    "title": "Robotic dog designed to scare off bears",
+    "date": "2026-12-06",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+    "summary": "Robotic dog designed to scare off bears",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50789263",
+   "title": "2026 Real-World Skills Challenge for Humanoid Robots and Embodied AI Opens",
+   "source_url": "https://english.news.cn/20261205/16a17701f13a47fea833e7a8809e192d/c.html",
+   "date": "2026-12-07",
+   "reason": "Xinhua photo caption on a state-run skills competition (Ma'anshan, 100+ teams); no figures beyond team count. Noted for the prize-challenge reframe in backlog",
+   "record": {
+    "id": "hn-50789263",
+    "title": "2026 Real-World Skills Challenge for Humanoid Robots and Embodied AI Opens",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://english.news.cn/20261205/16a17701f13a47fea833e7a8809e192d/c.html",
+    "summary": "2026 Real-World Skills Challenge for Humanoid Robots and Embodied AI Opens",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50790435",
+   "title": "Free Zero-Auth MCP",
+   "source_url": "https://wyresup.com/agents",
+   "date": "2026-12-07",
+   "reason": "off-topic: MCP endpoint",
+   "record": {
+    "id": "hn-50790435",
+    "title": "Free Zero-Auth MCP",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://wyresup.com/agents",
+    "summary": "Free Zero-Auth MCP",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50790856",
+   "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+   "source_url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+   "date": "2026-12-07",
+   "reason": "Inc. story on a startup CEO loan lawsuit; page unreadable to curl and the company is not named in the scraped text",
+   "record": {
+    "id": "hn-50790856",
+    "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+    "summary": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50792260",
+   "title": "Code of the Day: Unauthenticated Root in Copeland XWEB EVO",
+   "source_url": "https://www.vulncheck.com/blog/copeland-xweb-evo-unauthenticated-root",
+   "date": "2026-12-07",
+   "reason": "off-topic: HVAC controller vulnerability",
+   "record": {
+    "id": "hn-50792260",
+    "title": "Code of the Day: Unauthenticated Root in Copeland XWEB EVO",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://www.vulncheck.com/blog/copeland-xweb-evo-unauthenticated-root",
+    "summary": "Code of the Day: Unauthenticated Root in Copeland XWEB EVO",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "hn-50792927",
+   "title": "The Economist ditching ideology for reality",
+   "source_url": "https://www.theguardian.com/business/2026/oct/16/isabella-weber-anti-fascist-economics",
+   "date": "2026-12-07",
+   "reason": "off-topic: Economist ideology essay",
+   "record": {
+    "id": "hn-50792927",
+    "title": "The Economist ditching ideology for reality",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "source_type": "Community",
+    "source_url": "https://www.theguardian.com/business/2026/oct/16/isabella-weber-anti-fascist-economics",
+    "summary": "The Economist ditching ideology for reality",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+     "hacker-news",
+     "community"
+    ],
+    "_requires_curator_review": true
+   }
+  },
+  {
+   "id": "rss-d-robotics-outlines-sunrise-7-341",
+   "title": "D-Robotics Outlines Sunrise 7 Chip Trio for First Half of 2027 at DDC 2026",
+   "source_url": "https://pandaily.com/d-robotics-sunrise-7-series-plan-ddc-2026",
+   "date": "2026-12-07",
+   "reason": "company roadmap (three chips for 1H 2027, not shipping) from Pandaily only; cumulative 10M chip shipments noted as a lead in backlog",
+   "record": {
+    "id": "rss-d-robotics-outlines-sunrise-7-341",
+    "title": "D-Robotics Outlines Sunrise 7 Chip Trio for First Half of 2027 at DDC 2026",
+    "date": "2026-12-07",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/d-robotics-sunrise-7-series-plan-ddc-2026",
+    "summary": "D-Robotics outlined Sunrise 7M/7H/7P for 1H 2027 at DDC 2026, up to 100 TOPS on one NPU generation, and said cumulative chip shipments topped 10 million—plans, not shipping SKUs.",
+    "category": "Competitive",
+    "companies": [],
+    "policies": [],
+    "themes": [],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+     "rss-import"
+    ],
+    "_requires_curator_review": true
+   }
+  }
+ ]
+}
