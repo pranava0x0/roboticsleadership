@@ -370,6 +370,22 @@
     ]
    ]
   },
+  "china_trade_controls": {
+   "steps": [
+    [
+     "nav",
+     "china.html"
+    ],
+    [
+     "tap",
+     "#controls-jump"
+    ],
+    [
+     "see",
+     "#sec-trade-controls .controls-table"
+    ]
+   ]
+  },
   "s232_update_due": {
    "steps": [
     [
