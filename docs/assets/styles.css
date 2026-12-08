@@ -2427,3 +2427,6 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .sp-quote q { color: var(--text-muted); font-style: italic; }
 .sp-group .plan-src .report-cite { white-space: normal; overflow-wrap: anywhere; }
 #sp-jump a .muted { margin-left: 5px; }
+/* china.html trade-controls table: rows read top-aligned, long link text wraps. */
+.controls-table td { vertical-align: top; }
+.controls-table a { overflow-wrap: anywhere; }
