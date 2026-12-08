@@ -44,6 +44,18 @@ test('supply-chain category tables sit inside .table-wrap (a bare table overflow
   assert(/<div class="table-wrap">\s*$/.test(block.slice(0, i)), 'category table is not wrapped in .table-wrap');
 });
 
+test('china trade-controls table ships closed, has a jump link, and stacks on phones with a label on every non-first cell (2026-12-08)', () => {
+  const china = read('china.html');
+  const m = china.match(/<details class="collapsible-section" id="sec-trade-controls">([\s\S]*?)<\/details>/);
+  assert(m, 'sec-trade-controls section not found, or it ships open');
+  assert(/id="controls-jump" href="#sec-trade-controls"/.test(china), 'jump link to the table is missing');
+  assert(/class="data-table s232-stack controls-table"/.test(m[1]), 'table lost .s232-stack, so it scrolls sideways at 375px');
+  const rows = m[1].match(/<tr role="row"><td/g) || [];
+  assert(rows.length >= 5, `expected at least 5 measure rows, got ${rows.length}`);
+  const unlabelled = (m[1].match(/<td role="cell">/g) || []).length;
+  assert(unlabelled === rows.length, `${unlabelled - rows.length} cells besides the first in a row have no data-label`);
+});
+
 test('supply-chain long sections are collapsed by default', () => {
   assert(!/id="sec-us-sites"[^>]*\bopen\b/.test(supply), 'sec-us-sites ships open');
   assert(!/id="stage-\$\{RT\.slug\(stage\.id\)\}"[^>]*\bopen\b/.test(supply), 'stage sections ship open');

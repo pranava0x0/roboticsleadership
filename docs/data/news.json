@@ -1,5 +1,401 @@
 [
   {
+    "id": "fasc-drone-associated-elements-rule-2026-12",
+    "date": "2026-12-08",
+    "title": "Federal rule lists drone motors, batteries and speed controllers among parts federal buyers may not source from China-linked suppliers; comments due Jan 7",
+    "summary": "The Federal Acquisition Security Council's interim rule (91 FR 80111) lists ten parts of a drone under the American Security Drone Act of 2023, among them the flight computer, ground station, battery, battery-management system, motor and electronic speed controller. Motors and plain batteries are listed for supply-chain risk from limited domestic production, not for data security. Covered suppliers include firms domiciled in China or under its government's influence, with their affiliates. The rule covers drones only, though ground robots use the same motors and batteries. It takes effect Jan 7, 2027, when comments also close.",
+    "category": "Policy",
+    "source": "Federal Register",
+    "source_type": "Government",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
+    "companies": [],
+    "policies": [
+      "fedreg-2026-24845"
+    ],
+    "themes": [
+      "us-supply-chain",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "drones",
+      "procurement",
+      "federal-register",
+      "motors",
+      "batteries",
+      "comment-period",
+      "us",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
+        "label": "Federal Register"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/full_text/html/2026/12/08/2026-24845.html",
+        "label": "Federal Register (full text)"
+      }
+    ]
+  },
+  {
+    "id": "china-industrial-robot-exports-jan-nov-2026-12",
+    "date": "2026-12-08",
+    "title": "China's industrial-robot exports rose 17.5% in January-November, per customs data, slightly below the 18.1% rise in all exports",
+    "summary": "Customs figures relayed by The Paper and Dahe Cube put China's January-November exports at RMB 28.87 trillion, up 18.1% year on year. Within that, industrial-robot exports rose 17.5%, lithium batteries 39.4%, and integrated circuits and 3D printers roughly doubled. Trade with the U.S. was RMB 4 trillion, up 8.6%, against 24.8% growth with ASEAN. The text read gives no value or unit count for robot exports, and the customs release itself was not found, so only the growth rate is reported here.",
+    "category": "Supply Chain",
+    "source": "The Paper",
+    "source_type": "News",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_34650955",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "exports",
+      "customs",
+      "trade",
+      "industrial-robots"
+    ],
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34650955",
+        "label": "The Paper (customs data)"
+      },
+      {
+        "url": "https://www.dahecube.com/live/905493.html",
+        "label": "Dahe Cube"
+      }
+    ]
+  },
+  {
+    "id": "agibot-g2-huatian-chip-test-line-2026-12",
+    "date": "2026-12-08",
+    "title": "AgiBot's Genie G2 humanoids join a running chip-test line at Huatian Technology's Nanjing plant, its second chip-packaging customer",
+    "summary": "AgiBot, Huatian Technology and Huazhi Tiancheng say the first G2 robots began work on Dec 8 loading trays onto test handlers, restocking empty trays and unloading tested ones, with AGVs moving racks between stations. The line runs 24 hours in two shifts; the companies cite 72 tray ports, a pick-and-place of 25 seconds or less per stack, placement tolerance under 0.7 mm and required success rates of 99.9% rising to 99.999%. All performance figures are the companies' own. AgiBot ran a trial on JCET's Lingang test line in November.",
+    "category": "Deployment",
+    "source": "China.com",
+    "source_type": "News",
+    "source_url": "https://finance.china.com/TMT/13004688/20261208/50017183.html",
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "china-scale"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "humanoids",
+      "semiconductors",
+      "deployment",
+      "china",
+      "agibot"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.china.com/TMT/13004688/20261208/50017183.html",
+        "label": "China.com (company announcement)"
+      }
+    ]
+  },
+  {
+    "id": "hfac-robotics-hearing-testimony-2026-12",
+    "date": "2026-12-07",
+    "title": "Boston Dynamics and CSET written testimony for the Dec 9 House robotics hearing both ask Congress for a robotics commission; CSET also asks for lower tariffs on robot parts",
+    "summary": "Statements for the House Foreign Affairs subcommittee hearing were posted Dec 7. Brendan Schulman of Boston Dynamics asks Congress to pass the National Commission on Robotics Act (H.R. 7334), to fund domestic component suppliers after the FCC Covered List action, and to consider codifying that action in the GUARD Act (H.R. 9129). Sam Bresnick of CSET wants the commission to weigh export controls on Jetson-class chips and narrow Entity List additions. He also asks for lower tariffs on robot-part raw materials and a slower phase-in of the FCC's domestic-content threshold (65% of component costs, 75% from 2029).",
+    "category": "Policy",
+    "source": "U.S. House Committee Repository",
+    "source_type": "Government",
+    "source_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627",
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [
+      "hr-7334-national-commission-robotics",
+      "guard-act-hr9129"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "congress",
+      "hearing",
+      "house-foreign-affairs",
+      "testimony",
+      "tariffs",
+      "export-controls",
+      "fcc-covered-list",
+      "us",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "http://docs.house.gov/meetings/FA/FA19/20261209/119627/HHRG-119-FA19-Wstate-SchulmanB-20261209.pdf",
+        "label": "Schulman (Boston Dynamics) written testimony"
+      },
+      {
+        "url": "http://docs.house.gov/meetings/FA/FA19/20261209/119627/HHRG-119-FA19-Wstate-BresnickS-20261209.pdf",
+        "label": "Bresnick (CSET) written testimony"
+      },
+      {
+        "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627",
+        "label": "House Committee Repository: hearing page"
+      }
+    ]
+  },
+  {
+    "id": "la-times-robot-valley-parts-2026-12",
+    "date": "2026-12-07",
+    "title": "Bay Area robot startups buy frames, motors and sensors in Shenzhen to prototype in weeks, the LA Times reports",
+    "summary": "Avatar Robotics adapted an off-the-shelf Chinese robot frame and built a new prototype in Shenzhen in two weeks; its founder estimates that would take more than two months in the U.S. Chef Robotics says it buys abroad \"mainly out of necessity\": a U.S. cooling unit cost three times the Chinese one. The article cites Morgan Stanley's estimate that China built 90% of the 13,000 to 16,000 humanoids shipped in 2025. The FCC's July rule bars new foreign-made robots but not frames, actuators or batteries, and China's legged-robot export controls start Dec 29.",
+    "category": "Supply Chain",
+    "source": "Los Angeles Times",
+    "source_type": "News",
+    "source_url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "supply-chain",
+      "shenzhen",
+      "components",
+      "startups",
+      "us",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
+        "label": "Los Angeles Times"
+      }
+    ]
+  },
+  {
+    "id": "cset-pla-robotics-procurement-review-2026-12",
+    "date": "2026-12-07",
+    "title": "A CSET fellow's review of 2,000-plus PLA robotics tenders finds humanoids in only a handful; robot dogs, underwater arms and patrol robots dominate",
+    "summary": "Sam Bresnick of Georgetown's Center for Security and Emerging Technology writes in Breaking Defense that open-source PLA requests for proposal from late 2022 through 2025 mostly seek ground robots for patrol, reconnaissance, minesweeping and capturing people, robot dogs (some sensing bioaerosols and radiation), underwater vehicles with arms and orbital arms for capturing small satellites. Most specify remote human control; several require autonomous navigation and a few ask for swarm simulation, language models or brain-computer interfaces. He says the PLA is moving to buy robots from Unitree and DEEP Robotics, which mainly sell to civilians. The counts are the author's; the tender list is not published with the article. Bresnick testifies to the House on Dec 9.",
+    "category": "Geopolitics",
+    "source": "Breaking Defense",
+    "source_type": "News",
+    "source_url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "military",
+      "pla",
+      "procurement",
+      "analysis",
+      "quadrupeds"
+    ],
+    "sources": [
+      {
+        "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+        "label": "Breaking Defense (analysis)"
+      }
+    ]
+  },
+  {
+    "id": "amd-acquires-robotec-ai-2026-12",
+    "date": "2026-12-07",
+    "title": "AMD buys Robotec.ai, a Warsaw maker of robot simulation software, for an undisclosed price",
+    "summary": "AMD says it will use Robotec.ai's simulator, which can feed sensor data to a physical controller, to let robot developers compare how their code runs on different AMD processors. The two had already built a warehouse inspection demo with Liquid AI on a Ryzen AI mini PC. The deal follows AMD's Kria robotics developer platform in July and its $8.2 billion all-stock purchase of World Labs in September. Neither the price nor Robotec.ai's funding was disclosed.",
+    "category": "Competitive",
+    "source": "SiliconANGLE",
+    "source_type": "News",
+    "source_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "acquisition",
+      "simulation",
+      "amd",
+      "chips",
+      "poland",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+        "label": "SiliconANGLE"
+      },
+      {
+        "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+        "label": "The Robot Report"
+      }
+    ]
+  },
+  {
+    "id": "amazon-rivr-austin-field-test-2026-12",
+    "date": "2026-12-07",
+    "title": "Amazon starts small field tests in Austin of RIVR robots that carry packages from the van to the door",
+    "summary": "Amazon says the robots work alongside a delivery driver who handles another stop, after in-building tests since it acquired RIVR earlier this year. It gives no purchase price, fleet size or rollout date, and says outdoor navigation \"requires years of development\". Customers can opt out of robot deliveries. Unite.AI describes the RIVR robot as wheeled-legged, with legs for stairs and curbs and an arm for gates; that description is not in Amazon's post.",
+    "category": "Deployment",
+    "source": "Amazon",
+    "source_type": "Company",
+    "source_url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "delivery",
+      "last-mile",
+      "amazon",
+      "rivr",
+      "texas",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+        "label": "Amazon"
+      },
+      {
+        "url": "https://www.unite.ai/amazon-tests-rivr-delivery-robots-alongside-drivers-in-austin/",
+        "label": "Unite.AI"
+      }
+    ]
+  },
+  {
+    "id": "norinco-robot-soldier-zhuhai-display-2026-12",
+    "date": "2026-12-07",
+    "title": "Norinco shows its humanoid \"robot soldier\" prototype in public at Airshow China and says it could be deployable in two to three years",
+    "summary": "The prototype, 170 cm tall and 70 kg per Chinese media, crawled and set down an object in front of visitors on the show's opening day in Zhuhai; a handler steadied its torso when it drifted off course. China North Industries Group says it is meant for reconnaissance, ordnance disposal and obstacle removal alongside armed quadruped \"robot wolves\". The deployment timeline is the maker's claim. The robot was first shown in CCTV footage on Dec 2.",
+    "category": "Geopolitics",
+    "source": "Bangkok Post (Kyodo)",
+    "source_type": "News",
+    "source_url": "https://www.bangkokpost.com/world/3368554/humanoid-robot-soldiers-break-cover-for-1st-time-at-china-air-show",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "military",
+      "humanoids",
+      "norinco",
+      "airshow-china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bangkokpost.com/world/3368554/humanoid-robot-soldiers-break-cover-for-1st-time-at-china-air-show",
+        "label": "Bangkok Post (Kyodo)"
+      },
+      {
+        "url": "https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/",
+        "label": "Chosun Ilbo"
+      }
+    ]
+  },
+  {
+    "id": "hypromag-exim-loi-144m-2026-12",
+    "date": "2026-12-07",
+    "title": "EXIM raises its letter of interest for HyProMag USA's Texas magnet plant to up to $144M, still not a financing commitment",
+    "summary": "Mkango and CoTec say EXIM renewed its \"Make More in America\" letter for the Northlake, Texas magnet recycling and manufacturing plant at up to $144 million, from up to $92 million, with up to 10 years to repay. EXIM wants more progress on customer offtake before approval. CoTec puts the project's capital need at about $167 million, with about $20 million spent, and expects more than 1,500 tonnes a year of magnetic materials and products at full capacity. The release names AI infrastructure among end uses but does not mention robots; rare-earth magnets go into robot actuator motors.",
+    "category": "Supply Chain",
+    "source": "Mkango Magnetic Materials (ACCESS Newswire)",
+    "source_type": "Company",
+    "source_url": "https://finance.yahoo.com/economy/policy/articles/mkango-magnetic-materials-limited-hypromag-120000743.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "rare-earth",
+      "magnets",
+      "exim",
+      "texas",
+      "financing",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/economy/policy/articles/mkango-magnetic-materials-limited-hypromag-120000743.html",
+        "label": "Mkango release via Yahoo Finance"
+      },
+      {
+        "url": "https://www.usatoday.com/press-release/story/61678/cotec-holdings-corp-notes-hypromag-usa-receives-updated-exim-letter-of-interest-for-up-to-us144-million-supporting-texas-rare-earth-magnet-hub/",
+        "label": "CoTec release"
+      }
+    ]
+  },
+  {
+    "id": "nox-metals-series-a-2026-12",
+    "date": "2026-12-07",
+    "title": "Nox Metals, a year-old U.S. metals supplier whose customers include robot makers, raises a $64M Series A led by Khosla Ventures",
+    "summary": "Founder Zane Hengsperger says the company has passed a $30 million annualized run rate and serves more than 700 U.S. customers in space, aviation, defense, robotics and data-center power. It plans 280,000 square feet in Michigan (Livonia, per Crain's Detroit) and 90,000 in Southern California. Hanwha Asset Management USA and 8090 Industries were major participants; Y Combinator and RoboStrategy also invested. Figures come from the founder's LinkedIn post as reported by Pulse 2.0.",
+    "category": "Funding",
+    "source": "Pulse 2.0",
+    "source_type": "News",
+    "source_url": "https://pulse2.com/nox-metals-raises-64-million-to-expand-u-s-metals-supply-capacity/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "series-a",
+      "materials",
+      "manufacturing",
+      "michigan",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://pulse2.com/nox-metals-raises-64-million-to-expand-u-s-metals-supply-capacity/",
+        "label": "Pulse 2.0"
+      },
+      {
+        "url": "https://x.com/robostrategy/status/2130040903519567945",
+        "label": "RoboStrategy on X"
+      }
+    ]
+  },
+  {
     "id": "weifan-robot-chip-angel-round-2026-12",
     "date": "2026-12-07",
     "title": "Peking University spin-out Weifan raises an angel round of hundreds of millions of yuan for a RISC-V robot chip, with investors tied to Leju Robotics",
@@ -94,6 +490,36 @@
       {
         "url": "https://www.gasgoo.com/robot/news/70480299-seeds-%E5%89%8D%E8%BF%BD%E8%A7%85%E5%85%B7%E8%BA%AB%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%88%9B%E4%B8%9A-%E5%AE%8C%E6%88%90%E6%95%B0%E4%BA%BF%E5%85%83a/",
         "label": "Gasgoo (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "maanshan-real-world-skills-challenge-2026-12",
+    "date": "2026-12-05",
+    "title": "China runs a humanoid and embodied-AI skills contest in Ma'anshan, Anhui, with 13 job-style events and more than 100 teams",
+    "summary": "Xinhua says the 2026 Real-World Skills Challenge for Humanoid Robots and Embodied AI opened Dec 5 with events in logistics, manufacturing, service, safety, and culture and sports; photos show robots sorting goods, inserting a memory stick, folding towels and playing table tennis. Xinhua gives no scoring method, success rates or sponsors, so the event shows a contest format, not robot performance.",
+    "category": "Research",
+    "source": "Xinhua",
+    "source_type": "News",
+    "source_url": "https://english.news.cn/20261205/16a17701f13a47fea833e7a8809e192d/c.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "competition",
+      "humanoids",
+      "benchmarks",
+      "anhui"
+    ],
+    "sources": [
+      {
+        "url": "https://english.news.cn/20261205/16a17701f13a47fea833e7a8809e192d/c.html",
+        "label": "Xinhua"
       }
     ]
   },

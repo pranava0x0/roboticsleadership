@@ -1,5 +1,44 @@
 [
   {
+    "id": "fedreg-2026-24845",
+    "title": "FASC interim rule: drone \"associated elements\" federal buyers may not source from covered foreign entities",
+    "type": "Regulation",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2026-12-08",
+    "status": "Introduced",
+    "bill_number": "2026-24845",
+    "sponsor": "Federal Acquisition Security Council (Office of Management and Budget)",
+    "summary": "Interim rule published December 8, 2026 (91 FR 80111) under the American Security Drone Act of 2023. It lists ten associated elements of an unmanned aircraft system: flight computer, communications, ground control station, docking station, network management software, mission software, battery, battery-management system, motor and electronic speed controller. Motors and plain batteries are listed for supply-chain risk from limited domestic production. Covered foreign entities include firms the Homeland Security Secretary finds domiciled in China or under its government's influence, with subsidiaries and affiliates. Effective January 7, 2027; comments close the same day.",
+    "full_text_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/08/2026-24845.html",
+    "robotics_scope": "Drones only; the rule does not cover ground or humanoid robots. Its motor, battery and speed-controller items are parts that ground robots also use.",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "tags": [
+      "federal-register",
+      "federal",
+      "drones",
+      "procurement",
+      "supply-chain",
+      "china",
+      "interim-final-rule"
+    ],
+    "themes": [
+      "us-supply-chain",
+      "policy-momentum"
+    ],
+    "sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
+      }
+    ],
+    "last_updated": "2026-12-08",
+    "comment_deadline": "2027-01-07"
+  },
+  {
     "id": "fda-autonomous-teleop-robot-discussion-paper-2026-11",
     "title": "FDA discussion paper: benefit and risk of robotic medical devices with autonomous or remote teleoperation capabilities",
     "type": "Regulation",
