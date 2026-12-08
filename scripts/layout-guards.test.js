@@ -52,7 +52,7 @@ test('china trade-controls table ships closed, has a jump link, and stacks on ph
   assert(/class="data-table s232-stack controls-table"/.test(m[1]), 'table lost .s232-stack, so it scrolls sideways at 375px');
   const rows = m[1].match(/<tr role="row"><td/g) || [];
   assert(rows.length >= 5, `expected at least 5 measure rows, got ${rows.length}`);
-  const unlabelled = (m[1].match(/<td role="cell">/g) || []).length;
+  const unlabelled = (m[1].match(/<td(?![^>]*data-label)[^>]*>/g) || []).length;
   assert(unlabelled === rows.length, `${unlabelled - rows.length} cells besides the first in a row have no data-label`);
 });
 
