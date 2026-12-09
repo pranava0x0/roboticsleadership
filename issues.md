@@ -380,3 +380,9 @@ Expected `--base http://localhost:8765` to accept the server origin. The runner 
 ### 2026-10-14 — research navigation on phones — Fixed
 
 Expected the source shortcuts in each page’s lede to be available on mobile. The interaction sweep found both unavailable because the site hides `.page-lede` below 640px. Keep navigation outside hero copy; the shortcuts now have their own nav and are covered by the two research interaction tasks.
+
+## 2026-12-09 — interaction-cost: Beijing plan targets cost one more interaction on desktop (budget raised)
+- **Area:** china.html plans section; `uat/interaction-budgets.json`.
+- **What:** Adding Shandong as an eighth plan series adds a chip to the plan-series nav. In CI, `desktop/china_beijing_plan_targets` went from 4 to 5 interactions; every other task stayed within budget.
+- **Cause:** an intended content addition, not a code bug. A longer chip row pushes the first plan's targets one step further down.
+- **Resolution:** the desktop budget for that one task was raised from 4 to 5 by hand, to the value CI measured. Playwright isn't installed locally, so `--establish-budgets` was not run; the other budgets are unchanged. Status: Fixed (PR #346).
