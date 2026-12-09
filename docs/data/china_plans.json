@@ -35,6 +35,11 @@
     {
       "id": "guangdong-robot",
       "title": "Guangdong"
+    },
+    {
+      "id": "shandong-embodied",
+      "title": "Shandong",
+      "summary": "One provincial plan so far (2026). Its targets are counts of technologies, parts, platforms and researchers; it sets no output or revenue figure."
     }
   ],
   "plans": [
@@ -1326,6 +1331,60 @@
           "section": "same",
           "deadline": "2025",
           "secondary": true
+        }
+      ]
+    },
+    {
+      "id": "shandong-embodied-ai-2026-2028",
+      "series": "shandong-embodied",
+      "short_en": "Shandong 2026–28",
+      "title_en": "Shandong Embodied-AI Industry Science and Technology Innovation Action Plan (2026-2028)",
+      "title_zh": "山东省具身智能产业科技创新行动计划（2026—2028年）",
+      "issuer_en": "Shandong Provincial Department of Science and Technology, with the provincial government's approval",
+      "level": "provincial",
+      "issued": "2026-12-07",
+      "period": "2026-2028",
+      "status": "in force",
+      "doc_number": "鲁科字〔2026〕146号",
+      "url_zh": "http://kjt.shandong.gov.cn/art/2026/12/7/art_103585_10338250.html",
+      "url_en": null,
+      "translation": "ours",
+      "changes": [],
+      "targets": [
+        {
+          "category": "other",
+          "text_en": "About 50 core technology breakthroughs in robot 'brain' and 'cerebellum' models, smart chips and core algorithms",
+          "quote_zh": "突破50项左右核心技术",
+          "section": "一、主要目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "parts-localization",
+          "text_en": "More than 20 core components and whole machines developed",
+          "quote_zh": "研制20款以上核心部件和整机",
+          "section": "一、主要目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "firms",
+          "text_en": "More than 20 high-level innovation platforms",
+          "quote_zh": "布局20家以上高能级创新平台",
+          "section": "一、主要目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "talent",
+          "text_en": "30 or more new high-level researchers",
+          "quote_zh": "新增30人以上高层次人才",
+          "section": "一、主要目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "deployment",
+          "text_en": "More than 10 showcase application scenarios",
+          "quote_zh": "打造10个以上创新应用标杆场景",
+          "section": "一、主要目标",
+          "deadline": "2028"
         }
       ]
     }
