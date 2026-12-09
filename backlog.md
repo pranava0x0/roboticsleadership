@@ -4,6 +4,27 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 
 ---
 
+## ▶ Added 2026-12-09 (scheduled refresh)
+
+- [ ] **(medium) Reframe: the three hearing statements agree on parts and allies, and split on timing.** Schulman (Boston Dynamics) and Bresnick (CSET) ask for the robotics commission (H.R. 7334); Chan (Brookings, record `hfac-robotics-hearing-chan-testimony-2026-12`) asks for deployment incentives (tax credits, grants, procurement), an allied supply chain with "targeted financial support if needed" for chokepoint firms such as Harmonic Drive Systems, and a gradual move off Chinese parts. Bresnick also asks for a slower FCC content phase-in. A short policies.html note, "What the Dec 9 witnesses asked Congress for", would set out the asks side by side. It could carry a "parts rules" line (see the 12-08 reframe item) and later bills could be checked against it. After the hearing (2 PM ET Dec 9), add what members said and any bill named.
+- [ ] **(low) Add Overland AI to companies.json?** It raised $360M at $1.5B (Dec 8), will build a dedicated factory (site not named), and has fielded ground vehicles with the Army, Marines and SOF. It's the largest U.S. ground-robot round this quarter and the first defense ground-autonomy company the site would track.
+- [ ] **(low) Leads not authored 2026-12-09:**
+  - Niantic Spatial Vega, a 3D reconstruction and localization model (company claims; GA in January).
+  - Geekplus ships Gino 1 humanoids in batches for warehouse validation (no unit count; no primary found).
+  - Nvidia GC Tim Teter tells House committees Nvidia "should look at" Unitree (Digitimes lede only; the transcript was released Dec 7 on foreignaffairs.house.gov, so search it for "Unitree" before writing).
+  - Counterpoint full-year humanoid shipments above 38,000 (TechTarget; Q3 already tracked).
+  - Dexterous-hand maker Daxian Shenshou (达显身手) closes a round of several hundred million yuan, with Shunwei adding (Sina flash; held so the U.S. rounds keep the front-page well).
+  - ROKAE A-share IPO tutoring filing (marginal over 11-20).
+  - FCC Public Notice DA 26-1284 (Dec 2): xCraft, Avridh and Fabmatics exemptions; Dronelife says conditional approvals no longer lapse Dec 31. Read the notice before adding.
+  - Business Insider: a pulled Anthropic job post mentions in-house robot builds (single source).
+  - Transfer Technology about RMB 200M pre-C (single source).
+  - Chengdu Honghu II 2.05 m humanoid (demo).
+  - LatentWorlds $31M seed led by Northzone (X only; no press found).
+  - Matic "20,000+ shipped" (company X post only).
+  - Apple HomeView with a robotic arm in 2027 (Bloomberg, paywalled).
+  - Sweep notes: `data/research/refresh-2026-12-09-sweep.md`.
+- [ ] **(low) A provincial-plan row for each Chinese province.** Shandong joined `china_plans.json` on 12-09 as its own series. Sichuan and Tianjin have plans the sweep named but the site has not read; add each with its saved source text, as Shandong's is in `data/research/refresh-2026-12-09-raw/`.
+
 ## ▶ Added 2026-12-08 (scheduled refresh)
 
 - [ ] **(medium) Reframe: U.S. rules are moving from finished robots to their parts.** The FASC drone rule (policies `fedreg-2026-24845`, Dec 8) bars China-linked motors, batteries and speed controllers from federal drone buys for supply-chain reasons; CSET's Bresnick asks Congress (Dec 9 testimony) to phase in the FCC's 65%-rising-to-75% component threshold more slowly and to cut tariffs on robot-part inputs. A short policies.html note on "parts rules" (FCC threshold, FASC list, Section 232's parts scope) would show where component sourcing is already regulated and where it is not. Watch whether a ground-robot parts list follows.
@@ -23,7 +44,7 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 
 - [ ] **(medium) Reframe: deployment counted as robots running a model, not units shipped.** Amazon FAR says FAR-1 runs about 500 production robots and will reach ten times that next year (news, 12-06); Counterpoint counts Chinese humanoids shipped (growth mostly from service deployments, now noted on china.html). The two numbers measure different things. A china.html note beside the shipment rows could say which U.S. firms report fleet counts (Amazon, Figure at BMW, Agility at GXO) and that no comparable Chinese fleet figure is published.
 - [ ] **(low) Reframe: prize challenges as a U.S. policy tool.** DARPA's Triage Challenge (news, 12-06) paid $1.5M to a university team using commercial Spot robots; China's equivalents are state-run competitions and data training grounds. If policies.html gains an "instruments" view (grants, prizes, procurement, standards), DARPA challenges belong in it.
-- [ ] **(medium) Dec 9 House Foreign Affairs hearing, "The Rise of Robotics: The Next Front in the AI Arms Race".** Schulman and Bresnick statements read 2026-12-08 (record `hfac-robotics-hearing-testimony-2026-12`, text in `data/research/refresh-2026-12-08-raw/`); Chan's statement was not posted yet. After the hearing, add what members said and Chan's asks. Record `house-hfac-rise-of-robotics-hearing-2026-12` covers the notice only. After Dec 9, read the witness statements (docs.house.gov EventID=119627) and add what they ask Congress for; a policies.html row only if a bill is named.
+- [ ] **(medium) Dec 9 House Foreign Affairs hearing, "The Rise of Robotics: The Next Front in the AI Arms Race".** Schulman and Bresnick statements read 2026-12-08 (record `hfac-robotics-hearing-testimony-2026-12`, text in `data/research/refresh-2026-12-08-raw/`); Chan's statement was read 2026-12-09 (record `hfac-robotics-hearing-chan-testimony-2026-12`). After the hearing, add what members said. Record `house-hfac-rise-of-robotics-hearing-2026-12` covers the notice only. After Dec 9, read the witness statements (docs.house.gov EventID=119627) and add what they ask Congress for; a policies.html row only if a bill is named.
 - [ ] **(low) Add Youibot and Mushiny to companies.json?** Youibot (Hefei, founded 2017, HKEX hearing passed Nov 29; check HKEXnews for the price range from Dec 7) and Mushiny (Suzhou, founded 2016, Series C Dec 4, amount undisclosed).
 - [ ] **(low) Leads not authored 2026-12-06:** Caixin's humanoid funding freeze (figures read only from Caixin's digest; still the 12-04 item above); CNBC/Fintrx: fewer than half of 32 family-office robotics deals in 12 months went to U.S. firms (two of the four named deals already tracked); BestBrokers 22 Chinese vs 8 U.S. robotics unicorns (low-authority compiler); Horizon HoloMotion-2 (Dec 1; Horizon benchmark claims, weights pending); Waymo's reported ~$140B tender and the CPUC airport decision (AV, out of scope); Ukraine's ground-robot missions; El Salvador's armed robot dogs in Haiti (maker unconfirmed); Saronic drone boat in the F-16 rescue; DCMA Blue List redesign (essay, not a rule); Seoul courting UBTech; Musk on 14 million harmonic drives for a million Optimus (X post citing Forbes).
 
