@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-09",
+ "note": "Local scraper run (news --days=4, policy --days=10): 18 news and 0 policy candidates, none kept. Open auto/news PR #345 carries the same candidate ids.",
+ "kept": [],
+ "dropped": [
+  {
+   "id": "hn-50809770",
+   "title": "Just Another Humanizer Skill",
+   "source_url": "https://github.com/gencharitaci/humanize-skills",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50810960",
+   "title": "Show HN: Atlas of Spheres (homotopy groups, lean)",
+   "source_url": "https://spheres.konradvoelkel.com/",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50814191",
+   "title": "Christians Unite Against AI's Potential Threats to Humanity",
+   "source_url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50818043",
+   "title": "Microsoft says 'humanity has lost control' of AI",
+   "source_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "date": "2026-12-09",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50807224",
+   "title": "Show HN: Pq-doctor, check a server from the inside for post quantum readiness",
+   "source_url": "https://github.com/fakiolinho/pq-doctor",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50807570",
+   "title": "Show HN: GraphWrit3r – new way for robots to understand the 3D space",
+   "source_url": "https://graphwrit3r.insait.ai/",
+   "date": "2026-12-08",
+   "reason": "Show HN hobby project"
+  },
+  {
+   "id": "hn-50808977",
+   "title": "Working from home can save energy and reduce emissions 120M tonnes annually (2020)",
+   "source_url": "https://www.iea.org/commentaries/working-from-home-can-save-energy-and-reduce-emissions-but-how-much",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50809896",
+   "title": "Robotaxis could be revolutionary for blind people",
+   "source_url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
+   "date": "2026-12-08",
+   "reason": "Robotaxi opinion piece; AV out of scope"
+  },
+  {
+   "id": "hn-50809899",
+   "title": "Show HN: Hide and Seek – Find out why AI isn't recommending you",
+   "source_url": "https://hideandseek.bot/",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50811327",
+   "title": "Amazon Delivery Robots Deployed in Austin",
+   "source_url": "https://www.botsylvania.com/news/amazon-delivery-robots-deployed-in-austin",
+   "date": "2026-12-08",
+   "reason": "Botsylvania relay of Amazon RIVR Austin trial; already tracked 2026-12-07"
+  },
+  {
+   "id": "hn-50812444",
+   "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
+   "source_url": "https://apps.apple.com/us/app/paxi-compare-and-book-rides/id6797929333",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50812970",
+   "title": "The Epistemic Root of the Governance Problem",
+   "source_url": "https://www.tauguard.ai/archont.html",
+   "date": "2026-12-08",
+   "reason": "Hacker News keyword match (human*/robot* typo tolerance); not robotics news"
+  },
+  {
+   "id": "hn-50814097",
+   "title": "Apple Pushes to Launch Robotic Version of HomeView",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+   "date": "2026-12-08",
+   "reason": "Bloomberg report on Apple HomeView with a robotic arm (paywalled plan report; consumer device, no US-China angle); logged as a lead"
+  },
+  {
+   "id": "hn-50818122",
+   "title": "How Neuralink builds the BCI controlled robotic arm",
+   "source_url": "https://neuralink.com/updates/robotic-arm-embodiment/",
+   "date": "2026-12-09",
+   "reason": "Neuralink BCI arm explainer; medical BCI, off thesis"
+  },
+  {
+   "id": "hn-50820083",
+   "title": "Would Owners Buy It Again? 2026 Home Robot Study (515 Owner Verdicts)",
+   "source_url": "https://realrobotowners.com/reports/home-robot-repair-study-2026/",
+   "date": "2026-12-09",
+   "reason": "Home-robot owner survey site with unclear method and ownership"
+  },
+  {
+   "id": "rss-burro-s-mobile-robots-finding-801",
+   "title": "Burro’s mobile robots finding new fields of work",
+   "source_url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+   "date": "2026-12-08",
+   "reason": "Burro feature; its $30M Series C was a 12-08 lead with the page blocked; no new fact here"
+  },
+  {
+   "id": "rss-why-biomechanical-accuracy-mat-971",
+   "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+   "source_url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+   "date": "2026-12-09",
+   "reason": "Sponsored-style explainer, no event"
+  },
+  {
+   "id": "rss-russia-wants-to-protect-its-da-270",
+   "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+   "source_url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+   "date": "2026-12-08",
+   "reason": "Drone defense of Russian data centers; off thesis"
+  }
+ ]
+}
