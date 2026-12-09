@@ -9522,10 +9522,21 @@
         ],
         "url": "https://techcrunch.com/2026/10/07/robot-data-startup-mecka-ai-nabs-60m-from-sequoia/",
         "confidence": "reported"
+      },
+      {
+        "date": "2026-12",
+        "round": "Series C",
+        "amount_usd": 126000000,
+        "valuation_usd": 1400000000,
+        "investors": [
+          "Lightspeed Venture Partners"
+        ],
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+        "confidence": "reported"
       }
     ],
-    "total_funding_usd": 128000000,
-    "latest_valuation_usd": 500000000,
+    "total_funding_usd": 254000000,
+    "latest_valuation_usd": 1400000000,
     "robot_types": [
       "enabling_tech"
     ],
@@ -9570,9 +9581,12 @@
       },
       {
         "url": "https://www.mecka.ai"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
       }
     ],
-    "last_updated": "2026-10-08",
+    "last_updated": "2026-12-09",
     "themes": [
       "physical-ai",
       "foundation-models"
@@ -9580,7 +9594,7 @@
     "financials": {
       "revenue_usd": null,
       "revenue_year": null,
-      "details": "Private. Founded 2024 by four founders with no robotics background (prior ventures in restaurant fintech and crypto); pays contributors in 12+ countries to film themselves performing everyday tasks with body sensors and smartphones, then sells the resulting labeled, egocentric human-motion data (\"Egoverse\") to robotics and embodied-AI teams — positioned as \"the data and deployment layer for physical AI,\" analogous to Scale AI for LLMs. As of early June 2026 was projecting a $100M annual run rate by year-end. A $25M Series A (Framework Ventures, Nov 2025) plus a $35M follow-on (Framework Ventures, Menlo Ventures, SV Angel, Kindred Ventures, reported by June 2026) — $60M combined — was followed by a $60M Series B led by Sequoia Capital at a ~$500M valuation (closed, reported 2026-10-07), with NVIDIA and Microsoft's M12 participating."
+      "details": "Private. Founded 2024 by four founders with no robotics background (prior ventures in restaurant fintech and crypto); pays contributors in 12+ countries to film themselves performing everyday tasks with body sensors and smartphones, then sells the resulting labeled, egocentric human-motion data (\"Egoverse\") to robotics and embodied-AI teams — positioned as \"the data and deployment layer for physical AI,\" analogous to Scale AI for LLMs. As of early June 2026 was projecting a $100M annual run rate by year-end. A $25M Series A (Framework Ventures, Nov 2025) plus a $35M follow-on (Framework Ventures, Menlo Ventures, SV Angel, Kindred Ventures, reported by June 2026) — $60M combined — was followed by a $60M Series B led by Sequoia Capital at a ~$500M valuation (closed, reported 2026-10-07), with NVIDIA and Microsoft's M12 participating. A $126M Series C led by Lightspeed at a $1.4B valuation followed about two months later (announced 2026-12-08); the company said it had passed $100M in annualized run-rate revenue."
     },
     "map_category": "enablers"
   },
