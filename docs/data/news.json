@@ -1,5 +1,208 @@
 [
   {
+    "id": "hfac-robotics-hearing-chan-testimony-2026-12",
+    "date": "2026-12-09",
+    "title": "Brookings's Kyle Chan asks the House robotics hearing to consider incentives for robot deployment and support for allied parts makers, and to cut Chinese suppliers gradually",
+    "summary": "Chan's written statement for the Dec 9 House Foreign Affairs subcommittee hearing was posted to the House repository before the hearing. He says the government should consider tax credits, grants and public procurement to encourage early robot adoption, and an allied supply chain with Japan, Germany, South Korea, Taiwan and Switzerland. For chokepoint firms such as Harmonic Drive Systems he suggests \"targeted financial support if needed\". He warns that cutting off Chinese robots and parts now \"would significantly slow down American robotics development\", and asks for tariffs alongside capital for small U.S. component makers. On China's new robot export controls he writes that they \"are not a ban\" and that much depends on licensing.",
+    "category": "Policy",
+    "source": "U.S. House Committee Repository",
+    "source_type": "Government",
+    "source_url": "http://docs.house.gov/meetings/FA/FA19/20261209/119627/HHRG-119-FA19-Wstate-ChanK-20261209.pdf",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "congress",
+      "hearing",
+      "house-foreign-affairs",
+      "testimony",
+      "brookings",
+      "supply-chain",
+      "export-controls",
+      "us",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "http://docs.house.gov/meetings/FA/FA19/20261209/119627/HHRG-119-FA19-Wstate-ChanK-20261209.pdf",
+        "label": "Chan (Brookings) written testimony"
+      },
+      {
+        "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627",
+        "label": "House Committee Repository: hearing page"
+      }
+    ]
+  },
+  {
+    "id": "overland-ai-series-b-factory-2026-12",
+    "date": "2026-12-08",
+    "title": "Overland AI, which makes autonomous ground vehicles for the U.S. military, raises $360M at a $1.5B valuation to build a robot factory",
+    "summary": "Benchmark led the Series B; $60 million of the total is venture debt led by TriplePoint Capital. The Seattle company says it will build a dedicated factory for high-volume production of its IBEX and ULTRA vehicles, and that it has fielded systems with the U.S. Army, Marine Corps and Special Operations Forces. It reports more than $500 million raised to date and more than $230 million in contracts won. The release does not name the factory site.",
+    "category": "Funding",
+    "source": "Overland AI (GlobeNewswire)",
+    "source_type": "Company",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417127/0/en/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "series-b",
+      "defense",
+      "ground-vehicles",
+      "us-manufacturing",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.globenewswire.com/news-release/2026/12/08/3417127/0/en/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems.html",
+        "label": "Overland AI release"
+      },
+      {
+        "url": "https://www.securities.io/overland-ai-secures-360-million-in-series-b-funding-at-1-5-billion-valuation/",
+        "label": "Securities.io"
+      }
+    ]
+  },
+  {
+    "id": "mecka-series-c-2026-12",
+    "date": "2026-12-08",
+    "title": "Mecka, which sells human-demonstration video for training robots, raises $126M at a $1.4B valuation two months after its Series B",
+    "summary": "Lightspeed led the Series C; the $60 million Series B, led by Sequoia, closed about two months earlier. Mecka, founded in April 2025, records egocentric video of people doing physical tasks and sells it to AI labs. It says it passed $100 million in annualized run-rate revenue and expects $300 million by year-end, figures TechCrunch reports from the company.",
+    "category": "Funding",
+    "source": "TechCrunch",
+    "source_type": "News",
+    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "companies": [
+      "mecka-ai"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "series-c",
+      "training-data",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+        "label": "TechCrunch"
+      }
+    ]
+  },
+  {
+    "id": "burro-series-c-aston-plant-2026-12",
+    "date": "2026-12-08",
+    "title": "Burro, a Pennsylvania maker of outdoor carrier robots, raises a $30M Series C and plans a factory in Aston, PA",
+    "summary": "New investor Capri Ventures and existing backer Catalyst Investors led the round, which brings Burro's total to $63 million. The company says it has deployed more than 800 robots in 17 countries, with customers including Driscoll's and Bell Nursery. CEO Charlie Andersen told Technical.ly the Aston plant opens in January with 30 hires over the next year; the money also funds expansion into Europe.",
+    "category": "Funding",
+    "source": "SiliconANGLE",
+    "source_type": "News",
+    "source_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "series-c",
+      "agriculture",
+      "us-manufacturing",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+        "label": "SiliconANGLE"
+      },
+      {
+        "url": "https://technical.ly/entrepreneurship/burro-raises-30m-series-c-aston-pennsylvania-manufacturing-plant/",
+        "label": "Technical.ly: Aston plant"
+      }
+    ]
+  },
+  {
+    "id": "hai-robotics-haipick-climb-20000-2026-12",
+    "date": "2026-12-08",
+    "title": "Hai Robotics says 20,000 of its tote-climbing warehouse robots are under contract, double its August count",
+    "summary": "The Shenzhen company's U.S. arm says more than 20,000 HaiClimber robots had been contracted for customer projects worldwide by the end of November, against 10,000 announced in August. The count is of robots contracted, not installed; the release gives no installed figure and names no new customers.",
+    "category": "Deployment",
+    "source": "Hai Robotics (Newsfile)",
+    "source_type": "Company",
+    "source_url": "https://www.theglobeandmail.com/investing/markets/markets-news/NewsFile/9187716/haipick-climb-reaches-20-000-robots-worldwide-doubling-in-just-months/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "warehouse",
+      "logistics",
+      "deployment-count",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.theglobeandmail.com/investing/markets/markets-news/NewsFile/9187716/haipick-climb-reaches-20-000-robots-worldwide-doubling-in-just-months/",
+        "label": "Hai Robotics release via Newsfile"
+      }
+    ]
+  },
+  {
+    "id": "generalist-gen-1-6-2026-12",
+    "date": "2026-12-08",
+    "title": "Generalist AI releases GEN-1.6, a robot model it says beats GEN-1.5 using 1.4% of the training compute",
+    "summary": "The company says GEN-1.6 was trained in one day instead of eight months, reaches on average 15% lower error than GEN-1.5 on unseen physical tasks, and has 3.2 times the multimodal memory. All figures are the company's own; it gives no absolute error rates, model size or data hours. The models are open to early-access partners, with an API waitlist.",
+    "category": "Research",
+    "source": "Generalist AI",
+    "source_type": "Company",
+    "source_url": "https://generalistai.com/blog/gen-1.6",
+    "companies": [
+      "generalist-ai"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "foundation-model",
+      "robot-learning",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://generalistai.com/blog/gen-1.6",
+        "label": "Generalist AI: GEN-1.6"
+      }
+    ]
+  },
+  {
     "id": "fasc-drone-associated-elements-rule-2026-12",
     "date": "2026-12-08",
     "title": "Federal rule lists drone motors, batteries and speed controllers among parts federal buyers may not source from China-linked suppliers; comments due Jan 7",
@@ -103,6 +306,40 @@
       {
         "url": "https://finance.china.com/TMT/13004688/20261208/50017183.html",
         "label": "China.com (company announcement)"
+      }
+    ]
+  },
+  {
+    "id": "shandong-embodied-ai-plan-2026-12",
+    "date": "2026-12-07",
+    "title": "Shandong issues a 2026-2028 embodied-AI plan targeting about 50 core technology breakthroughs and 20 robot parts and machines",
+    "summary": "The plan (Lu Ke Zi [2026] No. 146) is dated Nov 27, signed by the provincial science department and 17 other provincial bodies with the provincial government's approval, and was published on Dec 7. By 2028 it aims for about 50 core technology breakthroughs in robot models, chips and algorithms, more than 20 core components and whole machines, more than 20 innovation platforms, 30 or more new senior researchers and more than 10 showcase deployments. It names no funding amount; it points to industry and venture funds and Shandong's \"Lu Ke\" science-finance products (loans, guarantees, insurance and investment).",
+    "category": "Policy",
+    "source": "Shandong Provincial Department of Science and Technology",
+    "source_type": "Government",
+    "source_url": "http://kjt.shandong.gov.cn/art/2026/12/7/art_103585_10338250.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "china",
+      "provincial-plan",
+      "embodied-ai",
+      "shandong"
+    ],
+    "sources": [
+      {
+        "url": "http://kjt.shandong.gov.cn/art/2026/12/7/art_103585_10338250.html",
+        "label": "Shandong science department notice (Chinese)"
+      },
+      {
+        "url": "http://stock.stockstar.com/IG2026120900023014.shtml",
+        "label": "Securities Times report (Chinese)"
       }
     ]
   },
