@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-10",
+  "note": "Local scraper run (news --days=4, policy --days=10): 27 news and 1 policy candidates; 6 rewritten as curated records, rest dropped. Open auto/news PR #347 carries the same candidate ids.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "hn-50834861",
+      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+      "source_url": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
+      "date": "2026-12-10",
+      "curated_as": "norinco-humanoid-soldier-zhuhai-2026-12"
+    },
+    {
+      "id": "hn-50835289",
+      "title": "Black Forest Labs Acquires Swiss Robotics Startup Mimic",
+      "source_url": "https://www.startup.eu/blog/post/black-forest-labs-acquires-mimic",
+      "date": "2026-12-10",
+      "curated_as": "bfl-acquires-mimic-robotics-2026-12"
+    },
+    {
+      "id": "rss-horizon-robotics-releases-hwm-54",
+      "title": "Horizon Robotics Releases HWM-0 Embodied World Model Trained on Over 107,000 Hours",
+      "source_url": "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+      "date": "2026-12-10",
+      "curated_as": "horizon-robotics-hwm-0-2026-12"
+    },
+    {
+      "id": "rss-galbot-unveils-astrabrain-embo-533",
+      "title": "Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoid",
+      "source_url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+      "date": "2026-12-10",
+      "curated_as": "galbot-astrabrain-2026-12"
+    },
+    {
+      "id": "rss-reflection-robotics-new-model-849",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "date": "2026-12-09",
+      "curated_as": "reflection-robotics-rm-1-2026-12"
+    },
+    {
+      "id": "rss-world-mechanics-launches-with-309",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09",
+      "curated_as": "world-mechanics-pre-seed-2026-12"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "fedreg-news-2026-25027",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "date": "2026-12-10",
+      "reason": "EAR country-group change for Syria; no robotics content"
+    },
+    {
+      "id": "hn-50830534",
+      "title": "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
+      "source_url": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50822096",
+      "title": "Tank Museum now closed as water pours in from 264 separate leaks",
+      "source_url": "https://www.forcesnews.com/technology/land-vehicles/tank-museum-now-closed-until-further-notice-water-pours-264-separate-leaks",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50822389",
+      "title": "AI delivery robots with guns shoot a door-blocking protester in simulations",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
+      "date": "2026-12-09",
+      "reason": "Simulation study on armed delivery robots (Tom's Hardware), no real deployment"
+    },
+    {
+      "id": "hn-50822866",
+      "title": "Show HN: Regex for Trees (Quarb)",
+      "source_url": "https://quarb.org/articles/regex-for-trees.html",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50823354",
+      "title": "Rivian D2 Robotaxi",
+      "source_url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+      "date": "2026-12-09",
+      "reason": "Robotaxi vehicle (Rivian D2), outside the site robotics scope"
+    },
+    {
+      "id": "hn-50823728",
+      "title": "Weight-Space Programming shows promise for recursive vision improvement",
+      "source_url": "https://labs.roboflow.com/blog/weight-space-programming/",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50824939",
+      "title": "Self-powered membrane-driven tensegrity robot built from edible materials",
+      "source_url": "https://www.nature.com/articles/s41467-026-79994-5",
+      "date": "2026-12-09",
+      "reason": "Academic paper on edible tensegrity robot; not on thesis"
+    },
+    {
+      "id": "hn-50826157",
+      "title": "Show HN: Extry, independent newsletters, blogs and webcomics sorted by topic",
+      "source_url": "https://extry.ai",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50826493",
+      "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
+      "source_url": "https://github.com/anthropics/claude-code/issues/114233",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50826607",
+      "title": "Kepler, a desktop workbench for robot learning",
+      "source_url": "https://kyroslabs.tech",
+      "date": "2026-12-09",
+      "reason": "Show HN product page for a desktop robot-learning workbench, no news"
+    },
+    {
+      "id": "hn-50827139",
+      "title": "The Root Cause of the Banach-Tarski Paradox",
+      "source_url": "https://jamesrmeyer.com/infinite/banach-tarski-hausdorff-paradox",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50827568",
+      "title": "Show HN: Causal Analysis based on System Theory (akin to root cause analysis)",
+      "source_url": "https://causal-analysis-based-on-system-theory.github.io/en-001/",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50827916",
+      "title": "Lean Game Server",
+      "source_url": "https://adam.math.hhu.de/g/hhu-adam/robo",
+      "date": "2026-12-09",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50831338",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "source_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "date": "2026-12-10",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    },
+    {
+      "id": "hn-50833230",
+      "title": "AMD Acquires Robotics Simulation Startup Robotec.ai to Expand Physical AI Stack",
+      "source_url": "https://techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack/",
+      "date": "2026-12-10",
+      "reason": "Already tracked: AMD buys Robotec.ai (curated 2026-12-08)"
+    },
+    {
+      "id": "hn-50833669",
+      "title": "Show HN: Isaac SIM game for learning robot policy",
+      "source_url": "https://isaacquadron.dev",
+      "date": "2026-12-10",
+      "reason": "Show HN hobby simulator game"
+    },
+    {
+      "id": "rss-solving-the-last-centimeter-of-83",
+      "title": "Solving the \"Last Centimeter\" of Embodied AI: Why Hyperhands Is Betting on Pin-Free Tendon-Driven Hands",
+      "source_url": "https://pandaily.com/hyperhands-pin-free-tendon-driven-hands-last-centimeter-embodied-ai",
+      "date": "2026-12-09",
+      "reason": "Company profile (Hyperhands) with no funding, order or shipment figure"
+    },
+    {
+      "id": "rss-a-surgeon-s-take-on-j-j-s-mona-515",
+      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+      "source_url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "date": "2026-12-09",
+      "reason": "Interview/opinion on J&J Monarch, launch already tracked 2026-12-03"
+    },
+    {
+      "id": "rss-inside-neuralink-s-brain-contr-598",
+      "title": "Inside Neuralink’s brain-controlled robot arm",
+      "source_url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+      "date": "2026-12-09",
+      "reason": "Feature on a medical BCI arm demo; not US-China robotics news"
+    },
+    {
+      "id": "rss-arlog-turns-autostore-ports-in-236",
+      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+      "source_url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "date": "2026-12-09",
+      "reason": "Single warehouse integrator product note, no scale figures"
+    },
+    {
+      "id": "fedreg-2026-25027",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "source_url": "",
+      "date": "",
+      "reason": "Hacker News keyword match (human*/robot*/root typo tolerance); not robotics news"
+    }
+  ]
+}

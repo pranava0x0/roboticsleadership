@@ -1,5 +1,237 @@
 [
   {
+    "id": "bfl-acquires-mimic-robotics-2026-12",
+    "date": "2026-12-10",
+    "title": "Black Forest Labs, the German maker of the FLUX image and video models, buys Zurich robot-learning startup mimic and forms a robotics division",
+    "summary": "mimic's team of more than 60 becomes Black Forest Labs Robotics. The division will sell complete robot systems to manufacturers and offer FLUX world-action models to robot makers through open weights, an API and closed enterprise models. The two companies already ran FLUX-mimic on robots tested and deployed at Audi. Black Forest Labs did not disclose the price; a robotics commentator on X called it a nine-figure deal. Zurich becomes the company's third hub after Freiburg and San Francisco, taking headcount past 175.",
+    "category": "Funding",
+    "source": "Black Forest Labs",
+    "source_type": "Company",
+    "source_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "acquisition",
+      "europe",
+      "world-models",
+      "manufacturing",
+      "dexterous-hands"
+    ],
+    "sources": [
+      {
+        "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+        "label": "Black Forest Labs announcement"
+      },
+      {
+        "url": "https://www.startup.eu/blog/post/black-forest-labs-acquires-mimic",
+        "label": "Startup.eu"
+      }
+    ]
+  },
+  {
+    "id": "norinco-humanoid-soldier-zhuhai-2026-12",
+    "date": "2026-12-09",
+    "title": "Norinco shows an armoured humanoid soldier at China's Zhuhai air show; its own staff say it is some way from the battlefield",
+    "summary": "The state-backed arms maker's prototype saluted and belly-crawled at Airshow China, which opened Dec 7. A Norinco representative gave no deployment date, and China has set no public targets for combat humanoids. A Jamestown Foundation analyst told Reuters that PLA researchers project five to ten years for limited combat-support roles, and that many Chinese robot makers and PLA institutes still rely on Nvidia's Jetson modules. A CSET researcher said the robots are most likely remote-controlled or semi-autonomous.",
+    "category": "Geopolitics",
+    "source": "Reuters (via VnExpress)",
+    "source_type": "News",
+    "source_url": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "defense",
+      "humanoid",
+      "norinco",
+      "airshow",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
+        "label": "Reuters"
+      },
+      {
+        "url": "https://e.vnexpress.net/news/world/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away-5154573.html",
+        "label": "Reuters text on VnExpress"
+      },
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+        "label": "The Guardian"
+      }
+    ]
+  },
+  {
+    "id": "reflection-robotics-rm-1-2026-12",
+    "date": "2026-12-09",
+    "title": "Reflection Robotics, founded by former Nvidia manipulation researchers, shows RM-1, a model meant to teach existing factory arms precise assembly from one demonstration",
+    "summary": "The startup raised a $12 million seed in July, co-led by Cota Capital and Fusion Fund, and stayed quiet until now. RM-1 is trained on tens of thousands of hours of video and uses a camera the company designed for the arm, which it says gives sub-millimetre precision for jobs such as driving screws. Reflection says it works with several large manufacturers and is building for the arms they already own rather than its own robot. Its founders argue that real-world data beats simulation for this work; the 2-failures-in-883-steps figure circulating on X is the company's own tally.",
+    "category": "Research",
+    "source": "TechCrunch",
+    "source_type": "News",
+    "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "foundation-model",
+      "manufacturing",
+      "startup",
+      "seed",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+        "label": "TechCrunch"
+      }
+    ]
+  },
+  {
+    "id": "latentworlds-seed-2026-12",
+    "date": "2026-12-09",
+    "title": "Zurich's LatentWorlds raises a $31M seed led by Northzone for software that stores and moves robot training data",
+    "summary": "DST Global, DCG and Forward One joined, along with the founders of Datadog, Supercell and Zalando. The platform covers data collection from robots and sensors, dataset building, training and evaluation, with its own data format and transfer protocol. LatentWorlds was founded in 2025 by Cristian Meo and Alejandro Daniel Noel and plans a San Francisco office in 2027. Northzone was also an early investor in Black Forest Labs, which bought mimic robotics the next day.",
+    "category": "Funding",
+    "source": "LatentWorlds (Business Wire)",
+    "source_type": "Company",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/latentworlds-raises-31m-seed-build-140000260.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "foundation-models"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "seed",
+      "robot-data",
+      "europe"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/latentworlds-raises-31m-seed-build-140000260.html",
+        "label": "LatentWorlds release (Business Wire)"
+      },
+      {
+        "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
+        "label": "Forbes"
+      }
+    ]
+  },
+  {
+    "id": "world-mechanics-pre-seed-2026-12",
+    "date": "2026-12-09",
+    "title": "World Mechanics raises a $30M pre-seed led by a16z to read the internals of AI models that control robots",
+    "summary": "The San Francisco company was founded this year by Sonia Joseph (formerly Meta AI), Constantin Venhoff (Meta and Anthropic stints during his PhD) and Ananya Kachru. Radical Ventures and Laude Ventures also invested. It applies interpretability research, so far mostly done on language models, to physical AI, and is building debugging and verification tools with design partners in security, healthcare and aerospace. One stated focus is surgical robots, such as checking whether a model still represents an artery the camera can no longer see.",
+    "category": "Funding",
+    "source": "TechCrunch",
+    "source_type": "News",
+    "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "pre-seed",
+      "interpretability",
+      "safety",
+      "a16z",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "label": "TechCrunch"
+      }
+    ]
+  },
+  {
+    "id": "galbot-astrabrain-2026-12",
+    "date": "2026-12-09",
+    "title": "Galbot unveils its AstraBrain model stack and a new full-size humanoid, and says its retail kiosks run at more than 230 sites",
+    "summary": "At its Beijing conference the company named a world-action model (WAM 0.5), a real-robot reinforcement-learning method it says cuts tuning of complex motions from weeks to under ten minutes, and a pen-spinning dexterous hand. Galbot says its retail capsule network covers more than 230 sites in 60 Chinese cities and its industrial robots have logged one million hours of autonomous work. The new humanoid was shown without a name, specifications or production date. All operating figures are the company's own.",
+    "category": "Competitive",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+    "companies": [
+      "galbot"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "humanoid",
+      "foundation-model",
+      "retail",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "horizon-robotics-hwm-0-2026-12",
+    "date": "2026-12-09",
+    "title": "Horizon Robotics releases HWM-0, a robot world model trained on 107,000 hours of data, most of it human first-person video",
+    "summary": "The data mix is about 98,000 hours of human egocentric video, 7,000 hours from 15 kinds of real robot and 2,200 hours of simulation, plus about 120 million vision-language question-and-answer pairs. The action branch issues commands from predicted features without rendering a full future video. Horizon reports leading scores on eight simulation benchmarks and an average 75.75% progress score on eight DROID real-robot tasks; all of these are the company's own evaluations.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "world-model",
+      "foundation-model",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
     "id": "hfac-robotics-hearing-chan-testimony-2026-12",
     "date": "2026-12-09",
     "title": "Brookings's Kyle Chan asks the House robotics hearing to consider incentives for robot deployment and support for allied parts makers, and to cut Chinese suppliers gradually",
