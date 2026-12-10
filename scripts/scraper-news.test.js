@@ -34,6 +34,8 @@ eq(hnTitleMatches("Claude can't open Amazon, and Amazon's robots.txt disallows C
 eq(hnTitleMatches('Sir Demis Hassabis – Is Humanity Ready for the AI Revolution?', HN), false, 'HN drops humanity');
 eq(hnTitleMatches('Rivian D2 Robotaxi', HN), false, 'HN drops robotaxi (word continues past the keyword)');
 eq(hnTitleMatches('Tank Museum now closed as water pours in from 264 separate leaks', HN), false, 'HN drops a title with no keyword');
+eq(hnTitleMatches('AMD expands its Physical AI stack', HN), true, 'HN matches a two-word keyword');
+eq(hnTitleMatches('Warehouse automations at scale', HN), true, 'HN keeps a plural of automation');
 eq(hnTitleMatches('Anything', []), false, 'HN with no keywords keeps nothing');
 
 // The exact record that triggered the bug.
