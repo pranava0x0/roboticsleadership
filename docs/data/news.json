@@ -1,5 +1,267 @@
 [
   {
+    "id": "bfl-acquires-mimic-robotics-2026-12",
+    "date": "2026-12-10",
+    "title": "Black Forest Labs, the German maker of the FLUX image and video models, buys Zurich robot-learning startup mimic and forms a robotics division",
+    "summary": "mimic's team of more than 60 becomes Black Forest Labs Robotics. The division will sell complete robot systems to manufacturers and offer FLUX world-action models to robot makers through open weights, an API and closed enterprise models. The two companies already ran FLUX-mimic on robots tested and deployed at Audi. Black Forest Labs did not disclose the price; a robotics commentator on X called it a nine-figure deal. Zurich becomes the company's third hub after Freiburg and San Francisco, taking headcount past 175.",
+    "category": "Funding",
+    "source": "Black Forest Labs",
+    "source_type": "Company",
+    "source_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "acquisition",
+      "europe",
+      "world-models",
+      "manufacturing",
+      "dexterous-hands"
+    ],
+    "sources": [
+      {
+        "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+        "label": "Black Forest Labs announcement"
+      },
+      {
+        "url": "https://www.startup.eu/blog/post/black-forest-labs-acquires-mimic",
+        "label": "Startup.eu"
+      },
+      {
+        "url": "https://x.com/lukas_m_ziegler/status/2130943099979628725",
+        "label": "Lukas Ziegler on X (\"nine-figure deal\")"
+      }
+    ]
+  },
+  {
+    "id": "reflection-robotics-rm-1-2026-12",
+    "date": "2026-12-09",
+    "title": "Reflection Robotics, founded by former Nvidia manipulation researchers, shows RM-1, a model meant to teach existing factory arms precise assembly from one demonstration",
+    "summary": "The startup raised a $12 million seed in July, co-led by Cota Capital and Fusion Fund, and stayed quiet until now. RM-1 is trained on tens of thousands of hours of video and uses a camera the company designed for the arm, which it says gives sub-millimetre precision for jobs such as driving screws. Reflection says it works with several large manufacturers and is building for the arms they already own rather than its own robot. Its founders argue that real-world data beats simulation for this work; the 2-failures-in-883-steps figure circulating on X is the company's own tally.",
+    "category": "Research",
+    "source": "TechCrunch",
+    "source_type": "News",
+    "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "foundation-model",
+      "manufacturing",
+      "startup",
+      "seed",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+        "label": "TechCrunch"
+      }
+    ]
+  },
+  {
+    "id": "latentworlds-seed-2026-12",
+    "date": "2026-12-09",
+    "title": "Zurich's LatentWorlds raises a $31M seed led by Northzone for software that stores and moves robot training data",
+    "summary": "DST Global, DCG and Forward One joined, along with the founders of Datadog, Supercell and Zalando. The platform covers data collection from robots and sensors, dataset building, training and evaluation, with its own data format and transfer protocol. LatentWorlds was founded in 2025 by Cristian Meo and Alejandro Daniel Noel and plans a San Francisco office in 2027. Northzone was also an early investor in Black Forest Labs, which bought mimic robotics the next day.",
+    "category": "Funding",
+    "source": "LatentWorlds (Business Wire)",
+    "source_type": "Company",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/latentworlds-raises-31m-seed-build-140000260.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "foundation-models"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "seed",
+      "robot-data",
+      "europe"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/latentworlds-raises-31m-seed-build-140000260.html",
+        "label": "LatentWorlds release (Business Wire)"
+      },
+      {
+        "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
+        "label": "Forbes"
+      }
+    ]
+  },
+  {
+    "id": "slip-robotics-series-c-2026-12",
+    "date": "2026-12-09",
+    "title": "Slip Robotics, which makes robots that load and unload truck trailers, raises a $60M Series C led by Event Horizon Capital",
+    "summary": "The Atlanta company says the money goes to production and sales of its dock-loading robots, which it says load a trailer in about five minutes. Its total raised reaches $105 million; the previous round was a $28 million Series B led by DCVC in December 2024. Axios reported the round first; its page is paywalled, and these figures come from a write-up of the company's release.",
+    "category": "Funding",
+    "source": "Axios Pro",
+    "source_type": "News",
+    "source_url": "https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "series-c",
+      "logistics",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots",
+        "label": "Axios Pro (paywalled)"
+      },
+      {
+        "url": "https://wisevoter.com/world/us/ga/atlanta/2026/12/10/slip-robotics-raises-60-million-series-c",
+        "label": "Wisevoter"
+      }
+    ]
+  },
+  {
+    "id": "world-mechanics-pre-seed-2026-12",
+    "date": "2026-12-09",
+    "title": "World Mechanics raises a $30M pre-seed led by a16z to read the internals of AI models that control robots",
+    "summary": "The San Francisco company was founded this year by Sonia Joseph (formerly Meta AI), Constantin Venhoff (Meta and Anthropic stints during his PhD) and Ananya Kachru. Radical Ventures and Laude Ventures also invested. It applies interpretability research, so far mostly done on language models, to physical AI, and is building debugging and verification tools with design partners in security, healthcare and aerospace. One stated focus is surgical robots, such as checking whether a model still represents an artery the camera can no longer see.",
+    "category": "Funding",
+    "source": "TechCrunch",
+    "source_type": "News",
+    "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "pre-seed",
+      "interpretability",
+      "safety",
+      "a16z",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "label": "TechCrunch"
+      }
+    ]
+  },
+  {
+    "id": "geekplus-gino-1-batch-shipments-2026-12",
+    "date": "2026-12-09",
+    "title": "Geekplus says its Gino 1 humanoid is in batch shipments to customers' working warehouses, under five months after its debut",
+    "summary": "The Hong Kong-listed warehouse robot maker unveiled Gino 1 at the World Artificial Intelligence Conference in July. Its release gives no unit count, price or customer names, and does not define \"batch\". The robots are part of a round-the-clock warehouse automation plan the company announced in November.",
+    "category": "Deployment",
+    "source": "Geekplus (ACCESS Newswire)",
+    "source_type": "Company",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/geekplus-gino-1-humanoid-robot-093000824.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "humanoid",
+      "logistics",
+      "warehouse",
+      "china",
+      "hkex"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/geekplus-gino-1-humanoid-robot-093000824.html",
+        "label": "Geekplus release"
+      }
+    ]
+  },
+  {
+    "id": "galbot-astrabrain-2026-12",
+    "date": "2026-12-09",
+    "title": "Galbot unveils its AstraBrain model stack and a new full-size humanoid, and says its retail kiosks run at more than 230 sites",
+    "summary": "At its Beijing conference the company named a world-action model (WAM 0.5), a real-robot reinforcement-learning method it says cuts tuning of complex motions from weeks to under ten minutes, and a pen-spinning dexterous hand. Galbot says its retail capsule network covers more than 230 sites in 60 Chinese cities and its industrial robots have logged one million hours of autonomous work. The new humanoid was shown without a name, specifications or production date. All operating figures are the company's own.",
+    "category": "Competitive",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+    "companies": [
+      "galbot"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "humanoid",
+      "foundation-model",
+      "retail",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "horizon-robotics-hwm-0-2026-12",
+    "date": "2026-12-09",
+    "title": "Horizon Robotics releases HWM-0, a robot world model trained on 107,000 hours of data, most of it human first-person video",
+    "summary": "The data mix is about 98,000 hours of human egocentric video, 7,000 hours from 15 kinds of real robot and 2,200 hours of simulation, plus about 120 million vision-language question-and-answer pairs. The action branch issues commands from predicted features without rendering a full future video. Horizon reports leading scores on eight simulation benchmarks and an average 75.75% progress score on eight DROID real-robot tasks; all of these are the company's own evaluations.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "world-model",
+      "foundation-model",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
     "id": "hfac-robotics-hearing-chan-testimony-2026-12",
     "date": "2026-12-09",
     "title": "Brookings's Kyle Chan asks the House robotics hearing to consider incentives for robot deployment and support for allied parts makers, and to cut Chinese suppliers gradually",
@@ -35,6 +297,67 @@
       {
         "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627",
         "label": "House Committee Repository: hearing page"
+      }
+    ]
+  },
+  {
+    "id": "medra-bms-lab-robots-2026-12",
+    "date": "2026-12-08",
+    "title": "Bristol Myers Squibb will use Medra's lab robots for protein production and analysis",
+    "summary": "Medra, a San Francisco company founded in 2022, sells automated lab systems run by AI models, which it calls a physical AI scientist. The release covers protein expression, purification and analytics, and discloses no contract value or number of systems. Medra says this is its latest deal with a large drugmaker.",
+    "category": "Deployment",
+    "source": "Medra (company release)",
+    "source_type": "Company",
+    "source_url": "https://finance.yahoo.com/healthcare/articles/medra-announces-collaboration-bristol-myers-153000404.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "lab-automation",
+      "pharma",
+      "deployment",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/healthcare/articles/medra-announces-collaboration-bristol-myers-153000404.html",
+        "label": "Medra release"
+      }
+    ]
+  },
+  {
+    "id": "robosense-q3-robotics-lidar-2026-12",
+    "date": "2026-12-08",
+    "title": "RoboSense sold about 427,800 lidar units for robots and other non-car uses in the first nine months, up 423% on a year earlier",
+    "summary": "Third-quarter revenue was RMB 672.7 million, up 65.2%. Car-assistance lidar sales were about 866,900 units over the same nine months. The Shenzhen company says it has entered the supply chains of several leading AI companies and humanoid makers, without naming them.",
+    "category": "Supply Chain",
+    "source": "RoboSense (PR Newswire)",
+    "source_type": "Company",
+    "source_url": "https://en.antaranews.com/news/448443/robosense-reports-third-quarter-2026-unaudited-financial-results",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "lidar",
+      "earnings",
+      "components",
+      "china",
+      "hkex"
+    ],
+    "sources": [
+      {
+        "url": "https://en.antaranews.com/news/448443/robosense-reports-third-quarter-2026-unaudited-financial-results",
+        "label": "RoboSense Q3 release"
       }
     ]
   },
@@ -310,6 +633,35 @@
     ]
   },
   {
+    "id": "rokae-a-share-tutoring-filing-2026-12",
+    "date": "2026-12-07",
+    "title": "ROKAE registers for A-share listing tutoring in Shandong, the formal first step toward the second listing it announced in November",
+    "summary": "Guosen Securities is the tutor. The Hong Kong-listed arm maker reported first-half revenue of RMB 415 million, up 136%, and more than 13,000 robots sold, about 5,600 of them for embodied-AI use. It had registered for A-share tutoring once before, in December 2024, and withdrew in September 2025 before listing in Hong Kong. The details come from a Chinese tech outlet's report of the filing, not from the regulator's record.",
+    "category": "Funding",
+    "source": "Zhidongxi (via Tencent News)",
+    "source_type": "News",
+    "source_url": "https://news.qq.com/rain/a/20261208A08T3900",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "ipo",
+      "a-share",
+      "industrial-robots",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261208A08T3900",
+        "label": "Zhidongxi report (Tencent News)"
+      }
+    ]
+  },
+  {
     "id": "shandong-embodied-ai-plan-2026-12",
     "date": "2026-12-07",
     "title": "Shandong issues a 2026-2028 embodied-AI plan targeting about 50 core technology breakthroughs and 20 robot parts and machines",
@@ -531,7 +883,7 @@
     "id": "norinco-robot-soldier-zhuhai-display-2026-12",
     "date": "2026-12-07",
     "title": "Norinco shows its humanoid \"robot soldier\" prototype in public at Airshow China and says it could be deployable in two to three years",
-    "summary": "The prototype, 170 cm tall and 70 kg per Chinese media, crawled and set down an object in front of visitors on the show's opening day in Zhuhai; a handler steadied its torso when it drifted off course. China North Industries Group says it is meant for reconnaissance, ordnance disposal and obstacle removal alongside armed quadruped \"robot wolves\". The deployment timeline is the maker's claim. The robot was first shown in CCTV footage on Dec 2.",
+    "summary": "The prototype, 170 cm tall and 70 kg per Chinese media, crawled and set down an object in front of visitors on the show's opening day in Zhuhai; a handler steadied its torso when it drifted off course. China North Industries Group says it is meant for reconnaissance, ordnance disposal and obstacle removal alongside armed quadruped \"robot wolves\". The deployment timeline is the maker's claim. The robot was first shown in CCTV footage on Dec 2. Reuters, reporting from the show on Dec 9, quoted a Norinco representative who gave no deployment date, and a Jamestown Foundation analyst who said PLA researchers project five to ten years for limited combat-support roles.",
     "category": "Geopolitics",
     "source": "Bangkok Post (Kyodo)",
     "source_type": "News",
@@ -559,6 +911,14 @@
       {
         "url": "https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/",
         "label": "Chosun Ilbo"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
+        "label": "Reuters"
+      },
+      {
+        "url": "https://e.vnexpress.net/news/world/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away-5154573.html",
+        "label": "Reuters text on VnExpress"
       }
     ]
   },
