@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Regression tests for scraper-news.js helpers.
 // Run: node scripts/scraper-news.test.js
-import { decodeEntities, isRecent, matchesKeywords, makeId } from './scraper-news.js';
+import { decodeEntities, isRecent, matchesKeywords, makeId, hnTitleMatches } from './scraper-news.js';
 import { droppedKeys } from './dropped.js';
 import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -23,6 +23,20 @@ eq(matchesKeywords('Unrelated smartphone launch', PANDAILY), false, 'keyword fil
 eq(matchesKeywords('Loongson ports ROS 2 to its chip on a self-built ROBOT car', PANDAILY), true, 'keyword filter is case-insensitive');
 eq(matchesKeywords('anything at all', []), true, 'empty keyword list keeps everything');
 eq(matchesKeywords('anything at all', undefined), true, 'missing keyword list keeps everything');
+
+// Hacker News titles: word-start match plus plural/-ic/-ics only (2026-12-10).
+// Cases are titles from the 2026-12-10 scrape (data/research/refresh-2026-12-10-dropped.json).
+const HN = ['robot', 'robotics', 'humanoid', 'automation', 'physical ai'];
+eq(hnTitleMatches('Black Forest Labs Acquires Swiss Robotics Startup Mimic', HN), true, 'HN keeps a robotics headline');
+eq(hnTitleMatches('Humanoid robot soldier wows China air show', HN), true, 'HN keeps a humanoid headline');
+eq(hnTitleMatches('AI delivery robots with guns shoot a protester in simulations', HN), true, 'HN keeps a plural');
+eq(hnTitleMatches("Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents", HN), false, 'HN drops robots.txt');
+eq(hnTitleMatches('Sir Demis Hassabis – Is Humanity Ready for the AI Revolution?', HN), false, 'HN drops humanity');
+eq(hnTitleMatches('Rivian D2 Robotaxi', HN), false, 'HN drops robotaxi (word continues past the keyword)');
+eq(hnTitleMatches('Tank Museum now closed as water pours in from 264 separate leaks', HN), false, 'HN drops a title with no keyword');
+eq(hnTitleMatches('AMD expands its Physical AI stack', HN), true, 'HN matches a two-word keyword');
+eq(hnTitleMatches('Warehouse automations at scale', HN), true, 'HN keeps a plural of automation');
+eq(hnTitleMatches('Anything', []), false, 'HN with no keywords keeps nothing');
 
 // The exact record that triggered the bug.
 eq(
