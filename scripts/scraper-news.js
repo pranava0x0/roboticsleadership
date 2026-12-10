@@ -105,6 +105,19 @@ export function matchesKeywords(text, keywords) {
   return keywords.some((k) => t.includes(String(k).toLowerCase()));
 }
 
+// Hacker News titles need a stricter test than the trade feeds: Algolia's
+// typo tolerance and substring hits let "root", "humanities" and "robots.txt"
+// through, and 267 of 581 HN records were off-topic (issues.md 2026-11-15).
+// A keyword must start a word and may only take a plural or -ic/-ics ending,
+// so "robot" keeps "robots" and "robotics" but not "robotaxi".
+export function hnTitleMatches(title, keywords) {
+  const t = String(title || '').toLowerCase().replace(/robots\.txt/g, ' ');
+  return (keywords || []).some((k) => {
+    const esc = String(k).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`\\b${esc}(s|ic|ics)?\\b`).test(t);
+  });
+}
+
 async function handleRss(source, news, existingUrls, cutoff, today) {
   console.log(`Fetching RSS from ${source.url}...`);
   const res = await fetch(source.url, {
@@ -256,7 +269,7 @@ async function handleHackerNews(source, news, existingUrls, cutoff, today) {
   const seenIds = new Set();
 
   for (const q of queries) {
-    const url = `https://hn.algolia.com/api/v1/search_by_date?query=${encodeURIComponent(q)}&tags=story&numericFilters=created_at_i%3E${cutoffTs}&hitsPerPage=30`;
+    const url = `https://hn.algolia.com/api/v1/search_by_date?query=${encodeURIComponent(q)}&tags=story&numericFilters=created_at_i%3E${cutoffTs}&hitsPerPage=30&typoTolerance=false`;
     console.log(`Fetching HN from query="${q}"...`);
     let res;
     try {
@@ -275,6 +288,7 @@ async function handleHackerNews(source, news, existingUrls, cutoff, today) {
       seenIds.add(hit.objectID);
 
       const title = decodeEntities((hit.title || '').trim());
+      if (!hnTitleMatches(title, keywords)) continue;
       const summary = decodeEntities((hit.story_text || title).replace(/<[^>]*>/g, '').substring(0, 200));
       const dateStr = toDateStr(new Date(hit.created_at_i * 1000).toISOString());
       const postUrl = hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`;
