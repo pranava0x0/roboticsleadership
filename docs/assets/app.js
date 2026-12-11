@@ -1114,6 +1114,24 @@
     }
   }
 
+  // A company or policy detail sheet lists the stories tagged with it, which needs
+  // about 370 records' id, date, title, category and tags, not the whole archive
+  // (~23 KB gzip against ~300 KB). The bake derives data/news-links.json (gitignored)
+  // with this function; loadNewsLinks() falls back to the full file (added 2026-12-11).
+  function newsLinksPayload(news) {
+    return {
+      records: (news || []).filter((n) => (n.companies || []).length || (n.policies || []).length)
+        .map((n) => ({ id: n.id, date: n.date, title: n.title, category: n.category, companies: n.companies || [], policies: n.policies || [] })),
+    };
+  }
+  async function loadNewsLinks() {
+    try {
+      return (await loadData('news-links')).records;
+    } catch (err) {
+      return newsLinksPayload(await loadData('news')).records;
+    }
+  }
+
   // The install-gap chart needs supply_chain.production_trend (~3 KB), not the whole
   // supply_chain.json (~30 KB gzip). The bake derives data/install-trend.json
   // (gitignored) with this function; loadInstallTrend() falls back to the full file.
@@ -1929,6 +1947,8 @@
     latestNews,
     newsRecentPayload,
     loadNewsRecent,
+    newsLinksPayload,
+    loadNewsLinks,
     installTrendPayload,
     loadInstallTrend,
     frontSummaryPayload,

@@ -325,7 +325,7 @@
       // Push focus into URL for shareability
       RT.writeQuery({ focus: id });
       RT.openDetail(detailHTML(c));
-      /* on demand */ RT.loadData('news').then((news) => {
+      /* on demand */ RT.loadNewsLinks().then((news) => {
         const box = document.getElementById('detail-news');
         if (box && box.dataset.company === c.id) box.innerHTML = relatedNewsHTML(c, news);
       }).catch(() => {

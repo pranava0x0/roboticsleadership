@@ -26,6 +26,8 @@ const BUDGET_GZ_KB = 260;
 // mountCommissionNote is left out: it fetches only when the reader opens the section.
 const HELPER_FETCHES = { loadAll: ['companies', 'policies', 'news', 'themes'], loadNewsRecent: ['news-recent'], loadInstallTrend: ['install-trend'], loadFrontSummary: ['front-summary'] };
 
+const ON_DEMAND_HELPERS = { loadNewsLinks: ['news-links'] };
+
 const gz = (buf) => zlib.gzipSync(buf, { level: 9 }).length;
 const read = (p) => fs.readFileSync(p);
 const kb = (n) => (n / 1024).toFixed(1);
@@ -65,6 +67,10 @@ for (const p of pages) {
   for (const m of fetchable.matchAll(/data\/[a-z0-9_-]+\.json/g)) local.add(m[0]);
   for (const m of fetchable.matchAll(/(\/\* on demand \*\/\s*)?RT\.loadData\(['"]([a-z0-9_-]+)['"]\)/g)) {
     (m[1] ? onDemand : local).add(`data/${m[2]}.json`);
+  }
+  // Helpers that fetch only after a reader acts, marked the same way.
+  for (const [helper, names] of Object.entries(ON_DEMAND_HELPERS)) {
+    if (new RegExp(`/\\* on demand \\*/\\s*RT\\.${helper}\\(`).test(fetchable)) names.forEach((n) => onDemand.add(`data/${n}.json`));
   }
   for (const [helper, names] of Object.entries(HELPER_FETCHES)) {
     if (fetchable.includes(`RT.${helper}(`)) names.forEach((n) => local.add(`data/${n}.json`));
@@ -106,6 +112,10 @@ for (const p of pages) {
   let lazyGz = 0;
   for (const rel of onDemand) {
     const f = path.join(DOCS, rel);
+    if (rel === 'data/news-links.json' && !fs.existsSync(f)) {
+      lazyGz += gz(Buffer.from(JSON.stringify(loadRT().newsLinksPayload(JSON.parse(read(path.join(DOCS, 'data/news.json')))))));
+      continue;
+    }
     if (fs.existsSync(f)) lazyGz += gz(read(f));
   }
 
