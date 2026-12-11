@@ -108,7 +108,7 @@ test('front page loads the trimmed news payload, never the whole archive', () =>
   assert(!/loadData\('us_china'\)|href="data\/us_china\.json"/.test(index), 'index.html fetches all of us_china.json for the edge board');
 });
 
-test('companies and policies paint without the news archive; news.json loads only when a detail sheet opens (2026-11-15, B1)', () => {
+test('companies and policies paint without the news archive; tagged news loads only when a detail sheet opens (2026-11-15, B1; news-links 2026-12-11)', () => {
   // Both pages awaited news.json (~220 KB gzip) before painting any row, only
   // to show a detail sheet's related-news list. First load was 344 / 321 KB gzip.
   for (const page of ['companies', 'policies']) {
@@ -117,8 +117,10 @@ test('companies and policies paint without the news archive; news.json loads onl
     assert(!/await RT\.loadData\(['"]news['"]\)/.test(html), `${page}.html awaits news.json before first paint`);
     assert(!/Promise\.all\(\[[^\]]*loadData\(['"]news['"]\)/.test(html), `${page}.html puts news.json in its first-paint Promise.all`);
     assert(!/href="data\/news\.json"/.test(html), `${page}.html preloads data/news.json`);
-    const lazy = html.indexOf("RT.loadData('news').then");
-    assert(lazy > html.indexOf('RT.openDetail('), `${page}.html no longer fetches news after opening the detail sheet`);
+    // 2026-12-11: the sheet reads data/news-links.json (~23 KB gzip), not the archive (~300 KB).
+    assert(!/RT\.loadData\(['"]news['"]\)/.test(html), `${page}.html fetches the whole news archive for its detail sheet`);
+    const lazy = html.indexOf('/* on demand */ RT.loadNewsLinks().then');
+    assert(lazy > html.indexOf('RT.openDetail('), `${page}.html no longer fetches tagged news after opening the detail sheet`);
     assert(/id="detail-news"/.test(html), `${page}.html detail sheet lost its news slot`);
   }
 });

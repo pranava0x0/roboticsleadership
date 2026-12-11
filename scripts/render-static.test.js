@@ -208,6 +208,12 @@ ok(index.includes('href="companies.html?sort=funding-desc"'), 'baked KPI cards k
     'front page from the trimmed payload matches the front page from the whole archive');
   const onDisk = JSON.parse(readFileSync(resolve(DOCS, 'data/news-recent.json'), 'utf8'));
   eq(onDisk.total, news.length, 'bake wrote docs/data/news-recent.json for the current news.json');
+  // 2026-12-11: detail sheets list tagged stories from news-links.json; it must carry
+  // every tagged record, in the fields the sheets read, and match the bake's file.
+  const links = RT2.newsLinksPayload(news).records;
+  eq(links.length, news.filter((n) => (n.companies || []).length || (n.policies || []).length).length, 'news-links carries every record tagged with a company or policy');
+  eq(Object.keys(links[0]).sort().join(','), 'category,companies,date,id,policies,title', 'news-links records carry the fields the detail sheets read');
+  eq(JSON.parse(readFileSync(resolve(DOCS, 'data/news-links.json'), 'utf8')).records.length, links.length, 'bake wrote docs/data/news-links.json for the current news.json');
   const sc = JSON.parse(readFileSync(resolve(DOCS, 'data/supply_chain.json'), 'utf8'));
   const trend = JSON.parse(readFileSync(resolve(DOCS, 'data/install-trend.json'), 'utf8'));
   eq(JSON.stringify(trend.production_trend), JSON.stringify(sc.production_trend), 'bake wrote docs/data/install-trend.json matching supply_chain.production_trend');

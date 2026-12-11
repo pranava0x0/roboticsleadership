@@ -764,7 +764,7 @@
           <p class="muted" style="font-size:12px;margin-top:8px;">Last updated <span class="tnum">${RT.escapeHTML(RT.formatDate(p.last_updated))}</span></p>
         </div>
       `);
-      /* on demand */ RT.loadData('news').then((news) => {
+      /* on demand */ RT.loadNewsLinks().then((news) => {
         const box = document.getElementById('detail-news');
         if (box && box.dataset.policy === p.id) box.innerHTML = relatedNewsHTML(p, news);
       }).catch(() => {
