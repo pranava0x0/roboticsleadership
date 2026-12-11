@@ -4,6 +4,23 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 
 ---
 
+## ▶ Added 2026-12-11 (scheduled refresh)
+
+- [ ] **(medium) Reframe: U.S. ground-robot money is now coming from defence buyers, not venture rounds.** Dec 10 alone had the Army's $605.7M Carnegie Robotics IDIQ (`carnegie-robotics-army-atvs-605m-2026-12`) and Anduril's Arsenal-2 pick of Path Robotics (`path-robotics-anduril-arsenal-2-2026-12`), on top of HII's $900M welding agreements (Aug) and Overland AI's $360M (Dec 8). Consider a "defence demand" measure on china.html that counts awarded ceilings and obligated orders separately, since an IDIQ ceiling is not money spent.
+- [ ] **(medium) Policy calendar to Jan 10 (sweep, `data/research/refresh-2026-12-11-sweep.md`):** Section 301 excess-capacity comments and hearing requests due Jan 5, hearings from Jan 25; FDA autonomous medical-robot comments Jan 5; drone-component acquisition rule comments Jan 7; U.S.-China truce expires Jan 10 (Trump said Dec 10 it will be extended); China's legged-robot export licensing starts Dec 29. Add `comment_deadline` to any of these policy rows that lack it.
+- [ ] **(medium) Policy idea: the hearing's export-control asks have no tracking row.** Bresnick (CSET) asked whether to control Jetson-class "robot brains" and entity-list PLA-linked robot makers (`hfac-robotics-hearing-members-jetson-2026-12`). If BIS or a bill picks either up, add a policies row; until then it lives in the news record. The next Congress is Democratic-controlled in both chambers, and both members quoted lost reelection, so H.R. 7334's sponsors matter more than the hearing's.
+- [ ] **(low) Check the FCC Covered List page each run.** Robot exemptions arrived about every two weeks since September (19 so far); Carr said Dec 9 more categories are coming. https://www.fcc.gov/supplychain/coveredlist
+- [ ] **(low) Leads not authored 2026-12-11:**
+  - DeepSeek's Unitree IPO memorandum (each prefers the other for robot purchases and model training) and its October seed in Ligewanwu; consider adding to the 12-03 DeepSeek record.
+  - Ti5 Robot: ten automated joint-module lines, one module per 90 s per line (company release, Dec 11); a supply_chain.json actuator row if a second source appears.
+  - AgiBot Genie G2 on a Lingyi iSmart inspection line; Lingyi targets 10,000 humanoid units in 2026 (Gasgoo only).
+  - Quantum Tencore starts building 2,000 TerMIT ground robots in Germany for Ukraine; Poland buys ARX GEREON UGVs; Auterion $150M Series C (drone software). Hold until the drone/UGV scope call is made.
+  - TARS Robotics becomes a joint-stock company (possible IPO step); Microagi talks at $1.1B+ (still talks).
+  - DOE's 30 Industrial Training and Assessment Centers (Dec 9) have no robotics content.
+  - Shenzhen robot exports "up 13-fold" in ten months: headlines only; find the customs table.
+  - Enchanted Tools liquidation bids were due Dec 11; record the outcome.
+- [ ] **(low) Add Carnegie Robotics, Noble Machines and Instinct Robotics to companies.json?** Carnegie now holds a $605.7M Army IDIQ; Noble opened Moby pre-orders with Japanese strategic investors; Instinct is the first U.S. foundry-grinding startup on the site.
+
 ## ▶ Added 2026-12-10 (scheduled refresh)
 
 - [ ] **(medium) Reframe: physical-AI model makers are buying hardware teams.** Black Forest Labs bought mimic (record `bfl-acquires-mimic-robotics-2026-12`) to sell complete factory systems as well as models; AMD bought Robotec.ai and World Labs. Neither US-vs-China framing nor the companies table shows this: consider a "who owns the full stack" note on companies.html, and whether mimic, World Mechanics, LatentWorlds and Reflection belong in companies.json.
