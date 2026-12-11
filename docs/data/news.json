@@ -1,5 +1,220 @@
 [
   {
+    "id": "carnegie-robotics-army-atvs-605m-2026-12",
+    "date": "2026-12-10",
+    "title": "Army awards Pittsburgh's Carnegie Robotics a $605.7M, ten-year contract for its Autonomous Transport Vehicle System",
+    "summary": "The firm-fixed-price IDIQ covers production, refurbishment, continuous software development, spares, test and logistics support through December 2036. One bid was solicited and one received. The ceiling is not money spent: funding is set with each order, and no first order was announced. The notice does not describe the vehicles; Carnegie Robotics was reported in May as the Army's autonomy provider for heavy logistics trucks.",
+    "category": "Deployment",
+    "source": "U.S. Department of War",
+    "source_type": "Government",
+    "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "army",
+      "autonomy",
+      "contract",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+        "label": "DoD contract announcements, Dec. 10"
+      },
+      {
+        "url": "https://news.clearancejobs.com/2026/12/10/army-awards-606m-autonomous-transport-vehicle-contract-to-carnegie-robotics/",
+        "label": "ClearanceJobs"
+      }
+    ]
+  },
+  {
+    "id": "path-robotics-anduril-arsenal-2-2026-12",
+    "date": "2026-12-10",
+    "title": "Anduril picks Path Robotics' welding AI for Arsenal-2, its planned shipyard in Baltimore County, Maryland",
+    "summary": "Path's systems are already at Anduril's Orange County, California protofactory, developing welding processes for submarine structures, and that work is the base for Arsenal-2. Path says its cells weld up to 17 times faster than by hand with first-pass yield above 97% (company figures). The release gives no cell count, contract value or delivery dates. Path has also set up a team to work with NAVSEA on compliance.",
+    "category": "Deployment",
+    "source": "Path Robotics (Business Wire)",
+    "source_type": "Company",
+    "source_url": "https://www.businesswire.com/news/home/20261210057536/en/",
+    "companies": [
+      "path-robotics",
+      "anduril"
+    ],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "shipbuilding",
+      "welding",
+      "defense",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20261210057536/en/",
+        "label": "Business Wire release"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/anduril-selects-path-robotics-physical-140000506.html",
+        "label": "Release text on Yahoo Finance"
+      },
+      {
+        "url": "https://www.workboat.com/path-robotics-technology-selected-for-anduril-shipyard",
+        "label": "WorkBoat"
+      }
+    ]
+  },
+  {
+    "id": "shandong-future-robot-russia-d-round-2026-12",
+    "date": "2026-12-10",
+    "title": "Shandong Future Robot announces a D round a day after Bloomberg reports it sold deep-sea robots to a sanctioned Russian partner",
+    "summary": "Bloomberg reported on Dec. 9 that the Weihai company has sold deep-water work robots, cable-laying robots and a 9-ton seabed rock cutter to St Petersburg's Marine Navigation Systems, which is under U.S. and UK sanctions. Bloomberg found no direct evidence the robots reached Russia's military. The UK sanctioned Shandong Future Robot in February. On Dec. 10 the company announced a D round of several hundred million yuan led by Yankuang Capital, with CSC Financial's investment arm and China Insurance Investment Fund.",
+    "category": "Geopolitics",
+    "source": "Bloomberg (via SOFX); STAR Market Daily (via Eastmoney)",
+    "source_type": "News",
+    "source_url": "https://www.sofx.com/russia-buys-chinese-deep-sea-robots-with-potential-military-uses-report-says/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "defense-procurement"
+    ],
+    "sentiment": "Negative",
+    "confidence": "Medium",
+    "tags": [
+      "sanctions",
+      "russia",
+      "underwater",
+      "funding",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sofx.com/russia-buys-chinese-deep-sea-robots-with-potential-military-uses-report-says/",
+        "label": "SOFX on the Bloomberg report"
+      },
+      {
+        "url": "https://www.yahoo.com/news/world/articles/russia-orders-underwater-cutting-machines-195318452.html",
+        "label": "Yahoo News"
+      },
+      {
+        "url": "https://finance.eastmoney.com/a/202612113953398287.html",
+        "label": "STAR Market Daily via Eastmoney (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "teradyne-sues-dobot-upc-2026-12",
+    "date": "2026-12-10",
+    "title": "Teradyne Robotics, Universal Robots' parent, sues China's Dobot and three European distributors over cobot patents in the EU's Unified Patent Court",
+    "summary": "The suit, in the court's Copenhagen local division, names Shenzhen Dobot, its German subsidiary and distributors Diatom, LW Learningwellsw and Dobotnu. Patent tracker IP verse lists a Nov. 18 filing and two 2007-era Universal Robots patents, one on a programmable robot's user interface and one on a robot joint. Teradyne asserted the same two patents against JAKA's German arm in August. A ruling would cover 17 of the 18 participating EU states; Teradyne says its claim also covers the UK, Spain, Poland and Switzerland. Dobot posted a statement on Dec. 10.",
+    "category": "Competitive",
+    "source": "The Robot Report",
+    "source_type": "News",
+    "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "companies": [
+      "universal-robots",
+      "dobot"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "patents",
+      "litigation",
+      "cobots",
+      "europe",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+        "label": "The Robot Report"
+      }
+    ]
+  },
+  {
+    "id": "logicorigin-angel-hesai-2026-12",
+    "date": "2026-12-10",
+    "title": "LogicOrigin, founded in August by Horizon Robotics' former world-model lead, raises an angel round of more than RMB 100M led by lidar maker Hesai",
+    "summary": "Horizon Robotics, a Sungrow-linked fund and CHCNAV also invested, so the investors come mostly from China's car and electronics supply chain. The Shanghai company writes software, not robots: its models write policy code that guides a robot, trained in a sandbox built from real operation video. It has not released a product. Ventureburn puts RMB 100M at about $15 million.",
+    "category": "Funding",
+    "source": "Zhangtong She (via Sohu)",
+    "source_type": "News",
+    "source_url": "https://www.sohu.com/a/1113296365_546816",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "angel",
+      "china",
+      "world-models"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1113296365_546816",
+        "label": "Zhangtong She via Sohu (Chinese)"
+      },
+      {
+        "url": "https://ventureburn.com/logicorigin-raises-15-million/",
+        "label": "Ventureburn"
+      }
+    ]
+  },
+  {
+    "id": "instinct-robotics-8m-instinctgrind-2026-12",
+    "date": "2026-12-10",
+    "title": "Pittsburgh's Instinct Robotics leaves stealth, reportedly with $8M, and shows a robot cell that grinds castings it has not seen before",
+    "summary": "The company, founded in 2025 by three Carnegie Mellon PhDs and a robotics professor, says InstinctGrind sets up a new part in about 10 minutes without CAD files and runs in four foundries, including Harmony Castings and Duraloy Technologies. The $8M and the investors (Valor Equity Partners, Nebular, Topology, CoFound) come from a Chinese trade report citing the company; no English funding release was found. Throughput figures are company claims.",
+    "category": "Funding",
+    "source": "Instinct Robotics",
+    "source_type": "Company",
+    "source_url": "https://www.instinct-robotics.com/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "seed",
+      "foundries",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.instinct-robotics.com/",
+        "label": "Instinct Robotics"
+      },
+      {
+        "url": "https://www.sohu.com/a/1113379869_122054251",
+        "label": "Robot Frontier via Sohu (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "bfl-acquires-mimic-robotics-2026-12",
     "date": "2026-12-10",
     "title": "Black Forest Labs, the German maker of the FLUX image and video models, buys Zurich robot-learning startup mimic and forms a robotics division",
@@ -35,6 +250,157 @@
       {
         "url": "https://x.com/lukas_m_ziegler/status/2130943099979628725",
         "label": "Lukas Ziegler on X (\"nine-figure deal\")"
+      }
+    ]
+  },
+  {
+    "id": "hfac-robotics-hearing-members-jetson-2026-12",
+    "date": "2026-12-09",
+    "title": "At the House robotics hearing, members tell industry not to count on Congress, and a CSET witness asks whether to control Nvidia's Jetson 'robot brains'",
+    "summary": "Rep. Scott Perry said 'if you're counting on Congress, we're going to lose', and subcommittee chair Bill Huizenga urged companies to press their own case; Nextgov notes both lost reelection in November. CSET's Sam Bresnick backed the robotics commission bill (H.R. 7334) and said it should weigh export controls on modules like Jetson and Entity List designations for Chinese robot makers with strong PLA ties. He called Nvidia's research partnership with Unitree 'problematic'.",
+    "category": "Policy",
+    "source": "Nextgov",
+    "source_type": "News",
+    "source_url": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [
+      "hr-7334-national-commission-robotics"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Mixed",
+    "confidence": "High",
+    "tags": [
+      "congress",
+      "hearing",
+      "export-controls",
+      "nvidia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
+        "label": "Nextgov"
+      },
+      {
+        "url": "https://foreignaffairs.house.gov/news/press-releases/south-and-central-asia-subcommittee-chairman-huizenga-delivers-opening-statement-at-hearing-on-the-rise-of-robotics-the-next-front-in-the-ai-arms-race",
+        "label": "Huizenga opening statement"
+      }
+    ]
+  },
+  {
+    "id": "fcc-carr-covered-list-into-2027-2026-12",
+    "date": "2026-12-09",
+    "title": "FCC chair Carr says more product categories will join the Covered List next year, as exemptions for foreign-made robots reach 19",
+    "summary": "Speaking at AEI, Carr named routers, power inverters, drones and advanced robotics in a category-by-category review and said the FCC will keep adding to the list 'into next year'; he did not say which categories or when. A Dec. 2 notice (DA 26-1284) added conditional approvals for Fabmatics' HEROfab and HEROScout mobile robots and Avridh's Peer3000, bringing robot approvals since September to 19. Each approval is tied to an onshoring plan.",
+    "category": "Policy",
+    "source": "Broadband Breakfast",
+    "source_type": "News",
+    "source_url": "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/",
+    "companies": [],
+    "policies": [
+      "fcc-covered-list-robots-inverters-2026"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "fcc",
+      "covered-list",
+      "export-controls",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/",
+        "label": "Broadband Breakfast"
+      },
+      {
+        "url": "https://www.suasnews.com/wp-content/uploads/2026/12/DA-26-1284A1.pdf",
+        "label": "FCC DA 26-1284 (copy of the FCC PDF)"
+      }
+    ]
+  },
+  {
+    "id": "noble-machines-moby-preorders-2026-12",
+    "date": "2026-12-09",
+    "title": "Sunnyvale's Noble Machines opens pre-orders for its Moby industrial humanoid, shipping in Q2 2027, and adds Panasonic, Ricoh and Shimizu funds as investors",
+    "summary": "Noble Machines says Moby learns tasks by demonstration and exposes open APIs at three layers (whole-body control, learned skills, mission orchestration), so customers keep the data and skills. New strategic investors are Strategic Development Fund, Panasonic Kurashi Visionary Fund, RICOH Innovation Fund and Shimizu; the amount is not disclosed. The company lists a 23 kg payload and five-hour battery, and will show Moby at CES on Schaeffler's booth. It was founded in 2024 and left stealth in March 2026.",
+    "category": "Funding",
+    "source": "Noble Machines (Business Wire)",
+    "source_type": "Company",
+    "source_url": "https://www.businesswire.com/news/home/20261209285870/en/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "humanoids",
+      "pre-orders",
+      "japan",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20261209285870/en/",
+        "label": "Business Wire release"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/noble-machines-launches-next-generation-140000410.html",
+        "label": "Release text on Yahoo Finance"
+      },
+      {
+        "url": "https://noblemachines.ai",
+        "label": "Noble Machines"
+      }
+    ]
+  },
+  {
+    "id": "skild-flowdpg-online-rl-2026-12",
+    "date": "2026-12-09",
+    "title": "Skild AI says on-the-job reinforcement learning raised two-arm AirPods assembly success from 64% to 92%",
+    "summary": "In a one-hour uncut run, two Franka arms assembled 25 AirPods cases with no human help. Success over 25 cases rose from 64% for the imitation-learning baseline to 88% with offline RL and 92% with online RL. Skild says the same method took three warehouse picking items to between 94% and 109% of a customer's throughput target; the customer and items are not named. The trial counts are small, and the underlying paper (FlowDPG) was posted in June and accepted to CoRL 2026.",
+    "category": "Research",
+    "source": "Skild AI",
+    "source_type": "Company",
+    "source_url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+    "companies": [
+      "skild-ai"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "reinforcement-learning",
+      "manipulation",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+        "label": "Skild AI blog"
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.22303",
+        "label": "arXiv paper"
+      },
+      {
+        "url": "https://www.unite.ai/airpods-assembly-success-rose-from-64-to-92-in-skild-ai-tests/",
+        "label": "Unite.AI"
       }
     ]
   },
@@ -297,6 +663,65 @@
       {
         "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627",
         "label": "House Committee Repository: hearing page"
+      }
+    ]
+  },
+  {
+    "id": "anthropic-in-house-robot-builds-2026-12",
+    "date": "2026-12-08",
+    "title": "A deleted Anthropic job post mentions 'our in-house robot builds', Business Insider reports",
+    "summary": "The listing sought a security researcher, at more than $400,000, to protect robot hardware: third-party platforms and arms, Anthropic's own robot builds, and onboard compute that 'may one day hold model weights'. Anthropic pulled the post after Business Insider asked about it and did not comment. The posting is the only source; it does not say what the robots are or how many there are. Anthropic's November IPO filing lists robotics and physical work as part of its growth plan.",
+    "category": "Competitive",
+    "source": "Business Insider",
+    "source_type": "News",
+    "source_url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "frontier-labs",
+      "hardware",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+        "label": "Business Insider"
+      }
+    ]
+  },
+  {
+    "id": "cas-expert-humanoid-use-estimate-2026-12",
+    "date": "2026-12-08",
+    "title": "A Chinese Academy of Sciences lab director estimates about 80% of shipped humanoids go to data collection, teaching and shows, and under 10% to factory work",
+    "summary": "Zhang Zhengtao, who directs a CAS engineering lab for industrial vision equipment, gave the estimate to Science and Technology Daily. He named three gaps: factory data, inference speed against line takt time, and data pipelines and delivery capacity. He expects demand from industry to drive growth in 2027 or 2028. He gave no sample or method, so read it as one expert's estimate, set against Counterpoint's count of about 16,000 humanoids shipped in the third quarter.",
+    "category": "Competitive",
+    "source": "Science and Technology Daily (via The Paper)",
+    "source_type": "News",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_34654887",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Mixed",
+    "confidence": "Medium",
+    "tags": [
+      "humanoids",
+      "china",
+      "adoption",
+      "data"
+    ],
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34654887",
+        "label": "Science and Technology Daily via The Paper (Chinese)"
       }
     ]
   },
@@ -1367,6 +1792,42 @@
       {
         "url": "https://cj.sina.cn/articles/view/7922921000/1d83e2e2801901mdqe",
         "label": "Sina Finance HK IPO weekly, Dec 6 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "flexion-fuse-reflect-v15-2026-12",
+    "date": "2026-12-03",
+    "title": "Zurich's Flexion says its simulation 'skill factory' produced 91 robot skills this year and ports them to Unitree's G1 and H2",
+    "summary": "Flexion's FUSE trains skills by reinforcement learning in simulation, about 300 simulated robot-years a day, on NVIDIA's open-source Newton physics engine; it says Newton trains 1.7 to 4.8 times faster than Isaac Lab with PhysX. The company reports 98% success over 800 real-robot trials of eight skills and says an H2 it had never seen walked under six hours after unboxing. These are company figures on its own tests. NVIDIA promoted the post on Dec. 11. Flexion's last disclosed round was a $50M Series A in November 2025.",
+    "category": "Research",
+    "source": "Flexion",
+    "source_type": "Company",
+    "source_url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "simulation",
+      "reinforcement-learning",
+      "europe",
+      "nvidia"
+    ],
+    "sources": [
+      {
+        "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+        "label": "Flexion"
+      },
+      {
+        "url": "https://flexion.ai/news/flexion-raises-50m-to-build-the-brain-of-humanoid-robots-at-scale",
+        "label": "Flexion Series A announcement"
       }
     ]
   },
