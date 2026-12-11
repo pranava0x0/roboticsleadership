@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "note": "Local scraper run (news --days=4, policy --days=10): 8 news and 0 policy candidates; 1 rewritten as a curated record, rest dropped. Open auto/news PR #349 carries the same candidate ids.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-teradyne-robotics-sues-china-s-59",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "date": "2026-12-10",
+      "curated_as": "teradyne-sues-dobot-upc-2026-12"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-50840872",
+      "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+      "source_url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+      "date": "2026-12-10",
+      "reason": "Benchmark list on GitHub; not a robotics event"
+    },
+    {
+      "id": "hn-50841864",
+      "title": "Global IIoT Hiring Hubs: Where Automation, Robotics, & DataOps Roles Are Growing",
+      "source_url": "https://iiotjob.com/blog/global-iiot-hiring-hubs-where-automation-robotics-and-dataops-roles-are-growing",
+      "date": "2026-12-10",
+      "reason": "Job-board blog post; off-thesis"
+    },
+    {
+      "id": "hn-50842546",
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "date": "2026-12-10",
+      "reason": "Zhuhai airshow already tracked (norinco-robot-soldier-zhuhai-display-2026-12)"
+    },
+    {
+      "id": "hn-50848758",
+      "title": "An American Startup Wants to Send Humanoid Robots to Gaza. Experts Are Alarmed",
+      "source_url": "https://www.wired.me/story/an-american-startup-wants-to-send-humanoid-robots-to-gaza-experts-are-alarmed",
+      "date": "2026-12-11",
+      "reason": "Foundation/Gaza story already tracked (foundation-idf-humanoid-talks-2026-11); Wired Middle East adds no new fact"
+    },
+    {
+      "id": "rss-x-humanoid-s-tg-wgi-rsi-tops-r-286",
+      "title": "X-Humanoid's TG-WGI-RSI Tops Robot Foundation Model Track on NVIDIA RoboLab Leaderboard",
+      "source_url": "https://pandaily.com/x-humanoid-tg-wgi-rsi-nvidia-robolab-robot-foundation-model-track",
+      "date": "2026-12-11",
+      "reason": "Leaderboard placement; minor, no primary beyond the company"
+    },
+    {
+      "id": "rss-black-forest-labs-acquires-mim-801",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "source_url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "date": "2026-12-10",
+      "reason": "Already tracked (bfl-acquires-mimic-robotics-2026-12)"
+    },
+    {
+      "id": "rss-how-hai-robotics-doubled-its-c-280",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "source_url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "date": "2026-12-10",
+      "reason": "Hai Robotics 20,000 contracted robots already tracked (hai-robotics-haipick-climb-20000-2026-12, 12-08)"
+    }
+  ]
+}
