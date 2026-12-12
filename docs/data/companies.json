@@ -11234,5 +11234,87 @@
       "foundation-models"
     ],
     "map_category": "brains"
+  },
+  {
+    "id": "overland-ai",
+    "name": "Overland AI",
+    "founded": "2022",
+    "hq": {
+      "city": "Seattle",
+      "state": "WA",
+      "country": "USA"
+    },
+    "website": "https://www.overland.ai",
+    "funding_rounds": [
+      {
+        "date": "2026-12-08",
+        "round": "Series B",
+        "amount_usd": 360000000,
+        "valuation_usd": 1500000000,
+        "investors": [
+          "Benchmark",
+          "Paradigm",
+          "NEA",
+          "Sands Capital",
+          "8VC",
+          "Point72 Ventures",
+          "TriplePoint Capital (venture debt)"
+        ],
+        "url": "https://www.globenewswire.com/news-release/2026/12/08/3417127/0/en/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems.html",
+        "confidence": "confirmed"
+      }
+    ],
+    "total_funding_usd": 500000000,
+    "latest_valuation_usd": 1500000000,
+    "robot_types": [
+      "autonomous-ground-vehicle"
+    ],
+    "primary_use_case": "defense",
+    "flagship_product": "IBEX and ULTRA autonomous ground vehicles; SPARK kit that makes any vehicle autonomous",
+    "deployments": [
+      {
+        "customer": "U.S. Army, Marine Corps and Special Operations Forces",
+        "status": "active",
+        "description": "Fielded systems; more than $230M in contracts won (company release, Dec 8, 2026)",
+        "date": "2026-12-08"
+      }
+    ],
+    "headcount": null,
+    "headcount_date": null,
+    "target_price_usd": null,
+    "open_source": false,
+    "us_manufactured": true,
+    "defense_contracts": true,
+    "founders": [
+      {
+        "name": "Byron Boots",
+        "role": "Co-Founder & CEO"
+      },
+      {
+        "name": "Stephanie Bonk",
+        "role": "Co-Founder & President"
+      }
+    ],
+    "ceo": "Byron Boots",
+    "tags": [
+      "defense",
+      "ground-vehicles",
+      "autonomy",
+      "us-manufactured",
+      "dedicated-factory-planned"
+    ],
+    "data_confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.globenewswire.com/news-release/2026/12/08/3417127/0/en/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems.html",
+        "label": "Overland AI release, Dec 8, 2026 (total raised 'over $500 million')"
+      }
+    ],
+    "last_updated": "2026-12-12",
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "map_category": "defense"
   }
 ]

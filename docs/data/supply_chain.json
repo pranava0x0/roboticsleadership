@@ -144,7 +144,7 @@
       "id": "actuators",
       "name": "Actuators & joint modules",
       "stage": "components",
-      "summary": "Actuators are roughly half a humanoid's bill-of-materials value, and the U.S. position rests almost entirely on OEM vertical integration: Tesla and Figure design and build actuators in-house (Figure has produced 9,000+ at BotQ), but both still depend on Chinese sub-components. Merchant supply at humanoid scale is led by Chinese Tesla-chain firms — Sanhua (reported $685M Optimus order) and Tuopu (~1M units/yr planned in Mexico) — plus Germany's Schaeffler. No U.S. merchant supplier ships actuators in six-figure volumes.",
+      "summary": "Actuators are roughly half a humanoid's bill-of-materials value, and the U.S. position rests almost entirely on OEM vertical integration: Tesla and Figure design and build actuators in-house (Figure has produced 9,000+ at BotQ), but both still depend on Chinese sub-components. Merchant supply at humanoid scale is led by Chinese Tesla-chain firms — Sanhua (reported $685M Optimus order) and Tuopu (~1M units/yr planned in Mexico) — plus Germany's Schaeffler. No U.S. merchant supplier ships actuators in six-figure volumes. Shanghai module maker Ti5 says its ten automated assembly lines each finish a joint module every 90 seconds (Dec 2026).",
       "us_share_pct": 10,
       "china_share_pct": 55,
       "row_share_pct": 35,
@@ -159,7 +159,8 @@
         { "url": "https://eu.36kr.com/en/p/3510288514980998", "label": "36Kr — Sanhua" },
         { "url": "https://advisor.morganstanley.com/john.howard/documents/field/j/jo/john-howard/The_Humanoid_100_-_Mapping_the_Humanoid_Robot_Value_Chain.pdf", "label": "Morgan Stanley Humanoid 100" },
         { "url": "https://www.figure.ai/news/botq", "label": "Figure BotQ" },
-        { "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html", "label": "MOFCOM Announcement 2026 No. 63 (Chinese)" }
+        { "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html", "label": "MOFCOM Announcement 2026 No. 63 (Chinese)" },
+        { "url": "https://tech.ifeng.com/c/8ylWGznBQcF", "label": "Ti5 via Phoenix self-media: joint-module lines (Chinese, Dec 11, 2026)" }
       ]
     },
     {

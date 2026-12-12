@@ -125,6 +125,16 @@ test('companies and policies paint without the news archive; tagged news loads o
   }
 });
 
+test('companies.html paints from companies-list.json and fetches full records only for a detail sheet (2026-12-12)', () => {
+  const html = read('companies.html');
+  assert(/href="data\/companies-list\.json"/.test(html), 'companies.html does not preload data/companies-list.json');
+  assert(!/href="data\/companies\.json"[^>]*crossorigin/.test(html), 'companies.html preloads the full companies.json');
+  assert(/await RT\.loadCompaniesList\(\)/.test(html), 'companies.html does not paint from RT.loadCompaniesList()');
+  for (const m of html.matchAll(/RT\.loadData\(['"]companies['"]\)/g)) {
+    assert(/\/\* on demand \*\/\s*$/.test(html.slice(0, m.index)), 'companies.html fetches companies.json without the on-demand marker');
+  }
+});
+
 test('news page first-paints from the trimmed payload and only fetches the full archive on demand (2026-10-02, was 259/260 KB gzip)', () => {
   const news = read('news.html');
   assert(!/href="data\/news\.json"/.test(news), 'news.html still preloads the full archive instead of data/news-recent.json');
