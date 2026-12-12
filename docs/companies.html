@@ -333,7 +333,14 @@
       try {
         c = (await /* on demand */ RT.loadData('companies')).find(x => x.id === id) || row;
       } catch (err) {
-        c = row; // the sheet still opens from the list fields; missing ones print as not disclosed
+        // The list row lacks sources, financials and deployment details, so a sheet built
+        // from it would read as complete and wrong. Say what failed and offer a retry.
+        if (token !== openToken) return;
+        RT.openDetail(`<h2 class="detail-title" id="detail-title">${RT.escapeHTML(row.name)}</h2>
+          <p class="muted">The full record could not be loaded.</p>
+          <button type="button" class="btn ghost" id="detail-retry">Try again</button>`);
+        document.getElementById('detail-retry')?.addEventListener('click', () => openDetail(id));
+        return;
       }
       if (token !== openToken) return; // a later click won
       // Push focus into URL for shareability

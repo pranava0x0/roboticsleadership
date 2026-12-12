@@ -2,8 +2,8 @@
   {
     "id": "unitree-robotskills-open-source-2026-12",
     "date": "2026-12-12",
-    "title": "Unitree publishes RobotSkills, an open-source library that lets coding agents run its robots on frontier models from both countries",
-    "summary": "The Apache-2.0 repository holds 17 skills across 15 kinds of task, among them painting, Chinese chess, gomoku, sandwich making and navigation, for the R1-D, R1-7a and G1-D. Each skill is a SKILL.md file plus code tools that a coding agent from Anthropic, OpenAI or DeepSeek can call, with no data collection or model training. The demos are labelled with the model that ran them: GPT-6 Astra and Claude Fable 5.2 from the US, DeepSeek and Qwen from China. Pandaily reported the release on Dec 12; the repository was created on Oct 28 and six household skills were added on Dec 11-12.",
+    "title": "Unitree publishes RobotSkills, an open-source library that lets coding agents run its robots on frontier AI models",
+    "summary": "The Apache-2.0 repository holds 17 skills across 15 kinds of task, among them painting, Chinese chess, gomoku, sandwich making and navigation, for the R1-D, R1-7a and G1-D. Each skill is a SKILL.md file plus code tools that a coding agent from Anthropic, OpenAI or DeepSeek can call, with no data collection or model training. The demo videos are labelled with the model that ran them, all from U.S. labs: Claude Fable 5.2, GPT-6 Astra and Gemini 4 Neon; DeepSeek and Qwen are listed as supported. Unitree says hardware validation of its six newest household skills is pending. Pandaily reported the release on Dec 12; the repository was created on Oct 28 and six household skills were added on Dec 11-12.",
     "category": "Research",
     "source": "GitHub (Unitree)",
     "source_type": "Primary",
@@ -75,8 +75,8 @@
     "title": "Shanghai joint-module maker Ti5 says all ten of its automated assembly lines are running, one humanoid joint every 90 seconds per line",
     "summary": "Each line builds joints 30 to 120 mm across and switches sizes by order, for Ti5's new Lite-1 and Core-1 series; the company says Core-1 matches its Pro-2 series at 60% lower cost and price. The 80,000 square metre plant machines gears, reducers and bearings and winds its own frameless torque motors, with a Siemens co-built workshop running CNC machines, AMRs and humanoids on 24-hour schedules. Ti5 also builds complete humanoid hardware for customers on two lines and tests each unit for 24 hours before shipping. It gave no annual capacity.",
     "category": "Supply Chain",
-    "source": "Phoenix Tech (ifeng)",
-    "source_type": "News",
+    "source": "Ti5 via Phoenix (ifeng) self-media",
+    "source_type": "Company",
     "source_url": "https://tech.ifeng.com/c/8ylWGznBQcF",
     "companies": [],
     "policies": [],
@@ -95,14 +95,14 @@
     "sources": [
       {
         "url": "https://tech.ifeng.com/c/8ylWGznBQcF",
-        "label": "Phoenix Tech, Dec 11 (Chinese)"
+        "label": "Ti5 post on Phoenix's Dafeng self-media platform, Dec 11 (Chinese)"
       }
     ]
   },
   {
     "id": "generative-bionics-gene01-first-batch-2026-12",
     "date": "2026-12-11",
-    "title": "Generative Bionics says its GENE.01 humanoid is in batch production; its CEO puts series production in 2028-2030",
+    "title": "Generative Bionics says its GENE.01 humanoid is in batch production; its CEO puts pre-series production and launch in 2028-2030",
     "summary": "The Italian company said on Dec 11 that the robots in its new video came from its first production batch and ship with three apps: a digital twin, walking and running. It gave no unit count. In an interview published Dec 6, CEO Daniele Pucci said pilots and validation run through next year, the first Fincantieri shipyard tests come in the first quarter of 2027, and pre-series production and launch fall between 2028 and 2030.",
     "category": "Competitive",
     "source": "Generative Bionics (X)",
@@ -163,7 +163,7 @@
   {
     "id": "oshkosh-army-caml-medium-autonomy-2026-12",
     "date": "2026-12-10",
-    "title": "Army picks Oshkosh Defense to build the self-driving base of its CAML-Medium launcher, with Forterra's AutoDrive and first vehicles due in fiscal 2027",
+    "title": "Oshkosh Defense says the Army picked it to build the self-driving base of its CAML-Medium launcher, with Forterra's AutoDrive and first vehicles due in fiscal 2027",
     "summary": "The autonomous mobility platform is the optionally crewed vehicle that carries, loads and unloads the munitions pallets of the Common Autonomous Multi-Domain Launcher-Medium, which the Army describes as its first mobile, optionally manned launcher for several munition types. Oshkosh integrates Forterra's AutoDrive, Raytheon's weapons systems manager and Hiab's MULTILIFT load handling. Oshkosh told Breaking Defense the first vehicles are due in the fourth quarter of fiscal 2027; no contract value was reported.",
     "category": "Deployment",
     "source": "Breaking Defense",
@@ -447,7 +447,7 @@
     "id": "hr8730-connected-vehicle-security-house-2026-12",
     "date": "2026-12-09",
     "title": "House passes the Connected Vehicle Security Act by voice vote, writing Commerce's ban on Chinese and Russian car software and connectivity hardware into law",
-    "summary": "H.R. 8730, sponsored by Rep. John Moolenaar, passed under suspension of the rules on Dec 9 and was placed on the Senate calendar on Dec 10. The bill bars importing, making or selling vehicles, software and connectivity hardware tied to China, Russia, Iran or North Korea, adds Iran and North Korea to the countries in the Commerce rule now in force, and tells Commerce to update the rule. That rule already covers automated-driving software, the layer that steers a robotaxi. House passage is not enactment.",
+    "summary": "H.R. 8730, sponsored by Rep. John Moolenaar, passed under suspension of the rules on Dec 9 and was placed on the Senate calendar on Dec 10. The bill bars importing, making or selling vehicles, software and connectivity hardware tied to China, Russia, Iran or North Korea, adds Iran and North Korea to the countries in the Commerce rule now in force, and tells Commerce to update the rule. That rule already covers automated-driving software, the layer that steers a robotaxi. House passage is not enactment, and Politico reported, as Land Line relays, that Sen. Rand Paul could block it this session.",
     "category": "Policy",
     "source": "Congress.gov",
     "source_type": "Government",
