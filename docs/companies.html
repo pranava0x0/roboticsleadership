@@ -24,7 +24,7 @@
     (function(){var s=localStorage.getItem('theme'),l={light:'naked-sun',dark:'caves'},v=['caves','naked-sun','dawn','robot-dreams','foundation'],t;if(s&&v.indexOf(s)>=0)t=s;else if(s&&l[s]){t=l[s];try{localStorage.setItem('theme',t)}catch(e){}}else t=window.matchMedia('(prefers-color-scheme: dark)').matches?'caves':'dawn';document.documentElement.setAttribute('data-theme',t);})();
   </script>
   <link rel="stylesheet" href="assets/styles.css" />
-  <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
+  <link rel="preload" as="fetch" href="data/companies-list.json" crossorigin />
   <style>
     /* Segment summary — one comparable bar per segment, split US / China / RoW by capital. Tokens only. */
     .seg-summary { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; }
@@ -173,10 +173,10 @@
   <script src="assets/app.js" defer></script>
   <script defer>
   document.addEventListener('DOMContentLoaded', async () => {
-    // The directory paints from companies.json alone. news.json (~220 KB gzip) is
-    // only needed for a detail sheet's "Recent news", so it is fetched when a sheet
-    // opens and filled in when it arrives (layout-guards.test.js holds this).
-    const companies = await RT.loadData('companies');
+    // The directory paints from companies-list.json (~15 KB gzip: the fields a row and
+    // the search read). The full records (~63 KB) and tagged news are fetched when a
+    // detail sheet opens; layout-guards.test.js holds both (2026-11-15, 2026-12-12).
+    const companies = await RT.loadCompaniesList();
 
     // ---- Market-map segments ----
     // Display metadata only. The canonical id list lives in scripts/validate.js;
@@ -319,9 +319,23 @@
     document.getElementById('more-btn').addEventListener('click', () => { shown += PAGE; render(true); });
     document.getElementById('all-btn').addEventListener('click', () => { shown = Infinity; render(true); });
 
-    function openDetail(id) {
-      const c = companies.find(x => x.id === id);
-      if (!c) return;
+    // Warm the full records once a reader reaches the table, so a click rarely waits.
+    const warmFull = () => { /* on demand */ RT.loadData('companies').catch(() => {}); };
+    document.getElementById('companies-tbody').addEventListener('pointerover', warmFull, { once: true });
+    document.getElementById('companies-tbody').addEventListener('focusin', warmFull, { once: true });
+
+    let openToken = 0;
+    async function openDetail(id) {
+      const row = companies.find(x => x.id === id);
+      if (!row) return;
+      const token = ++openToken;
+      let c;
+      try {
+        c = (await /* on demand */ RT.loadData('companies')).find(x => x.id === id) || row;
+      } catch (err) {
+        c = row; // the sheet still opens from the list fields; missing ones print as not disclosed
+      }
+      if (token !== openToken) return; // a later click won
       // Push focus into URL for shareability
       RT.writeQuery({ focus: id });
       RT.openDetail(detailHTML(c));

@@ -214,6 +214,16 @@ ok(index.includes('href="companies.html?sort=funding-desc"'), 'baked KPI cards k
   eq(links.length, news.filter((n) => (n.companies || []).length || (n.policies || []).length).length, 'news-links carries every record tagged with a company or policy');
   eq(Object.keys(links[0]).sort().join(','), 'category,companies,date,id,policies,title', 'news-links records carry the fields the detail sheets read');
   eq(JSON.parse(readFileSync(resolve(DOCS, 'data/news-links.json'), 'utf8')).records.length, links.length, 'bake wrote docs/data/news-links.json for the current news.json');
+  // 2026-12-12: the companies directory paints from companies-list.json.
+  const cosAll = JSON.parse(readFileSync(resolve(DOCS, 'data/companies.json'), 'utf8'));
+  const list = RT2.companiesListPayload(cosAll).records;
+  eq(list.length, cosAll.length, 'companies-list carries every company');
+  const latest = (c) => (c.funding_rounds || []).slice().sort((a, b) => (a.date < b.date ? 1 : -1))[0];
+  eq(list.every((r, i) => (latest(cosAll[i]) || {}).round === (r.funding_rounds[0] || {}).round && r.deployments.length === (cosAll[i].deployments || []).length), true,
+    'companies-list keeps each company\'s latest round and deployment count');
+  eq(list.every((r, i) => r.latest_valuation_usd === cosAll[i].latest_valuation_usd && r.map_category === cosAll[i].map_category), true,
+    'companies-list keeps valuation and segment, which the bubble summary sums');
+  eq(JSON.parse(readFileSync(resolve(DOCS, 'data/companies-list.json'), 'utf8')).records.length, list.length, 'bake wrote docs/data/companies-list.json for the current companies.json');
   const sc = JSON.parse(readFileSync(resolve(DOCS, 'data/supply_chain.json'), 'utf8'));
   const trend = JSON.parse(readFileSync(resolve(DOCS, 'data/install-trend.json'), 'utf8'));
   eq(JSON.stringify(trend.production_trend), JSON.stringify(sc.production_trend), 'bake wrote docs/data/install-trend.json matching supply_chain.production_trend');
