@@ -24,7 +24,7 @@ const BUDGET_GZ_KB = 260;
 
 // RT helpers in app.js that fetch datasets by name, so no data/*.json literal shows in the page.
 // mountCommissionNote is left out: it fetches only when the reader opens the section.
-const HELPER_FETCHES = { loadAll: ['companies', 'policies', 'news', 'themes'], loadNewsRecent: ['news-recent'], loadInstallTrend: ['install-trend'], loadFrontSummary: ['front-summary'] };
+const HELPER_FETCHES = { loadAll: ['companies', 'policies', 'news', 'themes'], loadNewsRecent: ['news-recent'], loadInstallTrend: ['install-trend'], loadFrontSummary: ['front-summary'], loadCompaniesList: ['companies-list'] };
 
 const ON_DEMAND_HELPERS = { loadNewsLinks: ['news-links'] };
 
