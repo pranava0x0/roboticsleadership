@@ -1132,6 +1132,34 @@
     }
   }
 
+  // The companies directory reads about a dozen fields per company; the full record
+  // (funding history, financials, deployments, sources) only shows in a detail sheet.
+  // The bake derives data/companies-list.json (gitignored) with this function, ~15 KB
+  // gzip against ~63 KB; the sheet fetches companies.json when it opens (2026-12-12).
+  // A field the directory or its search starts reading must be added here.
+  function companiesListPayload(companies) {
+    const pick = ['id', 'name', 'flagship_product', 'founded', 'latest_valuation_usd', 'hq', 'map_category',
+      'primary_use_case', 'total_funding_usd', 'last_updated', 'tags', 'ceo'];
+    return {
+      records: (companies || []).map((c) => {
+        const out = {};
+        pick.forEach((k) => { if (c[k] !== undefined) out[k] = c[k]; });
+        out.founders = (c.founders || []).map((f) => ({ name: f.name }));
+        const last = (c.funding_rounds || []).slice().sort((a, b) => (a.date < b.date ? 1 : -1))[0];
+        out.funding_rounds = last ? [{ round: last.round, date: last.date }] : [];
+        out.deployments = (c.deployments || []).map((d) => ({ status: d.status }));
+        return out;
+      }),
+    };
+  }
+  async function loadCompaniesList() {
+    try {
+      return (await loadData('companies-list')).records;
+    } catch (err) {
+      return companiesListPayload(await loadData('companies')).records;
+    }
+  }
+
   // The install-gap chart needs supply_chain.production_trend (~3 KB), not the whole
   // supply_chain.json (~30 KB gzip). The bake derives data/install-trend.json
   // (gitignored) with this function; loadInstallTrend() falls back to the full file.
@@ -1949,6 +1977,8 @@
     loadNewsRecent,
     newsLinksPayload,
     loadNewsLinks,
+    companiesListPayload,
+    loadCompaniesList,
     installTrendPayload,
     loadInstallTrend,
     frontSummaryPayload,
