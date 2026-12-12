@@ -4106,5 +4106,43 @@
       "industrial-deployments"
     ],
     "last_updated": "2026-11-28"
+  },
+  {
+    "id": "hr8730-connected-vehicle-security-act",
+    "title": "Connected Vehicle Security Act of 2026",
+    "type": "Bill",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2026-05-11",
+    "status": "Passed House",
+    "bill_number": "H.R. 8730",
+    "sponsor": "Rep. John Moolenaar (R-MI)",
+    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote under suspension on Dec 9, 2026; placed on the Senate calendar Dec 10.",
+    "robotics_scope": "The Commerce rule it extends covers automated-driving software as well as connectivity systems, so it reaches robotaxis and driverless trucks with Chinese software. It does not cover robots other than road vehicles. House passage is not enactment.",
+    "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [],
+    "startup_eligible": false,
+    "application_url": null,
+    "tags": [
+      "federal",
+      "national-security",
+      "autonomous-vehicles",
+      "china"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions"
+      },
+      {
+        "url": "https://landline.media/bill-to-ban-chinese-connected-vehicles-clears-house/"
+      }
+    ],
+    "last_updated": "2026-12-12"
   }
 ]
