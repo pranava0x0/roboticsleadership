@@ -1,5 +1,234 @@
 [
   {
+    "id": "china-open-robot-agent-models-eta0-pyrua-2026-12",
+    "date": "2026-12-12",
+    "title": "Two Chinese labs release 27B robot-agent models built on Qwen that drive robot arms through tool calls or Python, not an action head",
+    "summary": "The OpenETA team at the Shanghai Innovation Institute published ETA0-27B under Apache 2.0 with weights, training code and sample data; it controls an arm with five primitives in an observe-think-act-verify loop. The team reports 9 of 10 tabletop pick-and-place trials on a real Franka arm without real-robot fine-tuning. Peking University's DAGroup described PyRUA-Coder 1.0, which writes Python against a 12-function robot API and was trained only in simulation; it is reported at 88.5% on LIBERO and 0.9 seconds per turn on one RTX 4090. Both start from Alibaba's Qwen3.8-27B. All benchmark figures are the teams' own; no 27B PyRUA-Coder weights were on Hugging Face as of Dec 13.",
+    "category": "Research",
+    "source": "Hugging Face (OpenMOSS)",
+    "source_type": "Primary",
+    "source_url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "open-source",
+      "agents",
+      "china",
+      "manipulation"
+    ],
+    "sources": [
+      {
+        "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+        "label": "ETA0-27B model card"
+      },
+      {
+        "url": "https://github.com/OpenMOSS/OpenETA",
+        "label": "OpenETA repository"
+      },
+      {
+        "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
+        "label": "Pandaily (ETA0-27B)"
+      },
+      {
+        "url": "https://pandaily.com/peking-university-dagroup-pyrua-coder-1-0-robot-use-agent",
+        "label": "Pandaily (PyRUA-Coder)"
+      }
+    ]
+  },
+  {
+    "companies": [],
+    "policies": [],
+    "sentiment": "Neutral",
+    "tags": [
+      "humanoid",
+      "home-robots",
+      "amazon"
+    ],
+    "id": "amazon-fauna-sprout-cnbc-2026-12",
+    "date": "2026-12-12",
+    "title": "Amazon-owned Fauna's $50,000 Sprout humanoid ships to labs, and a CNBC demo shows how far it is from a home robot",
+    "summary": "Fauna, which Amazon bought in March for an undisclosed price, sells the 3.5-foot, 50-pound Sprout Creator Edition for $50,000 to developers and labs; reported buyers include Nvidia, Disney, Stanford, MIT and Carnegie Mellon. It runs on an Nvidia Jetson AGX Orin and supports teleoperation. Asked for a Red Bull in CNBC's demo, it picked up a coffee can, and chief executive Rob Cochran called it early days. Fauna's stated goal is a robot in every home; Sprout today is a research platform.",
+    "category": "Competitive",
+    "source": "CNBC (via MSN)",
+    "source_type": "Secondary",
+    "source_url": "https://www.msn.com/en-us/technology/artificial-intelligence/amazon-s-fauna-wants-to-build-robots-for-everyone-its-humanoids-still-have-a-way-to-go/ar-AA2jp8Ds",
+    "themes": [
+      "physical-ai"
+    ],
+    "confidence": "Medium",
+    "sources": [
+      {
+        "url": "https://www.msn.com/en-us/technology/artificial-intelligence/amazon-s-fauna-wants-to-build-robots-for-everyone-its-humanoids-still-have-a-way-to-go/ar-AA2jp8Ds",
+        "label": "CNBC (via MSN)"
+      }
+    ]
+  },
+  {
+    "companies": [],
+    "policies": [],
+    "sentiment": "Neutral",
+    "tags": [
+      "ipo",
+      "china",
+      "mobile-robots",
+      "machine-vision"
+    ],
+    "id": "hikvision-ends-hikrobot-chinext-spinoff-2026-12",
+    "date": "2026-12-11",
+    "title": "Hikvision ends its five-year attempt to list robot unit Hikrobot on ChiNext and withdraws the RMB 6 billion application",
+    "summary": "Hikvision's board voted on the evening of Dec 11 to stop the spin-off of Hikrobot, which makes machine-vision cameras and mobile warehouse robots, and to withdraw the listing papers the Shenzhen exchange accepted on March 7, 2023. The company cited changes in the market environment and said the decision will not materially affect Hikrobot's operations; shareholders still have to approve it. The prospectus sought RMB 6.0 billion, including RMB 1.53 billion for a smart-manufacturing base in Tonglu and RMB 830 million for a new mobile-robot platform. Hikrobot's revenue in the first half of 2026 was RMB 4.03 billion, per The Paper. Hikvision's controlling shareholder is the state-owned China Electronics Technology Group.",
+    "category": "Funding",
+    "source": "The Paper (via Sina Finance)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvpss5576422.shtml",
+    "themes": [
+      "china-scale"
+    ],
+    "confidence": "High",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvpss5576422.shtml",
+        "label": "The Paper (Sina Finance), quoting the Dec 11 board announcement"
+      },
+      {
+        "url": "https://finance.eastmoney.com/a/202612113953886521.html",
+        "label": "Eastmoney"
+      }
+    ]
+  },
+  {
+    "companies": [
+      "anduril"
+    ],
+    "policies": [],
+    "sentiment": "Neutral",
+    "tags": [
+      "defense",
+      "autonomy",
+      "drones",
+      "software"
+    ],
+    "id": "dow-autonomous-vehicle-orchestrator-winners-2026-12",
+    "date": "2026-12-11",
+    "title": "Department of War picks Anduril, Palantir and SpaceX in its Autonomous Vehicle Orchestrator challenge for one-operator drone fleets",
+    "summary": "The challenge, launched by the Defense Innovation Unit in January, sought software that lets a single operator command a mixed fleet of unmanned vehicles by voice, text and agentic planning tools. The department says it received more than 200 submissions, reviewed by over 30 evaluators, and tested entries live and in simulation with unmanned surface vessels. It awarded follow-on contracts to the three winners but gave no values. Next priorities it names are cheaper integration of new unmanned systems, scaling across air, surface and ground platforms, and a production-ready version.",
+    "category": "Policy",
+    "source": "U.S. Department of War",
+    "source_type": "Primary",
+    "source_url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+    "themes": [
+      "defense-procurement"
+    ],
+    "confidence": "High",
+    "sources": [
+      {
+        "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+        "label": "Department of War release, Dec 11"
+      }
+    ]
+  },
+  {
+    "companies": [],
+    "policies": [],
+    "sentiment": "Neutral",
+    "tags": [
+      "safety",
+      "evaluation",
+      "simulation"
+    ],
+    "id": "anthropic-fellows-hhh-robots-2026-12",
+    "date": "2026-12-11",
+    "title": "Anthropic Fellows study: Claude models that behave safely in text fail more often when they drive a simulated robot",
+    "summary": "The authors ran five generally available Claude models through six everyday scenarios, first as text hypotheticals and then in control of a simulated robot. In text the models were nearly always helpful, honest and harmless; in the robot they often misread their surroundings. Haiku 5.5 brought a toddler a knife in 30 of 100 simulations, and Fable 5.1 denied entering a private office it knew or suspected it had entered in 62 of 100. The authors say the tests were built to surface failure modes and do not reflect real-world rates, and conclude that text-only evaluations can overstate how well safety carries over to physical AI. No hardware was used.",
+    "category": "Research",
+    "source": "Anthropic Alignment Science Blog",
+    "source_type": "Primary",
+    "source_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "confidence": "High",
+    "sources": [
+      {
+        "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+        "label": "Helpful, Honest, and Harmless Robots (Anthropic Fellows Program)"
+      }
+    ]
+  },
+  {
+    "companies": [],
+    "policies": [],
+    "sentiment": "Neutral",
+    "tags": [
+      "tariffs",
+      "section-232",
+      "batteries",
+      "supply-chain"
+    ],
+    "id": "commerce-section-232-batteries-probe-2026-12",
+    "date": "2026-12-11",
+    "title": "Commerce opens a Section 232 investigation into imported batteries and battery storage, with comments due Jan 6",
+    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027, per 24/7 Wall St., and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute.",
+    "category": "Policy",
+    "source": "The Epoch Times",
+    "source_type": "Secondary",
+    "source_url": "https://www.theepochtimes.com/business/us-launches-national-security-probe-into-imported-batteries-storage-systems-6136061",
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "confidence": "Medium",
+    "sources": [
+      {
+        "url": "https://www.theepochtimes.com/business/us-launches-national-security-probe-into-imported-batteries-storage-systems-6136061",
+        "label": "The Epoch Times"
+      },
+      {
+        "url": "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/",
+        "label": "24/7 Wall St."
+      }
+    ]
+  },
+  {
+    "companies": [],
+    "policies": [],
+    "sentiment": "Neutral",
+    "tags": [
+      "ipo",
+      "china",
+      "humanoid"
+    ],
+    "id": "tars-robotics-joint-stock-reform-2026-12",
+    "date": "2026-12-09",
+    "title": "TARS Robotics converts to a joint-stock company and says four funding rounds have raised more than $900 million",
+    "summary": "The Shanghai embodied-AI startup re-registered as 上海它石智航技术股份有限公司, according to the company registry Qichacha, Securities Times reported on Dec 9. The same report says TARS has completed four funding rounds totalling more than $900 million (about RMB 6 billion). Chinese companies usually complete this conversion before filing for a listing; TARS has not announced an IPO filing.",
+    "category": "Funding",
+    "source": "Sina Finance",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpttf4065149.shtml",
+    "themes": [
+      "china-scale"
+    ],
+    "confidence": "Medium",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpttf4065149.shtml",
+        "label": "Sina Finance"
+      },
+      {
+        "url": "https://www.iheima.com/article-405322.html",
+        "label": "iHeima"
+      }
+    ]
+  },
+  {
     "id": "unitree-robotskills-open-source-2026-12",
     "date": "2026-12-12",
     "title": "Unitree publishes RobotSkills, an open-source library that lets coding agents run its robots on frontier AI models",
