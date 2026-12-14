@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-14",
+ "note": "Local scraper run (news --days=4, policy --days=10): 12 news and 0 policy candidates. The open auto/news PR #355 carries 8 of the same ids. Four HN ids dropped on 12-13 came back because that log recorded ids without URLs and the scraper matched URLs only; scraper-news.js now also matches ids (alreadySeen).",
+ "kept": [],
+ "rewritten": [
+  {
+   "id": "rss-seres-launches-airob-physical-365",
+   "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
+   "source_url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+   "date": "2026-12-14",
+   "curated_as": "seres-airob-robot-brand-2026-12"
+  }
+ ],
+ "dropped": [
+  {
+   "id": "hn-50866831",
+   "title": "Are humanoids the right morphology to solve general purpose robotics?",
+   "source_url": "https://www.nathantsoi.com/blog/parity-of-mechanism-vs-parity-of-outcome/",
+   "date": "2026-12-12",
+   "reason": "Personal blog essay, no event; already dropped 12-13 (re-added because the drop log had no URL; scraper fixed this run)."
+  },
+  {
+   "id": "hn-50868811",
+   "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
+   "source_url": "https://twitter.com/Tjernlund/status/2130014687328715242",
+   "date": "2026-12-12",
+   "reason": "Social post; Amazon RIVR Austin field test already tracked (2026-12-07). Re-added despite 12-13 drop log."
+  },
+  {
+   "id": "hn-50869788",
+   "title": "Amazon testing four-legged delivery robots in Austin",
+   "source_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "date": "2026-12-12",
+   "reason": "CNBC Dec 8 Austin quadruped test already tracked as amazon RIVR record (2026-12-07). Re-added despite 12-13 drop log."
+  },
+  {
+   "id": "hn-50871162",
+   "title": "All you need for AI robot controller is Nvidia Jetson",
+   "source_url": "https://github.com/WIM-Corporation/PLEM",
+   "date": "2026-12-12",
+   "reason": "GitHub repo for a Jetson controller; no event. Re-added despite 12-13 drop log."
+  },
+  {
+   "id": "hn-50879494",
+   "title": "Robot 'Children' Are Becoming Real Family in Aging Japan",
+   "source_url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
+   "date": "2026-12-13",
+   "reason": "Bloomberg feature on companion robots in Japan; off-thesis (not US-China capability or policy)."
+  },
+  {
+   "id": "hn-50883634",
+   "title": "We Gave Five AIs a Robot, a Package and a Gun",
+   "source_url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun",
+   "date": "2026-12-14",
+   "reason": "LessWrong post on AI agents controlling a robot with a gun prop; blog experiment, no institution or data."
+  },
+  {
+   "id": "hn-50884028",
+   "title": "Show HN: A robot that physically operate an iPhone",
+   "source_url": "https://github.com/physiclaw/PhysiClaw",
+   "date": "2026-12-14",
+   "reason": "Show HN hobby project (robot that taps an iPhone)."
+  },
+  {
+   "id": "hn-50884766",
+   "title": "Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE",
+   "source_url": "https://docs.openbrowser.me/blog/not-a-robot-speedrun",
+   "date": "2026-12-14",
+   "reason": "Browser agent solving a CAPTCHA game; \"robot\" is a keyword hit, not robotics."
+  },
+  {
+   "id": "rss-hit-shenzhen-led-team-releases-158",
+   "title": "HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
+   "source_url": "https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark",
+   "date": "2026-12-14",
+   "reason": "HumanoidDojo benchmark (HIT Shenzhen + 14 partners, 56 tasks); an academic benchmark release, logged as a lead for the R&D benchmarks table."
+  },
+  {
+   "id": "rss-striding-ai-tsinghua-and-infin-715",
+   "title": "Striding AI, Tsinghua and Infinigence AI Open-Source Lento 1.0 Robot-Use Agent and RUAInfer",
+   "source_url": "https://pandaily.com/striding-ai-lento-1-ruainfer-real-time-robot-use-agent",
+   "date": "2026-12-14",
+   "reason": "Lento 1.0 robot-use agent; the 12-12 record already covers Chinese open robot-agent models (ETA0, PyRUA); lead only."
+  },
+  {
+   "id": "rss-deptrum-launches-nova-egocentr-699",
+   "title": "DEPTRUM Launches Nova Egocentric Data Capture System for Embodied AI Training",
+   "source_url": "https://pandaily.com/deptrum-nova-egocentric-data-capture-system-embodied-ai",
+   "date": "2026-12-14",
+   "reason": "Wearable data-capture product launch; minor, single source."
+  }
+ ]
+}
