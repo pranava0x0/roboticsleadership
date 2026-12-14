@@ -1,5 +1,5 @@
 {
- "_note": "One task per fact a reader comes for. Steps: [\"nav\", page.html] taps the primary-nav link (opening the More overflow if it is parked there); [\"tap\", selector]; [\"type\", selector, text]; [\"see\", selector] scrolls/opens until the target is on screen. Selectors may use Playwright's :has-text().",
+ "_note": "One task per fact a reader comes for. Steps: [\"nav\", page.html] taps the primary-nav link (opening the More overflow if it is parked there); for a page that is not its group's first in docs/data/nav.json it taps the group link, then the page in the sibling bar; [\"tap\", selector]; [\"type\", selector, text]; [\"see\", selector] scrolls/opens until the target is on screen. Selectors may use Playwright's :has-text().",
  "tasks": {
   "front_lead": {
    "steps": [
@@ -1027,6 +1027,31 @@
     [
      "see",
      "#sp-state-robotics-clusters .plan-version:last-child .plan-src"
+    ]
+   ]
+  },
+  "map_from_footer": {
+   "steps": [
+    [
+     "tap",
+     ".footer-map a"
+    ],
+    [
+     "see",
+     "#map-data"
+    ]
+   ]
+  },
+  "map_to_supply_shares": {
+   "start": "map.html",
+   "steps": [
+    [
+     "tap",
+     ".map-sections a[href=\"supply-chain.html#sec-shares\"]"
+    ],
+    [
+     "see",
+     "#share-rows .share-row"
     ]
    ]
   }

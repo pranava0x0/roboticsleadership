@@ -161,11 +161,22 @@ test('supply-chain.html exists and fetches supply_chain data', () => {
   assert(html.includes('assets/app.js'), 'page does not load app.js');
 });
 
-test('every page nav links to supply-chain.html', () => {
+test('supply-chain.html is reachable from every page: its group link in the header, itself in the sibling bar', () => {
+  // Since 2026-12-13 the header links one page per group (docs/data/nav.json).
+  // Supply chain sits in the Industry group, whose header link is the group's
+  // first page; that page and its siblings print supply-chain.html in the bar.
+  const nav = JSON.parse(readFileSync(resolve(DOCS, 'data/nav.json'), 'utf8'));
+  const group = nav.groups.find((g) => g.pages.some((x) => x.href === 'supply-chain.html'));
+  assert(group, 'supply-chain.html is in no nav group');
+  const first = group.pages[0].href;
   const pages = readdirSync(DOCS).filter((f) => f.endsWith('.html'));
   pages.forEach((p) => {
     const html = readFileSync(resolve(DOCS, p), 'utf8');
-    assert(html.includes('href="supply-chain.html"'), `${p} nav missing supply-chain link`);
+    assert(html.includes(`href="${first}"`), `${p} header missing the ${group.label} link`);
+  });
+  group.pages.forEach((x) => {
+    const html = readFileSync(resolve(DOCS, x.href), 'utf8');
+    assert(/class="section-bar"[\s\S]*href="supply-chain\.html"/.test(html), `${x.href} sibling bar missing supply-chain link`);
   });
 });
 

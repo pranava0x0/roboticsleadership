@@ -62,7 +62,10 @@ for (const p of pages) {
   // JSON-LD names each page's dataset as a DataDownload contentUrl; that is a
   // description for crawlers, not a fetch, so it is left out of the scan.
   // <noscript> links to data files are for readers, not fetches, so they are left out too.
-  const fetchable = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<noscript>[\s\S]*?<\/noscript>/g, '');
+  // So is an <a href="data/x.json">: a link a reader may follow (map.html lists every
+  // data file this way), never a request the page makes.
+  const fetchable = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<noscript>[\s\S]*?<\/noscript>/g, '')
+    .replace(/<a\s[^>]*href="data\/[a-z0-9_-]+\.json"[^>]*>/g, '<a>');
   const onDemand = new Set();
   for (const m of fetchable.matchAll(/data\/[a-z0-9_-]+\.json/g)) local.add(m[0]);
   for (const m of fetchable.matchAll(/(\/\* on demand \*\/\s*)?RT\.loadData\(['"]([a-z0-9_-]+)['"]\)/g)) {

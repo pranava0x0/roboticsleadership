@@ -324,7 +324,7 @@
       const reserve = more.offsetWidth + gap;   // [hidden] element reads 0.
       const items = Array.from(list.children);
       for (let i = items.length - 1; i >= 0 && used + reserve > avail; i--) {
-        if (items[i].querySelector('[aria-current="page"]')) continue;
+        if (items[i].querySelector('[aria-current]')) continue;
         overflow.insertBefore(items[i], overflow.firstChild);
         // Re-read rather than subtracting a cached width: scrollWidth accounts
         // for the gap that disappeared with the item. At most 9 reflows, once
@@ -409,7 +409,7 @@
   let detailOpener = null;
   // Everything behind an open detail sheet. The back-to-top button is appended
   // to <body>, so it is listed on its own or Tab escapes the dialog onto it.
-  const MODAL_INERT = 'body > header, body > main, body > footer, body > .to-top';
+  const MODAL_INERT = 'body > header, body > .section-bar, body > main, body > footer, body > .to-top';
 
   function openDetail(html) {
     let panel = document.getElementById('detail-panel');
