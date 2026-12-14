@@ -4,6 +4,13 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 
 ---
 
+## ▶ Added 2026-12-13 (front page cut to one screen, step 2 of improvement-plan-4.md)
+
+- [ ] **(medium) Header nav links are 31 to 36px tall on a phone.** Measured at 375px while rebuilding the front page; every other target on that page is 44px. The links sit in the 57px sticky header, so the fix is padding or a coarse-pointer `::after`, on every page.
+- [ ] **(low) The front page's one-screen fit is measured by hand.** `layout-guards.test.js` guards the structure (five blocks, no `<h2>`, one data file) but nothing in CI measures `scrollHeight` at 375x812 in the five themes. A Playwright check beside `interaction-cost.py` would catch a font or copy change that adds a line.
+- [ ] **(low) The by-section edge board was cut, not moved.** The front page now prints the counts and one square per measure. If a per-section view is wanted again it belongs on the Standing landing page (step 4), built from `RT.chinaTally` per section.
+- [ ] **(low) companies.html KPI strip scrolls sideways on a phone for its third card,** as every `.kpi-strip` does under 720px. Step 3 (visual strip) removes KPI tiles sitewide; settle it there.
+
 ## ▶ Added 2026-12-13 (scheduled refresh)
 
 - [ ] **(high) Owner scope call, now pending four runs: do drone and allied (non-US, non-China) UGV stories belong on the site?** Held again this run: Auterion's $150M Series C (Dec 10), Poland's ARX GEREON order and Quantum Tencore's 2,000 TerMIT robots built in Germany (Dec 9-10), and Helsing USA's first Pentagon HX-2 production order (Dec 9). Full write-ups with sources are in `data/research/refresh-2026-12-13-sweep.md` items 2, 13-15; each can be authored in minutes once the call is made. The site already carries U.S. drone records (Wing's factory, Zipline, uForce, the FASC drone rule), so the open question is foreign makers and munitions.

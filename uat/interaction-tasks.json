@@ -1,16 +1,32 @@
 {
  "_note": "One task per fact a reader comes for. Steps: [\"nav\", page.html] taps the primary-nav link (opening the More overflow if it is parked there); for a page that is not its group's first in docs/data/nav.json it taps the group link, then the page in the sibling bar; [\"tap\", selector]; [\"type\", selector, text]; [\"see\", selector] scrolls/opens until the target is on screen. Selectors may use Playwright's :has-text().",
  "tasks": {
-  "front_lead": {
+  "front_first_headline": {
    "steps": [
     [
      "see",
-     "#front-lead h2, #front-lead .lead-story"
+     "#headlines li:first-child a"
     ]
    ]
   },
-  "front_top_company": {
+  "companies_kpis": {
    "steps": [
+    [
+     "nav",
+     "companies.html"
+    ],
+    [
+     "see",
+     "#kpi-strip .kpi-card"
+    ]
+   ]
+  },
+  "companies_top_ranked": {
+   "steps": [
+    [
+     "nav",
+     "companies.html"
+    ],
     [
      "see",
      "#top-companies"
@@ -25,24 +41,52 @@
     ]
    ]
   },
-  "front_edge_board_last": {
+  "front_standing": {
    "steps": [
     [
      "see",
-     "#edge-board .edge-row:last-child .edge-marks"
+     "#standing .standing-line"
     ]
    ]
   },
-  "front_last_theme": {
+  "front_section_links": {
    "steps": [
+    [
+     "see",
+     ".home-sections li:last-child a"
+    ]
+   ]
+  },
+  "china_install_multiple": {
+   "steps": [
+    [
+     "nav",
+     "china.html"
+    ],
+    [
+     "see",
+     "#install-multiple .gap-figs"
+    ]
+   ]
+  },
+  "china_last_theme": {
+   "steps": [
+    [
+     "nav",
+     "china.html"
+    ],
     [
      "see",
      "#theme-cards > :last-child"
     ]
    ]
   },
-  "front_sixth_company": {
+  "companies_sixth_ranked": {
    "steps": [
+    [
+     "nav",
+     "companies.html"
+    ],
     [
      "see",
      "#top-companies > :nth-child(6)"
@@ -53,12 +97,16 @@
    "steps": [
     [
      "see",
-     "#front-briefs .brief-all a"
+     "#headlines .headline-all a"
     ]
    ]
   },
-  "front_how_to_read": {
+  "china_how_to_read": {
    "steps": [
+    [
+     "nav",
+     "china.html"
+    ],
     [
      "see",
      ".read-note ul"
@@ -322,7 +370,7 @@
    "steps": [
     [
      "nav",
-     "index.html"
+     "china.html"
     ],
     [
      "tap",
@@ -542,11 +590,11 @@
     ]
    ]
   },
-  "front_edge_to_china_section": {
+  "front_standing_to_china_section": {
    "steps": [
     [
      "tap",
-     "#edge-board a[href='china.html#sec-supply-chain']"
+     "#standing a[href='china.html']"
     ],
     [
      "see",
@@ -1055,5 +1103,17 @@
     ]
    ]
   }
+ },
+ "_changed_2026-12-13": {
+  "why": "Step 2 of improvement-plan-4.md cut the front page to one phone screen: install multiple, standing, four headlines, section links. Tasks follow each block to where it now lives.",
+  "front_lead": "Deleted. There is no lead story; the first of four headlines is measured by front_first_headline.",
+  "front_top_company": "Moved to companies_top_ranked: the ranked six are a closed section on companies.html.",
+  "front_edge_board_last": "Deleted. The by-section edge board was cut; the standing line and its squares are measured by front_standing.",
+  "front_last_theme": "Moved to china_last_theme: themes live on china.html.",
+  "front_sixth_company": "Moved to companies_sixth_ranked.",
+  "front_how_to_read": "Moved to china_how_to_read.",
+  "theme_detail": "Kept, now starts by navigating to china.html.",
+  "front_edge_to_china_section": "Replaced by front_standing_to_china_section: the front page links the standing page once, not each section.",
+  "added": "front_first_headline, front_standing, front_section_links, companies_kpis, china_install_multiple."
  }
 }

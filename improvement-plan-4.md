@@ -29,14 +29,13 @@ Rejected: B (strip chrome only; pages stay as busy) and C (one long brief plus a
 ## Steps (one PR each)
 
 - [x] **1. Nav and site map (2026-12-13).** `docs/data/nav.json` is the one source. Header: Home, News, Standing, Policy, Industry, Technology. Sibling bar under the header for Policy (All policy, Section 232, SCSP summit) and Industry (Companies, Supply chain, Energy). `map.html` in every footer. `scripts/sync-nav.js` writes the blocks, `scripts/nav.test.js` guards them. Nothing moved or deleted.
-- [ ] **2. Front page to one screen. Standing first (owner call, 2026-12-13).** Order: masthead, the install multiple, the standing on the tracked measures, four headlines as plain lines with "All N stories", then the five section links. Notes for whoever builds it:
-  - **Standing line.** `china.html` already prints "28 metrics: 14 favor China, 4 favor the US, 10 contested" with the "editorial calls, not scores" hedge. The front page may print the same counts with the same hedge; CLAUDE.md's "the edge board deliberately prints no total" note then needs rewriting, not ignoring.
-  - **Headlines.** Keep one call to `RT.frontPageStories`; reshape it to four plain lines. The lead/top/briefs slots (`index-lead`, `index-topstories`, `index-briefs`) collapse to one.
-  - **What moves.** Themes and the how-to-read note go to `china.html` (Standing). The KPI strip and the six ranked companies go to `companies.html` (Industry). `news.html` and `china.html` link `index.html#themes`, and `layout-guards.test.js` asserts that anchor: repoint the links and the guard together.
-  - **Section links** come from `docs/data/nav.json`, not a second hand-written list.
-  - **Contracts to change in the same PR:** `indexSlots()` in `scripts/render-static.js`; `render-static.test.js` (distinct story ids, dot and square counts); `layout-guards.test.js`; `design-tokens.test.js` ("removed front-page furniture stays removed"); `RT.frontSummaryPayload` (drop fields the page no longer reads, add any it starts reading); the preloads in `index.html`; `home.sections` in nav.json; the `front_*` and `theme_detail` tasks in `uat/interaction-tasks.json`, each moved to its new page or deleted with a reason; the `index.html` bullets in CLAUDE.md.
-  - **Done means:** the front page fits one phone screen at 375x812 measured after render settles, `npm test`, `npm run design`, `npm run design:copy` and `python3 scripts/interaction-cost.py` pass, and the budget diff has been read (re-measure with `--only` any task the change cannot have touched).
-  - **First commands:** `node scripts/render-static.js && npm test` for a green baseline, then read `docs/index.html` and `indexSlots()`.
+- [x] **2. Front page to one screen. Standing first (owner call, 2026-12-13; built 2026-12-13).** `index.html` is masthead, the install multiple, the standing on the tracked measures, four headlines with "All N stories", and the five section links written from nav.json.
+  - **Measured at 375x812, after render settled (two equal `scrollHeight` reads), in all five themes:** no scroll, content ends at 733px. The page was 5,272px. Fraunces and Spectral wrapped the title to a second line at 23px (835px total), so the phone title is 21px.
+  - **Weight:** 12 requests and 101.4 KB gzip became 9 and 57.3. The page makes one data fetch, `front-summary.json` (2.9 KB raw).
+  - **Standing.** "28 tracked measures: 14 favor China, 4 favor the US, 10 contested. Editorial calls, not scores." from `RT.chinaTally`, over one square per measure. `render-static.test.js` fails if the counts drift or the hedge goes.
+  - **Moved.** Themes, the how-to-read note and the dot chart with the multiple over time are on `china.html` (`#themes`, `#how-to-read`, closed `#sec-install-multiple`). Three company KPI cards and the ranked six are on `companies.html` (`#kpi-strip`, closed `#sec-top-companies`). `index.html#themes` forwards to `china.html#themes`.
+  - **Cut, not moved (owner should know):** the by-section edge board with its per-section links, and the two policy KPI cards (Congress in progress, Executive in effect). policies.html has its own KPI strip; a per-section standing view belongs on the Standing landing page in step 4.
+  - **Checks:** `npm test`, `npm run design` (0 FAIL), `npm run design:copy` (no slop) and `python3 scripts/interaction-cost.py` pass.
 - [ ] **3. Visual strip.** Remove card boxes, pills and KPI tiles sitewide; type, hairlines, one accent, the two country colours. `design-tokens.test.js` and `.designcheck.json` will need updating.
 - [ ] **4. Section pages.** Standing, Technology, Industry and Policy each get a landing page; the header link moves from the group's first record page to it (change `pages[0]` in nav.json or add a `landing` field).
 - [ ] **5. Busiest record pages.** `policies.html` and `scsp-summit.html`: first record on the first screen.
@@ -59,3 +58,26 @@ Interaction budgets (`uat/interaction-budgets.json`, sum over the 68 tasks that 
 Step 4 is where this is paid back: a section page puts each record page's key figures one tap from the header.
 
 Two new tasks: `map_from_footer` (18 on a phone, because the footer is at the bottom of the front page; step 2 shortens it) and `map_to_supply_shares`.
+
+## What step 2 cost, measured
+
+Budgets are the measured cost plus 15% headroom (at least 1). Sum over the 63 tasks that exist before and after:
+
+| Device | Before | After | Why |
+|---|---|---|---|
+| Phone 375 | 489 | 473 | the install figure and "All stories" are on the first screen (5 and 4 down to 1); the site map link is 7, was 18 |
+| Tablet 768 | 402 | 389 | same |
+| Desktop 1280 | 396 | 398 | 390 like for like; the other 8 is headroom restored on `company_last_row_showall` (44) and `rd_model_china_gr3` (11), which step 1 had set to their raw costs of 38 and 9 |
+
+What moved off the front page costs more to reach, measured alone (taps, swipes and keystrokes; phone / tablet / desktop):
+
+| Fact | Before, on the front page | After | Where |
+|---|---|---|---|
+| Last theme | 7 / 6 / 5 | 9 / 7 / 7 | `china.html#themes` |
+| How to read | 9 / 6 / 6 | 10 / 7 / 7 | `china.html#how-to-read` |
+| A theme's figures | 9 / 7 / 6 | 10 / 7 / 8 | `china.html` |
+| Ranked companies | 8 / 6 / 5 | 10 / 9 / 10 | `companies.html`, a closed section under the directory |
+
+The "before" column is the old budget less its headroom. One real cost on untouched tasks: the KPI strip on companies.html and the install section on china.html each push the page down, so `company_last_row_showall` is one swipe dearer on a phone and a tablet, and `company_figure_detail` and `china_last_metric` one dearer on desktop.
+
+Seven tasks left the file and ten joined it; the reasons are under `_changed_2026-12-13` in `uat/interaction-tasks.json`.
