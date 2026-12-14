@@ -324,7 +324,7 @@
       const reserve = more.offsetWidth + gap;   // [hidden] element reads 0.
       const items = Array.from(list.children);
       for (let i = items.length - 1; i >= 0 && used + reserve > avail; i--) {
-        if (items[i].querySelector('[aria-current="page"]')) continue;
+        if (items[i].querySelector('[aria-current]')) continue;
         overflow.insertBefore(items[i], overflow.firstChild);
         // Re-read rather than subtracting a cached width: scrollWidth accounts
         // for the gap that disappeared with the item. At most 9 reflows, once
@@ -409,7 +409,7 @@
   let detailOpener = null;
   // Everything behind an open detail sheet. The back-to-top button is appended
   // to <body>, so it is listed on its own or Tab escapes the dialog onto it.
-  const MODAL_INERT = 'body > header, body > main, body > footer, body > .to-top';
+  const MODAL_INERT = 'body > header, body > .section-bar, body > main, body > footer, body > .to-top';
 
   function openDetail(html) {
     let panel = document.getElementById('detail-panel');
@@ -1137,10 +1137,21 @@
   // The bake derives data/companies-list.json (gitignored) with this function, ~15 KB
   // gzip against ~63 KB; the sheet fetches companies.json when it opens (2026-12-12).
   // A field the directory or its search starts reading must be added here.
+  // funding_by_year feeds the page's funding figure: rows carry only the latest
+  // round, and a sum per year lets the browser pick its own year, so a page baked
+  // on Dec 31 does not label Jan 1 with last year's total.
+  function fundingByYear(companies) {
+    const out = {};
+    (companies || []).forEach((c) => (c.funding_rounds || []).forEach((r) => {
+      if (r.date && r.amount_usd) out[r.date.slice(0, 4)] = (out[r.date.slice(0, 4)] || 0) + r.amount_usd;
+    }));
+    return out;
+  }
   function companiesListPayload(companies) {
     const pick = ['id', 'name', 'flagship_product', 'founded', 'latest_valuation_usd', 'hq', 'map_category',
       'primary_use_case', 'total_funding_usd', 'last_updated', 'tags', 'ceo'];
     return {
+      funding_by_year: fundingByYear(companies),
       records: (companies || []).map((c) => {
         const out = {};
         pick.forEach((k) => { if (c[k] !== undefined) out[k] = c[k]; });
@@ -1154,9 +1165,9 @@
   }
   async function loadCompaniesList() {
     try {
-      return (await loadData('companies-list')).records;
+      return await loadData('companies-list');
     } catch (err) {
-      return companiesListPayload(await loadData('companies')).records;
+      return companiesListPayload(await loadData('companies'));
     }
   }
 
@@ -1174,53 +1185,61 @@
     }
   }
 
-  // The front page used companies.json (~67 KB gzip) and policies.json (~28 KB) for
-  // five KPI figures, six ranked rows and the names on story pills. The bake derives
-  // data/front-summary.json (gitignored) with this function: the KPIs computed from
-  // the full files, plus only the fields the front page reads. loadFrontSummary()
-  // falls back to building the same payload from the full files.
-  // The edge board reads only each section's id and title and each measure's name
-  // and edge call: about 2 KB of the 23 KB us_china.json (added 2026-12-05).
-  // Null when us_china.json is missing, so a failed fetch leaves the baked board in
-  // place instead of painting an empty one over it.
-  function edgeBoardPayload(uc) {
+  // The front page prints one figure, one standing line and four headlines. The
+  // bake derives data/front-summary.json (gitignored) with this function: the
+  // latest reported install year, each measure's name and edge call, four
+  // headlines and the archive total, about 3 KB in one request (2026-12-13; it
+  // was three files and ~150 KB). loadFrontSummary() falls back to building the
+  // same payload from the full files. A field the front page starts reading must
+  // be added here, or it renders blank only in production.
+  // edge is null when us_china.json is missing, so a failed fetch leaves the
+  // baked standing in place instead of painting an empty one over it.
+  function edgeCallsPayload(uc) {
     if (!uc || !Array.isArray(uc.sections)) return null;
     return {
       sections: uc.sections.map((s) => ({
-        id: s.id, title: s.title, metrics: (s.metrics || []).map((m) => ({ metric: m.metric, edge: m.edge })),
+        metrics: (s.metrics || []).map((m) => ({ metric: m.metric, edge: m.edge })),
       })),
     };
   }
-  function frontSummaryPayload(companies, policies, uc) {
-    // Year-to-date funding is summed per year so the browser can pick its own
-    // year: a page baked on Dec 31 must not label Jan 1 with last year's total.
-    const fundingByYear = {};
-    (companies || []).forEach((c) => (c.funding_rounds || []).forEach((r) => {
-      if (r.date && r.amount_usd) fundingByYear[r.date.slice(0, 4)] = (fundingByYear[r.date.slice(0, 4)] || 0) + r.amount_usd;
-    }));
+  function latestInstallYear(rows) {
+    const hist = (rows || []).filter((r) => !r.projected && r.us_units && r.china_units);
+    return hist.length ? hist[hist.length - 1] : null;
+  }
+  function frontSummaryPayload(news, sc, uc) {
+    const last = latestInstallYear(sc && sc.production_trend);
     return {
-      kpis: computeKPIs(companies || [], policies || []),
-      funding_by_year: fundingByYear,
-      companies: (companies || []).map((c) => ({
-        id: c.id, name: c.name, hq: c.hq, primary_use_case: c.primary_use_case, latest_valuation_usd: c.latest_valuation_usd,
-      })),
-      policies: (policies || []).map((x) => ({ id: x.id, title: x.title, bill_number: x.bill_number })),
-      edge: edgeBoardPayload(uc),
+      total: (news || []).length,
+      headlines: frontPageStories(news).map((n) => ({ id: n.id, title: n.title, date: n.date })),
+      production_trend: last ? [last] : [],
+      edge: edgeCallsPayload(uc),
     };
-  }
-  // The baked KPIs with the funding card recomputed for the reader's current year.
-  function frontKPIs(summary, nowYear) {
-    const year = String(nowYear || new Date().getFullYear());
-    return (summary.kpis || []).map((k, i) => (i === 0 && summary.funding_by_year
-      ? { ...k, label: `Tracked funding · ${year}`, value: formatUSD(summary.funding_by_year[year] || 0) }
-      : k));
   }
   async function loadFrontSummary() {
     try {
       return await loadData('front-summary');
     } catch (err) {
-      const [companies, policies, uc] = await Promise.all([loadData('companies'), loadData('policies'), loadData('us_china').catch(() => null)]);
-      return frontSummaryPayload(companies, policies, uc);
+      const [news, sc, uc] = await Promise.all([
+        loadData('news'), loadData('supply_chain').catch(() => null), loadData('us_china').catch(() => null)]);
+      return frontSummaryPayload(news, sc, uc);
+    }
+  }
+
+  // news.html prints company and policy names on story pills and in the company
+  // filter: id and name (and a policy's bill number or title), not the two full
+  // files (~95 KB gzip). The bake derives data/news-names.json (gitignored).
+  function newsNamesPayload(companies, policies) {
+    return {
+      companies: (companies || []).map((c) => ({ id: c.id, name: c.name })),
+      policies: (policies || []).map((x) => ({ id: x.id, title: x.title, bill_number: x.bill_number })),
+    };
+  }
+  async function loadNewsNames() {
+    try {
+      return await loadData('news-names');
+    } catch (err) {
+      const [companies, policies] = await Promise.all([loadData('companies'), loadData('policies')]);
+      return newsNamesPayload(companies, policies);
     }
   }
 
@@ -1243,75 +1262,48 @@
     return cut.replace(/[\s.,;:—–-]+$/, '') + '…';
   }
 
-  // Every KPI links to the view it was counted from — a staffer who reads
-  // "35 unicorns" should be one click from the list. The filters are
-  // single-valued, so a couple of these can't be reproduced exactly as a URL
-  // ("Signed OR In effect" has none); those link to the nearest expressible
-  // view, which lands within a row or two rather than on a set several times
-  // larger. Exact-ness per card, measured against the current data:
-  //   Tracked funding    -> companies sorted by funding (no count implied)
-  //   Unicorns        35 -> top 35 by valuation ARE the unicorns: exact
-  //   Active deployments -> companies.html; no deployment filter exists, so
-  //                         this is a plain "go see the companies" link
-  //   Congress         3 -> 5 federal bills (3 of them pre-enactment)
-  //   Executive       24 -> 23 "In effect"; misses 1 lone "Signed" record
-  // The China install gap used to be a sixth card here; it is now the front
-  // page's lead figure (renderInstallGap), and a card repeating it was cut.
-  function computeKPIs(companies, policies) {
-    const thisYear = new Date().getFullYear();
-    const ytdFunding = companies.reduce((sum, c) => sum + (c.funding_rounds || [])
-      .filter((r) => r.date && r.date.startsWith(String(thisYear)) && r.amount_usd)
-      .reduce((s, r) => s + r.amount_usd, 0), 0);
-
-    const unicornCount = companies.filter((c) => (c.latest_valuation_usd || 0) >= 1e9).length;
-    const activeDeployments = companies.reduce((sum, c) =>
+  // Company figures (companies.html since 2026-12-13; the front page's strip
+  // until then). Each card with an href links to the view it was counted from:
+  // the top N by valuation are the unicorns, so that link is exact. The two
+  // policy cards that sat beside these were cut in the move: policies.html has
+  // its own strip.
+  function companyKPIs(companies, byYear, nowYear) {
+    const rows = companies || [];
+    const year = String(nowYear || new Date().getFullYear());
+    const unicorns = rows.filter((c) => (c.latest_valuation_usd || 0) >= 1e9).length;
+    const active = rows.reduce((sum, c) =>
       sum + (c.deployments || []).filter((d) => d.status === 'active').length, 0);
-
-    const inProgress = ['Introduced', 'Committee', 'Passed House', 'Passed Senate'];
-    const inEffect = ['Signed', 'In effect'];
-    const congressInProgress = policies.filter((p) =>
-      p.level === 'Federal' && p.type === 'Bill' && inProgress.includes(p.status)).length;
-    const executiveInEffect = policies.filter((p) =>
-      p.level === 'Federal' && p.type !== 'Bill' && inEffect.includes(p.status)).length;
-
-    const kpis = [
-      { label: `Tracked funding · ${thisYear}`, value: formatUSD(ytdFunding), sub: `${companies.length} companies tracked`, href: 'companies.html?sort=funding-desc' },
-      { label: 'Unicorns', value: String(unicornCount), sub: 'companies ≥ $1B valuation', href: 'companies.html?sort=valuation-desc' },
-      { label: 'Active deployments', value: String(activeDeployments), sub: 'production / commercial', href: 'companies.html' },
-      { label: 'Congress · in progress', value: String(congressInProgress), sub: 'bills, pre-enactment', href: 'policies.html?level=Federal&type=Bill' },
-      { label: 'Executive · in effect', value: String(executiveInEffect), sub: 'agency rules, programs', href: `policies.html?level=Federal&status=${encodeURIComponent('In effect')}` },
+    // No funding_by_year means the sums are unknown, not zero: a browser can hold a
+    // companies-list.json cached before the field existed (2026-12-13), and the
+    // card would read "$0". Leave it out; a year with no rounds still prints zero.
+    const funding = byYear
+      ? [{ label: `Tracked funding · ${year}`, value: formatUSD(byYear[year] || 0), sub: `${rows.length} companies tracked`, href: 'companies.html?sort=funding-desc' }]
+      : [];
+    return [
+      ...funding,
+      { label: 'Unicorns', value: String(unicorns), sub: 'companies ≥ $1B valuation', href: 'companies.html?sort=valuation-desc' },
+      { label: 'Active deployments', value: String(active), sub: 'production / commercial' },
     ];
-
-    return kpis;
-  }
-
-  // The cols-6 modifier depends on how many KPIs there are, so it can't live in
-  // static markup: a 6-card strip would otherwise ship into a 5-column grid for
-  // every no-JS reader. Split so the client can set class and cards separately
-  // while the bake step composes both into one element — same source, no drift.
-  function kpiStripClass(kpis) {
-    return `kpi-strip${kpis.length === 6 ? ' cols-6' : ''}`;
   }
 
   function renderKPICards(kpis) {
-    return kpis.map((k) => `
-      <a class="kpi-card" href="${escapeHTML(k.href)}">
+    return kpis.map((k) => {
+      const tag = k.href ? 'a' : 'div';
+      return `
+      <${tag} class="kpi-card"${k.href ? ` href="${escapeHTML(k.href)}"` : ''}>
         <span class="kpi-label">${escapeHTML(k.label)}</span>
         <span class="kpi-value tnum">${escapeHTML(k.value)}</span>
         <span class="kpi-sub">${escapeHTML(k.sub)}</span>
-      </a>
-    `).join('');
+      </${tag}>
+    `;
+    }).join('');
   }
 
-  function renderKPIStrip(kpis) {
-    return `<div id="kpi-strip" class="${kpiStripClass(kpis)}">${renderKPICards(kpis)}</div>`;
-  }
-
-  /* ---------- Install gap (index.html) ----------
-     The front page's one number: China's industrial-robot installs as a
-     multiple of America's in the latest reported year, a dot chart of the two
-     totals, and the multiple over time. The three-series line chart it replaced
-     still lives on china.html and supply-chain.html.
+  /* ---------- Install gap ----------
+     renderInstallGap is the front page's one number: China's industrial-robot
+     installs as a multiple of America's in the latest reported year, in a
+     sentence. renderInstallGapCharts is its picture, on china.html since
+     2026-12-13: a dot chart of the two totals and the multiple over time.
 
      Dots are drawn as one dashed, round-capped <line> per row (a zero-length
      dash every STEP px), not one <circle> per dot: ~390 dots cost ~15 lines of
@@ -1331,12 +1323,20 @@
   }
 
   function renderInstallGap(rows) {
+    const last = latestInstallYear(rows);
+    if (!last) return '';
+    const ratio = Math.round(last.china_units / last.us_units);
+    const words = NUMBER_WORDS[ratio] || `${ratio} times`;
+    return `<p class="gap-figure tnum">${ratio}×</p>
+      <p class="gap-claim">China installed ${escapeHTML(words)} as many industrial robots as the <span class="us">United States</span> in ${escapeHTML(last.year)}.</p>
+      <p class="gap-body"><span class="tnum">${formatNumber(last.china_units)}</span> against <span class="tnum">${formatNumber(last.us_units)}</span>. Source: ${srcLinks(last.sources)}</p>`;
+  }
+
+  function renderInstallGapCharts(rows) {
     const hist = (rows || []).filter((r) => !r.projected && r.us_units && r.china_units);
     if (hist.length < 2) return '';
     const last = hist[hist.length - 1];
     const first = hist[0];
-    const ratio = Math.round(last.china_units / last.us_units);
-    const words = NUMBER_WORDS[ratio] || `${ratio} times`;
 
     // Waffle: one dot per 1,000 installs.
     const COLS = 30, STEP = 14;
@@ -1368,13 +1368,7 @@
       '</svg>';
 
     const sources = [...new Set(hist.flatMap((r) => r.sources || []))];
-    return `<div class="gap-copy">
-        <p class="gap-figure tnum">${ratio}×</p>
-        <p class="gap-claim">China installed ${escapeHTML(words)} as many industrial robots as the <span class="us">United States</span> in ${escapeHTML(last.year)}.</p>
-        <p class="gap-body">${formatNumber(last.china_units)} went into Chinese factories and ${formatNumber(last.us_units)} into American ones. The rest of the world installed ${formatNumber(last.row_units)}. The year-by-year series is on <a href="supply-chain.html">Supply chain</a>.</p>
-        <p class="chart-source">Sources: ${srcLinks(sources)}</p>
-      </div>
-      <figure class="gap-figs">
+    return `<figure class="gap-figs">
         ${waffle}
         <div class="chart-legend">
           <span><span class="dot gap-cn"></span>China <strong class="tnum">${formatNumber(last.china_units)}</strong></span>
@@ -1382,137 +1376,53 @@
           <span>One dot is 1,000 robots</span>
         </div>
         ${trend}
-        <figcaption>China's installations as a multiple of America's, ${escapeHTML(first.year)} to ${escapeHTML(last.year)}.</figcaption>
+        <figcaption>China's installations as a multiple of America's, ${escapeHTML(first.year)} to ${escapeHTML(last.year)}. The rest of the world installed ${formatNumber(last.row_units)} in ${escapeHTML(last.year)}.</figcaption>
+        <p class="chart-source">Sources: ${srcLinks(sources)}</p>
       </figure>`;
   }
 
-  /* ---------- Edge board (index.html) ----------
-     One square per US-vs-China measure, coloured by that measure's editorial
-     edge call, grouped by china.html section. Deliberately no total: the site
-     describes, it does not score (see CLAUDE.md, "The site describes"). */
-  const EDGE_ORDER = { us: 0, even: 1, china: 2 };
+  /* ---------- Standing (index.html) ----------
+     The counts china.html prints in its scoreline, in one sentence with the same
+     hedge, over one square per measure: filled for the side judged ahead, an
+     outline for neither. Counted from the data, never typed. The squares are
+     decoration for the sentence, so they are hidden from a screen reader. */
+  const EDGE_ORDER = { china: 0, even: 1, us: 2 };
   const EDGE_LABEL = { us: 'US ahead', china: 'China ahead', even: 'neither ahead, or not comparable' };
 
-  function renderEdgeBoard(uc) {
-    const sections = (uc && uc.sections) || [];
-    return sections.map((s) => {
-      const ms = (s.metrics || []).filter((m) => EDGE_ORDER[m.edge] !== undefined)
-        .sort((a, b) => EDGE_ORDER[a.edge] - EDGE_ORDER[b.edge]);
-      if (!ms.length) return '';
-      const n = (e) => ms.filter((m) => m.edge === e).length;
-      const marks = ms.map((m) =>
-        `<li class="edge-mark edge-${m.edge}" title="${escapeHTML(m.metric)}"><span class="sr-only">${escapeHTML(m.metric)}: ${EDGE_LABEL[m.edge]}</span></li>`).join('');
-      return `<div class="edge-row">
-          <h3><a href="china.html#sec-${encodeURIComponent(s.id)}">${escapeHTML(s.title.split(' — ')[0])}</a></h3>
-          <ul class="edge-marks">${marks}</ul>
-          <p class="edge-tally tnum">US ${n('us')}, China ${n('china')}, neither ${n('even')}</p>
-        </div>`;
-    }).join('');
+  function renderStanding(uc) {
+    const t = chinaTally(uc || {});
+    if (!t.total) return '';
+    const marks = (uc.sections || []).flatMap((s) => s.metrics || [])
+      .filter((m) => EDGE_ORDER[m.edge] !== undefined)
+      .sort((a, b) => EDGE_ORDER[a.edge] - EDGE_ORDER[b.edge])
+      .map((m) => `<li class="edge-mark edge-${m.edge}" title="${escapeHTML(`${m.metric}: ${EDGE_LABEL[m.edge]}`)}"></li>`).join('');
+    return `<p class="standing-line"><a class="standing-more" href="china.html"><span class="tnum">${t.total}</span> tracked measures</a>: <strong class="tnum cn">${t.china}</strong> favor China, <strong class="tnum us">${t.us}</strong> favor the US, <strong class="tnum">${t.even}</strong> contested. Editorial calls, not scores.</p>
+      <ul class="edge-marks" aria-hidden="true">${marks}</ul>`;
   }
 
-  /* ---------- Front page furniture (index.html) ----------
-     The dashboard used to print one undifferentiated "Recent activity" list of
-     five identical cards. A front page instead ranks: one lead, a few stories
-     under it, then briefs down the rail. The split happens once, here, over a
-     single sorted pass — that is what guarantees no story appears in two
-     positions on the same page. Everything downstream just formats a slice. */
-  function frontPageStories(news, opts = {}) {
-    const topN = opts.topN ?? 3;
-    const briefN = opts.briefN ?? 7;
-    const rows = latestNews(news, 1 + topN + briefN);
-    return {
-      lead: rows[0] || null,
-      top: rows.slice(1, 1 + topN),
-      briefs: rows.slice(1 + topN),
-    };
-  }
-
-  // The kicker doubles as a filter link, the way a section label on a news site
-  // does. news.html reads ?category= (see its f-category select), so this lands
-  // on the filtered feed rather than a dead label.
-  function storyKicker(n) {
-    return `<a class="pill cat-${slug(n.category)}" href="news.html?category=${encodeURIComponent(n.category)}">${escapeHTML(n.category)}</a>`;
-  }
-
-  function storyByline(n) {
-    return `<span>${escapeHTML(n.source)}</span><span class="sep"></span>` +
-      `<span class="tnum">${escapeHTML(formatDate(n.date))}</span>` +
-      `<span class="faint">· ${escapeHTML(relativeDate(n.date))}</span>`;
-  }
-
-  // Feeds without an abstract set summary = title (see renderNewsCard), so a
-  // deck has to be suppressed in exactly the same case or the lead prints its
-  // own headline twice at 17px.
-  function storyDeck(n, max) {
-    const s = (n.summary || '').trim();
-    if (!s || s === (n.title || '').trim()) return '';
-    return truncate(s, max);
+  /* ---------- Headlines (index.html) ----------
+     Four plain lines and the archive total. One call, one sorted pass: the page
+     and the bake both take their rows from here. */
+  const FRONT_HEADLINES = 4;
+  function frontPageStories(news, count = FRONT_HEADLINES) {
+    return latestNews(news, count);
   }
 
   // Empty corpus renders a visible notice, not ''. An empty string is a legal
-  // bake slot fill, so a front page with no lead would otherwise deploy as two
-  // section headings over nothing — and pages.yml runs validate + bake but never
-  // npm test, so the assertion that catches this never runs on the deploy path.
-  function renderLeadStory(lead, companies, policies) {
-    if (!lead) {
-      return '<article class="lead-story"><p class="lead-deck">No stories available — the news dataset is empty or failed to load.</p></article>';
-    }
-    const deck = storyDeck(lead, 340);
-    const pills = [
-      ...(lead.companies || []).map((id) => {
-        const c = (companies || []).find((x) => x.id === id);
-        return `<a class="pill outline" href="companies.html?focus=${encodeURIComponent(id)}">${escapeHTML(c ? c.name : id)}</a>`;
-      }),
-      ...(lead.policies || []).map((id) => {
-        const p = (policies || []).find((x) => x.id === id);
-        return `<a class="pill outline" href="policies.html?focus=${encodeURIComponent(id)}">${escapeHTML(p ? (p.bill_number || truncate(p.title, 40)) : id)}</a>`;
-      }),
-    ].join('');
-    return `
-      <article class="lead-story">
-        <div class="lead-kicker">${storyKicker(lead)}</div>
-        <h2 class="lead-title"><a href="news.html#${encodeURIComponent(lead.id)}">${escapeHTML(lead.title)}</a></h2>
-        ${deck ? `<p class="lead-deck">${escapeHTML(deck)}</p>` : ''}
-        <div class="lead-byline">${storyByline(lead)}</div>
-        <div class="lead-tags">${pills}<a class="lead-original" href="${escapeHTML(safeURL(lead.source_url))}" target="_blank" rel="noopener">Read original</a></div>
-      </article>
-    `;
+  // bake slot fill, so a front page with no stories would otherwise deploy as a
+  // heading over nothing.
+  function renderHeadlines(rows, total) {
+    if (!(rows || []).length) return '<li class="headline-empty">No stories available: the news dataset is empty or failed to load.</li>';
+    const short = (d) => formatDate(d).replace(/, \d{4}$/, '');
+    return rows.map((n) => `
+      <li><a href="news.html#${encodeURIComponent(n.id)}"><span class="headline-title">${escapeHTML(n.title)}</span><span class="headline-date tnum">${escapeHTML(short(n.date))}</span></a></li>`).join('') + `
+      <li class="headline-all"><a href="news.html">All ${formatNumber(total)} stories</a></li>`;
   }
 
-  function renderTopStories(rows, companies) {
-    return (rows || []).map((n) => {
-      const deck = storyDeck(n, 150);
-      const co = (n.companies || [])[0];
-      const c = co ? (companies || []).find((x) => x.id === co) : null;
-      return `
-        <article class="story-card">
-          <div class="story-kicker">${storyKicker(n)}${c ? `<span class="story-co">${escapeHTML(c.name)}</span>` : ''}</div>
-          <h3 class="story-title"><a href="news.html#${encodeURIComponent(n.id)}">${escapeHTML(n.title)}</a></h3>
-          ${deck ? `<p class="story-deck">${escapeHTML(deck)}</p>` : ''}
-          <div class="story-byline">${storyByline(n)}</div>
-        </article>
-      `;
-    }).join('');
-  }
-
-  // The rail. Ends with its own "all stories" row so the total is rendered from
-  // the data rather than typed into the markup and left to rot.
-  function renderNewsBriefs(rows, total) {
-    const items = (rows || []).map((n) => `
-      <li class="brief">
-        <a class="brief-link" href="news.html#${encodeURIComponent(n.id)}">
-          <span class="brief-cat cat-${slug(n.category)}">${escapeHTML(n.category)}</span>
-          <span class="brief-title">${escapeHTML(n.title)}</span>
-        </a>
-        <span class="brief-meta tnum">${escapeHTML(formatDate(n.date))}</span>
-      </li>
-    `).join('');
-    return items + `<li class="brief brief-all"><a href="news.html">All ${formatNumber(total)} stories</a></li>`;
-  }
-
-  // Front-page themes: the section is the site's only home for themes (the
-  // separate Themes page was folded in, 2026-11-02), so every theme renders with
-  // its whole note, figures and sources. Each is one disclosure row, closed:
+  // Themes (china.html since 2026-12-13; the front page before): the section is
+  // the site's only home for themes (the separate Themes page was folded in,
+  // 2026-11-02), so every theme renders with its whole note, figures and
+  // sources. Each is one disclosure row, closed:
   // eight cards with a lead sentence each ran two phone screens (2026-11-11),
   // and a list of names is what a reader scans to pick one.
   function renderThemeCards(themes) {
@@ -1544,7 +1454,7 @@
   function renderTopCompanies(companies) {
     const top = sortBy(companies || [], (c) => c.latest_valuation_usd || 0, 'desc').slice(0, 6);
     return top.map((c) => `
-      <li><a href="companies.html?focus=${encodeURIComponent(c.id)}">
+      <li><a href="companies.html?focus=${encodeURIComponent(c.id)}" data-id="${escapeHTML(c.id)}">
         <span class="rank-name">${escapeHTML(c.name)}</span>
         <span class="rank-meta">${escapeHTML(prettyHQ(c.hq))} · ${escapeHTML(prettyUseCase(c.primary_use_case))}</span>
         <span class="rank-value tnum">${formatUSD(c.latest_valuation_usd, { fallback: 'Not disclosed' })}</span>
@@ -1982,9 +1892,9 @@
     installTrendPayload,
     loadInstallTrend,
     frontSummaryPayload,
-    edgeBoardPayload,
-    frontKPIs,
     loadFrontSummary,
+    newsNamesPayload,
+    loadNewsNames,
     newsResultCount,
     chinaTally,
     renderChinaBluf,
@@ -1998,16 +1908,13 @@
     renderStatePolicy,
     renderUnitreeRows,
     chinaMethodNote,
-    computeKPIs,
-    kpiStripClass,
+    companyKPIs,
     renderKPICards,
-    renderKPIStrip,
     renderInstallGap,
-    renderEdgeBoard,
+    renderInstallGapCharts,
+    renderStanding,
     frontPageStories,
-    renderLeadStory,
-    renderTopStories,
-    renderNewsBriefs,
+    renderHeadlines,
     renderThemeCards,
     renderTopCompanies,
     reportCite,

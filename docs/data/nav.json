@@ -1,0 +1,125 @@
+{
+  "_note": "Group order is priority order: on a narrow screen the header parks trailing links under More, so the most-used groups come first. Single source for the primary nav, the sibling bar under it, the footer link and map.html. Edit here, then run `npm run nav` to rewrite the marked blocks in docs/*.html. scripts/nav.test.js fails when a page is out of step.",
+  "home": { "href": "index.html", "label": "Front page", "short": "Home", "blurb": "The install gap, the standing on the tracked measures and the latest four stories.",
+    "sections": [
+      { "href": "#install-gap", "label": "Robot installations" },
+      { "href": "#standing", "label": "Standing on the tracked measures" },
+      { "href": "#headlines", "label": "Latest stories" }
+    ]
+  },
+  "map": { "href": "map.html", "label": "Site map" },
+  "groups": [
+    { "id": "news", "label": "News", "pages": [
+      { "href": "news.html", "label": "News", "blurb": "Every tracked story, searchable by company, policy and category.", "sections": [] }
+    ] },
+    { "id": "standing", "label": "Standing", "pages": [
+      { "href": "china.html", "label": "US vs China", "blurb": "Each tracked measure for both countries, with the side this site judges ahead.",
+        "sections": [
+          { "href": "#sec-install-multiple", "label": "Installations as a multiple" },
+          { "href": "#vs-sections", "label": "Measures by section" },
+          { "href": "#china-plans", "label": "China's robotics plans" },
+          { "href": "#sec-five-year-plan", "label": "15th Five-Year Plan" },
+          { "href": "#sec-trade-controls", "label": "Trade controls in both directions" },
+          { "href": "#themes", "label": "Themes to watch" },
+          { "href": "#how-to-read", "label": "How to read this" }
+        ] }
+    ] },
+    { "id": "policy", "label": "Policy", "pages": [
+      { "href": "policies.html", "label": "All policy", "blurb": "Federal, state and foreign robotics policy, and the reports behind it.",
+        "sections": [
+          { "href": "#open-comments", "label": "Open for comment" },
+          { "href": "#sec-congress", "label": "Congressional actions" },
+          { "href": "#sec-executive", "label": "Federal programs" },
+          { "href": "#sec-agencies", "label": "Federal agencies" },
+          { "href": "#sec-tax", "label": "Tax and demand-side incentives" },
+          { "href": "?tab=states", "label": "States and cities" },
+          { "href": "?tab=international", "label": "International" },
+          { "href": "?tab=reports", "label": "Reports and testimony" },
+          { "href": "?tab=potential", "label": "Proposals not yet adopted" }
+        ] },
+      { "href": "section-232-robotics.html", "label": "Section 232", "blurb": "The October 2026 proclamation on robot imports, clause by clause.",
+        "sections": [
+          { "href": "#does", "label": "The decision" },
+          { "href": "#timeline", "label": "Timeline" },
+          { "href": "#who", "label": "Officials" },
+          { "href": "#agencies", "label": "Agencies" },
+          { "href": "#clauses", "label": "Clauses" },
+          { "href": "#statutes", "label": "Statutes" },
+          { "href": "#exposure", "label": "Exposure" },
+          { "href": "#options", "label": "Options" },
+          { "href": "#deals", "label": "Deals" },
+          { "href": "#sources", "label": "Sources" }
+        ] },
+      { "href": "scsp-summit.html", "label": "SCSP summit", "blurb": "The 2026 AI and robotics summit and the commission's preliminary report.",
+        "sections": [
+          { "href": "#agenda", "label": "Agenda" },
+          { "href": "#report", "label": "Commission report" },
+          { "href": "#themes", "label": "Themes" },
+          { "href": "#speakers", "label": "Speakers" },
+          { "href": "#org-news", "label": "Company news" },
+          { "href": "#posts", "label": "Recent posts" },
+          { "href": "#hill", "label": "The Hill" },
+          { "href": "#notes", "label": "Session notes" },
+          { "href": "#context", "label": "Policy context" }
+        ] }
+    ] },
+    { "id": "industry", "label": "Industry", "pages": [
+      { "href": "companies.html", "label": "Companies", "blurb": "Funding, valuations and deployments for each tracked company.",
+        "sections": [
+          { "href": "#kpi-strip", "label": "Funding, unicorns and deployments" },
+          { "href": "#sec-top-companies", "label": "Highest-valued companies" }
+        ] },
+      { "href": "supply-chain.html", "label": "Supply chain", "blurb": "Who makes each part, from rare-earth magnets to finished robots.",
+        "sections": [
+          { "href": "#sec-chain", "label": "From mine to finished robot" },
+          { "href": "#sec-classes", "label": "Robot classes" },
+          { "href": "#sec-us-sites", "label": "U.S. manufacturing sites" },
+          { "href": "#sec-shares", "label": "Who makes what" },
+          { "href": "#sec-categories", "label": "By category" },
+          { "href": "#sec-financing", "label": "Financing the chain" },
+          { "href": "#sec-stakeholders", "label": "Stakeholders" },
+          { "href": "#sec-facts", "label": "Key figures" }
+        ] },
+      { "href": "energy.html", "label": "Energy", "blurb": "Robots in power generation, grids and nuclear sites.",
+        "sections": [
+          { "href": "#sec-candidates", "label": "Candidates to track" }
+        ] }
+    ] },
+    { "id": "technology", "label": "Technology", "pages": [
+      { "href": "rd.html", "label": "R&D", "blurb": "Models, benchmarks, research areas and the parts inside a humanoid.",
+        "sections": [
+          { "href": "?tab=models", "label": "Foundation models" },
+          { "href": "?tab=world-models", "label": "World models" },
+          { "href": "?tab=benchmarks", "label": "Benchmarks" },
+          { "href": "?tab=areas", "label": "R&D areas" },
+          { "href": "?tab=components", "label": "Component stack" }
+        ] }
+    ] }
+  ],
+  "data": [
+    { "file": "us_china.json", "label": "US and China measures, with edge calls", "page": "china.html" },
+    { "file": "china_plans.json", "label": "China's national and local robotics plans", "page": "china.html#china-plans" },
+    { "file": "rd.json", "label": "Models, benchmarks, research areas and components", "page": "rd.html" },
+    { "file": "companies.json", "label": "Companies, rounds and deployments", "page": "companies.html" },
+    { "file": "supply_chain.json", "label": "Supply-chain categories, shares and installations", "page": "supply-chain.html" },
+    { "file": "policies.json", "label": "Federal, state and city policy records", "page": "policies.html" },
+    { "file": "agencies.json", "label": "Federal agencies and their programs", "page": "policies.html#sec-agencies" },
+    { "file": "state_policy.json", "label": "State and city policy themes", "page": "policies.html?tab=states" },
+    { "file": "intl_policy.json", "label": "National policy outside the US and China", "page": "policies.html?tab=international" },
+    { "file": "reports.json", "label": "Reports and testimony, quoted by page", "page": "policies.html?tab=reports" },
+    { "file": "scsp-ai-robotics-2026.json", "label": "SCSP summit agenda, speakers and notes", "page": "scsp-summit.html" },
+    { "file": "scsp-robotics-commission-2026.json", "label": "SCSP commission report, indexed by page", "page": "scsp-summit.html#report" },
+    { "file": "news.json", "label": "Every news record", "page": "news.html" },
+    { "file": "themes.json", "label": "Themes to watch", "page": "china.html#themes" },
+    { "file": "sources.json", "label": "Feeds the news scraper reads", "page": "news.html" },
+    { "file": "nav.json", "label": "This map: pages, sections and data files", "page": "map.html" }
+  ],
+  "derived": [
+    { "file": "front-summary.json", "label": "The front page's figure, edge calls and four headlines" },
+    { "file": "news-names.json", "label": "Company and policy names for the news page's pills and filter" },
+    { "file": "news-recent.json", "label": "The latest 60 stories and the total" },
+    { "file": "news-links.json", "label": "Stories tagged to a company or policy" },
+    { "file": "install-trend.json", "label": "Robot installations by year" },
+    { "file": "companies-list.json", "label": "The fields the company directory lists, and funding by year" }
+  ]
+}

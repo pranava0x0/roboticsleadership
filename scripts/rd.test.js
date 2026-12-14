@@ -212,8 +212,9 @@ test('panels ship without the hidden attribute (JS-off: all panels visible)', ()
   const hidden = [...page.matchAll(/<section[^>]*class="subtab-panel"[^>]*>/g)].filter((m) => /\bhidden\b/.test(m[0]));
   assert(!hidden.length, 'a panel is hidden in the markup');
 });
-test('R&D nav link is marked aria-current', () => {
-  assert(/<a href="rd\.html" aria-current="page">R&amp;D<\/a>/.test(page), 'aria-current R&D link missing');
+test('the header link to rd.html is marked aria-current', () => {
+  // The label is the group's (Technology) since the header went to one link per group.
+  assert(/<a href="rd\.html" aria-current="page">[^<]+<\/a>/.test(page), 'aria-current link to rd.html missing');
 });
 test('footer carries the credit line', () => {
   assert(page.includes('class="footer-credit"') && page.includes('https://pranavaraparla.com') && page.includes('github.com/pranava0x0/roboticsleadership'), 'footer-credit missing');

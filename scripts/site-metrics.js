@@ -24,7 +24,7 @@ const BUDGET_GZ_KB = 260;
 
 // RT helpers in app.js that fetch datasets by name, so no data/*.json literal shows in the page.
 // mountCommissionNote is left out: it fetches only when the reader opens the section.
-const HELPER_FETCHES = { loadAll: ['companies', 'policies', 'news', 'themes'], loadNewsRecent: ['news-recent'], loadInstallTrend: ['install-trend'], loadFrontSummary: ['front-summary'], loadCompaniesList: ['companies-list'] };
+const HELPER_FETCHES = { loadAll: ['companies', 'policies', 'news', 'themes'], loadNewsRecent: ['news-recent'], loadInstallTrend: ['install-trend'], loadFrontSummary: ['front-summary'], loadNewsNames: ['news-names'], loadCompaniesList: ['companies-list'] };
 
 const ON_DEMAND_HELPERS = { loadNewsLinks: ['news-links'] };
 
@@ -62,7 +62,10 @@ for (const p of pages) {
   // JSON-LD names each page's dataset as a DataDownload contentUrl; that is a
   // description for crawlers, not a fetch, so it is left out of the scan.
   // <noscript> links to data files are for readers, not fetches, so they are left out too.
-  const fetchable = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<noscript>[\s\S]*?<\/noscript>/g, '');
+  // So is an <a href="data/x.json">: a link a reader may follow (map.html lists every
+  // data file this way), never a request the page makes.
+  const fetchable = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<noscript>[\s\S]*?<\/noscript>/g, '')
+    .replace(/<a\s[^>]*href="data\/[a-z0-9_-]+\.json"[^>]*>/g, '<a>');
   const onDemand = new Set();
   for (const m of fetchable.matchAll(/data\/[a-z0-9_-]+\.json/g)) local.add(m[0]);
   for (const m of fetchable.matchAll(/(\/\* on demand \*\/\s*)?RT\.loadData\(['"]([a-z0-9_-]+)['"]\)/g)) {
@@ -94,7 +97,12 @@ for (const p of pages) {
       continue;
     }
     if (rel === 'data/front-summary.json' && !fs.existsSync(f)) {
-      const buf = Buffer.from(JSON.stringify(loadRT().frontSummaryPayload(JSON.parse(read(path.join(DOCS, 'data/companies.json'))), JSON.parse(read(path.join(DOCS, 'data/policies.json'))), JSON.parse(read(path.join(DOCS, 'data/us_china.json'))))));
+      const buf = Buffer.from(JSON.stringify(loadRT().frontSummaryPayload(JSON.parse(read(path.join(DOCS, 'data/news.json'))), JSON.parse(read(path.join(DOCS, 'data/supply_chain.json'))), JSON.parse(read(path.join(DOCS, 'data/us_china.json'))))));
+      raw += buf.length; zipped += gz(buf); parts.data += buf.length;
+      continue;
+    }
+    if (rel === 'data/news-names.json' && !fs.existsSync(f)) {
+      const buf = Buffer.from(JSON.stringify(loadRT().newsNamesPayload(JSON.parse(read(path.join(DOCS, 'data/companies.json'))), JSON.parse(read(path.join(DOCS, 'data/policies.json'))))));
       raw += buf.length; zipped += gz(buf); parts.data += buf.length;
       continue;
     }

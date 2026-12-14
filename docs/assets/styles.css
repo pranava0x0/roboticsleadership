@@ -443,7 +443,7 @@ nav.primary-nav.nav-managed { overflow: visible; }
    shrink and truncate. Only then: a shrinkable link with siblings still inline
    lets the fit check pass with "F…" squeezed next to "News". */
 .nav-managed .nav-list > li:only-child { flex: 0 1 auto; min-width: 0; }
-.nav-managed .nav-list a[aria-current="page"] {
+.nav-managed .nav-list a[aria-current] {
   display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .nav-overflow {
@@ -462,7 +462,7 @@ nav.primary-nav a,
   transition: background 120ms, color 120ms;
 }
 nav.primary-nav a:hover,
-nav.primary-nav a[aria-current="page"],
+nav.primary-nav a[aria-current],
 .primary-more > summary:hover,
 .primary-more[data-current="true"] > summary {
   background: var(--surface-2);
@@ -598,206 +598,111 @@ h2.section-title.rule {
 }
 
 /* ============================================================
-   Front page (index.html) — newspaper furniture.
-   Masthead → lead + rail → secondary stories → data sections.
-   All of it renders from RT.* so the bake step produces the same
-   markup for crawlers; nothing here is duplicated per breakpoint.
+   Front page (index.html): one phone screen (2026-12-13).
+   Masthead, the install multiple, the standing, four headlines, the section
+   links. All of it renders from RT.* so the bake step produces the same markup
+   for crawlers; nothing here is duplicated per breakpoint.
    ============================================================ */
 
 .masthead {
   border-bottom: 3px solid var(--text);
-  padding-bottom: 14px;
-  margin-bottom: 20px;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
 }
 .masthead-title {
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: clamp(30px, 5.2vw, 52px);
-  line-height: 1.04;
+  font-size: clamp(21px, 4.4vw, 44px);
+  line-height: 1.06;
   letter-spacing: -0.02em;
-  margin: 6px 0 0;
+  margin: 0;
 }
 .masthead-strap {
   font-family: var(--font-serif);
-  font-size: clamp(15px, 2vw, 19px);
+  font-size: clamp(14px, 1.6vw, 17px);
   color: var(--text-muted);
-  margin: 8px 0 0;
-  max-width: 60ch;
+  margin: 4px 0 0;
 }
 
-/* Lead + rail. Single grid, one DOM order: on narrow screens the rail simply
-   stacks under the lead, which is also the reading order a screen reader gets. */
-.front-top {
-  display: grid;
-  grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr);
-  gap: 28px;
-  align-items: start;
-}
-.front-well { min-width: 0; }
-/* Inside the well the rule sits tighter than a page-level section head. */
-.front-well .section-title.rule { margin-top: 26px; }
-@media (max-width: 860px) {
-  .front-top { grid-template-columns: 1fr; gap: 20px; }
-}
+/* Standing: the sentence carries the counts; the squares are its picture.
+   Filled = that side judged ahead; an outline = neither, or not comparable. */
+.standing { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 10px; }
+.standing-line { font-size: 14.5px; line-height: 1.4; margin: 0 0 8px; max-width: 100ch; }
+.standing-more { font-weight: 600; }
+.standing-line .cn { color: var(--country-cn); }
+.standing-line .us { color: var(--country-us); }
+.edge-marks { display: flex; gap: 3px; list-style: none; margin: 0; padding: 0; max-width: 560px; }
+.edge-mark { flex: 1 1 0; min-width: 0; height: 12px; border-radius: 2px; box-sizing: border-box; }
+.edge-us { background: var(--country-us); }
+.edge-china { background: var(--country-cn); }
+.edge-even { border: 2px solid var(--border-strong); }
 
-.lead-story { border-bottom: 1px solid var(--border); padding-bottom: 18px; }
-.lead-kicker {
+/* Headlines: four plain lines, two lines of type at most, then the archive. */
+.headlines { margin-top: 12px; border-top: 1px solid var(--border); }
+.headline-list { list-style: none; margin: 0; padding: 0; }
+.headline-list li { border-bottom: 1px solid var(--border); }
+.headline-list a {
   display: flex;
   align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
+  gap: 12px;
+  min-height: 44px;
+  padding: 3px 0;
+  color: var(--text);
+  border-bottom: none;
 }
-.lead-title {
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: clamp(24px, 3.4vw, 36px);
-  line-height: 1.12;
-  letter-spacing: -0.018em;
-  margin: 0 0 10px;
+.headline-list a:hover .headline-title { color: var(--accent); }
+.headline-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 14.5px;
+  line-height: 1.3;
+  font-weight: 500;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
 }
-.lead-title a { color: var(--text); border-bottom: none; }
-.lead-title a:hover { color: var(--accent); }
-.lead-deck {
-  font-size: 16px;
-  line-height: 1.55;
-  color: var(--text-muted);
-  margin: 0 0 12px;
-  max-width: 62ch;
-}
-.lead-byline,
-.story-byline {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  font-size: 12px;
-  color: var(--text-muted);
-}
-.lead-tags {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-top: 12px;
-}
-.lead-original { font-size: 13px; margin-left: auto; }
+.headline-date { font-size: 12px; color: var(--text-faint); white-space: nowrap; }
+.headline-list .headline-all { border-bottom: none; }
+.headline-list .headline-all a { color: var(--link); font-size: 14px; font-weight: 600; }
+.headline-empty { padding: 12px 0; color: var(--text-muted); }
 
-/* Rail */
-.front-rail {
-  border-left: 1px solid var(--border);
-  padding-left: 20px;
+/* Section links, written from docs/data/nav.json. */
+.home-sections { border-top: 3px solid var(--text); }
+.home-sections ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 8px; list-style: none; margin: 0; padding: 0; }
+.home-sections a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+  color: var(--text);
 }
-@media (max-width: 860px) {
-  .front-rail { border-left: none; padding-left: 0; }
-}
-/* The rail head is an ordinary section head (h2.section-title.rule) that
-   starts flush with the lead story beside it. */
-h2.section-title.rail-title { margin: 0 0 4px; }
-@media (max-width: 860px) {
-  h2.section-title.rail-title { margin-top: 26px; }
-}
-.brief-list { list-style: none; margin: 0; padding: 0; }
-.brief {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 9px 0;
-  border-bottom: 1px solid var(--border);
-}
-.brief-link { color: inherit; border-bottom: none; display: block; }
-.brief-link:hover .brief-title { color: var(--accent); }
-.brief-cat {
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  display: block;
-  margin-bottom: 2px;
-}
-/* Colour-only variants of the same seven category tokens the pills use. Text,
-   not a filled chip, because the rail is a dense list — but the mapping has to
-   stay identical to the .pill.cat-* block above, so both are edited together. */
-.brief-cat.cat-funding     { color: var(--cat-funding); }
-.brief-cat.cat-deployment  { color: var(--cat-deployment); }
-.brief-cat.cat-policy      { color: var(--cat-policy); }
-.brief-cat.cat-competitive { color: var(--cat-competitive); }
-.brief-cat.cat-supplychain { color: var(--cat-supplychain); }
-.brief-cat.cat-geopolitics { color: var(--cat-geopolitics); }
-.brief-cat.cat-research    { color: var(--cat-research); }
-.brief-title { font-size: 13.5px; line-height: 1.35; font-weight: 500; }
-.brief-meta { font-size: 11px; color: var(--text-faint); }
-.brief-all { border-bottom: none; padding-top: 12px; font-size: 13px; font-weight: 600; }
-/* On a phone the rail stacks under the well, so seven briefs ran ~760px after
-   four stories. Four, then "All N stories" (2026-11-20). */
-@media (max-width: 600px) {
-  .brief:not(.brief-all):nth-child(n+5) { display: none; }
+.home-sections a:hover { color: var(--accent); }
+@media (min-width: 720px) {
+  .home-sections ul { justify-content: flex-start; gap: 0 32px; }
+  .home-sections a { font-family: var(--font-serif); font-weight: 700; font-size: 18px; }
 }
 
-/* Secondary stories — 3 across, collapsing to 1 with no duplicate markup. */
-.story-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0;
-}
-.story-card {
-  padding: 4px 20px 0;
-  border-left: 1px solid var(--border);
-}
-.story-card:first-child { padding-left: 0; border-left: none; }
-.story-card:last-child { padding-right: 0; }
-.story-kicker {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 8px;
-}
-.story-co { font-size: 11.5px; color: var(--text-faint); }
-.story-title {
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 1.22;
-  letter-spacing: -0.008em;
-  margin: 0 0 8px;
-}
-.story-title a { color: var(--text); border-bottom: none; }
-.story-title a:hover { color: var(--accent); }
-.story-deck {
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--text-muted);
-  margin: 0 0 10px;
-}
-@media (max-width: 860px) {
-  .story-grid { grid-template-columns: 1fr; }
-  .story-card {
-    padding: 14px 0 0;
-    border-left: none;
-    border-top: 1px solid var(--border);
-  }
-  .story-card:first-child { border-top: none; padding-top: 4px; }
+/* The front page never grows a back-to-top button, so its footer needs no room
+   for one, and the map link and credit share a line. */
+body.home main { padding-bottom: 10px; }
+body.home footer.site-footer { margin-top: 0; padding: 2px 8px calc(6px + env(safe-area-inset-bottom, 0px)); }
+body.home footer.site-footer .footer-map { display: inline-block; margin: 0 14px 0 0; }
+body.home footer.site-footer .footer-credit { display: inline-block; margin: 0; }
+body.home footer.site-footer .footer-credit a { display: inline-flex; align-items: center; min-height: 44px; }
+body.home .theme-picker { margin-top: 0; }
+body.home .theme-option { padding: 0 6px; }
+@media (max-width: 540px) {
+  body.home main { padding-top: 10px; }
 }
 
-/* Touch targets. The front page turned three things into links that weren't:
-   the category chip (a <span> in renderNewsCard, an <a> to the filtered feed
-   here), "Read original" on the lead, and the rail's "All N stories". At their
-   type sizes they land around 21px, against the 44px floor CLAUDE.md and
-   DESIGN.md both call non-negotiable. Padding would wreck the layout, so the
-   hit area is grown with a transparent ::after — the chip keeps its 21px
-   visual weight and gains a 44px target. Pointer devices don't need it. */
+/* The standing's link and the install figure's source links sit inside a
+   sentence: grow their hit areas on touch screens with a transparent ::after. */
 @media (pointer: coarse) {
-  .lead-kicker .pill,
-  .story-kicker .pill,
-  .lead-original,
-  .brief-all a {
-    position: relative;
-  }
-  .lead-kicker .pill::after,
-  .story-kicker .pill::after,
-  .lead-original::after,
-  .brief-all a::after {
+  .standing-more, .gap-body a { position: relative; }
+  .standing-more::after, .gap-body a::after {
     content: "";
     position: absolute;
     left: 0;
@@ -806,14 +711,11 @@ h2.section-title.rail-title { margin: 0 0 4px; }
     height: 44px;
     transform: translateY(-50%);
   }
-  /* The brief rows are the rail's main target: give the whole row the height
-     rather than just the headline's line box. */
-  .brief-link { min-height: 44px; display: flex; flex-direction: column; justify-content: center; }
 }
 
-/* "How to read this" — plain prose and a short list under the front page's
-   last section head. Replaced a tinted box plus three numbered cards
-   (2026-10-31): the same three sentences, without the furniture. */
+/* "How to read this" (china.html since 2026-12-13): plain prose and a short
+   list. Replaced a tinted box plus three numbered cards (2026-10-31): the same
+   three sentences, without the furniture. */
 .read-note { font-size: 15px; line-height: 1.55; }
 .read-note p { margin: 0 0 10px; }
 .read-note ul { margin: 0 0 10px; padding-left: 20px; }
@@ -973,10 +875,9 @@ body:has(.to-top) footer.site-footer { padding-bottom: 76px; }
 @media (min-width: 1024px) {
   .kpi-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
 }
-/* 6 KPIs (dashboard incl. the deployment-gap card) — 6-up on desktop */
-@media (min-width: 1024px) {
-  .kpi-strip.cols-6 { grid-template-columns: repeat(6, 1fr); }
-}
+/* 3 KPIs (companies.html): three across from 640px. Under it .kpi-strip is a
+   sideways carousel; the phone rule for .cols-3 is beside that one, below. */
+.kpi-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
 
 .kpi-card {
   background: var(--surface);
@@ -1550,15 +1451,15 @@ a.kpi-card:hover {
 }
 .chart .axis-label { fill: var(--text-muted); font-size: 11.5px; }
 
-/* ---------- Install gap (index.html) ----------
-   The front page's lead figure. Unboxed: the number and the dots carry it.
-   China and US take the same tokens as renderProductionTrend's lines, so the
-   two charts agree in every theme. */
-.gap-hero { display: grid; gap: 28px; margin: 0 0 8px; }
+/* ---------- Install gap ----------
+   .gap-hero is the front page's lead figure: the number beside its sentence.
+   .gap-figs is its picture on china.html. China and US take the same tokens as
+   renderProductionTrend's lines, so the charts agree in every theme. */
+.gap-hero { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 4px; align-items: center; margin: 0; }
 .gap-hero .gap-figure {
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: clamp(88px, 14vw, 168px);
+  font-size: clamp(64px, 11vw, 128px);
   line-height: 0.9;
   letter-spacing: -0.03em;
   /* Lining figures: Dawn's Cormorant and Naked Sun's display faces default to
@@ -1570,14 +1471,14 @@ a.kpi-card:hover {
 .gap-hero .gap-claim {
   font-family: var(--font-serif);
   font-weight: 500;
-  font-size: clamp(24px, 3vw, 34px);
-  line-height: 1.18;
-  margin: 22px 0 12px;
-  max-width: 18ch;
+  font-size: clamp(17px, 2.6vw, 30px);
+  line-height: 1.2;
+  margin: 0;
+  max-width: 26ch;
 }
 .gap-hero .gap-claim .us { color: var(--country-us); }
-.gap-hero .gap-body { color: var(--text-muted); margin: 0 0 8px; max-width: 46ch; }
-.gap-figs { margin: 0; align-self: end; }
+.gap-hero .gap-body { grid-column: 1 / -1; color: var(--text-muted); font-size: 12.5px; line-height: 1.4; margin: 0; }
+.gap-figs { margin: 0; max-width: 620px; }
 .gap-figs svg { display: block; width: 100%; height: auto; overflow: visible; }
 .gap-waffle line { stroke-width: 10; stroke-linecap: round; stroke-dasharray: 0 14; }
 .gap-waffle .cn { stroke: var(--country-cn); }
@@ -1592,28 +1493,7 @@ a.kpi-card:hover {
 .gap-trend .axis-label { fill: var(--text-muted); font-size: 12px; }
 .gap-trend .gap-end { fill: var(--country-cn); font-size: 13px; font-weight: 700; }
 .gap-figs figcaption { font-size: 12.5px; color: var(--text-faint); margin-top: 6px; }
-@media (min-width: 1024px) {
-  .gap-hero { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; }
-}
 
-/* ---------- Edge board (index.html) ----------
-   One square per US-vs-China measure. Filled = that side judged ahead; an
-   outline = neither, or not comparable. */
-.edge-board { display: grid; }
-.edge-row { display: grid; gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--border); }
-.edge-row h3 { font-size: 15px; font-weight: 600; margin: 0; }
-.edge-row h3 a { color: var(--text); text-decoration: none; }
-.edge-row h3 a:hover { text-decoration: underline; }
-.edge-marks { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; margin: 0; padding: 0; }
-.edge-mark { width: 22px; height: 22px; border-radius: 2px; }
-.edge-us { background: var(--country-us); }
-.edge-china { background: var(--country-cn); }
-.edge-even { border: 2px solid var(--border-strong); }
-.edge-tally { font-size: 13px; color: var(--text-faint); margin: 0; }
-.edge-note { font-size: 13px; color: var(--text-faint); margin: 12px 0 0; max-width: 70ch; }
-@media (min-width: 720px) {
-  .edge-row { grid-template-columns: 240px 1fr auto; align-items: center; }
-}
 .chart-source {
   margin: 10px 0 0;
   font-size: 11.5px;
@@ -2002,6 +1882,15 @@ table, .kpi-value, .kpi-sub, .chart text { font-variant-numeric: tabular-nums; }
     scroll-snap-align: start;
     box-sizing: border-box;
   }
+  /* Three cards share the row: a carousel put the third off screen with nothing
+     to say it was there. Tighter padding so the longest label word fits. */
+  .kpi-strip.cols-3 {
+    display: grid;
+    overflow: visible;
+    gap: 6px;
+    padding: 0;
+  }
+  .kpi-strip.cols-3 .kpi-card { padding: 8px; }
 
   /* Clean responsive 2-column grid for filters */
   .filter-bar {
@@ -2323,7 +2212,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
   .s232-stack td[data-label]::before { content: attr(data-label) ": "; color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
 }
 
-/* Front-page themes (index.html #themes): one closed disclosure row each,
+/* Themes (china.html #themes): one closed disclosure row each,
    separated by keylines, two columns from 900px. */
 .theme-list { margin: 0 0 8px; }
 @media (min-width: 900px) {
@@ -2362,7 +2251,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .theme-metrics a, .theme-sources a { padding: 12px 2px; }
 .theme-metrics li, .theme-sources li { margin-bottom: 4px; }
 
-/* Front-page companies: a ranked list, one row each. */
+/* Highest-valued companies (companies.html): a ranked list, one row each. */
 .rank-list { list-style: none; margin: 0; padding: 0; max-width: 760px; }
 .rank-list li { border-bottom: 1px solid var(--border); }
 .rank-list a {
@@ -2430,3 +2319,58 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 /* china.html trade-controls table: rows read top-aligned, long link text wraps. */
 .controls-table td { vertical-align: top; }
 .controls-table a { overflow-wrap: anywhere; }
+
+/* ---------- Sibling bar and site map (docs/data/nav.json) ----------
+   The primary nav has one link per group. A group with more than one page
+   prints its pages here, under the header. Not sticky: a second pinned row
+   would take a swipe from every page. Written by scripts/sync-nav.js. */
+.section-bar {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.section-bar ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--border);
+}
+.section-bar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  text-decoration: none;
+}
+.section-bar a:hover { color: var(--text); }
+.section-bar a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+.section-bar a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+footer.site-footer .footer-map { margin: 0 0 12px; }
+footer.site-footer .footer-map a { display: inline-flex; align-items: center; min-height: 44px; }
+
+.map-pages, .map-data, .map-sections { list-style: none; margin: 0; padding: 0; }
+.map-pages > li, .map-data > li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+.map-page { font-family: var(--font-serif); font-size: 18px; font-weight: 700; }
+.map-file { font-family: var(--font-mono); font-size: 14px; }
+.map-data > li > a { font-family: var(--font-mono); font-size: 14px; }
+.map-blurb { display: block; color: var(--text-muted); font-size: 14px; margin-top: 2px; }
+.map-sections { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 4px; font-size: 14px; }
+.map-sections a { display: inline-flex; align-items: center; min-height: 32px; }
+.map-note { color: var(--text-muted); font-size: 14px; margin: 0 0 4px; }
+.map-sub { font-size: 14px; font-weight: 600; color: var(--text-muted); margin: 22px 0 0; }
+@media (pointer: coarse) {
+  .map-sections { gap: 0 22px; }
+  .map-sections a, .map-page, .map-data > li > a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+@media (min-width: 720px) {
+  .map-data { columns: 2; column-gap: 32px; }
+  .map-data > li { break-inside: avoid; }
+}

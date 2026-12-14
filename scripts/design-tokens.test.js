@@ -154,10 +154,18 @@ test('the front page uses no heading style other than the section head', () => {
 });
 
 // ---------- removed furniture stays removed ----------
-test('front page: no exec-brief cards, no "Latest" flag on the lead', () => {
+test('front page: the furniture cut on 2026-12-13 stays off it, in markup and in CSS', () => {
   const html = fs.readFileSync(path.join(DOCS, 'index.html'), 'utf8');
-  if (/exec-brief/.test(html)) throw new Error('index.html carries .exec-brief again');
-  if (/lead-flag/.test(appJs)) throw new Error('renderLeadStory prints a .lead-flag again — the rail head already says "Latest"');
+  // Moved to china.html (themes, how-to-read, install charts) and companies.html
+  // (KPI cards, ranked list); the lead story, story cards, briefs rail and the
+  // by-section edge board were cut. The front page is one phone screen.
+  const gone = ['exec-brief', 'lead-story', 'story-card', 'brief-list', 'kpi-strip', 'theme-list', 'rank-list', 'read-note', 'edge-board', 'gap-figs'];
+  const back = gone.filter((c) => html.includes(c));
+  if (back.length) throw new Error(`index.html carries ${back.join(', ')} again`);
+  // Rules with no markup left are dead weight in the one stylesheet every page loads.
+  const dead = ['.lead-story', '.story-card', '.brief-list', '.lead-flag', '.edge-board', '.front-top'].filter((c) => css.includes(`${c} `) || css.includes(`${c},`) || css.includes(`${c}{`));
+  if (dead.length) throw new Error(`styles.css still styles removed front-page furniture: ${dead.join(', ')}`);
+  if (/lead-flag|renderLeadStory|renderEdgeBoard/.test(appJs)) throw new Error('app.js carries a removed front-page renderer again');
 });
 
 // 2026-11-11, owner call: the "Bottom line" / "In focus" run-in label and its

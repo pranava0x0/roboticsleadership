@@ -63,18 +63,16 @@
   <header class="site-header" role="banner">
     <div class="site-header-inner">
       <nav class="primary-nav" aria-label="Primary" id="primary-nav">
+        <!--nav:primary:start-->
         <ul class="nav-list">
-          <li><a href="index.html">Front page</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="news.html">News</a></li>
+          <li><a href="china.html" aria-current="page">Standing</a></li>
           <li><a href="policies.html">Policy</a></li>
-          <li><a href="section-232-robotics.html">Sec. 232</a></li>
-          <li><a href="china.html">US vs China</a></li>
-          <li><a href="companies.html">Companies</a></li>
-          <li><a href="supply-chain.html">Supply Chain</a></li>
-          <li><a href="rd.html">R&amp;D</a></li>
-          <li><a href="energy.html">Energy</a></li>
-          <li><a href="scsp-summit.html">SCSP Summit</a></li>
+          <li><a href="companies.html">Industry</a></li>
+          <li><a href="rd.html">Technology</a></li>
         </ul>
+        <!--nav:primary:end-->
         <details class="primary-more" hidden>
           <summary>More</summary>
           <div class="primary-more-menu"><ul class="nav-overflow"></ul></div>
@@ -82,6 +80,7 @@
       </nav>
     </div>
   </header>
+  <!--nav:section:start--><!--nav:section:end-->
 
   <main id="main">
     <h1 class="page-title">US vs China.</h1>
@@ -103,6 +102,13 @@
       <div class="chart-legend" id="production-trend-legend"></div>
       <p class="chart-source" id="production-trend-source"></p>
     </div>
+
+    <!-- The front page's "9×" in pictures (moved here 2026-12-13): one dot per
+         1,000 installs, and the multiple over time. -->
+    <details class="collapsible-section" id="sec-install-multiple">
+      <summary><h2 class="section-title">China’s installations as a multiple of America’s</h2></summary>
+      <div id="install-multiple"><!--static:china-installgap:start--><!--static:china-installgap:end--></div>
+    </details>
 
     <div id="vs-sections"><!--static:china-sections:start--><!--static:china-sections:end--></div>
 
@@ -157,11 +163,26 @@
       <p class="muted" style="font-size:12.5px;">Three of the six U.S. measures are proposals or paused; both Chinese controls come due within two weeks of each other. <a href="policies.html">All U.S. policy records</a></p>
     </details>
 
+    <!-- Themes and the reading note came from the front page (2026-12-13). -->
+    <h2 class="section-title rule" id="themes">Themes to watch</h2>
+    <div id="theme-cards" class="theme-list"><!--static:china-themes:start--><!--static:china-themes:end--></div>
+
+    <h2 class="section-title rule" id="how-to-read">How to read this</h2>
+    <div class="read-note">
+      <p><strong>On the measures tracked here, the US leads on AI and capital, and China on robot installations and the supply chain.</strong> The site tracks those numbers. It does not predict which lead matters more.</p>
+      <ul>
+        <li><strong>US leads:</strong> frontier AI, humanoid startups and venture capital.</li>
+        <li><strong>China leads:</strong> 59% of world robot installations in 2025, more than half of global cobot shipments, and 2 million robots in operation.</li>
+        <li><strong>Contested:</strong> components, batteries, sensors, and how fast either lead spreads.</li>
+      </ul>
+    </div>
+
     <p class="muted" id="method-note" style="font-size:12px;margin-top:24px;"><!--static:china-method:start--><!--static:china-method:end--></p>
   </main>
 
   <footer class="site-footer">
     <p>Data updated <span class="updated-date tnum">—</span>.</p>
+    <!--nav:footer:start--><p class="footer-map"><a href="map.html">Site map</a></p><!--nav:footer:end-->
     <fieldset class="theme-picker" id="theme-picker">
       <legend>Theme</legend>
       <label class="theme-option"><input type="radio" name="theme" value="caves"><span>Caves of Steel</span></label>
@@ -195,6 +216,12 @@
       RT.applyCollapsibleState();
     }).catch((e) => console.warn('china_plans did not load; keeping the baked copy', e));
 
+    // Themes are baked too; a failed fetch leaves the baked rows in place.
+    const themesPainted = RT.loadData('themes').then((themes) => {
+      RT.paint(document.getElementById('theme-cards'), RT.renderThemeCards(themes));
+    }).catch((e) => console.warn('themes did not load; keeping the baked copy', e));
+
+    if ((trend || []).length) RT.paint(document.getElementById('install-multiple'), RT.renderInstallGapCharts(trend));
     RT.renderProductionTrend(trend || [], {
       svg: document.getElementById('production-trend-svg'),
       legend: document.getElementById('production-trend-legend'),
@@ -217,8 +244,8 @@
     RT.paint(document.querySelector('#unitree-table tbody'), RT.renderUnitreeRows(uc));
 
     document.getElementById('method-note').textContent = RT.chinaMethodNote(uc);
-    // A #sec-, #series- or #plan- link lands only once both paints are done.
-    plansPainted.then(() => RT.revealHashTarget());
+    // A #sec-, #series-, #plan- or #theme- link lands only once every paint is done.
+    Promise.all([plansPainted, themesPainted]).then(() => RT.revealHashTarget());
   });
   </script>
   <script>
