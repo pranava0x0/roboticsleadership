@@ -97,6 +97,10 @@ test('front page makes one data fetch, front-summary.json, and no other (2026-12
   const index = read('index.html');
   assert(!/RT\.loadAll\(\)/.test(index), 'index.html loads everything via loadAll()');
   assert(/RT\.loadFrontSummary\(\)/.test(index), 'index.html does not use loadFrontSummary()');
+  // A front-summary.json cached before 2026-12-13 has no production_trend and no
+  // headlines: the page must neither throw nor paint "No stories" over the bake.
+  assert(/\(summary\.production_trend \|\| \[\]\)\.length/.test(index), 'index.html reads production_trend.length unguarded: an old cached summary throws');
+  assert(/if \(Array\.isArray\(summary\.headlines\)\)/.test(index), 'index.html paints headlines from a summary that may have none');
   // Four headlines, one install year and the edge calls are all in the summary.
   // Any other loader or data file here is the regression: news.json alone is ~300 KB gzip.
   const loaders = [...index.matchAll(/RT\.(load[A-Z]\w*)\(/g)].map((m) => m[1]);
@@ -255,10 +259,17 @@ test('top companies are a ranked list of six rows, on companies.html since 2026-
   // one-line-per-company ranked list cuts it further with every row still a 44px+ target.
   const RT = loadRT();
   const html = RT.renderTopCompanies([{ id: 'a', name: 'A', hq: { country: 'USA' }, latest_valuation_usd: 1e9 }]);
-  assert(/<li><a href="companies\.html\?focus=a">/.test(html), 'row does not link to the company');
+  assert(/<li><a href="companies\.html\?focus=a" data-id="a">/.test(html), 'row does not link to the company, or lost the id the page opens in place');
   assert(/class="rank-value tnum"/.test(html), 'row lost its valuation');
   const cos = read('companies.html');
   assert(/<ol id="top-companies" class="rank-list">/.test(cos), 'companies.html #top-companies is no longer an ordered rank list');
+  // Review of PR 357: a ranked row reloaded the page it was already on. It opens the
+  // sheet in place and leaves a modified click to the href.
+  const handler = (cos.match(/getElementById\('top-companies'\)\.addEventListener\('click',[\s\S]*?\n    \}\);/) || [])[0] || '';
+  assert(/e\.preventDefault\(\);\s*openDetail\(a\.dataset\.id\)/.test(handler), 'a ranked row no longer opens the detail sheet in place');
+  assert(/e\.metaKey \|\| e\.ctrlKey/.test(handler), 'a ranked row swallows a modified click, which should open the href in a new tab');
+  // aria-label on a div with no role is ignored.
+  assert(/id="kpi-strip" role="group" aria-label="[^"]+"/.test(cos), 'the KPI strip has an aria-label but no role to carry it');
   assert(/<details class="collapsible-section" id="sec-top-companies">/.test(cos), 'the ranked list no longer ships closed below the directory');
   assert(/id="kpi-strip"/.test(cos) && /RT\.companyKPIs\(/.test(cos), 'companies.html lost the KPI cards moved from the front page');
   assert(/\.rank-list a \{[^}]*min-height: 52px/.test(read('assets/styles.css')), 'rank rows lost their touch-target height');

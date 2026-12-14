@@ -4,6 +4,13 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-12-14 — index.html, companies.html — a payload cached in its old shape broke or misreported a block — Fixed
+- **Area:** `docs/index.html`, `docs/assets/app.js` (`companyKPIs`), `docs/companies.html`.
+- **Description:** The step 2 rebuild changed two derived files in place: `front-summary.json` gained `headlines`, `total` and `production_trend`, and `companies-list.json` gained `funding_by_year`. A browser holding either file from before the deploy would have thrown on `summary.production_trend.length` on the front page, and printed "Tracked funding · 2026 $0" on companies.html. Found in review of the step 2 PR, before merge.
+- **Root cause:** code bug. A field added to a file that keeps its URL is missing for every reader with the old copy cached; the page read the new fields as if they were always present.
+- **Fix:** the front page repaints a block only when its field is present, so a missing one keeps what the bake put in the HTML; `companyKPIs` leaves the funding card out when `funding_by_year` is missing (an empty object still prints zero).
+- **Regression tests:** `render-static.test.js` (two cards, no "Tracked funding", without `funding_by_year`); `layout-guards.test.js` (the two guards in index.html).
+
 ### 2026-11-29 — energy.html — reading down the page on a phone scrolled it back up to the jump nav — Fixed
 - **Area:** `docs/energy.html` (scroll-spy), `scripts/layout-guards.test.js`.
 - **Description:** Under 540px the jump nav wraps and is no longer sticky, so its chips scroll off screen. The scroll-spy still called `scrollIntoView` on the chip of each section that became active, and that call scrolls the page as well as the strip. Scrolling into a new section pulled the page back up to the nav.

@@ -1273,8 +1273,14 @@
     const unicorns = rows.filter((c) => (c.latest_valuation_usd || 0) >= 1e9).length;
     const active = rows.reduce((sum, c) =>
       sum + (c.deployments || []).filter((d) => d.status === 'active').length, 0);
+    // No funding_by_year means the sums are unknown, not zero: a browser can hold a
+    // companies-list.json cached before the field existed (2026-12-13), and the
+    // card would read "$0". Leave it out; a year with no rounds still prints zero.
+    const funding = byYear
+      ? [{ label: `Tracked funding · ${year}`, value: formatUSD(byYear[year] || 0), sub: `${rows.length} companies tracked`, href: 'companies.html?sort=funding-desc' }]
+      : [];
     return [
-      { label: `Tracked funding · ${year}`, value: formatUSD((byYear || {})[year] || 0), sub: `${rows.length} companies tracked`, href: 'companies.html?sort=funding-desc' },
+      ...funding,
       { label: 'Unicorns', value: String(unicorns), sub: 'companies ≥ $1B valuation', href: 'companies.html?sort=valuation-desc' },
       { label: 'Active deployments', value: String(active), sub: 'production / commercial' },
     ];
@@ -1448,7 +1454,7 @@
   function renderTopCompanies(companies) {
     const top = sortBy(companies || [], (c) => c.latest_valuation_usd || 0, 'desc').slice(0, 6);
     return top.map((c) => `
-      <li><a href="companies.html?focus=${encodeURIComponent(c.id)}">
+      <li><a href="companies.html?focus=${encodeURIComponent(c.id)}" data-id="${escapeHTML(c.id)}">
         <span class="rank-name">${escapeHTML(c.name)}</span>
         <span class="rank-meta">${escapeHTML(prettyHQ(c.hq))} · ${escapeHTML(prettyUseCase(c.primary_use_case))}</span>
         <span class="rank-value tnum">${formatUSD(c.latest_valuation_usd, { fallback: 'Not disclosed' })}</span>

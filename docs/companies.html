@@ -98,8 +98,8 @@
       </p>
     </aside>
 
-    <!-- Company figures, from the front page's strip (2026-12-13). -->
-    <div class="kpi-strip cols-3" id="kpi-strip" aria-label="Key indicators"></div>
+    <!-- Company figures, from the front page's strip (2026-12-13). Baked at deploy. -->
+    <div class="kpi-strip cols-3" id="kpi-strip" role="group" aria-label="Key indicators"><!--static:companies-kpis:start--><!--static:companies-kpis:end--></div>
 
     <!-- Segment summary -->
     <h2 class="section-title">Value by segment</h2>
@@ -161,7 +161,7 @@
          directory, which sorts by valuation itself. -->
     <details class="collapsible-section" id="sec-top-companies">
       <summary><h2 class="section-title">Highest-valued companies</h2></summary>
-      <ol id="top-companies" class="rank-list"></ol>
+      <ol id="top-companies" class="rank-list"><!--static:companies-top:start--><!--static:companies-top:end--></ol>
     </details>
 
     <details class="collapsible-section" id="sec-commission">
@@ -197,6 +197,14 @@
     const { records: companies, funding_by_year: fundingByYear } = await RT.loadCompaniesList();
     RT.paint(document.getElementById('kpi-strip'), RT.renderKPICards(RT.companyKPIs(companies, fundingByYear)));
     RT.paint(document.getElementById('top-companies'), RT.renderTopCompanies(companies));
+    // A ranked row opens the sheet in place, as a directory row does. The href stays
+    // for a new tab (modifier or middle click) and for a reader without this script.
+    document.getElementById('top-companies').addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-id]');
+      if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      openDetail(a.dataset.id);
+    });
 
     // ---- Market-map segments ----
     // Display metadata only. The canonical id list lives in scripts/validate.js;

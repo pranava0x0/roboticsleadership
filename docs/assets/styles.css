@@ -875,7 +875,8 @@ body:has(.to-top) footer.site-footer { padding-bottom: 76px; }
 @media (min-width: 1024px) {
   .kpi-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
 }
-/* 3 KPIs (companies.html): three across at every width, so the strip is one row on a phone */
+/* 3 KPIs (companies.html): three across from 640px. Under it .kpi-strip is a
+   sideways carousel; the phone rule for .cols-3 is beside that one, below. */
 .kpi-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
 
 .kpi-card {
@@ -1881,6 +1882,15 @@ table, .kpi-value, .kpi-sub, .chart text { font-variant-numeric: tabular-nums; }
     scroll-snap-align: start;
     box-sizing: border-box;
   }
+  /* Three cards share the row: a carousel put the third off screen with nothing
+     to say it was there. Tighter padding so the longest label word fits. */
+  .kpi-strip.cols-3 {
+    display: grid;
+    overflow: visible;
+    gap: 6px;
+    padding: 0;
+  }
+  .kpi-strip.cols-3 .kpi-card { padding: 8px; }
 
   /* Clean responsive 2-column grid for filters */
   .filter-bar {

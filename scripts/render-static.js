@@ -133,6 +133,18 @@ function indexSlots(RT, data) {
   };
 }
 
+// companies.html: the figures and the ranked six that came from the front page
+// (2026-12-13), so a reader without JavaScript and a crawler still get them. The
+// directory itself is not baked. Both slots read the payload the page fetches.
+function companiesSlots(RT, data) {
+  const { records, funding_by_year } = RT.companiesListPayload(data.companies);
+  if (!records.length) throw new Error('companies.html: companies.json is empty or unreadable');
+  return {
+    'companies-kpis': RT.renderKPICards(RT.companyKPIs(records, funding_by_year)),
+    'companies-top': RT.renderTopCompanies(records),
+  };
+}
+
 function rdSlots(RT, data) {
   const rd = data.rd;
   return {
@@ -150,6 +162,7 @@ export const PAGES = {
   'china.html': chinaSlots,
   'news.html': newsSlots,
   'index.html': indexSlots,
+  'companies.html': companiesSlots,
   'rd.html': rdSlots,
 };
 
