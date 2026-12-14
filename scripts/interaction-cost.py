@@ -229,6 +229,15 @@ def header_sweep(browser: Any, base: str) -> List[str]:
     return problems
 
 
+# page -> the first page of its group in docs/data/nav.json. The primary nav
+# links only that first page; the others are one more tap away, in the sibling bar.
+NAV_GROUP_FIRST: Dict[str, str] = {
+    p["href"]: g["pages"][0]["href"]
+    for g in json.loads((ROOT / "docs" / "data" / "nav.json").read_text())["groups"]
+    for p in g["pages"]
+}
+
+
 def run_task(page: Any, base: str, task: Dict[str, Any]) -> Dict[str, Any]:
     cost: Dict[str, Any] = {"taps": 0, "swipes": 0, "hswipes": 0, "types": 0, "path": []}
     t0 = time.monotonic()
@@ -237,8 +246,18 @@ def run_task(page: Any, base: str, task: Dict[str, Any]) -> Dict[str, Any]:
     cost["load_ms"] = round((time.monotonic() - t0) * 1000)
     for step in task["steps"]:
         action, selector = step[0], step[1]
-        if action == "nav":  # a primary-nav link; it may sit in the "More" overflow
-            selector = '.primary-nav a[href="%s"]' % selector
+        if action == "nav":  # go to a page the way a reader does, from the header
+            group_first = NAV_GROUP_FIRST.get(selector, selector)
+            if group_first != selector:
+                # Not in the primary nav: tap its group, then its link in the sibling bar.
+                first = reveal(page, '.primary-nav a[href="%s"]' % group_first, cost)
+                page.locator(first).click()
+                cost["taps"] += 1
+                settle(page)
+                cost["path"].append("tap group %s" % group_first)
+                selector = '.section-bar a[href="%s"]' % selector
+            else:  # a primary-nav link; it may sit in the "More" overflow
+                selector = '.primary-nav a[href="%s"]' % selector
             action = "tap"
         sel = reveal(page, selector, cost)
         if action == "tap":
