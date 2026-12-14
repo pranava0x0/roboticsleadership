@@ -1,5 +1,141 @@
 [
   {
+    "id": "seres-airob-robot-brand-2026-12",
+    "date": "2026-12-14",
+    "title": "Chinese carmaker SERES, Huawei's AITO partner, launches the AIROB robot brand and says a humanoid already works on its factory line",
+    "summary": "SERES said AIROB will reuse engineering, perception and control work from its smart cars to build robots, and that an AIROB humanoid is doing production tasks in the SERES Super Factory, a company claim with no task count or unit figure given. Its first product, a consumer quadruped, is due December 17. SERES builds the AITO vehicles sold through Huawei, and joins other Chinese carmakers moving into robots, among them XPeng (the IRON humanoid) and Chery (a robot plant in Vietnam).",
+    "category": "Competitive",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "automaker",
+      "humanoid",
+      "quadruped"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+        "label": "Pandaily"
+      },
+      {
+        "url": "https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/",
+        "label": "Unite.AI"
+      }
+    ]
+  },
+  {
+    "id": "daimon-robotics-strategic-round-2026-12",
+    "date": "2026-12-14",
+    "title": "Shenzhen tactile-sensing maker Daimon Robotics closes a strategic round of several hundred million yuan; it says six months of rounds total about RMB 1 billion",
+    "summary": "Daimon, which builds vision-based tactile sensors and a tactile world model for robot hands, did not give the amount. Investors include an unnamed global optical-module maker, Kunpeng Capital and Hunan Energy Group, with Guoxin Capital and Tianqi Capital; existing backer Guozhong Capital put in more. The six-month total of about RMB 1 billion (about $140 million) includes an August Series A led by Ant Group; earlier backers include China Mobile, China Telecom and Lenovo Capital. Money goes to tactile foundation models, a data-collection business and overseas sales.",
+    "category": "Funding",
+    "source": "iFeng Tech",
+    "source_type": "Secondary",
+    "source_url": "https://tech.ifeng.com/c/8yqXH4uWaMK",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "funding",
+      "tactile",
+      "components"
+    ],
+    "sources": [
+      {
+        "url": "https://tech.ifeng.com/c/8yqXH4uWaMK",
+        "label": "iFeng Tech (机器人前瞻)"
+      },
+      {
+        "url": "https://www.sohu.com/a/1114494242_122066679",
+        "label": "Sohu"
+      }
+    ]
+  },
+  {
+    "id": "lg-ul-3115-robot-vla-certification-2026-12",
+    "date": "2026-12-13",
+    "title": "UL Solutions certifies LG's robot AI software under UL 3115, using evidence from LG's Tennessee factory line",
+    "summary": "LG says its vision-language-action model, built on NVIDIA's open Isaac GR00T 1.7, is the first AI software for industrial robots certified to UL 3115, a voluntary standard UL Solutions published in October 2025. The review covered how the model is trained, verified and operated, including reliability, risk management, privacy and accountability. The certificate covers the software; the robot hardware was outside its scope. Much of the evidence came from a proof of concept with LG's CLOiD robot on the production line at its Tennessee plant. In the U.S., certification of this kind is voluntary; China's MIIT proposed on Dec 2 to make nine humanoid standards mandatory.",
+    "category": "Policy",
+    "source": "LG Electronics (PR Newswire)",
+    "source_type": "Primary",
+    "source_url": "https://www.prnewswire.com/news-releases/lg-electronics-earns-worlds-first-ul-3115-certification-for-robot-ai-software-302966217.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "safety",
+      "standards",
+      "certification",
+      "korea",
+      "manufacturing"
+    ],
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/lg-electronics-earns-worlds-first-ul-3115-certification-for-robot-ai-software-302966217.html",
+        "label": "LG Electronics release"
+      },
+      {
+        "url": "https://www.koreatimes.co.kr/business/companies/20261214/lg-electronics-earns-global-safety-certification-for-robot-ai",
+        "label": "The Korea Times"
+      }
+    ]
+  },
+  {
+    "id": "faraday-future-exits-ev-manufacturing-robotics-2026-12",
+    "date": "2026-12-13",
+    "title": "Faraday Future puts its car business up for sale and exits vehicle manufacturing; its robot unit says it sold 429 robots in November",
+    "summary": "Faraday Future says a U.S. investment bank is running a global sale of its FX Super One and FF 91 vehicle platforms, factory and production-line interests and more than 600 patents and other IP assets, and that several companies have shown interest. The release says the company currently lacks the means to pay its outstanding obligations and lists going-concern risk and tariffs, particularly from China, among its risks. Its listed robotics subsidiary FFR reports 429 robots sold in November and 1,597 since launch; in October the company forecast about 2,000 for 2026. All unit counts are the company's own, and the release does not say who manufactures the robots.",
+    "category": "Competitive",
+    "source": "Faraday Future (Business Wire)",
+    "source_type": "Primary",
+    "source_url": "https://www.businesswire.com/news/home/20261213608791/en/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "automaker",
+      "humanoid",
+      "units",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20261213608791/en/",
+        "label": "Faraday Future release (Business Wire)"
+      },
+      {
+        "url": "https://www.bastillepost.com/global/article/6453313-faraday-future-issues-an-invitation-for-competitive-bids-on-auto-business-and-assets-and-announces-its-exit-from-ai-ev-manufacturing-sharpening-focus-on-robotics-ai-technologies-and-visicabin-applic-2",
+        "label": "Full release text (Bastille Post wire copy)"
+      }
+    ]
+  },
+  {
     "id": "china-open-robot-agent-models-eta0-pyrua-2026-12",
     "date": "2026-12-12",
     "title": "Two Chinese labs release 27B robot-agent models built on Qwen that drive robot arms through tool calls or Python, not an action head",
@@ -66,6 +202,40 @@
       {
         "url": "https://www.msn.com/en-us/technology/artificial-intelligence/amazon-s-fauna-wants-to-build-robots-for-everyone-its-humanoids-still-have-a-way-to-go/ar-AA2jp8Ds",
         "label": "CNBC (via MSN)"
+      }
+    ]
+  },
+  {
+    "id": "uma-tendon-hand-china-export-controls-2026-12",
+    "date": "2026-12-11",
+    "title": "Paris humanoid maker UMA designs its own robot hand and names China's new export controls on dexterous hands as one reason",
+    "summary": "UMA wrote that recent Chinese export controls covering legged robots and dexterous hands \"show how fragile external supply chains can be\", and that designing the hand in-house with a spread of suppliers protects its deployments. The controls are MOFCOM and customs Announcement No. 63, which list dexterous-hand technology specially designed for legged robots and take effect Dec 29. UMA's hand keeps its motors and gearboxes out of the fingers, uses tendons, lifts a 32 kg weight on video and lets a broken finger be swapped on site.",
+    "category": "Competitive",
+    "source": "UMA",
+    "source_type": "Primary",
+    "source_url": "https://uma.bot/tendon-driven-hands/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "export-controls",
+      "supply-chain",
+      "hands",
+      "europe"
+    ],
+    "sources": [
+      {
+        "url": "https://uma.bot/tendon-driven-hands/",
+        "label": "UMA blog"
+      },
+      {
+        "url": "https://humanoidsdaily.com/news/uma-tendon-driven-hand-astro-humanoid",
+        "label": "Humanoids Daily"
       }
     ]
   },
@@ -164,7 +334,9 @@
   },
   {
     "companies": [],
-    "policies": [],
+    "policies": [
+      "bis-232-batteries-comments-2026-12"
+    ],
     "sentiment": "Neutral",
     "tags": [
       "tariffs",
@@ -175,17 +347,21 @@
     "id": "commerce-section-232-batteries-probe-2026-12",
     "date": "2026-12-11",
     "title": "Commerce opens a Section 232 investigation into imported batteries and battery storage, with comments due Jan 6",
-    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027, per 24/7 Wall St., and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute.",
+    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027 (21 days after the Federal Register notice, filed for public inspection on Dec 11), and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute.",
     "category": "Policy",
-    "source": "The Epoch Times",
-    "source_type": "Secondary",
-    "source_url": "https://www.theepochtimes.com/business/us-launches-national-security-probe-into-imported-batteries-storage-systems-6136061",
+    "source": "Federal Register (public inspection)",
+    "source_type": "Primary",
+    "source_url": "https://www.federalregister.gov/public-inspection/2026-25552/section-232-national-security-investigation-of-imports-of-batteries-and-their-derivatives",
     "themes": [
       "policy-momentum",
       "us-supply-chain"
     ],
-    "confidence": "Medium",
+    "confidence": "High",
     "sources": [
+      {
+        "url": "https://www.federalregister.gov/public-inspection/2026-25552/section-232-national-security-investigation-of-imports-of-batteries-and-their-derivatives",
+        "label": "Federal Register public inspection, 2026-25552"
+      },
       {
         "url": "https://www.theepochtimes.com/business/us-launches-national-security-probe-into-imported-batteries-storage-systems-6136061",
         "label": "The Epoch Times"
