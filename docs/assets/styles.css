@@ -944,6 +944,8 @@ a.kpi-card:hover .kpi-value { color: var(--accent); }
 }
 a.pill { color: var(--link); border-bottom: none; }
 a.pill:hover { color: var(--accent); text-decoration: underline; }
+/* A linked label has no padding left to make a target of: on touch it keeps 44px. */
+@media (pointer: coarse) { a.pill { min-height: 44px; } }
 /* The two country colours are the only colours a label takes. */
 .pill.rd-us { color: var(--country-us); }
 .pill.rd-cn { color: var(--country-cn); }
@@ -1140,7 +1142,7 @@ a.pill:hover { color: var(--accent); text-decoration: underline; }
 
 /* Company name + derived deployment-stage pill (companies table) */
 .company-name-row { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.stage-pill { font-size: 10.5px; padding: 1px 6px; letter-spacing: 0.06em; }
+.stage-pill { letter-spacing: 0.06em; }
 
 /* show-mobile: only visible when hide-mobile columns are hidden (≤760px).
    Must match .secondary-line specificity (0,3,0) to win. */
@@ -1874,7 +1876,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
    (R&D models, China plans, policies, supply chain). Not sticky: a pinned bar
    takes ~60px off every phone screen on pages read mostly by scrolling.
    The scroll variant keeps a long index on one row. */
-.chip-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }
+.chip-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px -8px; } /* -8px: the first label lines up with the text above it */
 .chip-nav-scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
 .chip-nav-scroll::-webkit-scrollbar { display: none; }
 .chip-nav-scroll a { flex: 0 0 auto; }
@@ -1886,7 +1888,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 }
 .jump-nav a, .chip-nav a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px;
-  font-size: 13px; color: var(--link); text-decoration: none;
+  font-size: 13px; color: var(--link); text-decoration: none; border-bottom: 0;
 }
 .jump-nav a:hover, .chip-nav a:hover { color: var(--accent); text-decoration: underline; }
 .summit-agenda { list-style: none; margin: 0; padding: 0; }
