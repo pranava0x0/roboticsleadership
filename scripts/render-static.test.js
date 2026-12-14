@@ -238,6 +238,22 @@ for (const gone of ['lead-story', 'story-card', 'class="brief', 'kpi-card', 'the
   // of the WS0 KPI drill-downs).
   ok(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year)).includes('href="companies.html?sort=funding-desc"'), 'KPI cards keep working internal hrefs');
   eq(RT2.renderTopCompanies(payload.records), RT2.renderTopCompanies(cosAll), 'top companies are identical from companies-list.json');
+  // Review of PR 357: a companies-list.json cached before funding_by_year existed
+  // printed "Tracked funding $0". Unknown sums drop the card; the others stay.
+  for (const missing of [undefined, null]) {
+    const cards = RT2.companyKPIs(payload.records, missing, 2026);
+    eq(cards.map((c) => c.label).join('|'), 'Unicorns|Active deployments', 'no funding_by_year: the funding card is left out, not printed as zero');
+    ok(!RT2.renderKPICards(cards).includes('Tracked funding'), 'no funding card in the markup without funding_by_year');
+  }
+  eq(RT2.companyKPIs(payload.records, {}, 2026).length, 3, 'an empty funding_by_year is known data: the card prints zero');
+  // companies.html bakes the figures and the ranked six (Codex review, PR 357):
+  // they were baked on the front page and must not become script-only by moving.
+  const cosPage = bake(readFileSync(resolve(DOCS, 'companies.html'), 'utf8'), PAGES['companies.html'](RT2, data));
+  const slot = (name) => cosPage.slice(cosPage.indexOf(`<!--static:${name}:start-->`), cosPage.indexOf(`<!--static:${name}:end-->`));
+  eq((slot('companies-kpis').match(/class="kpi-card"/g) || []).length, 3, 'companies.html bakes three KPI cards');
+  eq((slot('companies-top').match(/<li><a href="companies\.html\?focus=/g) || []).length, 6, 'companies.html bakes six ranked companies');
+  const topCo = cosAll.slice().sort((a, b) => (b.latest_valuation_usd || 0) - (a.latest_valuation_usd || 0))[0];
+  ok(slot('companies-top').includes(RT2.escapeHTML(topCo.name)), 'the highest-valued company is in the baked HTML');
   // 2026-12-13: the front page reads one file. It must render the same from
   // front-summary.json as from the full files, and the bake must have written it.
   const sc = JSON.parse(readFileSync(resolve(DOCS, 'data/supply_chain.json'), 'utf8'));

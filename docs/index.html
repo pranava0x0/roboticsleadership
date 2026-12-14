@@ -114,9 +114,12 @@
     // shipped in the HTML. Page markup belongs in app.js, not inline here:
     // anything defined in this script is invisible to the bake step.
     const summary = await RT.loadFrontSummary();
-    if (summary.production_trend.length) RT.paint(document.getElementById('install-gap'), RT.renderInstallGap(summary.production_trend));
+    // A browser can hold a front-summary.json cached before 2026-12-13, which has
+    // no headlines and no install year. A block whose field is missing keeps what
+    // the bake put in the HTML; an empty headlines array still prints its notice.
+    if ((summary.production_trend || []).length) RT.paint(document.getElementById('install-gap'), RT.renderInstallGap(summary.production_trend));
     if (summary.edge) RT.paint(document.getElementById('standing'), RT.renderStanding(summary.edge));
-    RT.paint(document.getElementById('headlines'), RT.renderHeadlines(summary.headlines, summary.total));
+    if (Array.isArray(summary.headlines)) RT.paint(document.getElementById('headlines'), RT.renderHeadlines(summary.headlines, summary.total));
   });
   </script>
 </body>
