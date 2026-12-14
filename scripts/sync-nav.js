@@ -4,8 +4,9 @@
 //   node scripts/sync-nav.js           check only: exit 1 and list the pages out of step
 //   node scripts/sync-nav.js --write   rewrite the marked blocks
 //
-// Four blocks, each between <!--nav:NAME:start--> and <!--nav:NAME:end-->:
+// Five blocks, each between <!--nav:NAME:start--> and <!--nav:NAME:end-->:
 //   primary   the header's link list: the front page, then one link per group
+//   home      the front page's section links: one per group (index.html only)
 //   section   the sibling bar under the header, for groups with more than one page
 //   footer    the site-map link
 //   map       map.html's body: every page, its sections, every data file
@@ -60,6 +61,12 @@ export function sectionBarHTML(nav, page) {
   return `\n  <nav class="section-bar" aria-label="${esc(g.label)} pages">\n    <ul>\n${rows.join('\n')}\n    </ul>\n  </nav>\n  `;
 }
 
+// The front page's section links: the same groups, in the same order, as the header.
+export function homeHTML(nav) {
+  const rows = nav.groups.map((g) => `        <li><a href="${esc(g.pages[0].href)}">${esc(g.label)}</a></li>`);
+  return `\n      <ul>\n${rows.join('\n')}\n      </ul>\n    `;
+}
+
 export function footerHTML(nav) {
   return `<p class="footer-map"><a href="${esc(nav.map.href)}">${esc(nav.map.label)}</a></p>`;
 }
@@ -104,6 +111,7 @@ export function apply(html, page, nav) {
   let out = fill(html, 'primary', primaryHTML(nav, page), page);
   out = fill(out, 'section', sectionBarHTML(nav, page), page);
   out = fill(out, 'footer', footerHTML(nav), page);
+  if (page === nav.home.href) out = fill(out, 'home', homeHTML(nav), page);
   if (page === nav.map.href) out = fill(out, 'map', mapHTML(nav), page);
   return out;
 }

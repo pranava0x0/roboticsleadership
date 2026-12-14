@@ -1,9 +1,10 @@
 {
   "_note": "Group order is priority order: on a narrow screen the header parks trailing links under More, so the most-used groups come first. Single source for the primary nav, the sibling bar under it, the footer link and map.html. Edit here, then run `npm run nav` to rewrite the marked blocks in docs/*.html. scripts/nav.test.js fails when a page is out of step.",
-  "home": { "href": "index.html", "label": "Front page", "short": "Home", "blurb": "The latest stories, the install gap and the measures at a glance.",
+  "home": { "href": "index.html", "label": "Front page", "short": "Home", "blurb": "The install gap, the standing on the tracked measures and the latest four stories.",
     "sections": [
       { "href": "#install-gap", "label": "Robot installations" },
-      { "href": "#themes", "label": "Themes to watch" }
+      { "href": "#standing", "label": "Standing on the tracked measures" },
+      { "href": "#headlines", "label": "Latest stories" }
     ]
   },
   "map": { "href": "map.html", "label": "Site map" },
@@ -14,10 +15,13 @@
     { "id": "standing", "label": "Standing", "pages": [
       { "href": "china.html", "label": "US vs China", "blurb": "Each tracked measure for both countries, with the side this site judges ahead.",
         "sections": [
+          { "href": "#sec-install-multiple", "label": "Installations as a multiple" },
           { "href": "#vs-sections", "label": "Measures by section" },
           { "href": "#china-plans", "label": "China's robotics plans" },
           { "href": "#sec-five-year-plan", "label": "15th Five-Year Plan" },
-          { "href": "#sec-trade-controls", "label": "Trade controls in both directions" }
+          { "href": "#sec-trade-controls", "label": "Trade controls in both directions" },
+          { "href": "#themes", "label": "Themes to watch" },
+          { "href": "#how-to-read", "label": "How to read this" }
         ] }
     ] },
     { "id": "policy", "label": "Policy", "pages": [
@@ -60,7 +64,11 @@
         ] }
     ] },
     { "id": "industry", "label": "Industry", "pages": [
-      { "href": "companies.html", "label": "Companies", "blurb": "Funding, valuations and deployments for each tracked company.", "sections": [] },
+      { "href": "companies.html", "label": "Companies", "blurb": "Funding, valuations and deployments for each tracked company.",
+        "sections": [
+          { "href": "#kpi-strip", "label": "Funding, unicorns and deployments" },
+          { "href": "#sec-top-companies", "label": "Highest-valued companies" }
+        ] },
       { "href": "supply-chain.html", "label": "Supply chain", "blurb": "Who makes each part, from rare-earth magnets to finished robots.",
         "sections": [
           { "href": "#sec-chain", "label": "From mine to finished robot" },
@@ -102,15 +110,16 @@
     { "file": "scsp-ai-robotics-2026.json", "label": "SCSP summit agenda, speakers and notes", "page": "scsp-summit.html" },
     { "file": "scsp-robotics-commission-2026.json", "label": "SCSP commission report, indexed by page", "page": "scsp-summit.html#report" },
     { "file": "news.json", "label": "Every news record", "page": "news.html" },
-    { "file": "themes.json", "label": "Themes to watch", "page": "index.html#themes" },
+    { "file": "themes.json", "label": "Themes to watch", "page": "china.html#themes" },
     { "file": "sources.json", "label": "Feeds the news scraper reads", "page": "news.html" },
     { "file": "nav.json", "label": "This map: pages, sections and data files", "page": "map.html" }
   ],
   "derived": [
-    { "file": "front-summary.json", "label": "Front-page figures, ranked companies and measures" },
+    { "file": "front-summary.json", "label": "The front page's figure, edge calls and four headlines" },
+    { "file": "news-names.json", "label": "Company and policy names for the news page's pills and filter" },
     { "file": "news-recent.json", "label": "The latest 60 stories and the total" },
     { "file": "news-links.json", "label": "Stories tagged to a company or policy" },
     { "file": "install-trend.json", "label": "Robot installations by year" },
-    { "file": "companies-list.json", "label": "The fields the company directory lists" }
+    { "file": "companies-list.json", "label": "The fields the company directory lists, and funding by year" }
   ]
 }
