@@ -93,23 +93,31 @@ test('energy application areas are collapsible <details>, only the first ships o
   assert(/autoOpened/.test(energy) && /!d\.dataset\.autoOpened/.test(read('assets/app.js')), 'filter-opened sections are persisted as if the reader chose them');
 });
 
-test('front page loads the trimmed news payload, never the whole archive', () => {
+test('front page makes one data fetch, front-summary.json, and no other (2026-12-13; it was three files)', () => {
   const index = read('index.html');
   assert(!/RT\.loadAll\(\)/.test(index), 'index.html loads everything via loadAll()');
-  assert(/RT\.loadNewsRecent\(\)/.test(index), 'index.html does not use loadNewsRecent()');
-  assert(!/href="data\/news\.json"/.test(index), 'index.html still preloads data/news.json');
-  // 2026-11-18: the install-gap chart needs production_trend only (~3 KB of ~30 KB gzip).
-  assert(!/loadData\('supply_chain'\)|href="data\/supply_chain\.json"/.test(index), 'index.html fetches all of supply_chain.json for one chart');
-  assert(/RT\.loadInstallTrend\(\)/.test(index), 'index.html does not use loadInstallTrend()');
-  // 2026-11-19: KPIs, six ranked companies and pill names need ~10 KB, not companies + policies (~95 KB gzip).
-  assert(!/loadData\('(companies|policies)'\)|href="data\/(companies|policies)\.json"/.test(index), 'index.html fetches all of companies.json or policies.json');
   assert(/RT\.loadFrontSummary\(\)/.test(index), 'index.html does not use loadFrontSummary()');
-  // 2026-12-13: china.html's production chart needs the same production_trend only.
+  // Four headlines, one install year and the edge calls are all in the summary.
+  // Any other loader or data file here is the regression: news.json alone is ~300 KB gzip.
+  const loaders = [...index.matchAll(/RT\.(load[A-Z]\w*)\(/g)].map((m) => m[1]);
+  assert(loaders.every((l) => l === 'loadFrontSummary'), `index.html calls ${loaders.join(', ')}`);
+  const files = [...index.matchAll(/data\/([a-z0-9_-]+)\.json/g)].map((m) => m[1]);
+  assert(files.every((f) => f === 'front-summary'), `index.html names data files other than front-summary.json: ${files.join(', ')}`);
+  // china.html's production chart and install charts need production_trend only (2026-12-13).
   const chinaPage = read('china.html');
   assert(!/loadData\('supply_chain'\)|href="data\/supply_chain\.json"/.test(chinaPage), 'china.html fetches all of supply_chain.json for one chart');
   assert(/RT\.loadInstallTrend\(\)/.test(chinaPage), 'china.html does not use loadInstallTrend()');
-  // 2026-12-05: the edge board reads summary.edge, not all of us_china.json.
-  assert(!/loadData\('us_china'\)|href="data\/us_china\.json"/.test(index), 'index.html fetches all of us_china.json for the edge board');
+});
+
+test('front page is five blocks in a fixed order, with no heading below the masthead (2026-12-13, 5,272 -> 733px at 375px)', () => {
+  const index = read('index.html');
+  const order = ['class="masthead"', 'id="install-gap"', 'id="standing"', 'id="headlines"', 'class="home-sections"'].map((m) => index.indexOf(m));
+  assert(order.every((i) => i > 0), 'a front-page block is missing');
+  assert(order.every((i, n) => n === 0 || i > order[n - 1]), 'front-page blocks are out of order: masthead, install gap, standing, headlines, section links');
+  assert(!/<h2/.test(index), 'index.html grew a section heading; a new block belongs on a section page');
+  assert(/<!--nav:home:start-->/.test(index), 'the section links are no longer generated from nav.json');
+  // Old deep links to the themes that lived here are sent to their new page.
+  assert(/location\.replace\('china\.html' \+ location\.hash\)/.test(index), 'index.html no longer forwards #themes links to china.html');
 });
 
 test('companies and policies paint without the news archive; tagged news loads only when a detail sheet opens (2026-11-15, B1; news-links 2026-12-11)', () => {
@@ -144,9 +152,10 @@ test('news page first-paints from the trimmed payload and only fetches the full 
   assert(!/href="data\/news\.json"/.test(news), 'news.html still preloads the full archive instead of data/news-recent.json');
   assert(/href="data\/news-recent\.json"/.test(news), 'news.html does not preload data/news-recent.json');
   assert(/RT\.loadNewsRecent\(\)/.test(news), 'news.html does not call RT.loadNewsRecent() for first paint');
-  // 2026-11-20: pill names and the company filter come from front-summary.json, not the full files (~95 KB gzip).
+  // 2026-11-20: pill names and the company filter come from a names-only payload (news-names.json since 2026-12-13), not the full files (~95 KB gzip).
   assert(!/loadData\('(companies|policies)'\)|href="data\/(companies|policies)\.json"/.test(news), 'news.html fetches all of companies.json or policies.json');
-  assert(/RT\.loadFrontSummary\(\)/.test(news), 'news.html does not use loadFrontSummary()');
+  assert(/RT\.loadNewsNames\(\)/.test(news), 'news.html does not use loadNewsNames()');
+  assert(/href="data\/news-names\.json"/.test(news), 'news.html does not preload data/news-names.json');
   assert(/function ensureFullNews/.test(news), 'news.html has no lazy full-archive loader');
   assert(/await ensureFullNews\(\)/.test(news), 'renderNewsFeed never awaits the lazy full-archive loader');
 
@@ -190,7 +199,7 @@ test('policy is one page with Federal, States and Potential sub-tabs; removed pa
   }
 });
 
-test('front page carries every theme, with figures and sources', () => {
+test('china.html carries every theme, with figures and sources (moved from the front page 2026-12-13)', () => {
   const themes = JSON.parse(read('data/themes.json'));
   const out = loadRT().renderThemeCards(themes);
   // One closed disclosure row per theme (2026-11-11): the name shows; the whole
@@ -207,7 +216,9 @@ test('front page carries every theme, with figures and sources', () => {
     const metrics = (row.match(/<ul class="theme-metrics">[\s\S]*?<\/ul>/) || [''])[0];
     assert((metrics.match(/<li>/g) || []).length === (t.key_metrics || []).length, `${t.id}: figures dropped`);
   }
-  assert(read('index.html').includes('id="themes"'), 'index.html lost the #themes anchor news.html links to');
+  assert(read('china.html').includes('id="themes"'), 'china.html lost the #themes anchor news.html links to');
+  assert(read('news.html').includes('href="china.html#themes"'), 'news.html no longer links the themes where they live');
+  assert(!read('index.html').includes('id="themes"'), 'themes are back on the front page');
 });
 
 test('energy: the scroll-spy moves the chip strip sideways, never the page', () => {
@@ -239,14 +250,17 @@ test('news cards tighten on a phone without hiding the summary (2026-11-12, 9.5 
   assert(!/\.summary[^}]*display:\s*none/.test(block), 'phone rule must not hide card summaries');
 });
 
-test('front-page top companies are a ranked list of six rows (2026-11-15, replaced the 2026-11-13 two-up cards)', () => {
+test('top companies are a ranked list of six rows, on companies.html since 2026-12-13 (2026-11-15, replaced the 2026-11-13 two-up cards)', () => {
   // Six stacked cards ran 1,027px on a phone; two-up cards cut that, and a
   // one-line-per-company ranked list cuts it further with every row still a 44px+ target.
   const RT = loadRT();
   const html = RT.renderTopCompanies([{ id: 'a', name: 'A', hq: { country: 'USA' }, latest_valuation_usd: 1e9 }]);
   assert(/<li><a href="companies\.html\?focus=a">/.test(html), 'row does not link to the company');
   assert(/class="rank-value tnum"/.test(html), 'row lost its valuation');
-  assert(/<ol id="top-companies" class="rank-list">/.test(read('index.html')), 'index.html #top-companies is no longer an ordered rank list');
+  const cos = read('companies.html');
+  assert(/<ol id="top-companies" class="rank-list">/.test(cos), 'companies.html #top-companies is no longer an ordered rank list');
+  assert(/<details class="collapsible-section" id="sec-top-companies">/.test(cos), 'the ranked list no longer ships closed below the directory');
+  assert(/id="kpi-strip"/.test(cos) && /RT\.companyKPIs\(/.test(cos), 'companies.html lost the KPI cards moved from the front page');
   assert(/\.rank-list a \{[^}]*min-height: 52px/.test(read('assets/styles.css')), 'rank rows lost their touch-target height');
 });
 
@@ -299,11 +313,11 @@ test('hash links to rendered or collapsed targets open and land (2026-11-15, C2)
   assert(/loadHashPending = false;\s*openAround\(el\)/.test(app), 'revealHashTarget no longer consumes the hash before opening and scrolling');
   assert(/document\.addEventListener\('click', onHashLinkClick\)/.test(app), 'same-page hash clicks no longer open a closed <details> around the target');
   assert(/\n    revealHashTarget,\n/.test(app), 'RT.revealHashTarget is not exported');
-  for (const page of ['china', 'index', 'supply-chain', 'news']) {
+  for (const page of ['china', 'supply-chain', 'news']) {
     assert(/RT\.revealHashTarget\(\)/.test(read(`${page}.html`)), `${page}.html no longer reveals its hash target after painting`);
   }
-  // china's plans paint asynchronously; revealing before they land would scroll to nodes the re-paint replaces.
-  assert(/plansPainted\.then\(\(\) => RT\.revealHashTarget\(\)\)/.test(read('china.html')), 'china.html reveals before its plans paint');
+  // china's plans and themes paint asynchronously; revealing before they land would scroll to nodes the re-paint replaces.
+  assert(/Promise\.all\(\[plansPainted, themesPainted\]\)\.then\(\(\) => RT\.revealHashTarget\(\)\)/.test(read('china.html')), 'china.html reveals before its plans and themes paint');
 });
 
 test('policies reveals a hash target after each late paint, and open disclosures keep a 44px target on touch (review, PR #326)', () => {
@@ -388,10 +402,14 @@ test('supply-chain shipment definitions ship closed behind one summary (2026-11-
   assert(!/<details class="shipments-notes" open/.test(sc), 'shipment definitions ship open');
 });
 
-test('phone front page shows four briefs, then the all-stories link (2026-11-20)', () => {
+test('front-page headlines are 44px rows clamped to two lines, ending in the archive link (2026-12-13)', () => {
   const css = read('assets/styles.css');
-  assert(/@media \(max-width: 600px\) \{\s*\.brief:not\(\.brief-all\):nth-child\(n\+5\) \{ display: none; \}/.test(css), 'phone brief cap removed');
-  assert(/brief-all/.test(read('assets/app.js')), 'renderNewsBriefs lost its all-stories row');
+  const row = (css.match(/\.headline-list a \{[^}]*\}/) || [''])[0];
+  assert(/min-height: 44px/.test(row), 'headline rows lost their touch-target height');
+  assert(/\.headline-title \{[^}]*-webkit-line-clamp: 2/.test(css), 'headlines are no longer clamped to two lines');
+  assert(/headline-all/.test(read('assets/app.js')), 'renderHeadlines lost its all-stories row');
+  // The sentence links are 15px text: touch screens get a 44px hit area.
+  assert(/\.standing-more::after, \.gap-body a::after \{[^}]*height: 44px/.test(css), 'the standing and source links lost their touch hit area');
 });
 
 console.log(`\n${passed} passed, ${failed} failed`);
