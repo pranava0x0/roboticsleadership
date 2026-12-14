@@ -168,6 +168,30 @@ test('front page: the furniture cut on 2026-12-13 stays off it, in markup and in
   if (/lead-flag|renderLeadStory|renderEdgeBoard/.test(appJs)) throw new Error('app.js carries a removed front-page renderer again');
 });
 
+// ---------- visual strip (2026-12-14, step 3 of improvement-plan-4.md) ----------
+// Entries, figures and labels are type on hairlines: no box, fill, rounded
+// corner or shadow, and labels take no colour but the two country colours.
+test('cards, figures, labels, charts and tables carry no box, fill, radius or shadow', () => {
+  const boxed = [];
+  for (const sel of ['.card', '.kpi-card', '.feed-card', '.pill', '.chart', '.table-wrap', '.filter-bar', '.rd-bench', '.rd-area', '.rd-bom']) {
+    const esc = sel.replace(/[.]/g, '\\.');
+    const re = new RegExp(`(^|\\n)\\s*${esc}\\s*\\{([^}]*)\\}`, 'g');
+    const bodies = [...css.matchAll(re)].map((m) => m[2]);
+    if (!bodies.length) throw new Error(`no ${sel} rule found in styles.css`);
+    for (const b of bodies) {
+      if (/(^|[;\s])(background|border-radius|box-shadow|backdrop-filter)\s*:|(^|[;\s])border\s*:\s*(?!0|none)/.test(b)) boxed.push(sel);
+    }
+  }
+  if (boxed.length) throw new Error(`boxed again: ${[...new Set(boxed)].join(', ')}`);
+  const tinted = [...css.matchAll(/\.pill\.([a-z-]+)\s*\{([^}]*)\}/g)]
+    .filter((m) => /background|border|color/.test(m[2]) && !/^rd-(us|cn)$/.test(m[1]))
+    .map((m) => m[1]);
+  if (tinted.length) throw new Error(`labels coloured by kind again: .pill.${tinted.join(', .pill.')}`);
+  if (/scroll-snap-type/.test((css.match(/\.kpi-strip\s*\{[^}]*\}/g) || []).join(''))) {
+    throw new Error('.kpi-strip is a sideways carousel again; every figure should be on screen');
+  }
+});
+
 // 2026-11-11, owner call: the "Bottom line" / "In focus" run-in label and its
 // accent keyline were the same template tell as an eyebrow. A summary is now a
 // plain opening paragraph: no label, no bar, no box.

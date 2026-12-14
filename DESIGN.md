@@ -308,7 +308,7 @@ The project ships five named themes: four from Isaac Asimov's Robot series and o
 - **`<html data-theme="...">` is set before first paint** by a tiny inline boot script reading `localStorage` and falling back to `prefers-color-scheme`. Avoids FOUC.
 - **Persistence:** `localStorage.theme` stores one of `caves` / `naked-sun` / `dawn` / `robot-dreams` / `foundation`. Legacy values `light` and `dark` migrate to `naked-sun` and `caves` respectively.
 - **Default rule:** `prefers-color-scheme: dark` → `caves`, otherwise `dawn`. Any stored choice wins over both.
-- **Per-theme aesthetic tokens** allow a single component (`.card`, `.pill`, `.surface`) to look different across themes without theme-specific CSS classes. Tokens that vary per theme: `--radius-card`, `--shadow-rest`, `--shadow-elevated`, `--surface-backdrop` (the last only set in Robot Dreams).
+- **Per-theme aesthetic tokens** allow a single component to look different across themes without theme-specific CSS classes. Tokens that vary per theme: `--radius-card`, `--shadow-rest`, `--shadow-elevated`, `--surface-backdrop` (the last only set in Robot Dreams). Since the 2026-12-14 visual strip they reach only what floats or is pressed (menus, the detail sheet, inputs, buttons): this site overrides § 7's KPI carousel and § 8.2–8.3's pills and cards. Entries, figures and labels are type on hairlines in every theme, and `design-tokens.test.js` holds them there.
 
 ### 15.2 Accessibility — WCAG 2.1 AA
 

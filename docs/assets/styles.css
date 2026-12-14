@@ -855,65 +855,52 @@ body:has(.to-top) footer.site-footer { padding-bottom: 76px; }
 @media print { .to-top { display: none; } }
 
 /* ============================================================
-   KPI / stats strip
+   Figures (.kpi-strip): a number over its label, ruled above.
+   No tiles: each figure sits on a hairline, columns set apart by space.
    ============================================================ */
 
 .kpi-strip {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-  margin-bottom: 14px;
+  gap: 0 20px;
+  margin-bottom: 18px;
 }
 @media (min-width: 640px) {
-  .kpi-strip { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .kpi-strip { grid-template-columns: repeat(3, 1fr); }
 }
 @media (min-width: 1024px) {
   .kpi-strip { grid-template-columns: repeat(5, 1fr); }
 }
-/* If a page has only 4 KPIs (e.g. policies page), use 4-up on desktop */
 .kpi-strip.cols-4 { grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 1024px) {
   .kpi-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
 }
-/* 3 KPIs (companies.html): three across from 640px. Under it .kpi-strip is a
-   sideways carousel; the phone rule for .cols-3 is beside that one, below. */
 .kpi-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
 
 .kpi-card {
-  background: var(--surface);
-  -webkit-backdrop-filter: var(--surface-backdrop, none);
-  backdrop-filter: var(--surface-backdrop, none);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  padding: 10px 12px;
-  box-shadow: var(--shadow-rest);
+  border-top: 1px solid var(--border-strong);
+  padding: 8px 0 10px;
   display: flex;
   flex-direction: column;
   gap: 2px;
   min-width: 0;
 }
-/* KPI cards are drill-down links (dashboard). Anchor styling is neutralised so
-   they still read as cards, with the hover lift borrowed from .card-hoverable
-   as the affordance; :focus-visible is handled globally. The 44px floor keeps
-   the touch target legal even when a card holds only a short value. */
+/* Linked figures (drill-downs) keep a 44px target; the value takes the
+   accent on hover, the way a link does. */
 a.kpi-card {
   color: inherit;
   min-height: 44px;
-  transition: transform 120ms, box-shadow 120ms, border-color 120ms;
+  border-bottom: none;
 }
-a.kpi-card:hover {
-  transform: translateY(-1px);
-  box-shadow: var(--shadow-elevated);
-  border-color: var(--border-strong);
-}
+a.kpi-card:hover .kpi-value { color: var(--accent); }
 
 .kpi-label {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-muted);
-  /* Wraps at spaces: at 375px two-up cards are ~134px wide and labels such as
+  /* Wraps at spaces: at 375px a column is ~160px and labels such as
      "Programs and initiatives" were cut off with an ellipsis. */
   white-space: normal;
 }
@@ -923,81 +910,57 @@ a.kpi-card:hover {
   font-size: 22px;
   line-height: 1.1;
   letter-spacing: -0.01em;
+  font-variant-numeric: lining-nums;
 }
 .kpi-sub {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--text-muted);
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 /* ============================================================
-   Pills
+   Labels (.pill): small capitals in the muted ink. No fill, no
+   outline, no colour per category: the word carries the meaning.
+   Two labels side by side are split by a middle dot.
    ============================================================ */
 
 .pill {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 10.5px;
+  padding: 0;
+  font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  background: var(--status-neutral-soft);
-  color: var(--status-neutral);
-  white-space: nowrap;
-  border: 1px solid transparent;
-}
-.pill.outline {
-  background: transparent;
-  border-color: var(--border);
   color: var(--text-muted);
+  white-space: nowrap;
 }
-
-.pill.positive { background: var(--status-positive-soft); color: var(--status-positive); }
-.pill.warning  { background: var(--status-warning-soft);  color: var(--status-warning); }
-.pill.negative { background: var(--status-negative-soft); color: var(--status-negative); }
-.pill.mixed    { background: var(--status-warning-soft);  color: var(--status-warning); }
-
-/* Category pills — semantic to data type */
-.pill.cat-funding     { background: color-mix(in srgb, var(--cat-funding) 14%, transparent); color: var(--cat-funding); }
-.pill.cat-deployment  { background: color-mix(in srgb, var(--cat-deployment) 14%, transparent); color: var(--cat-deployment); }
-.pill.cat-policy      { background: color-mix(in srgb, var(--cat-policy) 14%, transparent); color: var(--cat-policy); }
-.pill.cat-competitive { background: color-mix(in srgb, var(--cat-competitive) 14%, transparent); color: var(--cat-competitive); }
-.pill.cat-supplychain { background: color-mix(in srgb, var(--cat-supplychain) 14%, transparent); color: var(--cat-supplychain); }
-.pill.cat-geopolitics { background: color-mix(in srgb, var(--cat-geopolitics) 14%, transparent); color: var(--cat-geopolitics); }
-.pill.cat-research    { background: color-mix(in srgb, var(--cat-research) 14%, transparent); color: var(--cat-research); }
-
-.pill.dir-accelerating { background: color-mix(in srgb, var(--dir-accelerating) 14%, transparent); color: var(--dir-accelerating); }
-.pill.dir-stable       { background: color-mix(in srgb, var(--dir-stable) 14%, transparent); color: var(--dir-stable); }
-.pill.dir-slowing      { background: color-mix(in srgb, var(--dir-slowing) 14%, transparent); color: var(--dir-slowing); }
+.pill + .pill::before {
+  content: "·";
+  color: var(--text-faint);
+  font-weight: 400;
+  margin-right: 2px;
+}
+a.pill { color: var(--link); border-bottom: none; }
+a.pill:hover { color: var(--accent); text-decoration: underline; }
+/* The two country colours are the only colours a label takes. */
+.pill.rd-us { color: var(--country-us); }
+.pill.rd-cn { color: var(--country-cn); }
 
 /* ============================================================
-   Cards
+   Entries (.card): a block of text under a hairline. No box.
    ============================================================ */
 
 .card {
-  background: var(--surface);
-  -webkit-backdrop-filter: var(--surface-backdrop, none);
-  backdrop-filter: var(--surface-backdrop, none);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  padding: 16px 18px;
-  box-shadow: var(--shadow-rest);
+  border-top: 1px solid var(--border);
+  padding: 14px 0 16px;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
-.card-hoverable {
-  transition: transform 120ms, box-shadow 120ms, border-color 120ms;
-  cursor: pointer;
-}
-.card-hoverable:hover {
-  transform: translateY(-1px);
-  box-shadow: var(--shadow-elevated);
-  border-color: var(--border-strong);
-}
+.card-hoverable { cursor: pointer; }
+.card-hoverable:hover .card-title { color: var(--accent); }
 
 .card-title {
   font-family: var(--font-serif);
@@ -1023,7 +986,7 @@ a.kpi-card:hover {
 
 .card-grid {
   display: grid;
-  gap: 14px;
+  gap: 0 28px;
   grid-template-columns: 1fr;
 }
 @media (min-width: 640px) {
@@ -1042,12 +1005,9 @@ a.kpi-card:hover {
   flex-wrap: wrap;
   gap: 10px;
   align-items: center;
-  padding: 12px 14px;
-  background: var(--surface);
-  -webkit-backdrop-filter: var(--surface-backdrop, none);
-  backdrop-filter: var(--surface-backdrop, none);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
   margin-bottom: 18px;
 }
 .filter-bar fieldset { border: 0; margin: 0; padding: 0; display: contents; }
@@ -1113,11 +1073,7 @@ a.kpi-card:hover {
    ============================================================ */
 
 .table-wrap {
-  background: var(--surface);
-  -webkit-backdrop-filter: var(--surface-backdrop, none);
-  backdrop-filter: var(--surface-backdrop, none);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
+  border-top: 1px solid var(--border-strong);
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
@@ -1402,13 +1358,8 @@ a.kpi-card:hover {
    ============================================================ */
 
 .chart {
-  background: var(--surface);
-  -webkit-backdrop-filter: var(--surface-backdrop, none);
-  backdrop-filter: var(--surface-backdrop, none);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  padding: 18px 16px 14px;
-  box-shadow: var(--shadow-rest);
+  border-top: 1px solid var(--border);
+  padding: 14px 0 12px;
 }
 .chart h2,
 .chart h3 {
@@ -1464,7 +1415,7 @@ a.kpi-card:hover {
   letter-spacing: -0.03em;
   /* Lining figures: Dawn's Cormorant and Naked Sun's display faces default to
      old-style numerals, whose "9" drops into the line below. */
-  font-variant-numeric: lining-nums tabular-nums;
+  font-variant-numeric: lining-nums;
   color: var(--country-cn);
   margin: 0;
 }
@@ -1537,25 +1488,18 @@ a.kpi-card:hover {
 .feed {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 12px;
+  gap: 0;
 }
 /* Two columns from tablet up — the feed is the tallest thing on news.html, and
    ~360px cards read fine side by side. Halves scroll on tablet/desktop; mobile
    stays single-column. align-items:start so uneven card heights don't stretch. */
 @media (min-width: 720px) {
-  .feed { grid-template-columns: 1fr 1fr; gap: 12px 16px; align-items: start; }
+  .feed { grid-template-columns: 1fr 1fr; gap: 0 28px; align-items: start; }
 }
 .feed-card {
-  background: var(--surface);
-  -webkit-backdrop-filter: var(--surface-backdrop, none);
-  backdrop-filter: var(--surface-backdrop, none);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  padding: 16px 18px;
-  box-shadow: var(--shadow-rest);
-  transition: border-color var(--transition-base, 120ms), box-shadow var(--transition-base, 120ms);
+  border-top: 1px solid var(--border);
+  padding: 14px 0 12px;
 }
-.feed-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-elevated); }
 
 .feed-card .top-row {
   display: flex;
@@ -1598,7 +1542,7 @@ a.kpi-card:hover {
    beside it, so it goes first; tighter padding and summary leading take the
    rest. No text is hidden. */
 @media (max-width: 540px) {
-  .feed-card { padding: 12px 14px; }
+  .feed-card { padding: 12px 0 10px; }
   .feed-card .top-row .row-end > .faint { display: none; }
   .feed-card .summary { line-height: 1.45; margin-bottom: 6px; }
   /* Summaries were 48% of the phone feed's height (3,390 of 7,023px, 2026-11-16).
@@ -1862,42 +1806,16 @@ table, .kpi-value, .kpi-sub, .chart text { font-variant-numeric: tabular-nums; }
     margin-bottom: 12px;
   }
 
-  /* Horizontal swipeable scroll-snap carousel for KPIs */
-  .kpi-strip {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    -webkit-overflow-scrolling: touch;
-    gap: 10px;
-    padding: 4px;
-    margin-bottom: 16px;
-    scrollbar-width: none; /* Firefox */
-  }
-  .kpi-strip::-webkit-scrollbar {
-    display: none; /* Chrome/Safari/Webkit */
-  }
-  .kpi-card {
-    flex: 0 0 160px;
-    scroll-snap-align: start;
-    box-sizing: border-box;
-  }
-  /* Three cards share the row: a carousel put the third off screen with nothing
-     to say it was there. Tighter padding so the longest label word fits. */
-  .kpi-strip.cols-3 {
-    display: grid;
-    overflow: visible;
-    gap: 6px;
-    padding: 0;
-  }
-  .kpi-strip.cols-3 .kpi-card { padding: 8px; }
+  /* Figures stay two to a row (three for .cols-3), all of them on screen:
+     the old sideways carousel hid every figure past the second. */
+  .kpi-strip.cols-3 { gap: 0 10px; }
 
   /* Clean responsive 2-column grid for filters */
   .filter-bar {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 8px;
-    padding: 10px;
+    padding: 10px 0;
   }
   .filter-search {
     grid-column: span 2;
@@ -1967,11 +1885,10 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
   .chip-nav-scroll { flex-wrap: wrap; overflow-x: visible; }
 }
 .jump-nav a, .chip-nav a {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
-  border: 1px solid var(--border); border-radius: var(--radius-pill); font-size: 13px;
-  color: var(--text); text-decoration: none; background: var(--surface);
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px;
+  font-size: 13px; color: var(--link); text-decoration: none;
 }
-.jump-nav a:hover, .chip-nav a:hover { border-color: var(--border-strong); color: var(--accent); }
+.jump-nav a:hover, .chip-nav a:hover { color: var(--accent); text-decoration: underline; }
 .summit-agenda { list-style: none; margin: 0; padding: 0; }
 .summit-session {
   display: grid; grid-template-columns: 52px 1fr; gap: 12px;
@@ -2007,11 +1924,11 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .summit-sheet .card-meta a, #notes-list .card-meta a, #hill-grid .card-meta a, #theme-grid .card-meta a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .report-themes { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
 .report-themes button {
-  min-height: 44px; padding: 0 12px; font: inherit; font-size: 13px; cursor: pointer;
-  border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--surface); color: var(--text);
+  min-height: 44px; padding: 0 8px; font: inherit; font-size: 13px; cursor: pointer;
+  border: 0; border-bottom: 2px solid transparent; background: none; color: var(--link);
 }
-.report-themes button:hover { border-color: var(--border-strong); }
-.report-themes button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-on); }
+.report-themes button:hover { color: var(--accent); }
+.report-themes button[aria-pressed="true"] { border-bottom-color: var(--accent); color: var(--text); font-weight: 600; }
 .report-findings { list-style: none; margin: 0; padding: 0; }
 .report-finding { border-bottom: 1px solid var(--border); }
 .report-finding > summary {
@@ -2031,7 +1948,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .commission-findings { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.55; }
 .commission-findings li { margin-bottom: 8px; }
 .commission-figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 12px 0 0; }
-.commission-figs > div { padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); }
+.commission-figs > div { padding: 8px 0 10px; border-top: 1px solid var(--border-strong); }
 .commission-figs dt { font-size: 12px; color: var(--text-muted); margin-bottom: 2px; }
 .commission-figs dd { margin: 0; font-size: 14px; line-height: 1.4; }
 
@@ -2040,9 +1957,9 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
    .subtabs-ready + role=tab, then hides the unselected panels via [hidden]. */
 .subtab-list {
   display: flex;
-  gap: 6px;
+  gap: 4px;
   margin: 28px 0 8px;
-  padding: 2px 2px 6px;
+  padding: 0;
   overflow-x: auto;
   scrollbar-width: thin;
   border-bottom: 1px solid var(--border);
@@ -2052,11 +1969,9 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 14px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  background: var(--surface);
-  color: var(--text);
+  padding: 0 10px;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
   font-weight: 500;
   font-size: 14px;
   text-decoration: none;
@@ -2069,11 +1984,11 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
   /* The second row of tabs pushed the first model row under the fold; the summary gives the room back. */
   .rd-summary th, .rd-summary td { padding-top: 6px; padding-bottom: 6px; }
 }
-.subtab-list a:hover { border-color: var(--border-strong); background: var(--surface-2); }
+.subtab-list a:hover { color: var(--text); }
 .subtab-list a[aria-selected="true"] {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-on);
+  border-bottom-color: var(--accent);
+  color: var(--text);
+  font-weight: 600;
 }
 .subtab-list a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .subtab-panel { margin-top: 18px; scroll-margin-top: calc(var(--header-h) + 12px); }
@@ -2110,10 +2025,8 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .rd-read, .rd-asof { color: var(--text-muted); font-size: 12px; white-space: nowrap; }
 .rd-label { color: var(--text-muted); }
 .rd-bench {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  background: var(--surface);
-  padding: 0 16px;
+  border-top: 1px solid var(--border);
+  padding: 0;
   margin: 0 0 10px;
   min-width: 0;
 }
@@ -2129,9 +2042,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .rd-bench .table-wrap { margin-top: 10px; }
 .rd-bench-src { margin: 8px 0 0; font-size: 13px; }
 .rd-area {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  background: var(--surface);
+  border-top: 1px solid var(--border);
   margin: 0 0 10px;
 }
 .rd-area > summary {
@@ -2139,12 +2050,12 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
   min-height: 44px;
   display: flex;
   align-items: center;
-  padding: 0 14px;
+  padding: 0;
   font-weight: 600;
 }
 .rd-area > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.rd-models-group > .table-wrap { margin: 0 14px 14px; }
-.rd-older { margin: 0 14px 14px; }
+.rd-models-group > .table-wrap { margin: 0 0 14px; }
+.rd-older { margin: 0 0 14px; }
 .rd-older > summary {
   cursor: pointer;
   min-height: 44px;
@@ -2156,17 +2067,15 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 }
 .rd-older > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .rd-older > .table-wrap { margin: 0 0 4px; }
-.rd-items { list-style: none; margin: 0; padding: 0 14px 6px; }
+.rd-items { list-style: none; margin: 0; padding: 0 0 6px; }
 .rd-items li { border-top: 1px solid var(--border); padding: 10px 0; }
 .rd-items p { margin: 0 0 4px; }
 .rd-item-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .rd-item-src { font-size: 13px; }
 .rd-bom-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .rd-bom {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  background: var(--surface);
-  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  padding: 12px 0;
   min-width: 0;
 }
 .rd-bom h4 { margin: 0; font-size: 16px; }
@@ -2180,7 +2089,6 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .rd-method-list dd { margin: 0; }
 @media (max-width: 560px) {
   .rd-method-list div { grid-template-columns: 1fr; gap: 4px; }
-  .rd-bench { padding: 0 12px; }
 }
 /* Section 232 robotics proclamation page (section-232-robotics.html) and its front-page pointer */
 .s232-list { margin: 0 0 12px; padding-left: 1.2rem; }
@@ -2194,7 +2102,7 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 /* On a phone the "Computed" pill and default cell padding left the What column 162px of 349. */
 @media (max-width: 540px) {
   .s232-timeline th, .s232-timeline td { padding-left: 6px; padding-right: 6px; }
-  .s232-timeline .pill { font-size: 11px; padding: 1px 5px; letter-spacing: 0; }
+  .s232-timeline .pill { letter-spacing: 0.02em; }
 }
 .s232-sources { margin: 0 0 12px; padding-left: 1.2rem; font-size: 14px; line-height: 1.6; }
 .s232-sources a, .s232-page .data-table a { overflow-wrap: anywhere; }
