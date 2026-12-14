@@ -90,7 +90,9 @@ function chinaSlots(RT, data) {
     'china-bluf': RT.renderChinaBluf(uc),
     'china-scoreline': RT.renderChinaScoreline(uc),
     'china-scorebar': RT.renderChinaScoreBar(uc),
+    'china-installgap': RT.renderInstallGapCharts(data.supply_chain.production_trend),
     'china-sections': RT.renderChinaSections(uc),
+    'china-themes': RT.renderThemeCards(data.themes),
     'china-plans': RT.renderChinaPlans(data.china_plans),
     'china-unitree-title': RT.escapeHTML(uc.unitree_case.title),
     'china-unitree-intro': RT.escapeHTML(uc.unitree_case.intro),
@@ -115,25 +117,19 @@ function newsSlots(RT, data) {
 }
 
 function indexSlots(RT, data) {
-  const { companies, policies, news, themes, supply_chain: sc, us_china: uc } = data;
-  const kpis = RT.computeKPIs(companies, policies);
-  // Same single split the client uses, so lead / top stories / briefs bake in
-  // the same three positions the browser then re-renders into.
-  const recent = RT.newsRecentPayload(news);
-  const front = RT.frontPageStories(recent.records);
-  // A front page with no lead story is a broken deploy, not a rendering
-  // outcome. bake() cannot catch it (an empty slot fill is legal) and pages.yml
-  // never runs npm test, so this is the only gate on the deploy path.
-  if (!front.lead) throw new Error('index.html: no lead story — news.json is empty or unreadable');
+  // The same payload the browser fetches, so the three blocks bake from exactly
+  // what the client then re-renders them from.
+  const summary = RT.frontSummaryPayload(data.news, data.supply_chain, data.us_china);
+  // A front page with no headlines or no figure is a broken deploy, not a
+  // rendering outcome. bake() cannot catch it (an empty slot fill is legal) and
+  // pages.yml never runs npm test, so this is the only gate on the deploy path.
+  if (!summary.headlines.length) throw new Error('index.html: no headlines: news.json is empty or unreadable');
+  if (!summary.production_trend.length) throw new Error('index.html: no reported install year in supply_chain.production_trend');
+  if (!summary.edge) throw new Error('index.html: us_china.json has no sections');
   return {
-    'index-lead': RT.renderLeadStory(front.lead, companies, policies),
-    'index-topstories': RT.renderTopStories(front.top, companies),
-    'index-briefs': RT.renderNewsBriefs(front.briefs, recent.total),
-    'index-installgap': RT.renderInstallGap(sc.production_trend),
-    'index-edgeboard': RT.renderEdgeBoard(uc),
-    'index-kpis': RT.renderKPIStrip(kpis),
-    'index-themes': RT.renderThemeCards(themes),
-    'index-companies': RT.renderTopCompanies(companies),
+    'index-installgap': RT.renderInstallGap(summary.production_trend),
+    'index-standing': RT.renderStanding(summary.edge),
+    'index-headlines': RT.renderHeadlines(summary.headlines, summary.total),
   };
 }
 
@@ -200,7 +196,8 @@ export function bakeAll({ write = false } = {}) {
   writeFileSync(resolve(DOCS, 'data/install-trend.json'), JSON.stringify(RT.installTrendPayload(data.supply_chain)) + '\n');
   writeFileSync(resolve(DOCS, 'data/news-links.json'), JSON.stringify(RT.newsLinksPayload(data.news)) + '\n');
   writeFileSync(resolve(DOCS, 'data/companies-list.json'), JSON.stringify(RT.companiesListPayload(data.companies)) + '\n');
-  writeFileSync(resolve(DOCS, 'data/front-summary.json'), JSON.stringify(RT.frontSummaryPayload(data.companies, data.policies, data.us_china)) + '\n');
+  writeFileSync(resolve(DOCS, 'data/front-summary.json'), JSON.stringify(RT.frontSummaryPayload(data.news, data.supply_chain, data.us_china)) + '\n');
+  writeFileSync(resolve(DOCS, 'data/news-names.json'), JSON.stringify(RT.newsNamesPayload(data.companies, data.policies)) + '\n');
   for (const [page, slotsFor] of Object.entries(PAGES)) {
     const file = resolve(DOCS, page);
     const slots = slotsFor(RT, data);

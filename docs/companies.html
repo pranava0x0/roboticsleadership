@@ -98,6 +98,9 @@
       </p>
     </aside>
 
+    <!-- Company figures, from the front page's strip (2026-12-13). -->
+    <div class="kpi-strip cols-3" id="kpi-strip" aria-label="Key indicators"></div>
+
     <!-- Segment summary -->
     <h2 class="section-title">Value by segment</h2>
     <div class="chart" id="segment-summary">
@@ -154,6 +157,13 @@
     </div>
 
     <div id="empty" class="empty-state" hidden>No companies match those filters.</div>
+    <!-- The six highest valuations, from the front page (2026-12-13). Below the
+         directory, which sorts by valuation itself. -->
+    <details class="collapsible-section" id="sec-top-companies">
+      <summary><h2 class="section-title">Highest-valued companies</h2></summary>
+      <ol id="top-companies" class="rank-list"></ol>
+    </details>
+
     <details class="collapsible-section" id="sec-commission">
       <summary>
         <h2 class="section-title">SCSP robotics commission findings</h2>
@@ -184,7 +194,9 @@
     // The directory paints from companies-list.json (~15 KB gzip: the fields a row and
     // the search read). The full records (~63 KB) and tagged news are fetched when a
     // detail sheet opens; layout-guards.test.js holds both (2026-11-15, 2026-12-12).
-    const companies = await RT.loadCompaniesList();
+    const { records: companies, funding_by_year: fundingByYear } = await RT.loadCompaniesList();
+    RT.paint(document.getElementById('kpi-strip'), RT.renderKPICards(RT.companyKPIs(companies, fundingByYear)));
+    RT.paint(document.getElementById('top-companies'), RT.renderTopCompanies(companies));
 
     // ---- Market-map segments ----
     // Display metadata only. The canonical id list lives in scripts/validate.js;

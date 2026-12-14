@@ -61,8 +61,8 @@
 
     <!--nav:map:start-->
     <ul class="map-pages">
-      <li><a class="map-page" href="index.html">Front page</a><span class="map-blurb">The latest stories, the install gap and the measures at a glance.</span>
-        <ul class="map-sections"><li><a href="index.html#install-gap">Robot installations</a></li><li><a href="index.html#themes">Themes to watch</a></li></ul>
+      <li><a class="map-page" href="index.html">Front page</a><span class="map-blurb">The install gap, the standing on the tracked measures and the latest four stories.</span>
+        <ul class="map-sections"><li><a href="index.html#install-gap">Robot installations</a></li><li><a href="index.html#standing">Standing on the tracked measures</a></li><li><a href="index.html#headlines">Latest stories</a></li></ul>
       </li>
     </ul>
 
@@ -74,7 +74,7 @@
     <h2 class="section-title rule" id="map-standing">Standing</h2>
     <ul class="map-pages">
       <li><a class="map-page" href="china.html">US vs China</a><span class="map-blurb">Each tracked measure for both countries, with the side this site judges ahead.</span>
-        <ul class="map-sections"><li><a href="china.html#vs-sections">Measures by section</a></li><li><a href="china.html#china-plans">China's robotics plans</a></li><li><a href="china.html#sec-five-year-plan">15th Five-Year Plan</a></li><li><a href="china.html#sec-trade-controls">Trade controls in both directions</a></li></ul>
+        <ul class="map-sections"><li><a href="china.html#sec-install-multiple">Installations as a multiple</a></li><li><a href="china.html#vs-sections">Measures by section</a></li><li><a href="china.html#china-plans">China's robotics plans</a></li><li><a href="china.html#sec-five-year-plan">15th Five-Year Plan</a></li><li><a href="china.html#sec-trade-controls">Trade controls in both directions</a></li><li><a href="china.html#themes">Themes to watch</a></li><li><a href="china.html#how-to-read">How to read this</a></li></ul>
       </li>
     </ul>
 
@@ -93,7 +93,9 @@
 
     <h2 class="section-title rule" id="map-industry">Industry</h2>
     <ul class="map-pages">
-      <li><a class="map-page" href="companies.html">Companies</a><span class="map-blurb">Funding, valuations and deployments for each tracked company.</span></li>
+      <li><a class="map-page" href="companies.html">Companies</a><span class="map-blurb">Funding, valuations and deployments for each tracked company.</span>
+        <ul class="map-sections"><li><a href="companies.html#kpi-strip">Funding, unicorns and deployments</a></li><li><a href="companies.html#sec-top-companies">Highest-valued companies</a></li></ul>
+      </li>
       <li><a class="map-page" href="supply-chain.html">Supply chain</a><span class="map-blurb">Who makes each part, from rare-earth magnets to finished robots.</span>
         <ul class="map-sections"><li><a href="supply-chain.html#sec-chain">From mine to finished robot</a></li><li><a href="supply-chain.html#sec-classes">Robot classes</a></li><li><a href="supply-chain.html#sec-us-sites">U.S. manufacturing sites</a></li><li><a href="supply-chain.html#sec-shares">Who makes what</a></li><li><a href="supply-chain.html#sec-categories">By category</a></li><li><a href="supply-chain.html#sec-financing">Financing the chain</a></li><li><a href="supply-chain.html#sec-stakeholders">Stakeholders</a></li><li><a href="supply-chain.html#sec-facts">Key figures</a></li></ul>
       </li>
@@ -125,18 +127,19 @@
       <li><a href="data/scsp-ai-robotics-2026.json">scsp-ai-robotics-2026.json</a><span class="map-blurb">SCSP summit agenda, speakers and notes. Shown on <a href="scsp-summit.html">SCSP summit</a>.</span></li>
       <li><a href="data/scsp-robotics-commission-2026.json">scsp-robotics-commission-2026.json</a><span class="map-blurb">SCSP commission report, indexed by page. Shown on <a href="scsp-summit.html#report">SCSP summit</a>.</span></li>
       <li><a href="data/news.json">news.json</a><span class="map-blurb">Every news record. Shown on <a href="news.html">News</a>.</span></li>
-      <li><a href="data/themes.json">themes.json</a><span class="map-blurb">Themes to watch. Shown on <a href="index.html#themes">Front page</a>.</span></li>
+      <li><a href="data/themes.json">themes.json</a><span class="map-blurb">Themes to watch. Shown on <a href="china.html#themes">US vs China</a>.</span></li>
       <li><a href="data/sources.json">sources.json</a><span class="map-blurb">Feeds the news scraper reads. Shown on <a href="news.html">News</a>.</span></li>
       <li><a href="data/nav.json">nav.json</a><span class="map-blurb">This map: pages, sections and data files. Shown on <a href="map.html">Site map</a>.</span></li>
     </ul>
 
     <h3 class="map-sub">Built from the files above at each deploy</h3>
     <ul class="map-data">
-      <li><span class="map-file">front-summary.json</span><span class="map-blurb">Front-page figures, ranked companies and measures.</span></li>
+      <li><span class="map-file">front-summary.json</span><span class="map-blurb">The front page's figure, edge calls and four headlines.</span></li>
+      <li><span class="map-file">news-names.json</span><span class="map-blurb">Company and policy names for the news page's pills and filter.</span></li>
       <li><span class="map-file">news-recent.json</span><span class="map-blurb">The latest 60 stories and the total.</span></li>
       <li><span class="map-file">news-links.json</span><span class="map-blurb">Stories tagged to a company or policy.</span></li>
       <li><span class="map-file">install-trend.json</span><span class="map-blurb">Robot installations by year.</span></li>
-      <li><span class="map-file">companies-list.json</span><span class="map-blurb">The fields the company directory lists.</span></li>
+      <li><span class="map-file">companies-list.json</span><span class="map-blurb">The fields the company directory lists, and funding by year.</span></li>
     </ul>
     <!--nav:map:end-->
   </main>
