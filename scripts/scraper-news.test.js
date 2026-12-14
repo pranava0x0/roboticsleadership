@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Regression tests for scraper-news.js helpers.
 // Run: node scripts/scraper-news.test.js
-import { decodeEntities, isRecent, matchesKeywords, makeId, hnTitleMatches } from './scraper-news.js';
+import { decodeEntities, isRecent, matchesKeywords, makeId, hnTitleMatches, alreadySeen } from './scraper-news.js';
 import { droppedKeys } from './dropped.js';
 import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -84,6 +84,13 @@ eq(keys.has('fedreg-2026-22743'), true, 'droppedKeys: policy id with no url');
 eq(keys.has('not-a-drop-log'), false, 'droppedKeys: ignores files that are not drop logs');
 eq(droppedKeys(join(dir, 'missing')).size, 0, 'droppedKeys: missing dir is empty, not a crash');
 rmSync(dir, { recursive: true });
+
+// A drop log that names only the id must still block the candidate (2026-12-14:
+// four HN ids dropped on 12-13 with no URL came straight back).
+const seen = new Set(['hn-50866831', 'https://a.example/2']);
+eq(alreadySeen(seen, { id: 'hn-50866831', source_url: 'https://blog.example/x' }), true, 'alreadySeen: id-only drop entry blocks');
+eq(alreadySeen(seen, { id: 'hn-9', source_url: 'https://a.example/2' }), true, 'alreadySeen: url match blocks');
+eq(alreadySeen(seen, { id: 'hn-10', source_url: 'https://a.example/3' }), false, 'alreadySeen: new id and url pass');
 
 // RSS ids must not depend on chance: two branches scraping one article must agree (2026-11-24).
 const L = 'https://www.therobotreport.com/hirebotics-adds-line-tracking/';

@@ -91,6 +91,13 @@ function toDateStr(raw) {
 }
 
 // Returns true if dateStr is within the last `days` calendar days.
+// A candidate is already seen when its URL or its id is in the set. Drop logs
+// often record only the id (2026-12-13 listed hn-50866831 without a URL), so a
+// URL-only check let rejected Hacker News and RSS items back in on 12-14.
+export function alreadySeen(seen, record) {
+  return seen.has(record.source_url) || seen.has(record.id);
+}
+
 export function isRecent(dateStr, cutoff) {
   return dateStr >= cutoff;
 }
@@ -159,6 +166,7 @@ async function handleRss(source, news, existingUrls, cutoff, today) {
       // curator clears it. See scripts/validate.js § INTERNAL_FLAGS.
       _requires_curator_review: true,
     };
+    if (alreadySeen(existingUrls, record)) continue;
     news.unshift(record);
     existingUrls.add(item.link);
     added++;
@@ -202,6 +210,7 @@ async function handleFederalRegister(source, news, existingUrls, cutoff, today) 
       tags: ['federal-register', 'rss-import'],
       _requires_curator_review: true,
     };
+    if (alreadySeen(existingUrls, record)) continue;
     news.unshift(record);
     existingUrls.add(doc.html_url);
     added++;
@@ -253,6 +262,7 @@ async function handleReddit(source, news, existingUrls, cutoff, today) {
       tags: ['reddit', 'community'],
       _requires_curator_review: true,
     };
+    if (alreadySeen(existingUrls, record)) continue;
     news.unshift(record);
     existingUrls.add(post.url);
     added++;
@@ -310,6 +320,7 @@ async function handleHackerNews(source, news, existingUrls, cutoff, today) {
         tags: ['hacker-news', 'community'],
         _requires_curator_review: true,
       };
+      if (alreadySeen(existingUrls, record)) continue;
       news.unshift(record);
       existingUrls.add(postUrl);
       added++;
@@ -330,7 +341,7 @@ async function main() {
   const news = JSON.parse(readFileSync(newsFile, 'utf8'));
   // Rejected candidates count as seen, so a dropped notice is not re-added.
   const dropped = droppedKeys(resolve(ROOT, 'data/research'));
-  const existingUrls = new Set([...news.map(n => n.source_url), ...dropped]);
+  const existingUrls = new Set([...news.map(n => n.source_url), ...news.map(n => n.id), ...dropped]);
   console.log(`Skipping ${dropped.size} ids/urls from earlier dropped-candidate logs`);
   let addedTotal = 0;
 
