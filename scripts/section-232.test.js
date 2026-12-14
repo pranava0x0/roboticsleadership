@@ -24,12 +24,18 @@ const addDays = (iso, n) => {
   return d.toISOString().slice(0, 10);
 };
 
-test('every page links the tab exactly once, right after Policy', () => {
-  for (const f of readdirSync(DOCS).filter((x) => x.endsWith('.html'))) {
+test('the page sits in the Policy group: one link in each Policy page\'s sibling bar, right after the policy page', () => {
+  // Since 2026-12-13 the header links one page per group (docs/data/nav.json);
+  // the rest of a group is in the sibling bar under it.
+  for (const f of ['policies.html', PAGE, 'scsp-summit.html']) {
     const page = read(f);
-    const links = page.match(/<li><a href="section-232-robotics\.html">/g) || [];
-    assert.equal(links.length, 1, `${f}: ${links.length} nav links`);
-    assert(/<li><a href="policies\.html">Policy<\/a><\/li>\s*<li><a href="section-232-robotics\.html">/.test(page), `${f}: tab not after Policy`);
+    const bar = (page.match(/<nav class="section-bar"[\s\S]*?<\/nav>/) || [''])[0];
+    const links = bar.match(/<li><a href="section-232-robotics\.html"/g) || [];
+    assert.equal(links.length, 1, `${f}: ${links.length} sibling-bar links`);
+    assert(/<li><a href="policies\.html"[^>]*>[^<]+<\/a><\/li>\s*<li><a href="section-232-robotics\.html"/.test(bar), `${f}: not right after the policy page`);
+  }
+  for (const f of readdirSync(DOCS).filter((x) => x.endsWith('.html'))) {
+    assert(/class="nav-list">[\s\S]*?<a href="policies\.html"/.test(read(f)), `${f}: header has no Policy link`);
   }
 });
 
@@ -109,8 +115,10 @@ test('long sections ship collapsed, jump chips and print open them', () => {
   assert(/jump-nav/.test(html) && /closest\('details'\)/.test(html) && /d\.open = true/.test(html), 'jump chips no longer open their target');
 });
 
-test('front page points at the page', () => {
-  assert(read('index.html').includes('href="section-232-robotics.html"'));
+test('front page reaches the page in two taps: Policy in its header, then the sibling bar; the map links it directly', () => {
+  assert(/class="nav-list">[\s\S]*?<a href="policies\.html"/.test(read('index.html')), 'front page header has no Policy link');
+  assert(/class="section-bar"[\s\S]*?href="section-232-robotics\.html"/.test(read('policies.html')), 'policies.html sibling bar has no Section 232 link');
+  assert(read('map.html').includes('href="section-232-robotics.html"'), 'map.html does not link the page');
 });
 
 test('sitemap and llms.txt list the page', () => {

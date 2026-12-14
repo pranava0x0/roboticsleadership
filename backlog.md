@@ -4,6 +4,12 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 
 ---
 
+## ▶ Added 2026-12-13 (front page cut to one screen, step 2 of improvement-plan-4.md)
+
+- [ ] **(medium) Header nav links are 31 to 36px tall on a phone.** Measured at 375px while rebuilding the front page; every other target on that page is 44px. The links sit in the 57px sticky header, so the fix is padding or a coarse-pointer `::after`, on every page.
+- [ ] **(low) The front page's one-screen fit is measured by hand.** `layout-guards.test.js` guards the structure (five blocks, no `<h2>`, one data file) but nothing in CI measures `scrollHeight` at 375x812 in the five themes. A Playwright check beside `interaction-cost.py` would catch a font or copy change that adds a line.
+- [ ] **(low) The by-section edge board was cut, not moved.** The front page now prints the counts and one square per measure. If a per-section view is wanted again it belongs on the Standing landing page (step 4), built from `RT.chinaTally` per section.
+- [x] **(low) companies.html KPI strip scrolled sideways on a phone for its third card.** Fixed 2026-12-14 in review of the step 2 PR: under 640px `.kpi-strip.cols-3` is a three-column grid (113px cards at 375px, no label overflow in any theme). Every other `.kpi-strip` is still a carousel there; step 3 (visual strip) removes KPI tiles sitewide.
 ## ▶ Added 2026-12-14 (scheduled refresh)
 
 - [ ] **(medium) Reframe: Commerce now runs the Section 232 onshoring program as a procedure, and the robotics proclamation reserves one.** The drone program's application rules (2026-25491, Dec 15) came four months after Proc. 11055: duty-free imports of parts and production equipment while a U.S. plant is built, capped at the plant's expected output, with DoW and DHS onshoring plans counted. The robotics proclamation (11077) reserves "a program to incentivize U.S. production" and owes an update by April 26, 2027. A row on section-232-robotics.html could track "robotics onshoring procedure: not published" as a dated placeholder, the way the Federal Register row was handled. Describe, don't forecast.
