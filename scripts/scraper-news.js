@@ -341,7 +341,7 @@ async function main() {
   const news = JSON.parse(readFileSync(newsFile, 'utf8'));
   // Rejected candidates count as seen, so a dropped notice is not re-added.
   const dropped = droppedKeys(resolve(ROOT, 'data/research'));
-  const existingUrls = new Set([...news.map(n => n.source_url), ...dropped]);
+  const existingUrls = new Set([...news.map(n => n.source_url), ...news.map(n => n.id), ...dropped]);
   console.log(`Skipping ${dropped.size} ids/urls from earlier dropped-candidate logs`);
   let addedTotal = 0;
 
