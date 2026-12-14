@@ -36,7 +36,13 @@ Rejected: B (strip chrome only; pages stay as busy) and C (one long brief plus a
   - **Moved.** Themes, the how-to-read note and the dot chart with the multiple over time are on `china.html` (`#themes`, `#how-to-read`, closed `#sec-install-multiple`). Three company KPI cards and the ranked six are on `companies.html` (`#kpi-strip`, closed `#sec-top-companies`). `index.html#themes` forwards to `china.html#themes`.
   - **Cut, not moved (owner should know):** the by-section edge board with its per-section links, and the two policy KPI cards (Congress in progress, Executive in effect). policies.html has its own KPI strip; a per-section standing view belongs on the Standing landing page in step 4.
   - **Checks:** `npm test`, `npm run design` (0 FAIL), `npm run design:copy` (no slop) and `python3 scripts/interaction-cost.py` pass.
-- [ ] **3. Visual strip.** Remove card boxes, pills and KPI tiles sitewide; type, hairlines, one accent, the two country colours. `design-tokens.test.js` and `.designcheck.json` will need updating.
+- [x] **3. Visual strip (2026-12-14).** Stylesheet only (option A, owner call): every class name and all markup stay, so no renderer, bake slot or interaction-task selector changed.
+  - **Entries** (`.card`, `.feed-card`, `.e-cand`, `.stakeholder-group`, `.rd-bench/-area/-bom`, `.chart`, `.table-wrap`): no box, fill, radius or shadow; each sits under a hairline, columns set apart by space.
+  - **Figures** (`.kpi-strip`): a number over its label, ruled above. The phone carousel is gone, so all of them are on screen, two to a row (three for `.cols-3`).
+  - **Labels** (`.pill`, `.e-region`): small capitals in the muted ink, a middle dot between neighbours. The category, status and direction tints are gone; a country label takes the country colour.
+  - **Jump chips and sub-tabs** are text links; the current one is underlined in the accent.
+  - Kept: form controls, buttons, the More menu, the detail sheet and the back-to-top button (things you press or that float over the page), and chart encodings (`--cat-*` still colours the segment and shipment bars).
+  - **Checks:** `npm test` (new guard in `design-tokens.test.js` fails on a boxed entry, a tinted label or a carousel), `npm run design` 0 FAIL / 0 WARN with `.designcheck.json` unchanged, `npm run design:copy`, and all 73 interaction tasks within budget on 3 devices.
 - [ ] **4. Section pages.** Standing, Technology, Industry and Policy each get a landing page; the header link moves from the group's first record page to it (change `pages[0]` in nav.json or add a `landing` field).
 - [ ] **5. Busiest record pages.** `policies.html` and `scsp-summit.html`: first record on the first screen.
 
