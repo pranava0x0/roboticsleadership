@@ -43,7 +43,7 @@ function throws(fn, match, label) {
 // ---------- The Node shim ----------
 const RT = loadRT();
 ok(typeof RT === 'object' && RT !== null, 'app.js loads in a bare vm context and exports RT');
-for (const fn of ['renderNewsCard', 'renderChinaSections', 'computeKPIs', 'renderKPIStrip', 'latestNews', 'srcLinks']) {
+for (const fn of ['renderNewsCard', 'renderChinaSections', 'renderStanding', 'renderHeadlines', 'companyKPIs', 'latestNews', 'srcLinks']) {
   ok(typeof RT[fn] === 'function', `RT.${fn} is callable from Node`);
 }
 eq(typeof RT.NEWS_PAGE_SIZE, 'number', 'RT.NEWS_PAGE_SIZE crosses the sandbox boundary');
@@ -150,49 +150,51 @@ const newest = RT.latestNews(data.news, 1)[0];
 ok(news.includes(RT.escapeHTML(newest.title)), 'news.html ships the newest story title in HTML');
 
 const index = bake(readFileSync(resolve(DOCS, 'index.html'), 'utf8'), PAGES['index.html'](RT, data));
-const kpis = RT.computeKPIs(data.companies, data.policies);
-eq((index.match(/class="kpi-card"/g) || []).length, kpis.length, 'index.html bakes every KPI card');
-ok(index.includes(`id="kpi-strip" class="${RT.kpiStripClass(kpis)}"`),
-  'index.html bakes the strip class that matches its card count');
-// The install gap is the front page's lead figure: the baked number must be the
-// latest reported year's China/US ratio, and the dot chart must carry one dot
-// per 1,000 installs (each row is a dashed line; count dots from its length).
+// The install gap is the front page's first figure: the baked number must be the
+// latest reported year's China/US ratio. Its dot chart moved to china.html
+// (2026-12-13) and must still carry one dot per 1,000 installs (each row is a
+// dashed line; count dots from its length).
 {
   const hist = data.supply_chain.production_trend.filter((r) => !r.projected && r.us_units && r.china_units);
   const last = hist[hist.length - 1];
   ok(index.includes(`<p class="gap-figure tnum">${Math.round(last.china_units / last.us_units)}×</p>`),
     'index.html bakes the install-gap figure from the latest reported year');
-  const dots = (cls) => [...index.matchAll(new RegExp(`<line class="${cls}" x1="([\\d.]+)"[^>]*x2="([\\d.]+)"`, 'g'))]
+  ok(!index.includes('class="gap-figs"'), 'index.html does not bake the install charts (they live on china.html)');
+  const figs = china.slice(china.indexOf('<!--static:china-installgap:start-->'), china.indexOf('<!--static:china-installgap:end-->'));
+  const dots = (cls) => [...figs.matchAll(new RegExp(`<line class="${cls}" x1="([\\d.]+)"[^>]*x2="([\\d.]+)"`, 'g'))]
     .reduce((n, m) => n + Math.round((parseFloat(m[2]) - parseFloat(m[1])) / 14) + 1, 0);
-  eq(dots('cn'), Math.round(last.china_units / 1000), 'install-gap waffle draws one China dot per 1,000 installs');
-  eq(dots('us'), Math.round(last.us_units / 1000), 'install-gap waffle draws one US dot per 1,000 installs');
+  eq(dots('cn'), Math.round(last.china_units / 1000), 'install-gap waffle on china.html draws one China dot per 1,000 installs');
+  eq(dots('us'), Math.round(last.us_units / 1000), 'install-gap waffle on china.html draws one US dot per 1,000 installs');
 }
+// The standing: the same counts china.html prints, computed by the same
+// function, one square per measure, and never without the hedge.
 {
   const metrics = data.us_china.sections.flatMap((s) => s.metrics).filter((m) => ['us', 'china', 'even'].includes(m.edge));
-  eq((index.match(/class="edge-mark edge-/g) || []).length, metrics.length, 'edge board bakes one square per measure with an edge call');
-  ok(!/edge-board[\s\S]{0,4000}\btotal\b/i.test(index), 'edge board does not total the edge calls');
+  eq((index.match(/class="edge-mark edge-/g) || []).length, metrics.length, 'standing bakes one square per measure with an edge call');
+  ok(index.includes(`<span class="tnum">${tally.total}</span> tracked measures`), 'standing prints the measure count from chinaTally');
+  ok(index.includes(`<strong class="tnum cn">${tally.china}</strong> favor China`), 'standing prints the China count from chinaTally');
+  ok(index.includes(`<strong class="tnum us">${tally.us}</strong> favor the US`), 'standing prints the US count from chinaTally');
+  ok(index.includes(`<strong class="tnum">${tally.even}</strong> contested. Editorial calls, not scores.`),
+    'standing prints the contested count and the editorial-calls hedge');
+  eq(RT.renderStanding(null), '', 'standing renders nothing without us_china data');
 }
-// Front page: one lead, three secondary stories, and a rail of briefs plus its
-// "all stories" row. The counts come from RT.frontPageStories so the assertion
-// tracks the renderer instead of restating its numbers.
+// Headlines: four plain lines and the archive link, from one call to
+// RT.frontPageStories, so no story can appear twice.
 const front = RT.frontPageStories(data.news);
-eq((index.match(/class="lead-story"/g) || []).length, 1, 'index.html bakes exactly one lead story');
-eq((index.match(/class="story-card"/g) || []).length, front.top.length, 'index.html bakes every secondary story');
-eq((index.match(/class="brief"/g) || []).length, front.briefs.length, 'index.html bakes every brief');
-ok(index.includes('class="brief brief-all"'), 'index.html bakes the rail\'s all-stories row');
-ok(index.includes(RT.escapeHTML(front.lead.title)), 'index.html ships the lead headline in HTML');
+eq(front.length, 4, 'front page takes four stories');
+eq((index.match(/class="headline-title"/g) || []).length, front.length, 'index.html bakes every headline');
+eq((index.match(/class="headline-all"/g) || []).length, 1, 'index.html bakes one all-stories row');
+ok(index.includes(`All ${RT.formatNumber(data.news.length)} stories`), 'the all-stories row carries the archive total');
+ok(index.includes(RT.escapeHTML(front[0].title)), 'index.html ships the newest headline in HTML');
+eq(new Set(front.map((n) => n.id)).size, front.length, 'index.html never prints the same story twice');
+ok(RT.renderHeadlines([], 0).includes('headline-empty'), 'an empty corpus renders a visible notice, not an empty list');
 
-// The three positions are one split of one sorted list, so no story may appear
-// twice — a duplicate lead/brief is the failure mode a naive "latest N" per
-// renderer would produce, and it is invisible until someone reads the page.
-const frontIds = [front.lead.id, ...front.top.map((n) => n.id), ...front.briefs.map((n) => n.id)];
-eq(new Set(frontIds).size, frontIds.length, 'index.html never places the same story in two positions');
-
-// KPI hrefs are hand-written literals, not scraped input. safeURL would reject
-// "companies.html?sort=…" (it matches neither ^https?:// nor ^[/.#]) and rewrite
-// every card to a dead "#". Assert the links survive — this exact mistake was
-// caught in review of the WS0 KPI drill-downs.
-ok(index.includes('href="companies.html?sort=funding-desc"'), 'baked KPI cards keep working internal hrefs');
+// Moved, not deleted (2026-12-13): themes bake on china.html; the furniture
+// they and the company blocks used stays off the front page.
+eq((china.match(/class="theme-row"/g) || []).length, data.themes.length, 'china.html bakes every theme');
+for (const gone of ['lead-story', 'story-card', 'class="brief', 'kpi-card', 'theme-row', 'rank-list', 'edge-board']) {
+  ok(!index.includes(gone), `index.html no longer carries ${gone}`);
+}
 
 // ---------- Front-page news payload ----------
 // index.html fetches news-recent.json instead of the archive. The front page must be
@@ -203,9 +205,6 @@ ok(index.includes('href="companies.html?sort=funding-desc"'), 'baked KPI cards k
   const recent = RT2.newsRecentPayload(news);
   eq(recent.total, news.length, 'news-recent payload carries the full-archive total');
   eq(recent.records.length, Math.min(RT2.NEWS_RECENT_COUNT, news.length), 'news-recent payload is capped at NEWS_RECENT_COUNT');
-  const ids = (f) => [f.lead, ...f.top, ...f.briefs].map((n) => n.id).join(',');
-  eq(ids(RT2.frontPageStories(recent.records)), ids(RT2.frontPageStories(news)),
-    'front page from the trimmed payload matches the front page from the whole archive');
   const onDisk = JSON.parse(readFileSync(resolve(DOCS, 'data/news-recent.json'), 'utf8'));
   eq(onDisk.total, news.length, 'bake wrote docs/data/news-recent.json for the current news.json');
   // 2026-12-11: detail sheets list tagged stories from news-links.json; it must carry
@@ -224,26 +223,40 @@ ok(index.includes('href="companies.html?sort=funding-desc"'), 'baked KPI cards k
   eq(list.every((r, i) => r.latest_valuation_usd === cosAll[i].latest_valuation_usd && r.map_category === cosAll[i].map_category), true,
     'companies-list keeps valuation and segment, which the bubble summary sums');
   eq(JSON.parse(readFileSync(resolve(DOCS, 'data/companies-list.json'), 'utf8')).records.length, list.length, 'bake wrote docs/data/companies-list.json for the current companies.json');
-  const sc = JSON.parse(readFileSync(resolve(DOCS, 'data/supply_chain.json'), 'utf8'));
-  const trend = JSON.parse(readFileSync(resolve(DOCS, 'data/install-trend.json'), 'utf8'));
-  eq(JSON.stringify(trend.production_trend), JSON.stringify(sc.production_trend), 'bake wrote docs/data/install-trend.json matching supply_chain.production_trend');
-  eq(RT2.renderInstallGap(trend.production_trend), RT2.renderInstallGap(sc.production_trend), 'install-gap chart is identical from the trimmed payload');
-  // 2026-11-19: KPIs, ranked companies and story pills render the same from front-summary.json.
-  const cos = JSON.parse(readFileSync(resolve(DOCS, 'data/companies.json'), 'utf8'));
-  const pols = JSON.parse(readFileSync(resolve(DOCS, 'data/policies.json'), 'utf8'));
-  const fs2 = JSON.parse(readFileSync(resolve(DOCS, 'data/front-summary.json'), 'utf8'));
-  const front = RT2.frontPageStories(news);
-  eq(RT2.renderKPICards(fs2.kpis), RT2.renderKPICards(RT2.computeKPIs(cos, pols)), 'KPI cards are identical from front-summary.json');
-  eq(RT2.renderTopCompanies(fs2.companies), RT2.renderTopCompanies(cos), 'top companies are identical from front-summary.json');
-  eq(RT2.renderKPICards(RT2.frontKPIs(fs2)), RT2.renderKPICards(RT2.computeKPIs(cos, pols)), 'client-side KPIs (year recomputed) match computeKPIs');
-  const k = RT2.frontKPIs(fs2, 2099)[0];
+  // 2026-12-13: KPI cards moved to companies.html and read the directory payload.
+  const payload = RT2.companiesListPayload(cosAll);
+  const k = RT2.companyKPIs(payload.records, payload.funding_by_year, 2099)[0];
   eq(k.label, 'Tracked funding · 2099', 'funding KPI label follows the reader\'s year, not the bake year');
   eq(k.value, RT2.formatUSD(0), 'a year with no rounds shows zero, not the bake year\'s sum');
-  eq(RT2.renderLeadStory(front.lead, fs2.companies, fs2.policies), RT2.renderLeadStory(front.lead, cos, pols), 'lead story is identical from front-summary.json');
-  eq(RT2.renderTopStories(front.top, fs2.companies), RT2.renderTopStories(front.top, cos), 'top stories are identical from front-summary.json');
+  const year = Object.keys(payload.funding_by_year).sort().pop();
+  const sum = cosAll.reduce((n, c) => n + (c.funding_rounds || []).filter((r) => r.date && r.date.startsWith(year)).reduce((m, r) => m + (r.amount_usd || 0), 0), 0);
+  eq(payload.funding_by_year[year], sum, 'companies-list sums every round of a year, not only the latest round per company');
+  eq(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year, 2026)), RT2.renderKPICards(RT2.companyKPIs(cosAll, payload.funding_by_year, 2026)),
+    'company KPI cards are identical from companies-list.json');
+  // KPI hrefs are hand-written literals, not scraped input. safeURL would reject
+  // "companies.html?sort=…" and rewrite the card to a dead "#" (caught in review
+  // of the WS0 KPI drill-downs).
+  ok(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year)).includes('href="companies.html?sort=funding-desc"'), 'KPI cards keep working internal hrefs');
+  eq(RT2.renderTopCompanies(payload.records), RT2.renderTopCompanies(cosAll), 'top companies are identical from companies-list.json');
+  // 2026-12-13: the front page reads one file. It must render the same from
+  // front-summary.json as from the full files, and the bake must have written it.
+  const sc = JSON.parse(readFileSync(resolve(DOCS, 'data/supply_chain.json'), 'utf8'));
   const uc2 = JSON.parse(readFileSync(resolve(DOCS, 'data/us_china.json'), 'utf8'));
-  eq(RT2.renderEdgeBoard(fs2.edge), RT2.renderEdgeBoard(uc2), 'edge board is identical from front-summary.json');
-  eq(RT2.frontSummaryPayload(cos, pols, null).edge, null, 'a missing us_china.json gives edge: null, so index keeps the baked board');
+  const fs2 = JSON.parse(readFileSync(resolve(DOCS, 'data/front-summary.json'), 'utf8'));
+  eq(JSON.stringify(fs2), JSON.stringify(RT2.frontSummaryPayload(news, sc, uc2)), 'bake wrote docs/data/front-summary.json for the current data');
+  eq(Object.keys(fs2).sort().join(','), 'edge,headlines,production_trend,total', 'front-summary carries only what the front page reads');
+  eq(RT2.renderInstallGap(fs2.production_trend), RT2.renderInstallGap(sc.production_trend), 'install figure is identical from front-summary.json');
+  eq(RT2.renderStanding(fs2.edge), RT2.renderStanding(uc2), 'standing is identical from front-summary.json');
+  eq(RT2.renderHeadlines(fs2.headlines, fs2.total), RT2.renderHeadlines(RT2.frontPageStories(news), news.length), 'headlines are identical from front-summary.json');
+  eq(RT2.frontSummaryPayload(news, sc, null).edge, null, 'a missing us_china.json gives edge: null, so index keeps the baked standing');
+  // install-trend.json still feeds china.html's chart from the trimmed file.
+  const trend = JSON.parse(readFileSync(resolve(DOCS, 'data/install-trend.json'), 'utf8'));
+  eq(JSON.stringify(trend.production_trend), JSON.stringify(sc.production_trend), 'bake wrote docs/data/install-trend.json matching supply_chain.production_trend');
+  // news.html prints names from news-names.json.
+  const pols = JSON.parse(readFileSync(resolve(DOCS, 'data/policies.json'), 'utf8'));
+  const names = JSON.parse(readFileSync(resolve(DOCS, 'data/news-names.json'), 'utf8'));
+  eq(JSON.stringify(names), JSON.stringify(RT2.newsNamesPayload(cosAll, pols)), 'bake wrote docs/data/news-names.json for the current companies and policies');
+  eq(names.companies.length, cosAll.length, 'news-names carries every company');
 }
 
 // ---------- Committed pages must stay un-baked ----------
