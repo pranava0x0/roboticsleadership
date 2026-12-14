@@ -29,14 +29,21 @@ Rejected: B (strip chrome only; pages stay as busy) and C (one long brief plus a
 ## Steps (one PR each)
 
 - [x] **1. Nav and site map (2026-12-13).** `docs/data/nav.json` is the one source. Header: Home, News, Standing, Policy, Industry, Technology. Sibling bar under the header for Policy (All policy, Section 232, SCSP summit) and Industry (Companies, Supply chain, Energy). `map.html` in every footer. `scripts/sync-nav.js` writes the blocks, `scripts/nav.test.js` guards them. Nothing moved or deleted.
-- [ ] **2. Front page to one screen.** Lead with the install multiple and the standing bar, then four headlines, then the section links. Themes, the KPI strip, ranked companies and the how-to-read note move to their section pages (Standing takes themes and how-to-read; Industry takes KPIs and ranked companies). Bake slots and `RT.frontPageStories` change together; every removed `front_*` interaction task needs a new home or a deletion with a reason.
+- [ ] **2. Front page to one screen. Standing first (owner call, 2026-12-13).** Order: masthead, the install multiple, the standing on the tracked measures, four headlines as plain lines with "All N stories", then the five section links. Notes for whoever builds it:
+  - **Standing line.** `china.html` already prints "28 metrics: 14 favor China, 4 favor the US, 10 contested" with the "editorial calls, not scores" hedge. The front page may print the same counts with the same hedge; CLAUDE.md's "the edge board deliberately prints no total" note then needs rewriting, not ignoring.
+  - **Headlines.** Keep one call to `RT.frontPageStories`; reshape it to four plain lines. The lead/top/briefs slots (`index-lead`, `index-topstories`, `index-briefs`) collapse to one.
+  - **What moves.** Themes and the how-to-read note go to `china.html` (Standing). The KPI strip and the six ranked companies go to `companies.html` (Industry). `news.html` and `china.html` link `index.html#themes`, and `layout-guards.test.js` asserts that anchor: repoint the links and the guard together.
+  - **Section links** come from `docs/data/nav.json`, not a second hand-written list.
+  - **Contracts to change in the same PR:** `indexSlots()` in `scripts/render-static.js`; `render-static.test.js` (distinct story ids, dot and square counts); `layout-guards.test.js`; `design-tokens.test.js` ("removed front-page furniture stays removed"); `RT.frontSummaryPayload` (drop fields the page no longer reads, add any it starts reading); the preloads in `index.html`; `home.sections` in nav.json; the `front_*` and `theme_detail` tasks in `uat/interaction-tasks.json`, each moved to its new page or deleted with a reason; the `index.html` bullets in CLAUDE.md.
+  - **Done means:** the front page fits one phone screen at 375x812 measured after render settles, `npm test`, `npm run design`, `npm run design:copy` and `python3 scripts/interaction-cost.py` pass, and the budget diff has been read (re-measure with `--only` any task the change cannot have touched).
+  - **First commands:** `node scripts/render-static.js && npm test` for a green baseline, then read `docs/index.html` and `indexSlots()`.
 - [ ] **3. Visual strip.** Remove card boxes, pills and KPI tiles sitewide; type, hairlines, one accent, the two country colours. `design-tokens.test.js` and `.designcheck.json` will need updating.
 - [ ] **4. Section pages.** Standing, Technology, Industry and Policy each get a landing page; the header link moves from the group's first record page to it (change `pages[0]` in nav.json or add a `landing` field).
 - [ ] **5. Busiest record pages.** `policies.html` and `scsp-summit.html`: first record on the first screen.
 
 ## Owner decisions still open
 
-- **News-first front page (owner call 2026-07-28).** Step 2 as drawn puts the standing first and news as four headlines. Alternative: the lead story stays on top and the standing drops to second. Ask before building step 2.
+- ~~News-first front page (owner call 2026-07-28).~~ Decided 2026-12-13: standing first, news as four headlines. See step 2.
 - **Five Asimov themes (owner call 2026-10-14).** Minimal argues for one light and one dark theme on system fonts. Leave the five alone through step 4, then decide with the stripped design in front of the owner.
 
 ## What step 1 cost, measured
