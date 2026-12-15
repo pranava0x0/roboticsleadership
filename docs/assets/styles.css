@@ -1663,6 +1663,13 @@ a.pill:hover { color: var(--accent); text-decoration: underline; }
 /* (Skeleton reduced-motion handled at the bottom of the file.) */
 
 /* Touch / interaction */
+/* A tablet or touch laptop wider than the phone breakpoint still gets a 44px
+   header target (DESIGN.md: touch targets >= 44px). */
+@media (pointer: coarse) {
+  .nav-list > li > a { display: inline-block; }
+  nav.primary-nav a,
+  .primary-more > summary { padding-top: 12px; padding-bottom: 12px; }
+}
 button, [role="button"], a.btn {
   touch-action: manipulation;
 }
@@ -1675,8 +1682,13 @@ button, [role="button"], a.btn {
      only the current page's link inline. */
   nav.primary-nav { gap: 0; }
   .nav-list { gap: 0; }
+  /* 13px top and bottom gives a 44px tap target at a 13px font (backlog
+     2026-12-13: the links measured 31 to 36px). inline-block, because padding
+     on an inline link does not add to its line box. The nav is a flex item
+     with no fixed height, so the taller links sit centred in the header row. */
   nav.primary-nav a,
-  .primary-more > summary { padding: 8px 7px; font-size: 13px; white-space: nowrap; }
+  .primary-more > summary { padding: 13px 7px; font-size: 13px; white-space: nowrap; }
+  .nav-list > li > a { display: inline-block; }
   .primary-more { position: static; }
   .primary-more-menu {
     top: calc(100% - 6px);

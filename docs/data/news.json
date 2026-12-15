@@ -1,5 +1,280 @@
 [
   {
+    "id": "nbs-nov-2026-robot-output",
+    "title": "China's industrial robot output was 94,121 sets in November, up 17.2%, slower than October's 26.0%",
+    "date": "2026-12-15",
+    "source": "National Bureau of Statistics",
+    "source_type": "Government",
+    "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+    "summary": "January to November output was 967,733 industrial robot sets, up 30.1%, Service robots were flat in November at 1,501,037 sets and up 5.9% for the eleven months. The bureau named industrial robots among the three products with the fastest output growth in November. The figures count sets made by enterprises above a revenue threshold, which are not installations and do not match IFR's counts.",
+    "category": "Supply Chain",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "china-scale"
+    ],
+    "tags": [
+      "china",
+      "nbs",
+      "industrial-robots",
+      "output"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+        "label": "National Bureau of Statistics (Chinese release)"
+      },
+      {
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+        "label": "NBS commentary"
+      }
+    ]
+  },
+  {
+    "id": "westmag-80m-series-a-2026-12",
+    "date": "2026-12-14",
+    "title": "Westmag raises an $80M Series A led by a16z and Lightspeed to scale US-made drone motors and robot actuators",
+    "summary": "CEO David Hansen said on X that each production line at Westmag's South San Francisco factory now turns out a motor every 45 seconds, after three months of ramping; the company has not published output figures. The round follows an $11M seed in June. Westmag builds drone motors and integrated actuators for humanoids and mobile robots, and says its supply chain is NDAA-compliant and drawn from US and allied sources. The amount and lead investors are on the company's website; no release names other investors.",
+    "category": "Funding",
+    "source": "Westmag",
+    "source_type": "Company",
+    "source_url": "https://www.westmag.com",
+    "companies": [
+      "westmag"
+    ],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "series-a",
+      "a16z",
+      "actuators",
+      "drone-motors",
+      "us-manufactured"
+    ],
+    "sources": [
+      {
+        "url": "https://www.westmag.com",
+        "label": "Westmag website"
+      },
+      {
+        "url": "https://x.com/boxcardavid",
+        "label": "David Hansen (CEO) on X; Dec 14 post on the round and line rate"
+      }
+    ]
+  },
+  {
+    "id": "path-robotics-columbus-expansion-2026-12",
+    "title": "Path Robotics plans a $150M expansion in Columbus with 750 jobs by 2031, a month after its $300M Series E",
+    "date": "2026-12-14",
+    "source": "JobsOhio / One Columbus (GlobeNewswire)",
+    "source_type": "Press Release",
+    "source_url": "https://markets.businessinsider.com/news-release/2026/12/14/3421047/0/en/path-robotics-to-invest-150-million-create-750-jobs-in-the-columbus-region-fp6iat",
+    "summary": "Ohio's economic development agencies say the welding-robot maker will add space, R&D and manufacturing in the Columbus region; it already runs a 200,000 sq ft factory in West Columbus. The release gives no site, floor area or incentive amount, and the jobs figure is a plan. It also cites Path's $600M agreement to build steel sections for Navy ships with HII, a company figure.",
+    "category": "Supply Chain",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "us-supply-chain",
+      "industrial-deployments"
+    ],
+    "tags": [
+      "factory",
+      "ohio",
+      "welding",
+      "jobs",
+      "us-manufactured"
+    ],
+    "companies": [
+      "path-robotics"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://markets.businessinsider.com/news-release/2026/12/14/3421047/0/en/path-robotics-to-invest-150-million-create-750-jobs-in-the-columbus-region-fp6iat",
+        "label": "JobsOhio / One Columbus release"
+      },
+      {
+        "url": "https://www.bizjournals.com/columbus/news/2026/12/14/path-robotics-central-ohio-expansion-jobs.html",
+        "label": "Columbus Business First"
+      }
+    ]
+  },
+  {
+    "id": "midcentury-robodeploy-0-benchmark-2026-12",
+    "date": "2026-12-14",
+    "title": "RoboDeploy-0 benchmark tests 20 robot models on five factory and data-center tasks; the best finished 48% of hardware trials",
+    "summary": "Midcentury, a robot-data company, rebuilt five workstations its deployment partners want automated, among them sorting bolts by length, taking jars off a moving conveyor and plugging an Ethernet cable into a server, and planned 3,000 trials, 1,000 of them on physical robots and the rest in simulation. OpenAI's Astra 6.2 led on hardware at 48%, Google's Gemini 4 Neon scored 36% and the world-action model Dream-1 28%; none of the vision-language-action models tested finished a task, and Moonshot's Kimi K3.1 Pro scored 0%. Simulation results did not predict some hardware results. The benchmark and its scoring are Midcentury's own.",
+    "category": "Research",
+    "source": "Midcentury",
+    "source_type": "Company",
+    "source_url": "https://www.midcentury.xyz/blog/robodeploy-0",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "benchmark",
+      "evaluation",
+      "vla",
+      "foundation-models"
+    ],
+    "sources": [
+      {
+        "url": "https://www.midcentury.xyz/blog/robodeploy-0",
+        "label": "Midcentury report"
+      }
+    ]
+  },
+  {
+    "id": "inspatio-r2s2r-open-source-2026-12",
+    "date": "2026-12-14",
+    "title": "Chinese startup InSpatio open-sources a sim-to-real pipeline and says a policy trained only on simulated data reached 92% on real arms",
+    "summary": "InSpatio released INSPATIO-R2S2R V1.0 under the Apache-2.0 licence: it scans a real workcell into a calibrated digital twin, generates training trajectories in simulation and deploys the trained policy back on the robot. On one task, tabletop pick-and-place with two AgileX PiPER arms, the company reports 92% success from 4,400 simulated trajectories and no real-robot data, and 80% on objects not seen in training. Both figures are InSpatio's own, from a single task and workcell.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/inspatio-r2s2r-open-source-real-to-sim-to-real-robot-training",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "simulation",
+      "open-source",
+      "sim-to-real"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/inspatio-r2s2r-open-source-real-to-sim-to-real-robot-training",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "beijing-etown-2027-half-marathon-rules-2026-12",
+    "title": "Beijing's 2027 humanoid half-marathon bans remote control and robot swaps in its racing group",
+    "date": "2026-12-14",
+    "source": "Global Times",
+    "source_type": "News",
+    "source_url": "https://www.globaltimes.cn/page/202612/1376225.shtml",
+    "summary": "Organisers in Beijing E-Town set the race for April 18, 2027. Each team must run one robot the whole course, overtaking must be done by the robot's own software, a following vehicle costs time penalties, and entrants must be bipedal humanoids 1.4 to 2 m tall carrying their own power. The 2025 and 2026 races allowed robot changes and remote guidance; the organisers say they want to phase out human-assisted entries.",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "themes": [
+      "china-scale"
+    ],
+    "tags": [
+      "china",
+      "humanoid",
+      "autonomy",
+      "beijing",
+      "event"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.globaltimes.cn/page/202612/1376225.shtml",
+        "label": "Global Times"
+      },
+      {
+        "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b20984be4b03ebf851a246f.html",
+        "label": "China Daily"
+      }
+    ]
+  },
+  {
+    "id": "mofcom-summons-us-carmakers-cvsa-2026-12",
+    "title": "China's Commerce Ministry says it summoned GM and other US carmakers over the House-passed Connected Vehicle Security Act",
+    "date": "2026-12-12",
+    "source": "Ministry of Commerce of China",
+    "source_type": "Government",
+    "source_url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_3bd929dea1f341e5825d6766d155bbbc.html",
+    "summary": "A ministry spokesperson said officials met the carmakers to learn what the bill contains, told them not to harm China-US trade, and said China will take measures when necessary to protect Chinese firms. The bill restricts Chinese connected-car software and hardware; it does not name robots. The House passed the bill on Dec 9.",
+    "category": "Geopolitics",
+    "sentiment": "Negative",
+    "confidence": "High",
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "tags": [
+      "china",
+      "mofcom",
+      "connected-vehicles",
+      "us-china",
+      "retaliation"
+    ],
+    "companies": [],
+    "policies": [
+      "hr8730-connected-vehicle-security-act"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_3bd929dea1f341e5825d6766d155bbbc.html",
+        "label": "MOFCOM spokesperson Q&A (Chinese)"
+      },
+      {
+        "url": "https://www.straitstimes.com/world/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill",
+        "label": "Reuters via The Straits Times"
+      }
+    ]
+  },
+  {
+    "id": "hit-humanoiddojo-benchmark-2026-12",
+    "title": "Chinese researchers release HumanoidDojo, a 56-task humanoid benchmark on which the best model averages 30.8%",
+    "date": "2026-12-11",
+    "source": "arXiv",
+    "source_type": "Research",
+    "source_url": "https://arxiv.org/abs/2612.11989",
+    "summary": "A team led by Harbin Institute of Technology (Shenzhen) and Peng Cheng Laboratory released code and data for whole-body tasks set in homes, offices, shops and factories, plus four tasks on a physical Unitree G1. Coverage relaying the paper reports Xiaomi-Robotics-1 at 30.8% on the main simulated set, the humanoid model Psi0 at 12.0% and OpenAI's GPT-6 Astra at 4.8%, with success falling as tasks get longer. The scores come from that coverage, not the paper's tables.",
+    "category": "Research",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "tags": [
+      "china",
+      "benchmark",
+      "humanoid",
+      "evaluation"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11989",
+        "label": "arXiv 2612.11989"
+      },
+      {
+        "url": "https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
     "id": "seres-airob-robot-brand-2026-12",
     "date": "2026-12-14",
     "title": "Chinese carmaker SERES, Huawei's AITO partner, launches the AIROB robot brand and says a humanoid already works on its factory line",
