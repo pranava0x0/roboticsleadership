@@ -423,5 +423,14 @@ test('front-page headlines are 44px rows clamped to two lines, ending in the arc
   assert(/\.standing-more::after, \.gap-body a::after \{[^}]*height: 44px/.test(css), 'the standing and source links lost their touch hit area');
 });
 
+test('header nav links are 44px tap targets on phones and touch screens (2026-12-15, were 31 to 36px)', () => {
+  const css = read('assets/styles.css');
+  const phone = (css.match(/@media \(max-width: 540px\) \{[\s\S]*?\.primary-more \{ position: static; \}/) || [''])[0];
+  assert(/\.primary-more > summary \{ padding: 13px 7px;/.test(phone), 'phone nav padding is no longer 13px top and bottom');
+  assert(/nav\.primary-nav a \{ display: inline-block; \}/.test(phone), 'phone nav links went back to inline, so padding no longer adds height');
+  const coarse = [...css.matchAll(/@media \(pointer: coarse\) \{[\s\S]*?\n\}/g)].map((m) => m[0]).find((b) => b.includes('primary-nav')) || '';
+  assert(/nav\.primary-nav a \{ display: inline-block; \}/.test(coarse) && /padding-top: 12px; padding-bottom: 12px;/.test(coarse), 'touch screens above 540px lost the 44px nav target');
+});
+
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed) process.exit(1);
