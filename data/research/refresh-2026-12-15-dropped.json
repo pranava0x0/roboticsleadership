@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "note": "Local scraper run (news --days=4, policy --days=10): 9 news and 0 policy candidates, the same 8 ids as auto PR #359 plus the Video Friday item. One rewritten as a curated record.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-inspatio-open-sources-inspatio-158",
+      "title": "InSpatio Open-Sources INSPATIO-R2S2R V1.0 Real-to-Sim-to-Real System for Robot Training",
+      "source_url": "https://pandaily.com/inspatio-r2s2r-open-source-real-to-sim-to-real-robot-training",
+      "date": "2026-12-15",
+      "curated_as": "inspatio-r2s2r-open-source-2026-12"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-50889719",
+      "title": "Robots will rule the battlefield, says Ukraine's former defense minister",
+      "source_url": "https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/",
+      "date": "2026-12-14",
+      "reason": "Ukraine drone warfare opinion piece; outside the US/China frame and held under the open drone scope call"
+    },
+    {
+      "id": "hn-50895327",
+      "title": "I built my son a robot to teach him my values",
+      "source_url": "https://james.belchamber.com/articles/i-built-my-son-a-robot/",
+      "date": "2026-12-14",
+      "reason": "Personal hobby project post"
+    },
+    {
+      "id": "hn-50896635",
+      "title": "How to Train Your Robot: The LanceDB Edition",
+      "source_url": "https://huggingface.co/blog/CarolinePascal/how-to-train-your-robot-the-lancedb-edition",
+      "date": "2026-12-14",
+      "reason": "Database vendor tutorial"
+    },
+    {
+      "id": "hn-50898185",
+      "title": "AI Agents Guide Robot to Paint with More Dynamic Brushstrokes",
+      "source_url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "date": "2026-12-14",
+      "reason": "Art research demo, no deployment or policy angle"
+    },
+    {
+      "id": "hn-50899686",
+      "title": "The Rise of the Robots",
+      "source_url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "date": "2026-12-15",
+      "reason": "General essay title, no robotics event"
+    },
+    {
+      "id": "rss-simplexity-robotics-launches-i-868",
+      "title": "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms",
+      "source_url": "https://pandaily.com/simplexity-robotics-ix-wheeled-arm-embodied-platform",
+      "date": "2026-12-15",
+      "reason": "Product launch with one unnamed supermarket deployment; no figures to compare"
+    },
+    {
+      "id": "rss-noetix-robotics-launches-full-552",
+      "title": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+      "source_url": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
+      "date": "2026-12-15",
+      "reason": "Expressive robot head product launch; decoration on the thesis"
+    },
+    {
+      "id": "rss-video-friday-kangaroo-hit-the-716",
+      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+      "source_url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+      "date": "2026-12-11",
+      "reason": "Weekly video roundup, no single event"
+    }
+  ]
+}

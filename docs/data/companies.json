@@ -5835,9 +5835,21 @@
           "Nat Friedman"
         ],
         "confidence": "confirmed"
+      },
+      {
+        "date": "2026-12",
+        "round": "Series A",
+        "amount_usd": 80000000,
+        "valuation_usd": null,
+        "investors": [
+          "Andreessen Horowitz",
+          "Lightspeed Venture Partners"
+        ],
+        "confidence": "reported",
+        "notes": "Announced Dec 14, 2026 by CEO David Hansen on X and on westmag.com; co-leads a16z and Lightspeed. No press release or other investors named as of Dec 15."
       }
     ],
-    "total_funding_usd": 11000000,
+    "total_funding_usd": 91000000,
     "latest_valuation_usd": null,
     "robot_types": [
       "actuator",
@@ -5868,7 +5880,7 @@
       "actuators",
       "drone-motors",
       "us-manufactured",
-      "seed",
+      "series-a",
       "ndaa-compliant",
       "defense"
     ],
@@ -5879,7 +5891,7 @@
       "us-supply-chain"
     ],
     "data_confidence": "high",
-    "last_updated": "2026-06-02",
+    "last_updated": "2026-12-15",
     "sources": [
       {
         "url": "https://www.businesswire.com/news/home/20260602552448/en/Westmag-Emerges-With-$11-Million-Seed-Led-By-Andreessen-Horowitz-to-Build-Americas-Drone-Motor-and-Robot-Actuator-Industry"
