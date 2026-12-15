@@ -1666,7 +1666,7 @@ a.pill:hover { color: var(--accent); text-decoration: underline; }
 /* A tablet or touch laptop wider than the phone breakpoint still gets a 44px
    header target (DESIGN.md: touch targets >= 44px). */
 @media (pointer: coarse) {
-  nav.primary-nav a { display: inline-block; }
+  .nav-list > li > a { display: inline-block; }
   nav.primary-nav a,
   .primary-more > summary { padding-top: 12px; padding-bottom: 12px; }
 }
@@ -1688,7 +1688,7 @@ button, [role="button"], a.btn {
      with no fixed height, so the taller links sit centred in the header row. */
   nav.primary-nav a,
   .primary-more > summary { padding: 13px 7px; font-size: 13px; white-space: nowrap; }
-  nav.primary-nav a { display: inline-block; }
+  .nav-list > li > a { display: inline-block; }
   .primary-more { position: static; }
   .primary-more-menu {
     top: calc(100% - 6px);
