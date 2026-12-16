@@ -1,7 +1,7 @@
 [
   {
     "id": "hr11455-robots-critical-infrastructure-2026-12",
-    "title": "Moolenaar and Dingell bill would bar certain foreign-made robots from operating on critical-infrastructure property",
+    "title": "Moolenaar and Dingell bill would bar robots from certain entities or countries from operating on critical-infrastructure property",
     "date": "2026-12-15",
     "source": "Congress.gov",
     "source_type": "Government",
@@ -18,8 +18,7 @@
       "congress",
       "bill",
       "china",
-      "critical-infrastructure",
-      "import-restriction"
+      "critical-infrastructure"
     ],
     "companies": [],
     "policies": [
@@ -44,7 +43,7 @@
     "source": "DefenseScoop",
     "source_type": "News",
     "source_url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
-    "summary": "At Project Agincourt's industry day on December 15, Defense Secretary Hegseth set out eight product lines in the FY2027 unmanned-systems request, among them $660M for uncrewed ground vehicles, $1.4B for underwater drones, $1.2B for drone boats and $4.9B for counter-drone systems. A December 9 memo tells the military departments to staff the planned Autonomous Warfare Command and send implementation plans by March 31, 2027. The same day the House rejected the rule for the FY2027 NDAA 212-216, after a 197-224 vote on December 10, so the bill that would authorize the command has not passed the House.",
+    "summary": "At Project Agincourt's industry day on December 15, Defense Secretary Hegseth set out eight product lines in the FY2027 unmanned-systems request, among them $660M for uncrewed ground vehicles, $1.4B for underwater drones, $1.2B for drone boats and $4.9B for counter-drone systems. A December 9 memo tells the military departments to staff the planned Autonomous Warfare Command and send implementation plans by March 31, 2027. The same day the House rejected the rule for the FY2027 NDAA conference text (H.R. 11244) 212-216, after a 197-224 vote on December 10; DroneXL reads that text as letting the President establish the command.",
     "category": "Policy",
     "sentiment": "Mixed",
     "confidence": "High",
@@ -122,7 +121,7 @@
     "source": "GitHub (Amazon FAR)",
     "source_type": "Research",
     "source_url": "https://github.com/amazon-far/Ora",
-    "summary": "Ora is a 9-billion-parameter vision-language-action model under Apache 2.0 that reasons in text and drives two arms at 30 Hz; its model card says it was fine-tuned from Qwen3.5-9B. Six checkpoints are public, and the paper and training code are listed as coming soon. Robocurve, an independent benchmark, reported 54% over 120 real-robot trials on its RoboDojo-RC Tier 1, the highest of the open-weights models it has tested and below the closed models from OpenAI and Anthropic on the same board. It is Amazon FAR's second public model this month, after FAR-1.",
+    "summary": "Ora is a 9-billion-parameter vision-language-action model under Apache 2.0 that reasons in text and drives two arms at 30 Hz; its model card says it was fine-tuned from Qwen3.5-9B. Six checkpoints are public, and the paper and training code are listed as coming soon. Robocurve, an independent benchmark, said Ora scored 54% over 120 real-robot trials on its RoboDojo-RC Tier 1 and called it the highest-scoring open-weights model it has tested; closed models from OpenAI and Anthropic score higher on the same board. It is Amazon FAR's second public model this month, after FAR-1.",
     "category": "Research",
     "sentiment": "Positive",
     "confidence": "High",
@@ -226,7 +225,7 @@
     "source": "Global Times",
     "source_type": "News",
     "source_url": "https://www.globaltimes.cn/page/202612/1376213.shtml",
-    "summary": "Lingyi iTech, a Shenzhen- and Hong Kong-listed Apple supplier, said on its WeChat account that Meta's executive team visited its Dongguan robot production line to look at core components, whole-robot contract manufacturing and line automation; the post was later deleted. Chinese media reported a preliminary agreement for Lingyi to assemble Meta's complete robot. On December 15 Lingyi said only that a non-disclosure agreement bars comment. No value, volume or timeline is public; Lingyi already assembles robot data-collection equipment for Meta.",
+    "summary": "Lingyi iTech, listed in Shenzhen and Hong Kong, said on its WeChat account that Meta's executive team visited its Dongguan robot production line to look at core components, whole-robot contract manufacturing and line automation; the post was later deleted. Chinese media reported a preliminary agreement for Lingyi to assemble Meta's complete robot. On December 15 Lingyi said only that a non-disclosure agreement bars comment. No value, volume or timeline is public; Lingyi already assembles robot data-collection equipment for Meta.",
     "category": "Supply Chain",
     "sentiment": "Neutral",
     "confidence": "Medium",

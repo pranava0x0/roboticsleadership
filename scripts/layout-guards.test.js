@@ -61,7 +61,7 @@ test('china Unitree case table ships closed, without an id, and opens only from 
   const m = china.match(/<details class="collapsible-section unitree-case">([\s\S]*?)<\/details>/);
   assert(m, 'the Unitree case is not a closed details.unitree-case (it ran 1,138px on a phone)');
   assert(/id="unitree-table"/.test(m[1]), 'the Unitree table moved out of its details');
-  assert(/matchMedia\('\(min-width: 761px\)'\)\.matches\) document\.querySelector\("details\.unitree-case"\)\.open = true/.test(china),
+  assert(/min-width: 761px[^\n]*unitree-case[^\n]*\.open\s*=\s*true/.test(china),
     'the page script no longer opens the case table on wide screens');
 });
 
