@@ -56,6 +56,15 @@ test('china trade-controls table ships closed, has a jump link, and stacks on ph
   assert(unlabelled === rows.length, `${unlabelled - rows.length} cells besides the first in a row have no data-label`);
 });
 
+test('china Unitree case table ships closed, without an id, and opens only from 761px (2026-12-16)', () => {
+  const china = read('china.html');
+  const m = china.match(/<details class="collapsible-section unitree-case">([\s\S]*?)<\/details>/);
+  assert(m, 'the Unitree case is not a closed details.unitree-case (it ran 1,138px on a phone)');
+  assert(/id="unitree-table"/.test(m[1]), 'the Unitree table moved out of its details');
+  assert(/matchMedia\('\(min-width: 761px\)'\)\.matches\) document\.querySelector\("details\.unitree-case"\)\.open = true/.test(china),
+    'the page script no longer opens the case table on wide screens');
+});
+
 test('supply-chain long sections are collapsed by default', () => {
   assert(!/id="sec-us-sites"[^>]*\bopen\b/.test(supply), 'sec-us-sites ships open');
   assert(!/id="stage-\$\{RT\.slug\(stage\.id\)\}"[^>]*\bopen\b/.test(supply), 'stage sections ship open');

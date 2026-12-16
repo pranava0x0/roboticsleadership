@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "note": "Local scraper run (news --days=4, policy --days=10): 9 news and 0 policy candidates, the same 8 ids as auto PR #361 plus one HN item. None kept; the day's records came from the X list and the Sonnet sweep.",
+  "kept": [],
+  "rewritten": [],
+  "dropped": [
+    {
+      "id": "hn-50905403",
+      "title": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
+      "source_url": "https://mango.keivalya.com/",
+      "reason": "Hobby project on HN, no adoption or thesis angle."
+    },
+    {
+      "id": "hn-50909474",
+      "title": "Automatica – Robot versus Music – Cymatics",
+      "source_url": "https://nigelstanford.ultrawave.net/automatica",
+      "reason": "Music video featuring industrial arms, not news."
+    },
+    {
+      "id": "hn-50910432",
+      "title": "The U.S. Has the Chips but China Controls the Robots",
+      "source_url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+      "reason": "On-thesis commentary, but paywalled and (per the Times' Chinese edition) carries no new figures; the install gap it describes is already on china.html."
+    },
+    {
+      "id": "hn-50913119",
+      "title": "PaperSolver: Solving Paper Simulation for Robotics",
+      "source_url": "https://twitter.com/paidev/status/2132999952465023250",
+      "reason": "X post about a hobby simulator."
+    },
+    {
+      "id": "hn-50913514",
+      "title": "Paper Simulation for Robotics",
+      "source_url": "https://github.com/leanmcp/papersolver",
+      "reason": "Same project as hn-50913119."
+    },
+    {
+      "id": "hn-50916818",
+      "title": "UK's first robotic stone carving factory aims to revive dwindling craft",
+      "source_url": "",
+      "reason": "UK craft workshop, outside the US/China frame."
+    },
+    {
+      "id": "rss-action-intelligence-launches-d-912",
+      "title": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+      "source_url": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
+      "reason": "Product launch with one hotel trial in Suzhou and a one-operator-to-six-robots claim; no customers, funding or volumes."
+    },
+    {
+      "id": "rss-will-a-cuter-robot-get-physica-63",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "reason": "Feature on Tuesday Labs' teleoperated Voxel demo; $20,000 preorders for 2028 delivery, no round disclosed."
+    },
+    {
+      "id": "rss-how-tarsbot-is-moving-embodied-133",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "source_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "reason": "Sponsored IEEE Spectrum content; its Aptiv deployment figures repeat TARS's Nov 16 release, and the only new figure is a 10,000-unit 2027 claim."
+    }
+  ]
+}
