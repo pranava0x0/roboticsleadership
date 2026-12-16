@@ -1,5 +1,258 @@
 [
   {
+    "id": "hr11455-robots-critical-infrastructure-2026-12",
+    "title": "Moolenaar and Dingell bill would bar robots from certain entities or countries from operating on critical-infrastructure property",
+    "date": "2026-12-15",
+    "source": "Congress.gov",
+    "source_type": "Government",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
+    "summary": "H.R. 11455 was introduced on December 15 by Rep. John Moolenaar (R-Mich.), who chairs the House Select Committee on the CCP, with Rep. Debbie Dingell (D-Mich.) as original cosponsor, and referred to the Energy and Commerce Committee the same day. Its title says it would prohibit operating, on critical-infrastructure property, certain robots produced by certain entities or countries, or carrying their connectivity hardware. The text is not yet published, so the countries, robots and properties it covers are not known. It is a separate bill from Moolenaar's GUARD Act (H.R. 9129, June), which would send humanoid and quadruped robots to the FCC's Covered List.",
+    "category": "Policy",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "tags": [
+      "congress",
+      "bill",
+      "china",
+      "critical-infrastructure"
+    ],
+    "companies": [],
+    "policies": [
+      "hr11455-robots-critical-infrastructure",
+      "guard-act-hr9129"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
+        "label": "Congress.gov, H.R. 11455 overview"
+      },
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455/cosponsors",
+        "label": "Congress.gov, cosponsors"
+      }
+    ]
+  },
+  {
+    "id": "pentagon-agincourt-industry-day-fy27-2026-12",
+    "title": "Pentagon lists $660M for uncrewed ground vehicles among its FY2027 drone and robot lines, as the House fails the NDAA rule a second time",
+    "date": "2026-12-15",
+    "source": "DefenseScoop",
+    "source_type": "News",
+    "source_url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+    "summary": "At Project Agincourt's industry day on December 15, Defense Secretary Hegseth set out eight product lines in the FY2027 unmanned-systems request, among them $660M for uncrewed ground vehicles, $1.4B for underwater drones, $1.2B for drone boats and $4.9B for counter-drone systems. A December 9 memo tells the military departments to staff the planned Autonomous Warfare Command and send implementation plans by March 31, 2027. The same day the House rejected the rule for the FY2027 NDAA conference text (H.R. 11244) 212-216, after a 197-224 vote on December 10; DroneXL reads that text as letting the President establish the command.",
+    "category": "Policy",
+    "sentiment": "Mixed",
+    "confidence": "High",
+    "themes": [
+      "defense-procurement",
+      "policy-momentum"
+    ],
+    "tags": [
+      "dod",
+      "autonomous-warfare-command",
+      "project-agincourt",
+      "ugv",
+      "ndaa",
+      "defense"
+    ],
+    "companies": [],
+    "policies": [
+      "ndaa-fy2027-sec917-rascom"
+    ],
+    "sources": [
+      {
+        "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+        "label": "DefenseScoop, Dec 15"
+      },
+      {
+        "url": "https://clerk.house.gov/evs/2026/roll359.xml",
+        "label": "House Clerk, roll call 359 (Dec 15)"
+      },
+      {
+        "url": "https://clerk.house.gov/evs/2026/roll351.xml",
+        "label": "House Clerk, roll call 351 (Dec 10)"
+      },
+      {
+        "url": "https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html",
+        "label": "Stars and Stripes, Dec 15"
+      }
+    ]
+  },
+  {
+    "id": "abb-omnicore-robotdriver-2026-12",
+    "title": "ABB opens its OmniCore robots to Python, C++ and ROS 2, and streams their motion data for AI training",
+    "date": "2026-12-15",
+    "source": "ABB",
+    "source_type": "Press Release",
+    "source_url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+    "summary": "OmniCore RobotDriver gives developers C++ and Python interfaces and an official ROS 2 driver for ABB industrial robots and cobots on its OmniCore controller, which until now were programmed mainly in ABB's own language. It streams positions and commands in real time to outside teleoperation and model-inference tools, so developers can record motion data to train their own models. The release names no price, launch date or customers.",
+    "category": "Competitive",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "physical-ai",
+      "foundation-models"
+    ],
+    "tags": [
+      "abb",
+      "ros-2",
+      "developer-tools",
+      "training-data"
+    ],
+    "companies": [
+      "abb-robotics"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+        "label": "ABB press release, Dec 15"
+      }
+    ]
+  },
+  {
+    "id": "amazon-far-ora-open-weights-2026-12",
+    "title": "Amazon FAR, Berkeley and CMU release Ora, an open-weights robot model fine-tuned from Alibaba's Qwen3.5",
+    "date": "2026-12-15",
+    "source": "GitHub (Amazon FAR)",
+    "source_type": "Research",
+    "source_url": "https://github.com/amazon-far/Ora",
+    "summary": "Ora is a 9-billion-parameter vision-language-action model under Apache 2.0 that reasons in text and drives two arms at 30 Hz; its model card says it was fine-tuned from Qwen3.5-9B. Six checkpoints are public, and the paper and training code are listed as coming soon. Robocurve, an independent benchmark, said Ora scored 54% over 120 real-robot trials on its RoboDojo-RC Tier 1 and called it the highest-scoring open-weights model it has tested; closed models from OpenAI and Anthropic score higher on the same board. It is Amazon FAR's second public model this month, after FAR-1.",
+    "category": "Research",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "tags": [
+      "amazon",
+      "open-weights",
+      "vla",
+      "qwen",
+      "benchmark"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://github.com/amazon-far/Ora",
+        "label": "Ora repository"
+      },
+      {
+        "url": "https://huggingface.co/Amazon-FAR/Ora-BF16",
+        "label": "Hugging Face model card"
+      },
+      {
+        "url": "https://robocurve.org/",
+        "label": "Robocurve RoboDojo-RC board"
+      }
+    ]
+  },
+  {
+    "id": "nn-inc-humanoid-gears-2026-12",
+    "title": "NN, Inc. is ramping gears and cable systems for an unnamed humanoid maker, aiming for a $50M robotics business",
+    "date": "2026-12-15",
+    "source": "GlobeNewswire",
+    "source_type": "Press Release",
+    "source_url": "https://markets.businessinsider.com/news-release/2026/12/15/3422155/0/en/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-robotics-manufacturer-5u2bq7",
+    "summary": "The Charlotte, North Carolina precision-parts maker said it won business from one of the largest humanoid robot makers, which it did not name, and is ramping production from the fourth quarter of 2026 through 2027 on new five-axis machining centres. The parts are for actuators and hands: pulley-and-cable systems for tendon-driven fingers and bevel, sun and planet gears for wrists, elbows and shoulders. CEO Harold Bevis said the aim is for robotics to become a $50 million market for the company; no volumes or prices were given.",
+    "category": "Supply Chain",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "us-supply-chain"
+    ],
+    "tags": [
+      "actuators",
+      "gears",
+      "humanoid",
+      "components",
+      "north-carolina"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://markets.businessinsider.com/news-release/2026/12/15/3422155/0/en/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-robotics-manufacturer-5u2bq7",
+        "label": "NN, Inc. release (GlobeNewswire), Dec 15"
+      }
+    ]
+  },
+  {
+    "id": "aktoria-robotics-seed-2026-12",
+    "title": "Aktoria Robotics raises a $6M seed led by Accel to collect teleoperation and intervention data for robot models",
+    "date": "2026-12-15",
+    "source": "EIN Presswire",
+    "source_type": "Press Release",
+    "source_url": "https://www.einpresswire.com/article/962597332/aktoria-robotics-raises-6-million-seed-led-by-accel-to-collect-the-robot-data-that-s-hardest-to-get",
+    "summary": "The San Francisco company, under six months old and backed also by Y Combinator, sells robot-model developers teleoperation data, intervention data recorded when an operator takes over a stalled robot, egocentric video and handheld-gripper data from robots working in live facilities. It says it is profitable and books six figures of contracted revenue a week; customers are not named, and the figures are the company's own.",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "physical-ai",
+      "foundation-models"
+    ],
+    "tags": [
+      "seed",
+      "training-data",
+      "teleoperation",
+      "accel",
+      "y-combinator"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.einpresswire.com/article/962597332/aktoria-robotics-raises-6-million-seed-led-by-accel-to-collect-the-robot-data-that-s-hardest-to-get",
+        "label": "Company release, Dec 15"
+      },
+      {
+        "url": "https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html",
+        "label": "Business Standard, Dec 15"
+      }
+    ]
+  },
+  {
+    "id": "lingyi-meta-humanoid-odm-report-2026-12",
+    "title": "Meta executives tour Lingyi iTech's Dongguan robot line; Chinese media report Lingyi will build Meta's robot, which Lingyi will not confirm",
+    "date": "2026-12-14",
+    "source": "Global Times",
+    "source_type": "News",
+    "source_url": "https://www.globaltimes.cn/page/202612/1376213.shtml",
+    "summary": "Lingyi iTech, listed in Shenzhen and Hong Kong, said on its WeChat account that Meta's executive team visited its Dongguan robot production line to look at core components, whole-robot contract manufacturing and line automation; the post was later deleted. Chinese media reported a preliminary agreement for Lingyi to assemble Meta's complete robot. On December 15 Lingyi said only that a non-disclosure agreement bars comment. No value, volume or timeline is public; Lingyi already assembles robot data-collection equipment for Meta.",
+    "category": "Supply Chain",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "themes": [
+      "china-scale"
+    ],
+    "tags": [
+      "meta",
+      "lingyi",
+      "contract-manufacturing",
+      "humanoid",
+      "dongguan"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.globaltimes.cn/page/202612/1376213.shtml",
+        "label": "Global Times, Dec 14"
+      },
+      {
+        "url": "https://news.10jqka.com.cn/20261215/c682891903.shtml",
+        "label": "10jqka (Chinese), Dec 15"
+      }
+    ]
+  },
+  {
     "id": "nbs-nov-2026-robot-output",
     "title": "China's industrial robot output was 94,121 sets in November, up 17.2%, slower than October's 26.0%",
     "date": "2026-12-15",
