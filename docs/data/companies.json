@@ -1293,6 +1293,15 @@
         "status": "planned",
         "use_case": "Atlas trial in semiconductor manufacturing from early 2027, the first outside the car industry; Spot fleet expanded after two Singapore units ran 90,000+ sub-fab inspections since April 2026",
         "source_url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/"
+      },
+      {
+        "customer": "Veho",
+        "location": "Boston-area residential neighborhoods",
+        "robot_count": null,
+        "start_date": "2026-12",
+        "status": "pilot",
+        "use_case": "Spot carries parcels from the delivery van to the doorstep while the driver handles other stops; driver training from early 2027, broader deployment planned later in 2027.",
+        "source_url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
       }
     ],
     "headcount": 500,
@@ -1331,7 +1340,7 @@
         "url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/"
       }
     ],
-    "last_updated": "2026-11-18",
+    "last_updated": "2026-12-17",
     "themes": [
       "industrial-deployments",
       "us-supply-chain"
@@ -3721,6 +3730,15 @@
         "status": "announced",
         "use_case": "Welding processes for submarine structures, developed at Anduril's Orange County protofactory as the base for its planned Arsenal-2 shipyard. No cell count or contract value disclosed.",
         "source_url": "https://www.businesswire.com/news/home/20261210057536/en/"
+      },
+      {
+        "customer": "Keel",
+        "location": "Ladson, SC",
+        "robot_count": null,
+        "start_date": "2026-12",
+        "status": "announced",
+        "use_case": "Four-arm AI weld cell with a head and tail stock positioner for Columbia-class submarine components. No contract value disclosed.",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/keel-partners-path-robotics-integrate-140500652.html"
       }
     ],
     "headcount": null,
@@ -3754,7 +3772,7 @@
         "url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian"
       }
     ],
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-17",
     "themes": [
       "industrial-deployments"
     ],
@@ -3817,15 +3835,28 @@
         ],
         "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-advance-robot-foundation-models/",
         "confidence": "confirmed"
+      },
+      {
+        "date": "2026-12",
+        "round": "Late-stage",
+        "amount_usd": 1500000000,
+        "valuation_usd": 20600000000,
+        "investors": [
+          "Avenir",
+          "Lux Capital"
+        ],
+        "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+        "confidence": "reported",
+        "notes": "Forbes, citing a person familiar with the round (Dec 16, 2026). Forbes puts earlier funding at about $2B, including a 2026 round at an $11.5B valuation that is not itemized here."
       }
     ],
-    "total_funding_usd": 1070000000,
-    "latest_valuation_usd": 5600000000,
+    "total_funding_usd": 3500000000,
+    "latest_valuation_usd": 20600000000,
     "robot_types": [
       "foundation_model"
     ],
     "primary_use_case": "ai_foundation_model",
-    "flagship_product": "π0 (foundation model)",
+    "flagship_product": "π1 (foundation model)",
     "deployments": [],
     "headcount": null,
     "headcount_date": null,
@@ -3865,7 +3896,7 @@
         "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-advance-robot-foundation-models/"
       }
     ],
-    "last_updated": "2026-06-01",
+    "last_updated": "2026-12-17",
     "themes": [
       "foundation-models",
       "physical-ai"
@@ -3875,7 +3906,7 @@
       "revenue_year": null,
       "net_income_usd": null,
       "net_income_year": null,
-      "details": "Private AI software/model company, pre-revenue. Builds open vision-language-action robot foundation models (π0). Series B in Nov 2025 raised $600M at a $5.6B valuation; reported total raised ~$1.5B. In talks (Mar 2026) for a further ~$1B round at an $11B+ valuation.",
+      "details": "Private AI software/model company, pre-revenue. Builds open vision-language-action robot foundation models (π0 to π1, released Dec 16, 2026). Series B in Nov 2025 raised $600M at a $5.6B valuation; total raised about $3.5B including the Dec 2026 round, per Forbes; the 2026 round at $11.5B is not itemized. In talks (Mar 2026) for a further ~$1B round at an $11B+ valuation; Forbes reported a $1.5B round at $20.6B on Dec 16, 2026, the day π1 was released.",
       "sources": [
         {
           "url": "https://www.physicalintelligence.company"
