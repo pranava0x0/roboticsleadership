@@ -1,5 +1,384 @@
 [
   {
+    "id": "pla-nvidia-chip-tenders-strider-cset-2026-12",
+    "title": "Two studies of Chinese military tenders find repeated requests for Nvidia chips, including for robot research, despite U.S. export controls",
+    "date": "2026-12-16",
+    "source": "Chosun Biz (summarizing The Wall Street Journal)",
+    "source_type": "News",
+    "source_url": "https://biz.chosun.com/en/en-international/2026/12/17/VUU2357TGRBDTKXS65AL72JIVI/",
+    "summary": "Strider Technologies, in an analysis shared with CBS News, counted 304 projects from June 2023 to September 2026 in which China's military and affiliated bodies sought Nvidia chips, 64 of them for hardware already under U.S. export restrictions. Georgetown's CSET, using public tenders only, found at least 79 cases since mid-2023 seeking export-controlled data-center AI chips; the two counts use different scopes and should not be added. The Journal reports that Wubai Intelligent Technologies, which showed a humanoid \"robot soldier\" this month, named Nvidia products in an earlier notice for robot-research chips; whether the robot uses them is not confirmed. Jetson-class robot modules are not export-controlled, which a CSET witness raised at the Dec 9 House hearing.",
+    "category": "Geopolitics",
+    "sentiment": "Negative",
+    "confidence": "Medium",
+    "themes": [
+      "policy-momentum",
+      "defense-procurement"
+    ],
+    "tags": [
+      "export-controls",
+      "nvidia",
+      "pla",
+      "chips",
+      "china"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://biz.chosun.com/en/en-international/2026/12/17/VUU2357TGRBDTKXS65AL72JIVI/",
+        "label": "Chosun Biz"
+      },
+      {
+        "url": "https://www.yahoo.com/news/us/articles/records-chinas-military-sought-nvidia-124047316.html",
+        "label": "Newsmax wire on the Strider analysis"
+      },
+      {
+        "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6",
+        "label": "The Wall Street Journal (paywalled)"
+      }
+    ]
+  },
+  {
+    "id": "lige-wanwu-deepseek-hongshan-2026-12",
+    "title": "Registry filings show DeepSeek, HongShan (Sequoia China) and LimX Dynamics invested in Lige Wanwu, a three-month-old Beijing robot-brain startup",
+    "date": "2026-12-17",
+    "source": "IT Home via Sina Tech",
+    "source_type": "News",
+    "source_url": "https://finance.sina.com.cn/tech/digi/2026-12-17/doc-inkemcrr1627228.shtml",
+    "summary": "Monolith Capital also joined; no amount was disclosed, and registered capital rose from RMB 1M to about RMB 1.09M. Lige Wanwu (理格万物) was founded in September and is described in public materials as building a general embodied \"brain\" on large language models. Founder Yu Tao led foundation models at LimX, and reports say team members came from Kimi, Qwen and Tencent Hunyuan. DeepSeek took a stake in Shanghai Wenyu Wali on Dec 3 and led a seed round in Winverse AI in October.",
+    "category": "Funding",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "tags": [
+      "china",
+      "beijing",
+      "deepseek",
+      "embodied-ai"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/tech/digi/2026-12-17/doc-inkemcrr1627228.shtml",
+        "label": "Sina Tech (IT Home)"
+      },
+      {
+        "url": "https://tech.ifeng.com/c/8yvNImlRAlN",
+        "label": "Ifeng Tech"
+      }
+    ]
+  },
+  {
+    "id": "x-square-xrzero-g1-2026-12",
+    "title": "China's X Square Robot releases XRZero-G1, whole-body robot skills post-trained on data from a wearable capture kit",
+    "date": "2026-12-17",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation",
+    "summary": "The kit is a headset and two handheld grippers that record a person doing a task, which the company says is about twice as fast as collecting the same data by teleoperating a robot. It reports 93.3% success on six tabletop tasks across three robot bodies without robot-specific training, and a 63.75% average on whole-body tasks such as making a bed, which used some human-correction data. The figures are the company's, relayed by Pandaily from Phoenix Tech.",
+    "category": "Research",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "tags": [
+      "china",
+      "data-collection",
+      "mobile-manipulation",
+      "open-source"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "xinhua-china-robotics-h1-revenue-2026-12",
+    "title": "Xinhua: China's larger robotics firms took in RMB 165.5B in the first half of 2026, up 24.5%",
+    "date": "2026-12-17",
+    "source": "Xinhua",
+    "source_type": "News",
+    "source_url": "https://english.news.cn/20261217/a9d1e3e1c61147acad147af1f8318fd9/c.html",
+    "summary": "The figure (about $24.6B) covers enterprises above designated size, a statistical threshold, not every firm; Xinhua says their combined 2025 revenue topped RMB 300B and cites the National Bureau of Statistics for a 29.1% rise in industrial robot output over the first three quarters. Xinhua also counts more than 24,000 embodied-AI companies in three clusters without naming a source. The state agency's yearender quotes industry figures saying the robots still struggle in unstructured settings such as homes.",
+    "category": "Competitive",
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "themes": [
+      "china-scale"
+    ],
+    "tags": [
+      "china",
+      "statistics",
+      "revenue",
+      "state-media"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://english.news.cn/20261217/a9d1e3e1c61147acad147af1f8318fd9/c.html",
+        "label": "Xinhua"
+      }
+    ]
+  },
+  {
+    "id": "physical-intelligence-pi1-2026-12",
+    "title": "Physical Intelligence releases π1 and says it handles tasks that take a person almost 7 minutes, up from 39 seconds for its model of eight months ago",
+    "date": "2026-12-16",
+    "source": "Physical Intelligence",
+    "source_type": "Company Blog",
+    "source_url": "https://www.pi.website/blog/pi1",
+    "summary": "The company measures a model's \"physical task horizon\" by how long an expert teleoperator takes to do the same task on the same robot: just under 7 minutes for π1, against 39 seconds for π0.7 eight months ago and 8 seconds for π0.5. The model's vision-language backbone has 8 billion parameters. In tests on robots outside its training data, including a FANUC arm and Dexmate's Vega-1P, the company reports success on simpler manipulation; the long demos such as kitting and wire harnesses used task-specific fine-tuning, according to press reading of the paper. All results are the company's own.",
+    "category": "Research",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "tags": [
+      "foundation-model",
+      "vla",
+      "long-horizon",
+      "benchmark"
+    ],
+    "companies": [
+      "physical-intelligence"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.pi.website/blog/pi1",
+        "label": "Physical Intelligence: π1"
+      },
+      {
+        "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+        "label": "Unite.AI"
+      }
+    ]
+  },
+  {
+    "id": "physical-intelligence-1-5b-round-2026-12",
+    "title": "Physical Intelligence closes a $1.5B round at a $20.6B valuation, led by Avenir and Lux Capital, Forbes reports",
+    "date": "2026-12-16",
+    "source": "Forbes",
+    "source_type": "News",
+    "source_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+    "summary": "Forbes cites a person familiar with the round, which came the day π1 was released; Bloomberg reported talks at about $20B in October. Forbes puts the company's earlier funding at about $2B and its valuation earlier this year at $11.5B. The company had not posted the round on its own site by Dec 17.",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "tags": [
+      "funding",
+      "valuation",
+      "foundation-model"
+    ],
+    "companies": [
+      "physical-intelligence"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+        "label": "Forbes"
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+        "label": "SiliconANGLE"
+      }
+    ]
+  },
+  {
+    "id": "agility-business-update-2026-12",
+    "title": "Agility says it has 40 customers and prospects in its pipeline and $300M+ in conditional Digit 5 orders, and expects $183M in 2026 expenses",
+    "date": "2026-12-16",
+    "source": "Agility Robotics (GlobeNewswire)",
+    "source_type": "Press Release",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-highlights-growing-commercial-210500694.html",
+    "summary": "The pipeline grew from 30 at the October investor day, and Agility signed eight customer-facility deployments in 2026, five since early October. The $300M in multi-year Digit 5 orders is subject to contractual milestones, features and specifications; it is not revenue. The investor deck, as reported by The Robot Report, puts 2026 adjusted operating expenses near $183M with negligible revenue from its customer program. Agility also opened a 50,000 sq ft Pittsburgh facility and will show Digit 5 at CES, Jan 6-9.",
+    "category": "Deployment",
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "tags": [
+      "humanoid",
+      "public-company",
+      "orders",
+      "pittsburgh",
+      "ces"
+    ],
+    "companies": [
+      "agility-robotics"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-highlights-growing-commercial-210500694.html",
+        "label": "Agility release (GlobeNewswire)"
+      },
+      {
+        "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+        "label": "The Robot Report"
+      },
+      {
+        "url": "https://markets.businessinsider.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027-puc0w3",
+        "label": "Agility CES release"
+      }
+    ]
+  },
+  {
+    "id": "keel-path-robotics-columbia-weld-cell-2026-12",
+    "title": "Navy fabricator Keel installs a four-arm Path Robotics weld cell in South Carolina for Columbia-class submarine parts",
+    "date": "2026-12-16",
+    "source": "Keel / Path Robotics (Business Wire)",
+    "source_type": "Press Release",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/keel-partners-path-robotics-integrate-140500652.html",
+    "summary": "Path supplies the robot hardware and software for the cell at Keel's Ladson facility, with a head and tail stock positioner, to weld components for the Navy's Columbia-class boats. Keel is an existing defense fabricator formed from a merger of three metal shops, not a startup, and the release gives no contract value. It is Path's second Navy-shipbuilding customer after its HII agreement in August.",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain",
+      "industrial-deployments"
+    ],
+    "tags": [
+      "welding",
+      "shipbuilding",
+      "submarine",
+      "navy",
+      "south-carolina"
+    ],
+    "companies": [
+      "path-robotics"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/keel-partners-path-robotics-integrate-140500652.html",
+        "label": "Keel / Path release (Business Wire)"
+      }
+    ]
+  },
+  {
+    "id": "persim-labs-seed-2026-12",
+    "title": "Persim Labs launches with a $12M seed led by Spark Capital to train robot hands in simulations built from human video",
+    "date": "2026-12-16",
+    "source": "Persim Labs",
+    "source_type": "Company Blog",
+    "source_url": "https://persimlabs.com/blog/announcement",
+    "summary": "Abstract, Sunflower and Ardent joined the round. The company's Human2Sim pipeline rebuilds ordinary video of people's hands as 3D simulated scenes, then trains dexterous skills there with reinforcement learning; its research preview shows tasks learned without teleoperation or robot demonstrations. The team lists researchers from Meta, Google, Stanford, CMU and Tsinghua. No model or dataset is out yet.",
+    "category": "Funding",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "tags": [
+      "seed",
+      "dexterity",
+      "simulation",
+      "human-video"
+    ],
+    "companies": [],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://persimlabs.com/blog/announcement",
+        "label": "Persim Labs announcement"
+      }
+    ]
+  },
+  {
+    "id": "atlas-hmgma-parts-sequencing-2026-12",
+    "title": "Atlas completes a parts-sequencing run at Hyundai's Georgia training center, with a person helping on 9.5% of tasks",
+    "date": "2026-12-16",
+    "source": "The Herald Business",
+    "source_type": "News",
+    "source_url": "https://biz.heraldcorp.com/article/10972056",
+    "summary": "In a Boston Dynamics video filmed at the Robotics Metaplant Application Center inside Hyundai Motor Group Metaplant America, Atlas took work orders from the plant's manufacturing system, picked interior trim parts and slotted them in sequence. Boston Dynamics reported a 98% task success rate that counts tasks where a person helped, mostly with spoken instructions, and said it used about 400 hours of added behavior data and Google's Gemini ER model for reasoning. The center trains robots and is not a production line; Hyundai plans parts sequencing at the plant in 2028.",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "themes": [
+      "industrial-deployments",
+      "physical-ai"
+    ],
+    "tags": [
+      "humanoid",
+      "automotive",
+      "georgia",
+      "pilot"
+    ],
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://biz.heraldcorp.com/article/10972056",
+        "label": "The Herald Business"
+      },
+      {
+        "url": "https://www.koreaherald.com/article/10972825",
+        "label": "The Korea Herald"
+      }
+    ]
+  },
+  {
+    "id": "boston-dynamics-veho-spot-delivery-2026-12",
+    "title": "Boston Dynamics and Veho pilot Spot carrying parcels from van to doorstep in the Boston area, with wider use planned for later 2027",
+    "date": "2026-12-15",
+    "source": "Boston Dynamics",
+    "source_type": "Press Release",
+    "source_url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+    "summary": "The pilot runs in residential neighborhoods; Spot walks a package to the door while the driver handles other stops. Driver training is expected to start in early 2027 and broader deployment later that year. The release cites an estimated $90 billion a year spent on U.S. last-mile delivery. It gives no robot count.",
+    "category": "Deployment",
+    "sentiment": "Positive",
+    "confidence": "High",
+    "themes": [
+      "industrial-deployments"
+    ],
+    "tags": [
+      "quadruped",
+      "last-mile",
+      "delivery",
+      "pilot",
+      "boston"
+    ],
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [],
+    "sources": [
+      {
+        "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+        "label": "Boston Dynamics release"
+      },
+      {
+        "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+        "label": "The Robot Report"
+      }
+    ]
+  },
+  {
     "id": "hr11455-robots-critical-infrastructure-2026-12",
     "title": "Moolenaar and Dingell bill would bar robots from certain entities or countries from operating on critical-infrastructure property",
     "date": "2026-12-15",

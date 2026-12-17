@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "note": "Local scraper run (news --days=4, policy --days=10): 12 news and 0 policy candidates, including the 8 ids of auto PR #363. Kept and rewritten ids are listed under rewritten; the rest are dropped with their reasons.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-agility-robotics-expects-183m-123",
+      "source_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "as": "agility-business-update-2026-12",
+      "reason": "Folded into the record built on Agility's own release; kept as its second source."
+    },
+    {
+      "id": "rss-human-delivery-drivers-are-sho-937",
+      "source_url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "as": "boston-dynamics-veho-spot-delivery-2026-12",
+      "reason": "Rewritten from Boston Dynamics' Dec 15 release."
+    },
+    {
+      "id": "rss-x-square-robot-releases-xrzero-227",
+      "source_url": "https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation",
+      "as": "x-square-xrzero-g1-2026-12",
+      "reason": "Rewritten with the reported figures and their caveats."
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-50921246",
+      "title": "Rerun DB – a database purpose built for robotics",
+      "source_url": "https://rerun.com/blog/inside-rerun-db",
+      "reason": "Developer-tool blog post on HN; no funding, deployment or thesis angle."
+    },
+    {
+      "id": "hn-50923749",
+      "title": "Sapphire (YC W27) model scores #1 on WGO bench for robotics annotations",
+      "source_url": "https://benchmarks.usenua.com",
+      "reason": "Self-reported annotation benchmark on a vendor page; no independent read."
+    },
+    {
+      "id": "hn-50929599",
+      "title": "Rob the Bots: Free Robot Mascots in SVG, PNG, WebP, GIF and ICO",
+      "source_url": "https://robots.dosa.dev/",
+      "reason": "Clip-art site, off-topic."
+    },
+    {
+      "id": "rss-horizon-robotics-lab-releases-938",
+      "title": "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+      "source_url": "https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework",
+      "reason": "Agent framework with self-reported benchmark gains, relayed from IT Home; Horizon's HWM-0 world model was tracked 12-09 and this adds no deployment or figure a reader needs."
+    },
+    {
+      "id": "rss-meet-the-robots-helping-fedex-643",
+      "title": "Meet the robots helping FedEx deliver packages through the holidays",
+      "source_url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-",
+      "reason": "Seasonal feature on robots FedEx already runs; no new deployment figure."
+    },
+    {
+      "id": "rss-from-trailer-to-pallet-pixmo-r-968",
+      "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+      "source_url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-sad",
+      "reason": "Single-site customer story for a small vendor."
+    },
+    {
+      "id": "rss-abb-wants-ai-developers-to-put-694",
+      "title": "ABB wants AI developers to put its robots to work",
+      "source_url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+      "reason": "Same news as the curated 12-16 record on ABB RobotDriver."
+    },
+    {
+      "id": "rss-the-best-of-times-the-worst-of-34",
+      "title": "The best of times, the worst of times: robotics investing in 2026",
+      "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-",
+      "reason": "Year-end opinion column; no new figure with a traceable source."
+    },
+    {
+      "id": "rss-ping-pong-robot-is-a-breakthro-996",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "source_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "reason": "Article body renders by script and could not be read; no primary found for the claim."
+    },
+    {
+      "id": "rss-inside-siemens-humanoid-robot-602",
+      "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+      "source_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and",
+      "reason": "Same test as the curated 11-30 record pia-agibot-siemens-amberg-2026-11."
+    }
+  ]
+}

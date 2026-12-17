@@ -128,8 +128,9 @@
       </div>
     </details>
 
-    <h2 class="section-title rule" id="who">Officials</h2>
-    <p class="muted s232-note">The proclamation names two. Each officeholder is confirmed by a 2026 source.</p>
+    <!-- No id on the details on purpose: the saved-state layer skips it and the page script opens it from 761px. -->
+    <details class="collapsible-section s232-officials">
+      <summary><h2 class="section-title" id="who">Officials</h2><p class="muted">The proclamation names two. Each officeholder is confirmed by a 2026 source.</p></summary>
     <div class="table-wrap">
       <table role="table" class="data-table s232-stack">
         <thead role="rowgroup"><tr role="row"><th role="columnheader">Who</th><th role="columnheader">Directed to</th><th role="columnheader">Source for officeholder</th></tr></thead>
@@ -143,6 +144,7 @@
         </tbody>
       </table>
     </div>
+    </details>
 
     <details class="collapsible-section" id="agencies">
       <summary><h2 class="section-title">Agencies not named in the proclamation</h2><p class="muted">Eleven agencies with no role under it, each holding a power that reaches robots or machinery</p></summary>
@@ -380,6 +382,7 @@
   <script>
     // Jump chips open the collapsed section they point at; a chip for the hash
     // already in the URL fires no hashchange, so it is handled here too.
+    if (window.matchMedia('(min-width: 761px)').matches) document.querySelector('details.s232-officials').open = true;
     document.querySelectorAll('#s232-jump, #s232-kpis').forEach(function (el) { el.addEventListener('click', function (e) {
       var a = e.target.closest('a[href^="#"]');
       var target = a && document.getElementById(a.getAttribute('href').slice(1));

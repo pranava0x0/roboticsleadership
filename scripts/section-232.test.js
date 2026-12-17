@@ -115,6 +115,16 @@ test('long sections ship collapsed, jump chips and print open them', () => {
   assert(/jump-nav/.test(html) && /closest\('details'\)/.test(html) && /d\.open = true/.test(html), 'jump chips no longer open their target');
 });
 
+test('Officials ships closed on phones and opens from 761px; its jump chip still reaches it (2026-12-17)', () => {
+  // The table ran 884px at 375px, the longest open block on the page (6.4 -> 5.4 phone screens).
+  const m = html.match(/<details class="collapsible-section s232-officials">([\s\S]*?)<\/details>/);
+  assert(m, 'Officials is not a closed details.s232-officials');
+  assert(/<summary><h2[^>]*id="who"/.test(m[1]), 'the #who anchor moved out of the summary');
+  assert(/<tbody[\s\S]*Howard Lutnick/.test(m[1]), 'the officials rows left the details');
+  assert(/min-width: 761px[^\n]*s232-officials[^\n]*\.open\s*=\s*true/.test(html), 'Officials no longer opens on desktop');
+  assert(html.includes('<a href="#who">Officials</a>'), 'no jump chip for Officials');
+});
+
 test('front page reaches the page in two taps: Policy in its header, then the sibling bar; the map links it directly', () => {
   assert(/class="nav-list">[\s\S]*?<a href="policies\.html"/.test(read('index.html')), 'front page header has no Policy link');
   assert(/class="section-bar"[\s\S]*?href="section-232-robotics\.html"/.test(read('policies.html')), 'policies.html sibling bar has no Section 232 link');
