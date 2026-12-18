@@ -538,7 +538,8 @@
 
     // The executive table prints EXEC_PAGE rows first ("Show more" / "Show all" widen it);
     // any filter change starts over so a narrowed list never opens scrolled past its top.
-    const EXEC_PAGE = 15;
+    // A phone gets 8 rows, not 15: the 15-row table was 1,525px at 375px wide.
+    const EXEC_PAGE = window.matchMedia('(max-width: 760px)').matches ? 8 : 15;
     let execShown = EXEC_PAGE;
     function render(keepShown) {
       if (!keepShown) execShown = EXEC_PAGE;
