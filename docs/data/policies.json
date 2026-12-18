@@ -3176,7 +3176,7 @@
     "status": "Committee",
     "bill_number": "S. 4784 §917; S. Rept. 119-127",
     "sponsor": "Senate Armed Services Committee (bill sponsor Sen. Roger Wicker)",
-    "summary": "The Senate Armed Services Committee's FY2027 NDAA would let the President, through the Secretary of Defense, set up a unified combatant command for robotic and autonomous systems (RASCOM), with contracting authority capped at $20 million per contract. A Sept 30 Defense Secretary memo instead tasks Project Agincourt with a path to a 4-star Autonomous Warfare Command by Oct 1, 2027, and the House-passed H.R. 8800 has no comparable section. A CRS Insight of Nov 18 lays out the three approaches Congress has to reconcile. S. 4784 was reported by committee and has not passed the Senate.",
+    "summary": "The Senate Armed Services Committee's FY2027 NDAA would let the President, through the Secretary of Defense, set up a unified combatant command for robotic and autonomous systems (RASCOM), with contracting authority capped at $20 million per contract. A Sept 30 Defense Secretary memo instead tasks Project Agincourt with a path to a 4-star Autonomous Warfare Command by Oct 1, 2027, and the House-passed H.R. 8800 has no comparable section. A CRS Insight of Nov 18 lays out the three approaches Congress has to reconcile. S. 4784 was reported by committee and has not passed the Senate. On Dec 16 the House rejected the negotiated FY2027 NDAA (H.R. 11244) 205-216 under suspension; reports of the vote do not say whether this section is in the compromise text.",
     "robotics_scope": "Military command structure and acquisition authority for robotic and autonomous systems; excludes space, autonomous cyber, nuclear command and control, and missile-defense sensing.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
     "estimated_budget_usd": null,
@@ -3204,9 +3204,13 @@
       {
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784/all-actions",
         "label": "Congress.gov actions"
+      },
+      {
+        "url": "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/",
+        "label": "MeriTalk, Dec 16"
       }
     ],
-    "last_updated": "2026-11-21"
+    "last_updated": "2026-12-18"
   },
   {
     "id": "fedreg-2026-23799",
@@ -4205,11 +4209,11 @@
     "level": "Federal",
     "state": "N/A",
     "introduced_date": "2026-05-11",
-    "status": "Passed House",
+    "status": "Passed Senate",
     "bill_number": "H.R. 8730",
     "sponsor": "Rep. John Moolenaar (R-MI)",
-    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote under suspension on Dec 9, 2026; placed on the Senate calendar Dec 10.",
-    "robotics_scope": "The Commerce rule it extends covers automated-driving software as well as connectivity systems, so it reaches robotaxis and driverless trucks with Chinese software. It does not cover robots other than road vehicles. House passage is not enactment.",
+    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote on Dec 9, 2026. The Senate passed it on Dec 16 by unanimous consent with Sen. Moreno's amendment, which loosens the cap on ownership or control by covered-country parties to 25% by the end of 2029 and 20% from 2030, and the House agreed to the Senate version 405-7 on Dec 17. It bars covered vehicles until at least 2042, with Commerce able to grant exemptions. As of Dec 18 it awaits the President's signature.",
+    "robotics_scope": "The Commerce rule it extends covers automated-driving software as well as connectivity systems, so it reaches robotaxis and driverless trucks with Chinese software. It does not cover robots other than road vehicles. Passing both chambers is not enactment until it is signed.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
     "estimated_budget_usd": null,
     "beneficiaries": [],
@@ -4232,8 +4236,11 @@
       },
       {
         "url": "https://landline.media/bill-to-ban-chinese-connected-vehicles-clears-house/"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
       }
     ],
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-18"
   }
 ]
