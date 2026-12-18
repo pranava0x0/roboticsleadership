@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-18",
+  "note": "Local scraper run (news --days=4, policy --days=10): 11 news and 0 policy candidates, plus the 5 ids of auto PR #365 (4 overlap). Rewritten ids are listed under rewritten; the rest are dropped with their reasons.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-feagine-opens-free-api-and-sim-992",
+      "source_url": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+      "as": "feagine-fi-1-preview-api-2026-12",
+      "reason": "Chinese embodied model with company benchmark figures; rewritten to say whose figures they are."
+    },
+    {
+      "id": "rss-small-pipes-could-be-a-big-bus-993",
+      "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "as": "autofac-seed-fluid-lines-2026-12",
+      "reason": "US manufacturing seed round; rewritten with amount, lead and the inspection claim."
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-50935328",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "reason": "Hobby demo of a small model on a Jetson; no company or US-China bearing."
+    },
+    {
+      "id": "hn-50935411",
+      "source_url": "https://github.com/walterjansma/umi-101",
+      "reason": "Show HN hobby project."
+    },
+    {
+      "id": "hn-50936431",
+      "source_url": "https://www.nature.com/articles/s44182-026-00123-x",
+      "reason": "Academic bio-inspired sensing paper; no tracked entity."
+    },
+    {
+      "id": "hn-50938433",
+      "source_url": "https://meg.camp/writing/robot-video-labeling",
+      "reason": "Personal blog benchmark of VLM labelling."
+    },
+    {
+      "id": "hn-50939404",
+      "source_url": "https://mightycamera.com/pro",
+      "reason": "Show HN product page."
+    },
+    {
+      "id": "hn-50942662",
+      "source_url": "https://baremetalbrawl.co.uk/",
+      "reason": "Game, not robotics industry."
+    },
+    {
+      "id": "hn-50945263",
+      "source_url": "https://www.palladiummag.com/2025/01/03/one-of-you/",
+      "reason": "2025 essay on a robot-carved statue; art, not industry."
+    },
+    {
+      "id": "hn-50948837",
+      "source_url": "https://www.youtube.com/watch?v=nYNO-f4VChw",
+      "reason": "Internship promo video."
+    },
+    {
+      "id": "rss-horizon-robotics-unveils-journ-201",
+      "source_url": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+      "reason": "Autonomous-driving chip for 2027; AV is held out of scope (see 2026-12-08). Logged for the China compute backlog line."
+    },
+    {
+      "id": "rss-how-to-win-your-first-customer-215",
+      "source_url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+      "reason": "Advice column (auto PR #365); no news event."
+    }
+  ]
+}
