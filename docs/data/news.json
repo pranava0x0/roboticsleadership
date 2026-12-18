@@ -1,5 +1,356 @@
 [
   {
+    "id": "china-humanoid-standards-system-guide-2026-12",
+    "date": "2026-12-18",
+    "title": "China publishes a national standards plan for humanoid robots: at least 100 key standards by 2028",
+    "summary": "The guide (国家人形机器人产业标准体系建设指南, 2026 edition) sets standards work in six areas: common foundations, brain-like and intelligent computing, limbs and components, whole machines and systems, applications, and safety and ethics. By 2028 it aims for a complete standards system, at least 100 key standards written, and more than 200 companies and institutions using them. China News Service says more than 100 humanoid standards are already being drafted or studied at home and abroad. Separately, MIIT put nine mandatory humanoid standards out for comment on Dec 2.",
+    "category": "Policy",
+    "source": "China News Service",
+    "source_type": "Press",
+    "source_url": "https://www.chinanews.com.cn/cj/2026/12-18/10751029.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "miit",
+      "standards",
+      "humanoids"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751029.shtml",
+        "label": "China News Service, Dec 18 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "feagine-fi-1-preview-api-2026-12",
+    "date": "2026-12-17",
+    "title": "Chinese startup FEAGINE opens a free API for Fi-1-Preview, a 36B-parameter model that runs one- and two-arm robots on the same weights",
+    "summary": "FEAGINE says Fi-1-Preview keeps a 36-billion-parameter vision-language core and splits control into a slow layer that updates subgoals and a fast layer that drives the arms. In the company's own run of the LIBERO-Pro 2.0 perturbation benchmark it scored 86.5% overall, and 79.2% on static observation shifts against 75.1% and 58.2% for two models on the public leaderboard. Access is free to approved developers and partners, with an online simulation playground. The figures are the company's, reported by QbitAI and Pandaily; no independent run has been published.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Press",
+    "source_url": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "vla",
+      "embodied-ai",
+      "benchmark",
+      "china",
+      "open-api"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+        "label": "Pandaily, Dec 18 (citing QbitAI)"
+      }
+    ]
+  },
+  {
+    "id": "autofac-seed-fluid-lines-2026-12",
+    "date": "2026-12-17",
+    "title": "Autofac, founded by a former SpaceX welder, raises a $4.5M seed to build an automated factory for aerospace and nuclear piping",
+    "summary": "Autofac came out of stealth with a $4.5M seed led by Root Ventures. Co-founder Blake Mouser, who welded fluid lines at SpaceX and later worked at Tesla, Gravitics and Blue Origin, says about 80% of cycle time in making fluid lines is inspection (x-ray and cleaning), which off-the-shelf machines do not automate, so the company is designing its factory around it. It expects its first industrial certifications early next year and is talking to aerospace, defense and energy buyers; Oklo says it is working with Autofac on piping for its reactors.",
+    "category": "Funding",
+    "source": "TechCrunch",
+    "source_type": "Press",
+    "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "seed",
+      "manufacturing",
+      "aerospace",
+      "nuclear",
+      "reindustrialization"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+        "label": "TechCrunch, Dec 17"
+      }
+    ]
+  },
+  {
+    "id": "cvsa-clears-congress-2026-12",
+    "date": "2026-12-17",
+    "title": "Congress sends the Connected Vehicle Security Act to the President; it bars Chinese vehicles and driving software until at least 2042",
+    "summary": "The Senate passed H.R. 8730 with Sen. Bernie Moreno's amendment by unanimous consent on Dec 16, and the House agreed to the Senate version 405-7 the next morning. The bill bars vehicles tied to China, Russia, Iran and North Korea until at least 2042, with Commerce able to grant exemptions and extend the ban, and covers connectivity and automated-driving software as well as whole vehicles. The Senate change loosened the cap on ownership or control by covered-country parties to 25% by the end of 2029 and 20% from 2030. Moreno said he expects the President to sign it, possibly on Dec 21; the White House did not comment.",
+    "category": "Policy",
+    "source": "Congress.gov",
+    "source_type": "Government",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions",
+    "companies": [],
+    "policies": [
+      "hr8730-connected-vehicle-security-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "congress",
+      "connected-vehicles",
+      "autonomous-vehicles",
+      "china",
+      "national-security"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions",
+        "label": "Congress.gov, H.R. 8730 actions (roll no. 380)"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+        "label": "CNBC, Dec 17"
+      }
+    ]
+  },
+  {
+    "id": "china-robot-id-code-standard-2026-12",
+    "date": "2026-12-17",
+    "title": "China makes its one-robot-one-code ID a national standard, in force February 1, 2027",
+    "summary": "The market regulator SAMR approved GB/T 48541-2026, Robot Product Identification Code. Each robot gets a 20-character code: 5 for the maker, 7 describing the product, 6 for the serial number and 2 for an extension and check digit. The code has to be stored digitally and printed in human- and machine-readable form on the robot, its packaging and its documents, so quality and safety can be traced to a single unit. MIIT published the draft in November. It is a recommended (GB/T) standard, not a mandatory one.",
+    "category": "Policy",
+    "source": "China News Service",
+    "source_type": "Press",
+    "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "samr",
+      "standards",
+      "traceability"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
+        "label": "China News Service, Dec 17 (citing SAMR)"
+      }
+    ]
+  },
+  {
+    "id": "kepler-gpt-6-3-astra-assembly-2026-12",
+    "date": "2026-12-17",
+    "title": "Shanghai humanoid maker Kepler says OpenAI's GPT-6.3 Astra halved one assembly task, from 16 seconds to 8",
+    "summary": "Kepler said on its official WeChat account that it has connected GPT-6.3 Astra to its robots. On one industrial assembly task, a cycle took 16 seconds and needed a worker to hold the part before; with the model it takes 8 seconds and runs continuously without help. The figures are the company's own and cover a single task; Kepler did not say how it reaches the model. Its own stack, Kepler-IRSI-5.0, stays the core.",
+    "category": "Competitive",
+    "source": "Sohu (Kepler WeChat statement)",
+    "source_type": "Press",
+    "source_url": "https://www.sohu.com/a/1116147869_114984",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "humanoids",
+      "openai",
+      "china",
+      "llm",
+      "manufacturing"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1116147869_114984",
+        "label": "Sohu repost of Kepler's WeChat statement, Dec 17 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "lionsbot-series-b2-freudenberg-2026-12",
+    "date": "2026-12-17",
+    "title": "Singapore's LionsBot raises $84.4M from Germany's Freudenberg for cleaning robots and humanoid work",
+    "summary": "The Series B2 is fresh equity from the Freudenberg Group, LionsBot's largest round after a $17M Series A in 2023 and a $21.4M B1 in April 2025, and above the roughly $50M the CEO had targeted. It will extend the cleaning range, including a toilet-cleaning robot and the GL-1 semi-humanoid, and fund embodied-AI work. The company says it is considering a US listing around the end of 2027.",
+    "category": "Funding",
+    "source": "The Business Times",
+    "source_type": "Press",
+    "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "series-b",
+      "cleaning-robots",
+      "singapore",
+      "germany"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+        "label": "The Business Times, Dec 17"
+      }
+    ]
+  },
+  {
+    "id": "anthropic-arm-mhs-robots-2026-12",
+    "date": "2026-12-16",
+    "title": "Anthropic and Arm extend their Model Hardware Standard from lab instruments to robots; Universal Robots has used it to let AI agents program its arms",
+    "summary": "The Model Hardware Standard is a specification, still in research preview, for letting AI agents operate physical devices safely. Anthropic says Universal Robots has used it to let agents program its cobots with each robot's own safety limits in place and is working toward shipping it in customer software. Infineon is making chips compatible, NXP is exploring it, AWS is adding support to its Strands Agents toolkit, and Oracle is exploring it for coordinating robots in data centers and labs.",
+    "category": "Competitive",
+    "source": "Anthropic",
+    "source_type": "Company",
+    "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "companies": [
+      "universal-robots"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "ai-agents",
+      "standards",
+      "cobots",
+      "interoperability"
+    ],
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "label": "Anthropic, Dec 16"
+      }
+    ]
+  },
+  {
+    "id": "saronic-marauder-army-cargo-2026-12",
+    "date": "2026-12-16",
+    "title": "Saronic's autonomous ship Marauder starts a 90-day cargo mission for the US Army from Charleston to Caribbean and Central American ports",
+    "summary": "Saronic and the Army began a 90-day operational mission with Marauder, a medium uncrewed surface vessel, carrying cargo for Army Western Hemisphere Command in support of Southern Command. It is the command's first operational use of an autonomous ship and Marauder's first operational mission. The Army will track on-time delivery, cost per ton, maintenance hours and how often a person has to step in. The account is Saronic's release as published by Naval News.",
+    "category": "Deployment",
+    "source": "Naval News",
+    "source_type": "Press",
+    "source_url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "defense",
+      "maritime-autonomy",
+      "army",
+      "logistics"
+    ],
+    "sources": [
+      {
+        "url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+        "label": "Naval News (Saronic release), Dec 16"
+      }
+    ]
+  },
+  {
+    "id": "house-rejects-fy2027-ndaa-2026-12",
+    "date": "2026-12-16",
+    "title": "The House rejects the negotiated FY2027 defense bill 205-216, its third failed vote this month",
+    "summary": "The compromise NDAA (H.R. 11244, about $1.15 trillion) came up under suspension, which needs two-thirds, and failed with 15 Republicans and 201 Democrats against; procedural votes had failed on Dec 10 and Dec 15. The House and Senate bills this site tracks include a ban on buying humanoids from foreign adversaries and a Robotic and Autonomous Systems Command; MeriTalk does not say whether either is in the compromise text. Congress has passed an NDAA for 65 straight years.",
+    "category": "Policy",
+    "source": "MeriTalk",
+    "source_type": "Press",
+    "source_url": "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/",
+    "companies": [],
+    "policies": [
+      "ndaa-fy2027-sec163-humanoid",
+      "ndaa-fy2027-sec917-rascom"
+    ],
+    "themes": [
+      "defense-procurement",
+      "policy-momentum"
+    ],
+    "sentiment": "Negative",
+    "confidence": "Medium",
+    "tags": [
+      "ndaa",
+      "congress",
+      "defense"
+    ],
+    "sources": [
+      {
+        "url": "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/",
+        "label": "MeriTalk, Dec 16"
+      }
+    ]
+  },
+  {
+    "id": "unitree-idle-ipo-proceeds-cash-management-2026-12",
+    "date": "2026-12-15",
+    "title": "Unitree will park up to RMB 3.5B of unspent IPO proceeds in principal-protected deposits while its projects run",
+    "summary": "Unitree raised RMB 6.099B in its STAR Market IPO (RMB 5.917B net) for four projects with a planned investment of RMB 4.202B over about three years: robot models and bodies, new products and a manufacturing base. Its first filing on the proceeds, on Dec 15, swaps in RMB 196M of its own money already spent, and lets up to RMB 3.5B of the idle balance sit in principal-protected deposits and certificates with terms of 12 months or less that cannot be pledged or used for securities. Some investors asked why money raised for R&D is going into deposits; analysts quoted by Global Times called it normal for a phased build-out.",
+    "category": "Funding",
+    "source": "Global Times",
+    "source_type": "Press",
+    "source_url": "https://www.globaltimes.cn/page/202612/1376369.shtml",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "unitree",
+      "ipo",
+      "star-market",
+      "capital"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehive1282990.shtml",
+        "label": "Sina Finance, Dec 16 (quotes the filing)"
+      },
+      {
+        "url": "https://www.globaltimes.cn/page/202612/1376369.shtml",
+        "label": "Global Times, Dec 16"
+      }
+    ]
+  },
+  {
     "id": "pla-nvidia-chip-tenders-strider-cset-2026-12",
     "title": "Two studies of Chinese military tenders find repeated requests for Nvidia chips, including for robot research, despite U.S. export controls",
     "date": "2026-12-16",

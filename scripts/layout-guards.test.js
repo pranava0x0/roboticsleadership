@@ -82,7 +82,7 @@ test('companies filter listeners reset the cap (they must not pass the Event as 
 
 test('policies executive table is capped, offers Show more / Show all, and filter listeners reset the cap', () => {
   const policies = read('policies.html');
-  assert(/const EXEC_PAGE = 15;/.test(policies), 'EXEC_PAGE cap missing');
+  assert(/const EXEC_PAGE = window\.matchMedia\('\(max-width: 760px\)'\)\.matches \? 8 : 15;/.test(policies), 'EXEC_PAGE cap missing (8 on phones, 15 from 761px)');
   assert(/executiveRows\.slice\(0, execShown\)/.test(policies), 'executive rows are not sliced by the cap');
   assert(/id="exec-more-btn"/.test(policies) && /id="exec-all-btn"/.test(policies), 'more/all buttons missing');
   assert(/addEventListener\(ev, \(\) => render\(\)\)/.test(policies), 'filter listener passes its event to render()');
