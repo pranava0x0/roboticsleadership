@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-19",
+  "note": "Local scraper run (news --days=4, policy --days=10): 9 news and 2 policy candidates. Auto PR #367 carried 2 ids, both in this run's list. Rewritten ids are listed under rewritten; the rest are dropped with their reasons.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-unitree-open-sources-300-hour-818",
+      "source_url": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+      "as": "unitree-unifolm-wbt-dataset-v3-2026-12",
+      "reason": "Chinese open humanoid dataset; rewritten with the Hugging Face collection as primary and the counts checked there."
+    },
+    {
+      "id": "rss-x-humanoid-unveils-wheeled-hum-329",
+      "source_url": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+      "as": "x-humanoid-wheeled-gen3-models-2026-12",
+      "reason": "Beijing state-backed humanoid center's product and model launch; rewritten to say whose account it is."
+    }
+  ],
+  "dropped": [
+    {
+      "id": "fedreg-news-2026-25902",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+      "reason": "ITAR USML Categories IV and XV (launch vehicles, spacecraft); space export reform, not robotics."
+    },
+    {
+      "id": "fedreg-news-2026-25903",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "reason": "EAR Combined Space Reform; space items, not robotics."
+    },
+    {
+      "id": "fedreg-2026-25902",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+      "reason": "Policy-side copy of the ITAR space rule; not robotics."
+    },
+    {
+      "id": "fedreg-2026-25903",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "reason": "Policy-side copy of the EAR space rule; not robotics."
+    },
+    {
+      "id": "hn-50950609",
+      "source_url": "https://chinafactor.news/2026/11/11/china-robot-training-data-boom-bust/",
+      "reason": "Newsletter essay from Nov 11 with no new primary figures."
+    },
+    {
+      "id": "hn-50953547",
+      "source_url": "https://youtu.be/J_rwlnkMcm4?si=FqR8thINHuvcT54O",
+      "reason": "YouTube talk on small on-device models; no company or US-China bearing."
+    },
+    {
+      "id": "rss-intel-s-vp-of-robotics-on-how-426",
+      "source_url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+      "reason": "Executive interview, no news."
+    },
+    {
+      "id": "rss-createme-wants-to-use-robots-t-639",
+      "source_url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+      "reason": "Company profile with no new round, site or output figure."
+    },
+    {
+      "id": "rss-boston-dynamics-targets-2x-spe-194",
+      "source_url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "reason": "Follow-up to the tracked Dec 16 Atlas sequencing-pilot record; a speed target, no new deployment."
+    }
+  ]
+}

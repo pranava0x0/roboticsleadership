@@ -358,7 +358,8 @@
       </details></li>`;
     const figHTML = (k) => `<tr><td>${E(k.label)}</td><td class="tnum">${E(k.value)}</td><td class="hide-mobile muted">${E(k.context || '—')}</td><td class="col-tight">${cite(k)}</td></tr>`;
     // "All findings" lists 39 figures; show the first 8 so the sections below stay reachable on a phone.
-    const FIGS_SHOWN = 8;
+    // A figure row wraps to ~118px on a phone, so the phone list stops at 5 (desktop 8).
+    const FIGS_SHOWN = window.matchMedia('(max-width: 760px)').matches ? 5 : 8;
     let figsAll = false;
     let reportTheme = report.themes.some(t => t.id === RT.readQuery().theme) ? RT.readQuery().theme : '';
     function renderReport() {
