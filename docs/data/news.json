@@ -2,7 +2,7 @@
   {
     "id": "x-humanoid-wheeled-gen3-models-2026-12",
     "date": "2026-12-19",
-    "title": "Beijing's state-backed humanoid center shows a third-generation wheeled humanoid for factory and grid work, and three models",
+    "title": "Beijing's humanoid innovation center shows a third-generation wheeled humanoid for factory and grid work, and three models",
     "summary": "The Beijing Innovation Center of Humanoid Robotics (X-Humanoid) showed its third-generation wheeled humanoid at its ecosystem conference in Beijing, pitched at production lines, warehouses, power-grid inspection and labs, and described as built for mass production. CTO Tang Jian presented three models: Pelican-VL 3.0, a vision-language model at the 100-billion-parameter scale; TG-WGI, an action model; and Pelican-Unify 2.0, a world model. No price or delivery volume was given. The account is Pandaily's, citing Sina Tech.",
     "category": "Competitive",
     "source": "Pandaily",
@@ -35,7 +35,7 @@
     "id": "amazon-zipline-drone-agreement-2026-12",
     "date": "2026-12-18",
     "title": "Amazon signs Zipline to fly drone deliveries from its 30-minute Amazon Now sites starting in 2027",
-    "summary": "Amazon said it has signed an agreement with Zipline to deliver orders by drone, mainly for its Amazon Now 30-minute service and some Same-Day sites, starting in 2027. It is Amazon's first outside drone partner. Zipline flies under its own FAA Part 135 certificate; Amazon's in-house Prime Air keeps serving larger fulfillment sites and is in 14 states. Axios reports the deal is non-exclusive, and Amazon says it will name the Zipline locations closer to launch.",
+    "summary": "Amazon said it has signed an agreement with Zipline to deliver orders by drone, mainly for its Amazon Now 30-minute service and some Same-Day sites, starting in 2027. Zipline flies under its own FAA Part 135 certificate; Amazon's in-house Prime Air keeps serving larger fulfillment sites and is in 14 states. Axios reports that Zipline is Amazon's first outside drone partner and that the deal is non-exclusive. Amazon says it will name the Zipline locations closer to launch.",
     "category": "Deployment",
     "source": "Amazon",
     "source_type": "Company",
@@ -129,6 +129,10 @@
       {
         "url": "https://www.rhoda.ai/news/rhoda-model-live-on-factory-floor",
         "label": "Rhoda AI, Dec 18"
+      },
+      {
+        "url": "https://finance.yahoo.com/news/rhoda-ai-raises-450-million-160945418.html",
+        "label": "Reuters via Yahoo Finance, Mar 10 (Series A)"
       }
     ]
   },
@@ -170,7 +174,7 @@
     "id": "unitree-unifolm-wbt-dataset-v3-2026-12",
     "date": "2026-12-17",
     "title": "Unitree open-sources 300 hours of whole-body G1 humanoid teleoperation data across 213 tasks",
-    "summary": "Unitree published UnifoLM-WBT-Dataset V3.0 on Hugging Face: 25,760 teleoperated episodes, more than 300 hours, covering 213 tasks with over 200 objects in eight settings, from kitchens and bedrooms to shops and logistics sites. Each frame pairs four camera streams (two head, two wrist) with the robot's full-body joint state, in the LeRobot v3.0 format with one repository per task. It follows the V1.0 and V2.0 releases in the same collection.",
+    "summary": "Unitree published UnifoLM-WBT-Dataset V3.0 on Hugging Face: 25,760 teleoperated episodes, more than 300 hours, covering 213 tasks with over 200 objects in eight settings, from kitchens and bedrooms to shops and logistics sites. Each frame pairs four camera streams (two head, two wrist) with the robot's full-body joint state, in the LeRobot v3.0 format with one repository per task. It follows Unitree's V1.0 and V2.0 datasets.",
     "category": "Research",
     "source": "Pandaily",
     "source_type": "Press",
