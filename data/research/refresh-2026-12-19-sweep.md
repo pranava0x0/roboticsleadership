@@ -186,3 +186,32 @@ Started: 2026-12-19. Findings appended as they land. Confidence: High = primary 
 8. NDRC scenario list (12-18) - Medium, low specificity.
 9. FCC 800 MHz drone rule, BIS Entity List and DPAS correction - High on facts, low robotics relevance.
 10. Markov Robotics - Low; watch-list only.
+
+## LATE ADDITIONS
+
+### Extra G — Anduril says its FQ-44 Fury drone is ready for scaled production at Arsenal-1 in Ohio
+- Headline: Anduril says it will raise FQ-44 Fury output at its Arsenal-1 plant in Ohio next year
+- Date: 2026-12-17 (Anduril announcement as reported by Defence Industry Europe; the Dealroom/Digg items on 12-16/17 cover the same news)
+- Summary: Per the report: Air Force production contract for the FQ-44 in June 2026, under eight months after the YFQ-44A first flew; Arsenal-1 began building prototypes in March; first Ohio-built Fury came off the line in July, 557 days after the site was announced; 406 days from first flight to a combat-capability demonstration at the Air Force's Emerald Flag exercise (live-target shot; AMRAAM fired with an F-15EX directing, per The Defense Watch). No unit counts, rate or contract value given. Not in tracked news.json (no "Fury"/"Arsenal-1" records; Arsenal-2/Path Robotics is tracked).
+- Primary: Anduril's own post (t.co link in the report) not opened. Secondary (READ): https://defence-industry.eu/anduril-industries-says-fury-combat-drone-is-ready-for-scaled-production-at-ohios-arsenal-1-facility/
+- Region: US. Confidence: Medium (specialist press relaying company statements). Adjacent to robotics (defense autonomy).
+
+### Extra H — Hyundai raises its planned Saemangeum AI data center to $7.39B and lists a robot factory in the same "AI Valley"
+- Date: 2026-12-18 (AI Insider, citing Hyundai Motor Group)
+- Summary: Planned spend up from $4.28B to about $7.39B after added investors; construction from March 2027 (subject to approvals), completion targeted 2029; compute for robotics, autonomous driving, physical AI, manufacturing AI. The Saemangeum AI Valley also includes a planned robot manufacturing factory, a $254M solar project and hydrogen projects. Investment agreements signed with the Saemangeum Development and Investment Agency, Jeonbuk State, Gunsan City. No robot-factory capacity or date in the article.
+- Secondary (READ): https://theaiinsider.tech/2026/12/18/hyundai-expands-investment-in-ai-data-center-plan-to-7-39b-to-support-robotics-and-autonomous-driving/ ; also Interesting Engineering 12-18. Primary (Hyundai release) not read. Region: Korea. Confidence: Medium.
+
+### Extra I — Possible correction: Dealroom headline "DeepSeek backs robot-brain startup Grid Robotics at $70M" (2026-12-18)
+- The tracked record lige-wanwu-deepseek-hongshan-2026-12 (12-17) says "no amount was disclosed". Dealroom (403 to curl, headline only) puts "$70M" on what is probably the same company (Lige Wanwu / 理格万物, English name possibly Grid Robotics); whether $70M is the round or the valuation is unknown. Chinese sources: Ifeng https://tech.ifeng.com/c/8yvNImlRAlN (12-17), Sina "独家|理格万物首轮融资完成". Needs a read of the Ifeng/36Kr piece before any change. Confidence: Low.
+
+### Extra J — UBTech order flow (not tracked since 2026-11-29); primaries (HKEX announcements) not found
+- CLS (Caixin-style wire "财联社", read) 2026-12-18: UBTech disclosed on 2026-12-07 a sales contract of over RMB 500M for humanoids ("largest single order in the industry recently"); year-end order book close to RMB 1.4B, about 59% from data-collection centres; 2026 shipment guidance 6,000-7,000 units; Walker S3 domestic-parts rate above 93%; H1 2026 revenue RMB 1.269B (+104.2%), gross margin 35.0% to 44.7%, full-size humanoid revenue RMB 590M (+1,445%) on 921 units; with China Telecom (Tianyi), a "Xiaoyou" store-assistant robot to roll out to "tens of thousands" of telecom outlets, and an agreement aiming at 1 million home companion robot terminals within three years (aspiration, not an order). URL: https://www.cls.cn/detail/2565762
+- Smaller in-window reports: RMB 50M industrial-humanoid sales contract (leaderobot.com 12-16 https://www.leaderobot.com/news/11526 - page text not extracted); "two humanoid orders worth over RMB 200M" (Ad Hoc News 12-17, aggregator); shareholders approved bank credit applications (12-19). Confidence: Medium for the CLS figures (reputable wire quoting company disclosures); Low for the aggregator items. The 12-07 >RMB 500M contract is outside the window but absent from news.json; worth a look at the HKEX announcement.
+
+### Extra K — Statistic traced: "ex-China humanoid costs $131K vs $46K" is a Morgan Stanley estimate from December 2025, not new
+- A Sohu article dated 2026-12-19 (https://www.sohu.com/a/1115678250_123083498, read) presents it as circulating: Optimus-class bill of materials about $46K with Chinese parts vs $131K without; 28-40 actuators per humanoid; actuator about $22K vs $58K; joint actuators about 60% of cost. It attributes the detail to Morgan Stanley, with The Economist (Dec 3) and Crypto Briefing commentary.
+- Trace: the same Morgan Stanley figures were reported by the South China Morning Post on 2025-12-21 ("Building a humanoid robot without China? Then you better bring a bigger wallet") and again 2026-02-03 (Interesting Engineering; Chosun Ilbo). I did not open the SCMP article (403) or locate the Morgan Stanley note. Period: December 2025 estimate; scope: an Optimus-class humanoid. Do not cite as a December 2026 finding. Confidence: Medium on provenance.
+
+### Extra L — Circulating items not traced (do not use without a source)
+- "29 robot companies went bankrupt in 2026" (sdenews.cn 2026-12-16 headline only). "Goldman: global humanoid shipments to double in 2027; industrial use leads" (BlockBeats 12-16 / MSN 12-17, headline only; Goldman's Unitree Sell initiation is tracked 11-27). Xiaomi dexterous-hand lead Lu Zeyu reportedly returning to Tesla (iheima 12-17, personnel rumor). "Top 10 embodied-brain firms took RMB 66.8B in 2026" (Sohu 12-18 headline only).
+- Foundation: Business Insider 2026-12-17 "This thing is not going to Mars: inside the turmoil at humanoid robotics startup Foundation" and Forbes 2026-12-14 "Eric Trump-backed robot startup scrambles to court $150M lifeline as employees depart" - new reporting on a company with 22 tracked records; Base Group $150M tracked 11-19. Headlines only (paywalled/403).
