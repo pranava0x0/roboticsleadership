@@ -448,7 +448,7 @@ test('supply-chain share rows stay compact on phones and no page asks a phone re
   assert(/\.share-bar \{ height: 10px; \}/.test(phone), 'phone share bar lost its 10px height');
   assert(/\.share-row \{[^}]*margin-bottom: 8px;/.test(phone), 'phone share rows lost their 8px spacing');
   const pages = readdirSync(resolve(ROOT, 'docs')).filter((f) => f.endsWith('.html'));
-  const hovers = pages.filter((f) => /\bhover (a|over|for|to)\b/i.test(read(f).replace(/<style[\s\S]*?<\/style>/g, '')));
+  const hovers = pages.filter((f) => /\bhover (a|on|over|for|to|the)\b/i.test(read(f).replace(/<(style|script)[\s\S]*?<\/\1>/g, '')));
   assert(!hovers.length, `copy tells readers to hover, which a phone cannot: ${hovers.join(', ')}`);
 });
 
