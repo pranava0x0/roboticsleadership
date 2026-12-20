@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-20",
+  "note": "Local scraper run (news --days=4, policy --days=10): 3 news candidates, 0 policy. Auto PR #369 carried 1 id (hn-50965387), also in this run's list. All three are dropped with their reasons.",
+  "kept": [],
+  "rewritten": [],
+  "dropped": [
+    {
+      "id": "hn-50965387",
+      "source_url": "https://github.com/samarkandiy/eyro.ai",
+      "reason": "Show HN for a personal index of robotics datasets; no news event, no company or policy on the site."
+    },
+    {
+      "id": "hn-50967419",
+      "source_url": "https://randsinrepose.com/archives/managing-robots/",
+      "reason": "Management essay on AI coding agents; not about physical robots."
+    },
+    {
+      "id": "rss-engineai-releases-awaken-hi-si-628",
+      "source_url": "https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset",
+      "reason": "A second checkpoint and a simulation teleoperation dataset (1,795 episodes) for EngineAI's Awaken-HI, already tracked as engineai-awaken-hi-bfm-models-2026-11; an incremental release, not a new event."
+    }
+  ]
+}
