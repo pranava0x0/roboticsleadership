@@ -443,5 +443,14 @@ test('header nav links are 44px tap targets on phones and touch screens (2026-12
   assert(/\.nav-list > li > a \{ display: inline-block; \}/.test(coarse) && /padding-top: 12px; padding-bottom: 12px;/.test(coarse), 'touch screens above 540px lost the 44px nav target');
 });
 
+test('supply-chain share rows stay compact on phones and no page asks a phone reader to hover (2026-12-20, 6.3 -> 6.1 phone screens)', () => {
+  const phone = (supply.match(/@media \(max-width: 640px\) \{[\s\S]*?\n    \}/) || [''])[0];
+  assert(/\.share-bar \{ height: 10px; \}/.test(phone), 'phone share bar lost its 10px height');
+  assert(/\.share-row \{[^}]*margin-bottom: 8px;/.test(phone), 'phone share rows lost their 8px spacing');
+  const pages = readdirSync(resolve(ROOT, 'docs')).filter((f) => f.endsWith('.html'));
+  const hovers = pages.filter((f) => /\bhover (a|over|for|to)\b/i.test(read(f).replace(/<style[\s\S]*?<\/style>/g, '')));
+  assert(!hovers.length, `copy tells readers to hover, which a phone cannot: ${hovers.join(', ')}`);
+});
+
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed) process.exit(1);

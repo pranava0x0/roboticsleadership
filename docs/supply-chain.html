@@ -75,7 +75,11 @@
     .seg.cn { background: var(--country-cn); }
     .seg.row { background: var(--status-neutral); opacity: 0.5; }
     .share-pct { font-size: 11px; color: var(--text-faint); margin-top: 2px; }
-    @media (max-width: 640px) { .share-row { grid-template-columns: 1fr; gap: 3px; } }
+    @media (max-width: 640px) {
+      .share-row { grid-template-columns: 1fr; gap: 2px; margin-bottom: 8px; }
+      .share-bar { height: 10px; }
+      .share-pct { line-height: 1.35; }
+    }
     .stakeholder-grid { display: grid; gap: 0 28px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); margin-top: 16px; }
     .stakeholder-group { border-top: 1px solid var(--border-strong); padding: 12px 0 16px; }
     .stakeholder-group h3 { margin: 0 0 4px; font-size: 16px; }
@@ -211,7 +215,7 @@
     <h2 class="section-title" id="sec-shares">Who makes what</h2>
     <div class="chart" id="share-chart">
       <h3>Production share by category</h3>
-      <p class="chart-sub">Estimated share of global output. Hover a row for what it measures.</p>
+      <p class="chart-sub">Estimated share of global output. Each row says what it measures.</p>
       <div id="share-rows"></div>
       <div class="chain-legend">
         <span><span class="dot" style="background:var(--country-us)"></span>United States</span>
