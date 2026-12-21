@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-21",
+  "note": "Local scraper run (news --days=4, policy --days=10): 8 news candidates, 0 policy. Two became curated records with new ids and primary sources.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-ubtech-unveils-thinker-rsi-sel-629",
+      "source_url": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
+      "as": "ubtech-thinker-rsi-walker-c1-2026-12"
+    },
+    {
+      "id": "rss-genisom-ai-s-gui-an-subsidiary-174",
+      "source_url": "https://pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots",
+      "as": "genisom-guian-joint-module-line-2026-12"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-50981133",
+      "source_url": "https://en.wikipedia.org/wiki/The_Humanoids",
+      "reason": "Wikipedia page for a 1949 novel."
+    },
+    {
+      "id": "hn-50984256",
+      "source_url": "https://tree.learntosolveit.com/",
+      "reason": "Evolution visualisation; not about robots."
+    },
+    {
+      "id": "hn-50975737",
+      "source_url": "https://tyne.one/monetize-robotics-data",
+      "reason": "Show HN landing page for a robot-data marketplace; no customers, funding or figures. Also the only id in auto PR 371."
+    },
+    {
+      "id": "hn-50984581",
+      "source_url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+      "reason": "Opinion round-up behind a paywall; only the first paragraph was readable and it reports no event."
+    },
+    {
+      "id": "rss-chery-fulwin-t9l-to-be-first-m-956",
+      "source_url": "https://pandaily.com/chery-fulwin-t9l-horizon-starry-6p-kkclaw-whole-vehicle-agent-os",
+      "reason": "Passenger-car cockpit chip; not robotics."
+    },
+    {
+      "id": "rss-taichuai-open-sources-zdtaichu-673",
+      "source_url": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+      "reason": "Smaller follow-up to ZDTaichu5.0 with self-reported benchmarks; noted in the backlog for the base-model list (it builds on Qwen3.5-4B)."
+    }
+  ]
+}

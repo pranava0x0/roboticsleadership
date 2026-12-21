@@ -443,6 +443,12 @@ test('header nav links are 44px tap targets on phones and touch screens (2026-12
   assert(/\.nav-list > li > a \{ display: inline-block; \}/.test(coarse) && /padding-top: 12px; padding-bottom: 12px;/.test(coarse), 'touch screens above 540px lost the 44px nav target');
 });
 
+test('energy card source links get a 44px hit area on touch screens without adding height (2026-12-21, were 19px)', () => {
+  const coarse = (read('energy.html').match(/@media \(pointer: coarse\) \{[\s\S]*?\n    \}/) || [''])[0];
+  assert(/\.e-card-foot a, \.e-cand-foot a \{ position: relative; \}/.test(coarse), 'card foot links no longer anchor their hit area');
+  assert(/\.e-card-foot a::after, \.e-cand-foot a::after \{[^}]*height: 44px/.test(coarse), 'card foot links lost their 44px hit area');
+});
+
 test('supply-chain share rows stay compact on phones and no page asks a phone reader to hover (2026-12-20, 6.3 -> 6.1 phone screens)', () => {
   const phone = (supply.match(/@media \(max-width: 640px\) \{[\s\S]*?\n    \}/) || [''])[0];
   assert(/\.share-bar \{ height: 10px; \}/.test(phone), 'phone share bar lost its 10px height');
