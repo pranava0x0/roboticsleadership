@@ -89,3 +89,80 @@ Method: Google News RSS (when:4d) and Bing News RSS, then the article and, where
 - Secondary: https://www.unite.ai/noetra-opens-applications-for-first-frontia-language-models/ (AI-bylined, treat as secondary); MLQ.ai, BigGo (Dec 18-20)
 - Confidence: Medium (no primary read)
 - Section: News (Japan, sovereign robot-AI program), only as a correction note; low priority
+
+## 12. Shanghai's "AI + Consumption" action plan (2026-2028) names embodied robots as a consumer product and puts exoskeletons in the trade-in subsidy scope
+- Date: published on the Shanghai government site 2026-12-17; coverage Dec 18 (one day before the window; first appearance on the site)
+- Summary: Eight Shanghai bodies (commerce, economy and informatization, development and reform commissions and others) issued the Action Plan to Accelerate "AI + Consumption" Development (2026-2028). Robot provisions: support R&D of embodied robots with multimodal perception, build a batch of robot showroom, experience, training and sales centres, open real application scenes for testing, push elder-care, companion and household robots, and put exoskeleton robots and similar rehabilitation aids into the trade-in subsidy scope. It also backs L3/L4 vehicle mass production and robotaxi, robo-truck and bus scenes. No subsidy amounts, unit targets or dates in the coverage read. First time embodied AI sits inside a Shanghai consumption-policy frame, per OFweek's headline (their claim).
+- Primary: Shanghai municipal government website notice dated Dec 17 (not opened; cited by China Securities Journal)
+- Secondary: https://www.sohu.com/a/1116401675_120988533 (China Securities Journal) ; https://news.cheaa.com/2026/1218/663320.shtml ; https://www.yicai.com/news/103495539.html
+- Confidence: High on content (quotes the plan text); amounts unknown
+- Section: Policies (China, provincial/municipal); China page, consumer robots
+
+## 13. New York City launches the Driver's SEAT Task Force on robotaxis and tightens DOT testing rules
+- Date: 2026-12-18 (Friday)
+- Summary: Mayor Zohran Mamdani created a task force chaired by the Taxi and Limousine Commission with representatives of 13 city agencies, covering five areas (congestion and climate, worker justice and economic impacts, system safety and emergency response, equity and accessibility, data transparency and accountability). It will hold public hearings in each borough, the first in the Bronx in March, simulate operational readiness, request data from interested companies and publish an impact study and policy framework. DOT also strengthened requirements for AV testing (details not read). Waymo tested eight safety-driver vehicles in Manhattan and Downtown Brooklyn from Aug 22, 2025 to Mar 31, 2026 per GovTech, and the NYT reports Waymo renewed its push the same day for state-level legalization. Driverless robotaxis carry paying riders in 15 U.S. metros per Insurance Journal's count. AV scope, not robotics-core.
+- Primary: NYC.gov press release (not opened; mirrored at https://www.miragenews.com/nyc-mayor-mamdani-tightens-robotaxi-testing-1797582/, blocked)
+- Secondary: https://www.govtech.com/transportation/nyc-robotaxi-task-force-will-weigh-their-risks-benefits ; https://www.insurancejournal.com/news/east/2026/12/21/896582.htm ; NYT "Waymo Renews Push for Legalization of Robotaxis in New York" (Dec 18, not read)
+- Confidence: High on the task force; Medium on DOT rule details
+- Section: Policies (state/city); robotaxi
+
+## 14. A Chinese badminton robot takes one game off a world champion: Shi Yuqi wins the exhibition 2-1
+- Date: 2026-12-19 (match, Saturday); reports Dec 20
+- Summary: Zhejiang Shenchen Kaidong Technology's Yulong No.1 (XA1) beat world champion Shi Yuqi 21-4 in game one; Shi then won 21-13 and 23-21. Per the maker's site, the robot is 1.85 m tall, has 2.1 m reach and uses dual vision plus millimetre-wave radar; it holds a Guinness record of 1,452 consecutive counter-hits (Dec 22, 2025). Douyin clips are reported at more than 820M views. Shi said it was set to the highest difficulty. This is an exhibition, not a competitive result, and the opening score is the only part that is not typical of the robot's reported performance. Global Times frames it as an "AlphaGo moment"; treat that as state-media framing.
+- Primary: none (Thepaper / Yangcheng Evening News per Global Times)
+- Secondary: https://www.globaltimes.cn/page/202612/1376572.shtml?id=12 ; officechai.com (blocked)
+- Confidence: Medium (score reported by two Chinese outlets via Global Times; maker's specs from its website)
+- Section: News (China, public reaction); low priority
+
+## 15. Foundation (humanoid maker): second-generation robot reportedly built twice, payroll missed, Korean-backed $150M raise being weighed
+- Date: Business Insider report 2026-12-17 (a day before the window); Chinese digest of Forbes and BI Dec 21. Site has the Dec 3 co-founder firing and Nov 22 benefits items only.
+- Summary: Per a Huxiu digest of Forbes and Business Insider: the company missed payroll twice this autumn and confirmed on Dec 14 that one pay period is still unpaid; a Korean supplier sued in August over about $1.25M; Korea's Base Group is considering leading a $150M round; two former employees told BI that the company has built a few dozen first-generation robots and only two Phantom MKII units, against an earlier plan of 10,000 in 2026 and 40,000 in 2027; the digest also says about ten humanoids are actually deployed (its attribution is unclear). Co-founder Mike LeBlanc was fired after asking for repayment of a $4.6M loan and sued on Dec 2. I did not read BI or Forbes (paywalled), so every figure is second-hand.
+- Primary: Business Insider (Dec 17) and Forbes, paywalled; CNBC https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html for the Dec 3 dispute
+- Secondary: https://www.huxiu.com/article/4915278.html ; https://gritdaily.com/foundation-founders-sue-each-other/ (Dec 9)
+- Confidence: Low-Medium (translated digest; primaries not read)
+- Section: News (companies, U.S. humanoid); not a tracked company in companies.json
+
+## 16. TrendForce: China's humanoid market about RMB 15B in 2026, at least 60% growth in 2027
+- Date: reported 2026-12-19 (Associated Press of Pakistan, from Chinese state-media copy); TrendForce original not located
+- Summary: Article attributes to TrendForce an estimate of China's humanoid market at RMB 15B in 2026 and growth of "at least 60 per cent" in 2027, and repeats MIIT's October figures: more than 400 humanoid models developed and more than 40,000 units produced by the end of June 2026, with 2026 output expected above 100,000. The TrendForce figure is not tied to a dated release, so confirm on TrendForce's site before printing it. Counterpoint's Q3 shipments (16,000) are already on the site; units and market value are different measures.
+- Primary: not located
+- Secondary: https://www.nation.com.pk/19-Dec-2026/china-s-humanoid-robot-market-set-60-percent-growth-2027
+- Confidence: Low-Medium
+- Section: China page (market statistics), only after the TrendForce primary is found
+
+## 17. FCC final rule opens the 800 MHz cellular band to drones, published in the Federal Register Dec 18, effective Jan 19, 2027
+- Date: 2026-12-18 (Federal Register publication)
+- Summary: "Unleashing American Drone Dominance; Spectrum Rules and Policies for the Operation of Unmanned Aircraft Systems" (91 FR 83777) permits UAS airborne operations in the 800 MHz Cellular band (824-849 and 869-894 MHz) and adds a primary mobile-service allocation footnote for UAS there. Effective Jan 19, 2027. Drone scope; relevant to drone-delivery scaling already on the site (Zipline, Amazon). Separately, BIS added 47 entities to the Entity List effective Dec 18 (FR publication Dec 22), mostly over AI-chip diversion; no robotics company was identified in the coverage read.
+- Primary: https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned
+- Secondary: Davis Wright Tremaine "More Spectrum for the Skies" (Dec 18, headline only)
+- Confidence: High (Federal Register record read)
+- Section: Policies (U.S. executive/regulatory), drone
+
+## 18. CES 2027 pre-announcements: Astribot to run T1 air hockey and S1 drink-making, LG Innotek to show about 40 robot and AV components
+- Date: 2026-12-19 and 2026-12-20
+- Summary: Astribot (tracked) says its cable-driven T1 will play air hockey against visitors (company claims about 0.3 s reaction time) and S1 will make drinks, both autonomous and shown in North America for the first time; the booth claims, including joint force-release on impact, are the maker's own. LG Innotek will show around 40 products (3-megapixel robot camera module, palm-sized camera for humanoid hands, head-mounted multimodal vision sensor with built-in compute, robot hand parts) at the West Hall entrance, Jan 6-9. Already on site: LG CLOiD on two legs (Jan 5), Samsung humanoid, Agility Digit 5.
+- Primary: company releases (not opened)
+- Secondary: https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/ ; https://www.koreaherald.com/article/10975107
+- Confidence: Medium-High (two outlets; pre-announcements, not results)
+- Section: News (CES 2027 preview); low priority
+
+## Status checks (no new event, state as of Dec 21)
+- Connected Vehicle Security Act (H.R. 8730): still described Dec 21 as "awaiting Trump's signature" (Car Dealership Guy News, Dec 21; EVXL Dec 18 "Trump hasn't signed"). I found no report of signing, so the backlog's "high" item is still open. Re-check congress.gov and Dec 22-23 news.
+- No Trojan Robots Act (the Moolenaar-Dingell bill already on site, Dec 15): AUVSI commended its introduction Dec 18 and DroneXL (Dec 20) compares it to the DJI covered-list route; no new bill number or text found. FCC told a court it will rule on DJI's Covered List challenge by end of February (DroneXL, Dec 19-20).
+- US-China trade truce expires Jan 10, 2027; China's commerce ministry said Dec 17 it will work with the U.S. to extend it after the Xi-Trump meeting in Miami (IBTimes). Context for the magnet and rare-earth threads, not a robotics event.
+
+## Checked, nothing new
+- Re-dated archive pages (Dec 19-21 dates, old events): Bossa Nova $29M, Savioke $14M, Cobalt $13M, Endeavor $10M Marine contract, Scott/Transbotics, MiR500, Waypoint, OMRON Adept, Burro Series B, Monarch Tractor items (Cal/OSHA denial, Wente Vineyards, India), Naio, Carbon Robotics LaserWeeder (World Ag Expo 2022), UPS/Pickle 400 robots, Exotec $1B, Symbotic/Fox and ARMS, ROS 567%, RBR Top 50 2018; ROBOTERA "$200M" (May 2026); Mitsubishi 1,000-a-month humanoid line (Aug 2026); Agility Digit 5 "new legs, batteries" (Digit 5 unveiled Sept; already on site); UBTech Thinker-RSI (Aug 28); UBTech-MetaX JV RMB 500M (Nov 12) and UBTech U1 pricing (June 30); Amazon's Rivr (acquisition is already a backlog lead, tests on site Dec 7); Boston Dynamics-GlobalFoundries (Nov 17-18).
+- Already on site: UBTech RMB 500M order; Unitree dataset V3.0 and RMB 3.5B treasury plan; Atlas parts-sequencing 98% / 9.5% interventions (BD says it targets 2x speed; Robot Report page blocked, so the 2x figure is unread); Digit 5 prototype; SuperSONIC; Amazon-Zipline; Westmag $80M; Path Robotics; X-Humanoid TianYi 3.0 (see item 10); national humanoid standards plan (nine ministries, Dec 18; secondary coverage only); China robot ID standard; LionsBot; Persim; Slip Robotics; Burro $30M Series C; Artly; Physical Intelligence $1.5B and pi-1.
+- Pre-window (Dec 15-17), not offered: Tesla Cybercab crash Dec 15 and Round Rock suspension Dec 16 (service partly back Dec 20); Hitachi Construction Machinery buying DeepX (Dec 15-16); SS Innovations $108M India surgical-robot plant MOU (Dec 17); Kodiak driverless IKEA trucking launch (Dec 14-16); Energy Fuels Germany magnet MoU (Dec 15); Premji $1.5B fund (Dec 2).
+- Small or unconfirmed, no primary reached: Aniai $15M Series A with DI Dongil (Wowtale/Dealroom, Dec 20-21); Medi Intech KRW 43.8B Series C for robotic endoscopes (Seoul Economic Daily, Dec 21); Nexxis A$10.5M inspection robotics (R&AN Dec 20); Nomagic funding (Robot Report headline, no figure read); Huaweike (华威科, name as headlined) e-skin Series B of several hundred million yuan (Dec 20, headline only); ex-AgiBot early team angel round (Dec 17-20, headline only); Fuyihang (辅易航) near-RMB 100M Series B for perception (Dec 21, headline only); GENISOM AI's Gui'an subsidiary joint modules (CHAMP), 1,500 a day (Dec 20, not read); Zidong Taichu 4B embodied model open-sourced (Dec 20, Pandaily and Chinese headlines, model card not read); XPeng spinning off its Turing chip unit (ArenaEV, unconfirmed); Samsung humanoid "rounded face and display" (Newsworks, rumor); Rheinmetall humanoid push (Meta-Defense, analysis); Neubility on four U.S. campuses; LG-SNU physical AI research centre; Dreame CES withdrawal (Dec 17, appliance maker); Hugging Face robot headlines (TechPana, old products).
+- Policy checked: Federal Register API Dec 17-21 for "robot", "robotics", "humanoid", "Section 232 proclamation": only the FCC drone rule (item 17) and two space/USML rules that mention autonomy in passing. No Section 232 robotics proclamation and no new Section 301 robotics notice found. BIS added 47 entities (effective Dec 18, FR Dec 22) over AI-chip diversion, none identified as robot makers in coverage read. NIOSH FR page lists only the earlier humanoid RFI. State-law and OSHA searches returned nothing in window. Hacker News (Algolia, points over 20, Dec 18-21): nothing robotics-specific except the SCMP "China could lose lead in humanoid race" thread.
+- Not found at all: IFR, Interact Analysis and Counterpoint statistics dated Dec 18-21 (Interact Analysis items in Robot Report are archive reposts).
+
+## Newly useful sources
+- https://www.federalregister.gov/api/v1/documents.json (public JSON API; filter by term and publication_date; got the FCC drone rule record and abstract in one call, faster than news search).
+- https://www.therobotreport.com/feed/ and https://roboticsandautomationnews.com/feed/ (RSS reachable by curl; the Robot Report site itself is Cloudflare-blocked, and its Google News rows are often re-dated archive pages, so use the feed's pubDate instead).
+- https://hn.algolia.com/api/v1/search_by_date with numericFilters (reachable; URL-encode the filter).
+- Bing News RSS result links carry the publisher URL in the `url=` query parameter, which makes Chinese-language Sohu, Tencent News and Eastmoney pages fetchable; Google News RSS links are encrypted and cannot be opened by curl.
+- Sohu and Tencent News mirrors of company posts (Kunwei, Youibot) carry the full text; HKEXnews prospectus path for Youibot: www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf.
+- MarketScreener lists filing-level notices (Hitachi-DeepX) with a dated company release link.

@@ -37,7 +37,7 @@
     "id": "youibot-hong-kong-ipo-opens-2026-12",
     "date": "2026-12-21",
     "title": "Mobile-manipulation robot maker Youibot opens a Hong Kong IPO of up to HK$563 million, with trading due December 30",
-    "summary": "The Hefei company is selling 34.7 million shares at HK$16.20, about 12.5% of the enlarged company, and expects HK$491 million net. It plans to put 40% into robot and AI research, 25% into a production and service centre and 15% into overseas marketing. Its robots work mainly in chip fabs and in energy and chemical plants. It made RMB 340 million in revenue in 2025 and lost RMB 384 million.",
+    "summary": "The Hefei company is selling 34.7 million shares at HK$16.20, about 12.5% of the enlarged company, and expects HK$491 million net. It plans to put 40% into robot and AI research, 25% into a multi-function center and 15% into overseas marketing. Its robots work mainly in chip fabs and in energy and chemical plants. It made RMB 340 million in revenue in 2025 and lost RMB 384 million.",
     "category": "Funding",
     "source": "Ryanben Capital via Sohu",
     "source_type": "News",
@@ -109,7 +109,7 @@
   {
     "id": "genisom-guian-joint-module-line-2026-12",
     "date": "2026-12-21",
-    "title": "GENISOM AI's plant in Guizhou is making about 1,500 robot joint modules a day, enough for some 25,000 robot dogs a year",
+    "title": "GENISOM AI says its plant in Guizhou can make about 1,500 robot joint modules a day, enough for some 25,000 robot dogs a year",
     "summary": "The semi-automated line makes the P65 joint and is rated at 300,000 sets a year; a four-legged robot uses 12. The company is setting up a second, fully automated line for a stronger joint at a planned 800 a day. The figures come from the company, reported by the Guiyang Evening News. Most of the output goes into robot dogs for patrol, inspection and rescue rather than humanoids.",
     "category": "Supply Chain",
     "source": "Pandaily",
@@ -141,7 +141,7 @@
     "id": "senate-passes-export-controls-modernization-act-2026-12",
     "date": "2026-12-20",
     "title": "Senate passes a chip export-control package; its new licence rule leaves out chips not made for data centers",
-    "summary": "The Senate passed S. 6088, the Export Controls Modernization Act, by unanimous consent on the day Sen. Tom Cotton introduced it, and a House vote was expected Dec 21. It requires a licence to send advanced chips to companies based in China or other countries of concern, and adds location checks on exported chips, controls on chipmaking tools and higher penalties. The licence section excludes chips \"not designed or marketed for use in a data center\", which would leave robot modules such as Nvidia's Jetson outside that section. The bill text does not mention robots.",
+    "summary": "The Senate passed S. 6088, the Export Controls Modernization Act, by unanimous consent on the day Sen. Tom Cotton introduced it, and the House was due to vote on chip export bills on Dec 21, though Newsweek said it was unclear whether it would take up this one. It requires a licence to send advanced chips to companies based in China or other countries of concern, and adds location checks on exported chips, controls on chipmaking tools and higher penalties. The licence and chip-tracking sections exclude chips \"not designed or marketed for use in a data center\", which would leave robot modules such as Nvidia's Jetson outside both. The bill text does not mention robots.",
     "category": "Policy",
     "source": "Congress.gov",
     "source_type": "Government",
@@ -215,7 +215,7 @@
     "id": "kia-ces-2027-atlas-logistics-2026-12",
     "date": "2026-12-20",
     "title": "Kia will use CES to set out a plan for Boston Dynamics' Atlas in logistics and to show a new Hyundai logistics robot",
-    "summary": "The press conference is January 5 in Las Vegas. Kia's release gives no customer, unit count or date for Atlas in logistics. Until now Hyundai Motor Group's stated plan for Atlas was factory work at its U.S. car plants from 2028. MoneyToday reports this is the first time the group has said it has plans for the humanoid in logistics.",
+    "summary": "The press conference is January 5 in Las Vegas. Kia's release gives no customer, unit count or date for Atlas in logistics. MoneyToday reports that Hyundai Motor Group had planned Atlas for its U.S. car plants from 2028, and that this is the first time it has disclosed plans for the humanoid in logistics.",
     "category": "Deployment",
     "source": "Kia via PR Newswire",
     "source_type": "Press Release",
@@ -251,7 +251,7 @@
     "id": "ubtech-thinker-rsi-walker-c1-2026-12",
     "date": "2026-12-20",
     "title": "UBTECH says a self-checking layer lifted its Walker C1 humanoid from 6% to 44% on real pick-and-place",
-    "summary": "Thinker-RSI puts a planning agent above the robot's action model: it predicts what each candidate move will do, picks one, checks the result and retries. In a separate ten-run test the Walker C1 finished a full sequence of picking, walking to a basket and lifting it seven times. All results are UBTECH's own, posted on arXiv in December without independent replication.",
+    "summary": "Thinker-RSI puts a planning agent above the robot's action model: it predicts what each candidate move will do, picks one, checks the result and retries. The 44% is 22 successes in 50 trials, against 3 for the action model with the controller alone. On a longer job, the robot picked up toys, walked to a basket and lifted it in 7 of 10 trials, and finished the whole task, sweeping included, in 2 of 10. The results are UBTECH's own.",
     "category": "Research",
     "source": "UBTECH on arXiv",
     "source_type": "Research",
@@ -325,7 +325,7 @@
     "id": "d-robotics-10m-chips-sunrise-7-2026-12",
     "date": "2026-12-18",
     "title": "D-Robotics says it has shipped more than 10 million robot chips and plans three Sunrise 7 chips for the first half of 2027",
-    "summary": "Yu Kai, chief executive of parent Horizon Robotics, gave the total at the company's developer conference and said it spans more than 100 kinds of robot. He also said the Sunrise S series is used by 70% of embodied-AI customers, without saying how that was counted. The Sunrise 7 line is planned at 16, 50 and 100 TOPS. D-Robotics is a Chinese supplier of the on-robot computers that humanoid makers often buy from Nvidia.",
+    "summary": "Yu Kai, chief executive of parent Horizon Robotics, gave the total at Horizon's developer conference and said it spans more than 100 kinds of robot. He also said the Sunrise S series is used by 70% of embodied-AI customers, without saying how that was counted. The Sunrise 7 line is planned at 16, 50 and 100 TOPS. D-Robotics makes no robots of its own; it sells chips, developer kits and base models to companies that do.",
     "category": "Supply Chain",
     "source": "Rui Finance via Tencent",
     "source_type": "News",
@@ -355,7 +355,7 @@
     "id": "kunwei-series-c-force-sensors-2026-12",
     "date": "2026-12-18",
     "title": "China's state machine-tool fund leads a Series C in Kunwei, which makes six-axis force sensors for robot wrists and ankles",
-    "summary": "AVIC Honghua and phone maker Honor joined the round, and Shenzhen Capital Group and Financial Street Capital added to earlier stakes. Kunwei did not disclose the amount. It names UBTECH, Galbot, AgiBot and Xiaomi as customers. A Frost & Sullivan report it cites gives it 58% of six-axis force sensors installed in robots in China in the first half of 2026; the company has not said who commissioned the report.",
+    "summary": "AVIC Honghua and phone maker Honor joined the round, and Shenzhen Capital Group and Financial Street Capital added to earlier stakes. Kunwei did not disclose the amount. It names UBTECH, Galbot, AgiBot and Xiaomi as customers. It cites a Frost & Sullivan report that puts it at 58% of China's robot six-axis force-sensor market in the first half of 2026, a composite score based on installed sensors and customer coverage.",
     "category": "Funding",
     "source": "Kunwei Technology via Sohu",
     "source_type": "Company",
@@ -382,6 +382,41 @@
     ]
   },
   {
+    "id": "shanghai-ai-consumption-plan-robots-2026-12",
+    "date": "2026-12-17",
+    "title": "Shanghai's consumer AI plan puts exoskeletons in line for trade-in subsidies and care robots in its rental catalogue",
+    "summary": "Eight city departments issued the plan, which runs to 2028. It would build showrooms and training and sales centers for robots, open real sites for robot testing, bring exoskeletons into the trade-in subsidy, and list nursing and companion robots in the city's community rental catalogue for assistive devices. It sets no budget, unit target or subsidy rate for robots.",
+    "category": "Policy",
+    "source": "Yicai",
+    "source_type": "News",
+    "source_url": "https://www.yicai.com/news/103495539.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "china",
+      "shanghai",
+      "subsidy",
+      "exoskeleton",
+      "elder-care"
+    ],
+    "sources": [
+      {
+        "url": "https://www.yicai.com/news/103495539.html",
+        "label": "Yicai, plan text (Chinese)"
+      },
+      {
+        "url": "https://www.sohu.com/a/1116401675_120988533",
+        "label": "China Securities Journal, Dec 18 (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "wuji-hand-hong-kong-ipo-filing-2026-12",
     "date": "2026-12-17",
     "title": "Wuji Technology, whose robot hands appear on Unitree and Nvidia-backed humanoids, has reportedly filed for a Hong Kong IPO",
@@ -390,10 +425,7 @@
     "source": "Tencent News, citing Bloomberg",
     "source_type": "News",
     "source_url": "https://news.qq.com/rain/a/20261217A0B0ZS00",
-    "companies": [
-      "unitree",
-      "agile-robots"
-    ],
+    "companies": [],
     "policies": [],
     "themes": [
       "china-scale"
