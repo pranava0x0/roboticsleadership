@@ -1,5 +1,52 @@
 [
   {
+    "id": "s6088-export-controls-modernization-act",
+    "title": "Export Controls Modernization Act of 2026",
+    "type": "Bill",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2026-12-20",
+    "status": "Passed Senate",
+    "bill_number": "S. 6088",
+    "sponsor": "Sen. Tom Cotton (R-AR)",
+    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced. The House was due to vote on chip export bills on Dec 21, and it was unclear whether it would take up this one.",
+    "robotics_scope": "The bill text does not mention robots. The licence rule (Sec. 2) and the chip-security rule (Sec. 4) both exclude chips \"not designed or marketed for use in a data center\", which would leave on-robot modules such as Nvidia's Jetson outside them. It does reach the data-center chips Chinese companies use to train robot models.",
+    "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [
+      "doc"
+    ],
+    "startup_eligible": false,
+    "application_url": null,
+    "tags": [
+      "federal",
+      "national-security",
+      "export-controls",
+      "semiconductors",
+      "china"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
+        "label": "S. 6088 text, Congress.gov"
+      },
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+        "label": "Congress.gov actions"
+      },
+      {
+        "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+        "label": "Newsweek, Dec 20"
+      }
+    ],
+    "last_updated": "2026-12-21"
+  },
+  {
     "id": "bis-232-batteries-comments-2026-12",
     "title": "Section 232 investigation of battery imports: Commerce asks for comments by January 6",
     "type": "Regulation",
@@ -3176,7 +3223,7 @@
     "status": "Committee",
     "bill_number": "S. 4784 §917; S. Rept. 119-127",
     "sponsor": "Senate Armed Services Committee (bill sponsor Sen. Roger Wicker)",
-    "summary": "The Senate Armed Services Committee's FY2027 NDAA would let the President, through the Secretary of Defense, set up a unified combatant command for robotic and autonomous systems (RASCOM), with contracting authority capped at $20 million per contract. A Sept 30 Defense Secretary memo instead tasks Project Agincourt with a path to a 4-star Autonomous Warfare Command by Oct 1, 2027, and the House-passed H.R. 8800 has no comparable section. A CRS Insight of Nov 18 lays out the three approaches Congress has to reconcile. S. 4784 was reported by committee and has not passed the Senate. On Dec 16 the House rejected the negotiated FY2027 NDAA (H.R. 11244) 205-216 under suspension; reports of the vote do not say whether this section is in the compromise text.",
+    "summary": "The Senate Armed Services Committee's FY2027 NDAA would let the President, through the Secretary of Defense, set up a unified combatant command for robotic and autonomous systems (RASCOM), with contracting authority capped at $20 million per contract. A Sept 30 Defense Secretary memo instead tasks Project Agincourt with a path to a 4-star Autonomous Warfare Command by Oct 1, 2027, and the House-passed H.R. 8800 has no comparable section. A CRS Insight of Nov 18 lays out the three approaches Congress has to reconcile. S. 4784 was reported by committee and has not passed the Senate. On Dec 16 the House rejected the negotiated FY2027 NDAA (H.R. 11244) 205-216 under suspension; reports of the vote do not say whether this section is in the compromise text. On Dec 20 a Senate vote to take up the FY2027 NDAA got 56 of the 60 votes it needed, leaving the bill to the new Congress.",
     "robotics_scope": "Military command structure and acquisition authority for robotic and autonomous systems; excludes space, autonomous cyber, nuclear command and control, and missile-defense sensing.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
     "estimated_budget_usd": null,
@@ -3208,9 +3255,13 @@
       {
         "url": "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/",
         "label": "MeriTalk, Dec 16"
+      },
+      {
+        "url": "https://rollcall.com/2026/12/20/senate-closes-books-on-2026-defense-authorization-left-on-cutting-room-floor",
+        "label": "Roll Call, Dec 20"
       }
     ],
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-21"
   },
   {
     "id": "fedreg-2026-23799",

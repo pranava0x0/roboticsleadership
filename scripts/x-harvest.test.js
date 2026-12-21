@@ -64,6 +64,20 @@ test('export never carries = & ? or non-ASCII, and media shrinks to an id', () =
   eq(xh.mediaId('https://pbs.twimg.com/media/GxYz_12-ab?format=jpg&name=small'), 'GxYz_12-ab', 'mediaId');
 });
 
+test('a post with no <time> and no tweetText test id is still read, dated from its status id (X markup, Dec 2026)', () => {
+  const link = (href) => ({ getAttribute: () => href });
+  const article = {
+    innerText: 'clankr @clankrmedia 14h Humanoid robot demo',
+    querySelector: () => null,
+    querySelectorAll: (sel) => (sel.includes('/status/') ? [link('/u/status/2134548561392177313/analytics'), link('/desmond_zee/status/2134548561392177313?s=20')] : []),
+  };
+  const item = xh.readArticle(article);
+  eq(item.url, '/desmond_zee/status/2134548561392177313', 'permalink, not the analytics link');
+  eq(item.t.slice(0, 10), '2026-12-20', 'date from the status id');
+  eq(item.text, article.innerText, 'card text fallback');
+  eq(xh.readArticle({ querySelectorAll: () => [], querySelector: () => null }), null, 'no permalink');
+});
+
 test('dump pages kept posts newest first under the budget, and plan lists what needs eyes', () => {
   const x = load();
   const mk = (n, extra) => Object.assign({ url: `/u/status/${n}`, t: `2026-11-1${n}T10:00`, text: `robot post ${n} `.repeat(20), quote: '', card: '', images: [], video: false, eng: { likes: n, reposts: 0, views: 0 } }, extra);

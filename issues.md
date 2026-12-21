@@ -4,6 +4,13 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-12-21 — X harvest, energy.html — the list harvest returned zero posts, and card links were 19px tap targets — Fixed
+- **Area:** `scripts/x-harvest.browser.js`, `docs/energy.html`.
+- **Description:** X removed `<time>` and `[data-testid="tweetText"]` from the list search, and the harvester required the first to find a post's link, so it collected nothing. Separately, 99 source and "Tracked" links on the energy page were 19px tall on touch screens, against the 44px rule in DESIGN.md.
+- **Root cause:** code bugs. The harvester depended on markup X does not promise to keep; the card foot links never got a touch rule.
+- **Fix:** a post is keyed on its `/status/<id>` permalink, dated from the id, with the card's text as fallback. Card links take a transparent 44px hit area under `(pointer: coarse)`, with no change in page height.
+- **Regression tests:** `x-harvest.test.js` (an article with no `<time>` and no test id); `layout-guards.test.js` (the hit-area rule).
+
 ### 2026-12-14 — index.html, companies.html — a payload cached in its old shape broke or misreported a block — Fixed
 - **Area:** `docs/index.html`, `docs/assets/app.js` (`companyKPIs`), `docs/companies.html`.
 - **Description:** The step 2 rebuild changed two derived files in place: `front-summary.json` gained `headlines`, `total` and `production_trend`, and `companies-list.json` gained `funding_by_year`. A browser holding either file from before the deploy would have thrown on `summary.production_trend.length` on the front page, and printed "Tracked funding · 2026 $0" on companies.html. Found in review of the step 2 PR, before merge.
