@@ -70,19 +70,31 @@
     return m ? m[1] : '';
   }
 
+  // X dropped <time> and the tweetText test id from the list search in Dec 2026.
+  // A status id carries its own timestamp, so the permalink alone is enough.
+  function statusTime(url) {
+    const m = String(url || '').match(/\/status\/(\d+)/);
+    return m ? new Date(Number(BigInt(m[1]) >> 22n) + 1288834974657).toISOString().slice(0, 16) : '';
+  }
+
+  function permalink(a) {
+    const hrefs = [...a.querySelectorAll('a[href*="/status/"]')].map((l) => l.getAttribute('href').split('?')[0]);
+    return hrefs.find((h) => /^\/\w+\/status\/\d+$/.test(h)) || '';
+  }
+
   function readArticle(a) {
-    const time = a.querySelector('time[datetime]');
-    const link = time && time.closest('a[href*="/status/"]');
-    if (!link) return null;
+    const url = permalink(a);
+    if (!url) return null;
     const texts = [...a.querySelectorAll('[data-testid="tweetText"]')].map((t) => t.innerText);
     const group = a.querySelector('[role="group"][aria-label]');
     const card = a.querySelector('[data-testid="card.wrapper"]');
     const cardLink = card && card.querySelector('a[href]');
     return {
-      url: link.getAttribute('href').split('?')[0],
-      t: time.getAttribute('datetime').slice(0, 16),
+      url,
+      t: statusTime(url),
       repost: !!a.querySelector('[data-testid="socialContext"]'),
-      text: texts[0] || '',
+      // With no test id the whole card's text stands in, quoted post included.
+      text: texts[0] || a.innerText || '',
       quote: texts.slice(1).join(' | '),
       card: card ? `${card.innerText} ${cardLink ? cardLink.getAttribute('href') : ''}` : '',
       // A video's poster frame is also an <img> in tweetPhoto, but not under /media/.
@@ -149,6 +161,6 @@
     return `view images ${view.length}: ${view.join(' ')}\nreview videos ${vids.length}: ${vids.join(' ')}\nvideos skipped (low engagement) ${skipped}`;
   }
 
-  g.__xh = { seen, collect, dump, plan, kept, parseCount, parseEngagement, mediaPlan, keep, altText, clean, mediaId, readArticle, VIDEO_BAR };
+  g.__xh = { seen, collect, dump, plan, kept, parseCount, parseEngagement, mediaPlan, keep, altText, clean, mediaId, statusTime, readArticle, VIDEO_BAR };
   return 'x-harvest ready';
 })(globalThis);

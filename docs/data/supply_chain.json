@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-21",
     "captured_at": "2026-06-12",
     "method": "Selected robot counts, reducers, lidar and Marion refinery records checked 2026-10-26 against IFR, manufacturers and company disclosures; other records retain earlier capture dates. Shares are estimates for their stated market and year."
   },
@@ -249,7 +249,7 @@
       "id": "sensors",
       "name": "Sensors (force/torque, tactile, vision, lidar)",
       "stage": "sensing-compute",
-      "summary": "U.S. suppliers include ATI in force/torque sensing, GelSight in tactile sensing, and Ouster in lidar. Yole estimated that four Chinese suppliers held 89% of automotive lidar in 2024; that market includes passenger cars and robotaxis and is not a measured share of robotics lidar.",
+      "summary": "U.S. suppliers include ATI in force/torque sensing, GelSight in tactile sensing, and Ouster in lidar. Yole estimated that four Chinese suppliers held 89% of automotive lidar in 2024; that market includes passenger cars and robotaxis and is not a measured share of robotics lidar. In force sensing, a Frost & Sullivan report cited by Chinese maker Kunwei gives it 58% of six-axis sensors installed in robots in China in the first half of 2026.",
       "us_share_pct": null,
       "china_share_pct": null,
       "row_share_pct": null,
@@ -264,7 +264,8 @@
       "sources": [
         { "url": "https://www.yolegroup.com/press-release/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/", "label": "Yole Group" },
         { "url": "https://www.cnbc.com/2025/07/11/intel-ai-robotics-realsense.html", "label": "CNBC — RealSense" },
-        { "url": "https://www.prnewswire.com/news-releases/robosense-asserts-global-dominance-in-lidar-for-robotics-with-1-458-8-yoy-shipment-surge-in-q1-2026--302783148.html", "label": "RoboSense" }
+        { "url": "https://www.prnewswire.com/news-releases/robosense-asserts-global-dominance-in-lidar-for-robotics-with-1-458-8-yoy-shipment-surge-in-q1-2026--302783148.html", "label": "RoboSense" },
+        { "url": "https://www.sohu.com/a/1117643672_121474540", "label": "Kunwei (Chinese)" }
       ]
     },
     {
@@ -484,6 +485,23 @@
       ],
       "sources": [
         { "url": "https://phoenixtailings.com/press/phoenix-tailings-secures-40-2-million-in-strategic-capital-to-accelerate-u-s-rare-earth-metals-production" }
+      ]
+    },
+    {
+      "id": "ls-cable",
+      "name": "LS Cable & System",
+      "country": "South Korea",
+      "hq": "Anyang, South Korea",
+      "categories": ["ndfeb-magnets"],
+      "role": "Cable maker building rare-earth magnet plants in Korea and Virginia, with raw material from Lynas and metal processed in Vietnam",
+      "sites": [
+        { "location": "Chesapeake, VA", "detail": "348,000 sq m site bought December 2026 for magnets (American Motion Science) and copper rod; construction due to start spring 2027", "capacity": null }
+      ],
+      "capacity_note": "No magnet tonnage given; LS said in a December 2026 filing that the U.S. magnet business is still under review.",
+      "financing": [],
+      "sources": [
+        { "url": "https://www.koreaherald.com/article/10976059" },
+        { "url": "https://www.asiae.co.kr/en/article/2026122109155479892" }
       ]
     },
     {
