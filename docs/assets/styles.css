@@ -1168,6 +1168,18 @@ a.pill:hover { color: var(--accent); text-decoration: underline; }
     overflow: hidden;
   }
 }
+/* supply-chain.html on a phone: each closed category row printed its whole
+   four-line lead, so the five rows took 565px (2026-12-23). Closed, the lead
+   shows two lines; opening the row shows all of it. */
+@media (max-width: 540px) {
+  #category-sections details:not([open]) > summary > p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+}
 /* 53 program rows averaged 122px on a phone (2026-11-28): Federal Register titles
    ran to five lines above the two-line scope. Three lines of title, one of scope. */
 @media (max-width: 540px) {
