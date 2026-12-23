@@ -72,7 +72,7 @@ const SCHEMAS = {
       themes: 'array'
     },
     custom: (rec, addError) => {
-      const validStatuses = ['Introduced', 'Committee', 'Passed House', 'Passed Senate', 'Signed', 'In effect', 'Expired', 'Active', 'In development', 'Draft'];
+      const validStatuses = ['Introduced', 'Committee', 'Passed House', 'Passed Senate', 'Passed Congress', 'Signed', 'In effect', 'Expired', 'Active', 'In development', 'Draft'];
       if (!validStatuses.includes(rec.status)) {
         addError(`status "${rec.status}" not in canonical set`);
       }

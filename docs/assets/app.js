@@ -999,7 +999,7 @@
   // holding that theme's key points and every State/City record filed under it
   // (policies.json `state_theme`), with the quoted text in place.
   const POLICY_STATUS_TONE = {
-    Introduced: 'mixed', Committee: 'mixed', 'Passed House': 'positive', 'Passed Senate': 'positive',
+    Introduced: 'mixed', Committee: 'mixed', 'Passed House': 'positive', 'Passed Senate': 'positive', 'Passed Congress': 'positive',
     Signed: 'positive', 'In effect': 'positive', Expired: 'outline', Active: 'positive',
     'In development': 'mixed', Draft: 'outline',
   };
