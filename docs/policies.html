@@ -493,7 +493,7 @@
     });
 
     // ---- KPI strip ----
-    const inProgress = policies.filter(p => p.level === 'Federal' && ['Introduced','Committee','Passed House','Passed Senate'].includes(p.status)).length;
+    const inProgress = policies.filter(p => p.level === 'Federal' && ['Introduced','Committee','Passed House','Passed Senate','Passed Congress'].includes(p.status)).length;
     const congressCount = policies.filter(p => p.level === 'Federal' && p.type === 'Bill').length;
     const executiveCount = policies.filter(p => p.level === 'Federal' && p.type !== 'Bill').length;
     const stateCount = policies.filter(p => p.level === 'State' || p.level === 'City').length;
@@ -810,6 +810,7 @@
         'Committee': 'mixed',
         'Passed House': 'positive',
         'Passed Senate': 'positive',
+        'Passed Congress': 'positive',
         'Signed': 'positive',
         'In effect': 'positive',
         'Expired': 'outline',

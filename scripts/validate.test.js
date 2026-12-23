@@ -108,6 +108,21 @@ eq(duplicateScrapedUrls([{ id: 'waymo-2026-11', source_url: U }, { id: 'kodiak-2
 eq(duplicateScrapedUrls([{ id: 'rss-a-1', source_url: U }, { id: 'rss-b-2', source_url: 'https://example.com/b' }]).length, 0,
   'different URLs pass');
 
+// A policy status lives in three lists: validate.js, the States tab's tone map in
+// app.js and the status pill map in policies.html. "Passed Congress" (2026-12-23)
+// had to be added to all three; a status missing from a map renders untoned.
+{
+  const fs = await import('node:fs');
+  const read = (f) => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
+  const statuses = [...read('./validate.js').match(/validStatuses = \[([^\]]+)\]/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  const keys = (block) => [...block.matchAll(/'([^']+)':|\b([A-Z]\w+):/g)].map((m) => m[1] || m[2]);
+  const tone = keys(read('../docs/assets/app.js').match(/POLICY_STATUS_TONE = \{([^}]+)\}/)[1]);
+  const pill = keys(read('../docs/policies.html').match(/const map = \{\s*'Introduced'([^}]+)\}/)[0]);
+  eq(statuses.includes('Passed Congress'), true, 'validate.js accepts Passed Congress');
+  eq(statuses.filter((x) => !tone.includes(x)).join(', '), '', 'every valid status has a tone in app.js');
+  eq(statuses.filter((x) => !pill.includes(x)).join(', '), '', 'every valid status has a pill tone in policies.html');
+}
+
 if (failures) {
   console.error(`\n${failures} test(s) failed.`);
   process.exit(1);

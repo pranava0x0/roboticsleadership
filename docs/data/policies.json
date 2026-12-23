@@ -6,10 +6,10 @@
     "level": "Federal",
     "state": "N/A",
     "introduced_date": "2026-12-20",
-    "status": "Passed Senate",
+    "status": "Passed Congress",
     "bill_number": "S. 6088",
     "sponsor": "Sen. Tom Cotton (R-AR)",
-    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced. The House was due to vote on chip export bills on Dec 21, and it was unclear whether it would take up this one.",
+    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\"",
     "robotics_scope": "The bill text does not mention robots. The licence rule (Sec. 2) and the chip-security rule (Sec. 4) both exclude chips \"not designed or marketed for use in a data center\", which would leave on-robot modules such as Nvidia's Jetson outside them. It does reach the data-center chips Chinese companies use to train robot models.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
     "estimated_budget_usd": null,
@@ -42,9 +42,17 @@
       {
         "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
         "label": "Newsweek, Dec 20"
+      },
+      {
+        "url": "https://clerk.house.gov/evs/2026/roll382.xml",
+        "label": "House roll call 382, Dec 21"
+      },
+      {
+        "url": "https://news.meaww.com/well-see-trump-signals-reservations-about-bipartisan-bill-to-restrict-ai-chip-exports-to-china",
+        "label": "MEAWW on the President's remarks, Dec 22"
       }
     ],
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-23"
   },
   {
     "id": "bis-232-batteries-comments-2026-12",
