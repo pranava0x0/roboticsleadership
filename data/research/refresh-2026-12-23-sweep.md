@@ -2,6 +2,8 @@
 
 ## Confirmed items
 
+Status at 2026-12-23: items 1-4, 6-9, 11, 12 and 14 already appear in docs/data/news.json; items 5, 10, 13 and 15-24 do not.
+
 ### 1. Mujin Series D extension
 - Date: 2026-12-22
 - Headline: Mujin raises $168M in a Series D extension ($70M equity, $98M debt)
@@ -177,8 +179,94 @@
 - Headline: FORT Robotics and Newbury Street II set a January 11, 2027 vote; close expected January, Nasdaq ticker FROB
 - Category: company
 - Primary: https://finance.yahoo.com/technology/ai/articles/fort-robotics-newbury-street-ii-130000943.html (GlobeNewswire release)
-- Second: https://markets.businessinsider.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-for
+- Second: https://markets.businessinsider.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination-7yrpnb
 - Facts: Form S-4 "declared effective by the SEC on December 16, 2026"; extraordinary general meeting January 11, 2027 (record date Dec 11); "expected to close in January 2027"; listing as "FROB". Follow-up to the tracked 2026-11-16 S-4 filing record.
 - Tracked company: none on the list (FORT appears in the 2026-11-16 news record)
 - Confidence: high
 
+### 19. OpenAI's GPT-Ada (invite-only) reports a step up in operating robots
+- Date: 2026-12-21
+- Headline: OpenAI launches the Voyager program with GPT-Ada and says it beat earlier OpenAI models at controlling robots across 50 tasks
+- Category: research
+- Primary: https://openai.com/index/voyager/
+- Second: https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/
+- Facts: Company claim: "GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation" on the same 50 tasks (padlock to conveyor sorting); a piano exercise went from missing 12 of 59 notes to all 59 in under 20 minutes. Access limited to Voyager partners; internal benchmarks, no independent test. Chinese coverage (Yicai 12-23, 36Kr 12-23) frames it as a threat to dedicated embodied-AI "brain" models.
+- Tracked company: none (OpenAI is not on the list)
+- Confidence: high (for what OpenAI claims)
+
+### 20. Korea's science ministry sets the 2027 physical-AI alliance agenda and drafts data guidelines
+- Date: 2026-12-21
+- Headline: Korea's Physical AI Alliance, now 490 members, releases draft physical-AI data guidelines and a 2027 plan tied to the National Growth Fund
+- Category: policy (international)
+- Primary: https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188123 (MSIT release, PDF attached: https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=55979&fileOrd=2)
+- Second: https://www.unite.ai/south-koreas-science-ministry-prioritizes-physical-ai-field-deployment/
+- Facts: Alliance grew from about 120 to 490 firms and institutions; draft "Physical AI Data Basic Guidelines" for data quality, interoperability and reuse; SME robot-adoption consulting (22 manufacturers this year) to link to smart-factory subsidies in 2027; alliance has recommended investment-ready projects to the FSC for National Growth Fund support; 2027 plan includes a "physical AI legal and institutional roadmap" (provisional name).
+- Tracked company: none
+- Confidence: high
+
+### 21. Gausium's Mira cleaning robots go into 1,300 Tesco Express stores
+- Date: 2026-12-21
+- Headline: China's Gausium and UK partner ICE are deploying Mira autonomous cleaning robots across 1,300 Tesco Express stores
+- Category: china (overseas deployment) / company
+- Primary: https://www.prnewswire.com/news-releases/gausium-mira-cleaning-robots-roll-out-across-1-300-tesco-express-stores-302972604.html
+- Second: https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/
+- Facts: Company calls it "our largest global deployment to date"; the release says it is the UK's largest deployment of robotic cleaning machines. Deployment is under way ("are deploying"); setup takes as little as 20 minutes for a 3,000 m2 store (company claim). Note one outlet says "1,300 more" stores; the release headline says rollout across 1,300.
+- Tracked company: none
+- Confidence: high
+
+### 22. Marcurius wins a $28M award to build uncrewed boats for US special operations
+- Date: 2026-12-21 (published; the award was announced at a Key West event "last week")
+- Headline: Florida's Marcurius gets $28M in APFIT production funding for uncrewed surface vessels for USSOCOM through 2027
+- Category: company (military robotics)
+- Primary: https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award/ (company press release text)
+- Second: (SOFREP 12-22)
+- Facts: "$28 million ... production funding from the Department of War" through the APFIT program; first variant completed sea acceptance trials; boats built in Florida through 2027.
+- Tracked company: none
+- Confidence: medium (release reprinted by trade press; event date is just before the window)
+
+### 23. Zhejiang University and MirrorMe report a 12.44 m/s humanoid sprint in a peer-reviewed paper
+- Date: 2026-12-23
+- Headline: MirrorMe's Bolt humanoid hit a 12.44 m/s peak and ran 100 m and 1,500 m autonomously, per a Frontiers in Neurorobotics paper
+- Category: research (china)
+- Primary: https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2026.2043228/full
+- Second: https://www.unite.ai/mirrorme-bolt-humanoid-reaches-12-44-m-s-in-track-running-study/
+- Facts: "peak running speed of 12.44 m/s and autonomous completion of 100 m and 1,500 m runs" using a two-level reinforcement-learning controller; authors at Zhejiang University and MirrorMe Robotics (Hangzhou). The 12.44 m/s figure is a short peak; highest sustained speed tested was about 11 m/s in simulation (per Unite.AI).
+- Tracked company: none
+- Confidence: high
+
+### 24. Huntsville approves Machina Labs' development agreement (update to a tracked story)
+- Date: 2026-12-21 (AL.com; the council vote was the previous week)
+- Headline: Huntsville's council approves Machina Labs' $71.8M, 115-job deal for its 200,000 sq ft robotic defense factory
+- Category: manufacturing-site
+- Primary: https://www.msn.com/en-us/news/other/3-projects-investing-188-million-bringing-278-jobs-to-huntsville/ar-AA2k3IH5 (AL.com article, syndicated; city release not found)
+- Second: tracked 2026-12-04 Machina announcement (which said "pending final city approval" and gave no cost)
+- Facts: "investing $71.8 million in a 200,000 square-foot facility at 300 Diamond Drive ... at least 115 employees at an average wage of at least $33.29 an hour"; city training incentive up to $100,000 plus a 10-year tax abatement. Note: the CEO earlier told Tectonic the company is putting $80M into the build-out; the figures differ.
+- Tracked company: Machina Labs
+- Confidence: medium
+
+## Lower priority (seen, partly checked)
+- 2026-12-22, X Square Robot launches the wheeled two-arm service robot "椰仔" (XCOCOBOT), first service robot with its WALL-B model; hotels, elder care, apartments; 6 kg two-arm load, over 4 h runtime, no price. https://finance.cnr.cn/ycbd/20261222/t20261222_527912672.shtml (china product; medium)
+- 2026-12-22, Quantum Systems signs first close of a Series D extension at an $11B valuation, amount not disclosed. https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/ (German drones; medium, company page blocked)
+- 2026-12-23, JD.com says it will inject capital into struggling robot-vacuum maker Dreame, size not disclosed (Reuters). https://wmbdradio.com/2026/12/22/chinas-jd-com-to-inject-capital-into-struggling-robot-vacuum-maker-dreame/ (appliance robot; medium)
+- 2026-12-22 (effective 12-18), BIS adds 47 entities to the Entity List over advanced-chip diversion. https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list (not robotics-specific; high)
+- 2026-12-22, AgiBot's parent takes a stake in Wenqing Zhikong, a robot liquid-cooling unit of Dongfang Electric Heating (registry change, reported). https://cj.sina.com.cn/articles/view/1649173367/624c637702701k4hv (medium)
+- 2026-12-23, DIC's venture arm invests in Swiss force-sensing robot maker Enact Intelligence, amount not disclosed. https://www.businesswire.com/news/home/20261222729226/en/ (minor)
+- 2026-12-22, Japan orders physical AI development for Fukushima decommissioning; plan due about summer 2027. https://www.unite.ai/japan-plans-physical-ai-development-for-fukushima-decommissioning/ (medium)
+
+## Rejected as old, re-dated or duplicate
+- Figure names ex-Pagaya CFO Evangelos Perros: that is Figure Technology Solutions (fintech), not Figure AI.
+- ICE robot-dog purchase (ABC, "12-21"): story dated 2026-08-28.
+- Yaskawa dual-arm MOTOMAN NEXT-NHC10DE (ad-hoc-news says 12-21): Yaskawa's release is 2026-12-01.
+- Tacta "$75M bet" (Forbes 12-22): the round was June 2025.
+- Energy Fuels $725M Pentagon loan: June 2026. Filics $15.8M: July 2025. AgXeed EUR 20M: 2026-12-07.
+- Toyota Robotics unit: announced 2026-11-05, already tracked.
+- Xilect (MetaX-UBTech chip JV) angel round: 2026-11-13, already tracked.
+- Yuefan community delivery robot round: 2026-12-02. LatentVerse angel round: 2026-12-17. AgiBot G2 at Lingyi: 2026-12-09.
+- Leju/Dongfang Precision 10,000-unit line: opened March 2026.
+- China "10 US firms on export control list, 46 barred from procurement" (Chosun 12-22): June 2026 action.
+- Tesla Model S/X line teardown video (InsideEVs 12-22): July 2026.
+- Apple HALO humanoid paper (财联社 12-21): arXiv 2026-11-04.
+- Noetra physical-AI models: announced 2026-12-18 (outside window).
+- Boston Dynamics long-horizon post: 2026-12-16. No Trojan Robots Act (DroneXL 12-20): already tracked (H.R. 11455).
+- X-Humanoid "robots build robots" (Xinhua 12-23): already covered in the 12-19 record (adds 5,000/yr pilot capacity).
+- Many The Robot Report items dated 12-20 to 12-23 in Google News are years old (MODEX 2018, 6 River Series B, etc.).
