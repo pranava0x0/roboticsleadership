@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-23",
+  "note": "Local scraper run (news --days=4, policy --days=10): 24 news candidates, 1 policy. One became a curated record (Booster); Figure and Maximo leads were checked against primaries. Also read the open auto/news-2026-12-21 branch: its 15 candidates are a subset of these plus two RSS items logged below.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-booster-robotics-opens-presale-640",
+      "source_url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+      "as": "booster-1-home-humanoid-presale-2026-12"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "fedreg-news-2026-26032",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
+      "reason": "ERISA association health plans; not robotics."
+    },
+    {
+      "id": "hn-51014797",
+      "source_url": "https://www.youtube.com/watch?v=smGFa8xLJ9k",
+      "reason": "YouTube video of the Figure Loop; written up from figure.ai as figure-the-loop-400-robot-rl-2026-12."
+    },
+    {
+      "id": "hn-50989878",
+      "source_url": "https://mariozechner.at/posts/2026-05-30-shitty-robot/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-50989948",
+      "source_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-50991228",
+      "source_url": "https://danielkov.com/writing/i-let-a-robot-approve-everyones-pull-requests/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-50993671",
+      "source_url": "https://techstatecraft.org/robot-cyber/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-50995337",
+      "source_url": "https://github.com/matank001/firstlaw",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-50998664",
+      "source_url": "https://vhartmann.com/robot-chess-bench/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51001408",
+      "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "reason": "Robot Report opinion column; site returns 403 to curl."
+    },
+    {
+      "id": "hn-51001533",
+      "source_url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51003371",
+      "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "reason": "Ars feature on Maximo; its 300,000-task figure is already tracked (maximo-300k-tasks-2026-10) and the rest is forward guidance from an interview."
+    },
+    {
+      "id": "hn-51003874",
+      "source_url": "https://aditya.bhatts.org/TheBlindSkateboarder/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51006017",
+      "source_url": "https://moai.studio/blog/posts/the-robots-got-hands.html",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51007962",
+      "source_url": "https://elenapapanikolaou.substack.com/p/what-a-factory-robot-really-costs",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51010502",
+      "source_url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51014445",
+      "source_url": "https://twitter.com/Figure_robot/status/2135405145169047564",
+      "reason": "Figure post on X; written up from figure.ai as figure-the-loop-400-robot-rl-2026-12."
+    },
+    {
+      "id": "hn-51014954",
+      "source_url": "https://twitter.com/josefchen/status/2135428964067717503",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51015503",
+      "source_url": "https://www.youtube.com/watch?v=AIaGzigoxgw",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51015578",
+      "source_url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51015862",
+      "source_url": "https://www.pi.website/join-us?ashby_jid=eb3ed968-630f-429a-9e44-5508b77d554b",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51017119",
+      "source_url": "https://idlewords.com/talks/robot_armies.htm",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "hn-51018934",
+      "source_url": "https://iyerarnav.bearblog.dev/home-robot-manipulation-lab/",
+      "reason": "Hobby, essay, job post or research demo; not a US-China robotics development."
+    },
+    {
+      "id": "rss-deeproute-ai-starts-shenzhen-d-425",
+      "source_url": "https://pandaily.com/deeproute-ai-next-generation-robotaxi-shenzhen-demonstration-operations",
+      "reason": "Robotaxi demonstration operations; off-thesis for this site."
+    },
+    {
+      "id": "fedreg-2026-26032",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
+      "reason": "ERISA association health plans; not robotics."
+    },
+    {
+      "id": "rss-the-2026-robotics-year-in-revi-358",
+      "source_url": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+      "reason": "Year-in-review roundup of stories already tracked."
+    },
+    {
+      "id": "rss-video-friday-all-terrain-quadr-568",
+      "source_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "reason": "Weekly video roundup."
+    },
+    {
+      "id": "sweep-softbank-daiwa-house",
+      "source_url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+      "reason": "Sweep lead: Japanese construction humanoid test with no maker named; off the US-China thesis."
+    },
+    {
+      "id": "sweep-mofcom-gallium-fines",
+      "source_url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html",
+      "reason": "Sweep lead: gallium export fines; power-chip input, not a robot input."
+    },
+    {
+      "id": "sweep-bionit-labs",
+      "source_url": "https://www.startupbusiness.it/le-mani-robotiche-di-bionit-labs-raccolgono-67-milioni-di-euro/228243/",
+      "reason": "Sweep lead: EUR 6.7M Italian prosthetic-hand round; small and off-thesis."
+    },
+    {
+      "id": "search-archon-robotics-seed",
+      "source_url": "https://humanoid.guide/archon-robotics-raises-seed-funding-for-humanoid-foundation-model/",
+      "reason": "Own search: Shanghai seed round known only from one LinkedIn post with no amount; revisit when a company or Chinese press release appears."
+    }
+  ]
+}

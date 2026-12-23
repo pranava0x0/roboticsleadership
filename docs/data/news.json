@@ -1,5 +1,433 @@
 [
   {
+    "id": "reuters-china-weighs-rare-earth-curbs-chip-bill-2026-12",
+    "date": "2026-12-23",
+    "title": "Reuters: Beijing is weighing wider rare-earth export curbs, possibly an outright ban, in response to the US chip bill",
+    "summary": "Two people told Reuters the options include a ban and extending controls to foreign-made chipmaking tools that contain Chinese rare earths; Reuters could not determine whether a decision had been made. The suspension of China's October 2025 rules expires January 10, and several US companies are waiting on renewals of one-year general licences for rare-earth magnets, many of which expired in November. Magnets are the input in most robot joint motors.",
+    "category": "Supply Chain",
+    "source": "Reuters",
+    "source_type": "News",
+    "source_url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Negative",
+    "confidence": "Medium",
+    "tags": [
+      "rare-earths",
+      "magnets",
+      "export-controls",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+        "label": "Reuters, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "reuters-europe-humanoid-funding-gap-2026-12",
+    "date": "2026-12-23",
+    "title": "McKinsey counts $11 billion into general-purpose robotics in China in eight months, against $7 billion in the US and $3 billion in Europe",
+    "summary": "Reuters cites the McKinsey figures for the first eight months of 2026 in a report on how European robot makers are leaning on factory partners. London's Humanoid, whose $152 million July round included Bosch and Schaeffler, starts deploying wheeled robots at two Schaeffler sites in Germany next month; the trial checks whether they can run 16 hours a day for three to six months, toward 1,000 to 2,000 robots by 2032. Bosch builds the robots under contract and Schaeffler supplies the actuators.",
+    "category": "Funding",
+    "source": "Reuters via Aaj English",
+    "source_type": "News",
+    "source_url": "https://english.aaj.tv/news/330486107/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "europe",
+      "humanoid",
+      "mckinsey"
+    ],
+    "sources": [
+      {
+        "url": "https://english.aaj.tv/news/330486107/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china",
+        "label": "Reuters via Aaj English, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "guangzhou-ai-promotion-regulation-2026-12",
+    "date": "2026-12-23",
+    "title": "Guangzhou's AI promotion regulation takes effect January 1, with embodied AI named as an investment target",
+    "summary": "The 22-article regulation covers compute, data, application scenarios and tiered oversight. At the city's press conference, officials listed embodied-AI measures of up to RMB 100 million for a demonstration zone and up to RMB 1 million per application scenario, and said embodied-AI value added rose 19.2% in the first three quarters. They also said XPeng Robotics has opened a humanoid production base in Tianhe.",
+    "category": "Policy",
+    "source": "Guangzhou Daily (Huacheng)",
+    "source_type": "News",
+    "source_url": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ec82b7a2c39422e95aaf34cfcd6e90b.html",
+    "companies": [
+      "xpeng-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "local-policy",
+      "guangzhou",
+      "embodied-ai"
+    ],
+    "sources": [
+      {
+        "url": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ec82b7a2c39422e95aaf34cfcd6e90b.html",
+        "label": "Guangzhou Daily, Dec 23 (Chinese)"
+      },
+      {
+        "url": "https://huacheng.gz-cmc.com/pages/2026/12/23/3774fddf83e84f89b0b20a7a55886adb.html",
+        "label": "Guangzhou Daily on the embodied-AI measures, Dec 23 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "booster-1-home-humanoid-presale-2026-12",
+    "date": "2026-12-23",
+    "title": "Booster Robotics takes deposits for a 95 cm home companion humanoid, its first robot sold for households",
+    "summary": "BOOSTER 1 is 15 kg, fabric-covered and has 23 degrees of freedom, a face screen and binocular cameras; it remembers individual family members and charges by sitting on a seat-shaped dock. A RMB 99 deposit counts as RMB 4,099 toward the price, which has not been announced. Booster's earlier robots were developer, education and robot-sports platforms.",
+    "category": "Competitive",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "humanoid",
+      "consumer",
+      "home-robot",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+        "label": "Pandaily, citing IT Home, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "figure-the-loop-400-robot-rl-2026-12",
+    "date": "2026-12-22",
+    "title": "Figure runs 400 humanoids around the clock at kitchen sinks to train its models on their own mistakes",
+    "summary": "Figure calls the building The Loop and says it is the largest facility of its kind for reinforcement learning in the real world. All 400 robots wash dishes and load dishwashers; every five minutes they upload successes and failures, Figure fine-tunes its largest models on the data, and new policies go back to the fleet over the air. With hundreds of robots under similar conditions, Figure says it can split the fleet and run several learning methods at once. It gave no success rates.",
+    "category": "Research",
+    "source": "Figure AI",
+    "source_type": "Company",
+    "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "companies": [
+      "figure-ai"
+    ],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "reinforcement-learning",
+      "humanoid",
+      "fleet-learning",
+      "figure-03"
+    ],
+    "sources": [
+      {
+        "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+        "label": "Figure AI, Dec 22"
+      }
+    ]
+  },
+  {
+    "id": "china-magnet-exports-us-november-2026-12",
+    "date": "2026-12-22",
+    "title": "China shipped 678 tons of rare-earth magnets to the US in November, the most since January 2025",
+    "summary": "US-bound shipments rose 20.3% from October and 16.6% from a year earlier, by customs figures compiled by Shanghai Metals Market. China's magnet exports to all countries were 6,081 tons in November and about 59,800 tons for January to November, up 16.3% on the year. The month was before the Reuters report that Beijing is weighing new curbs.",
+    "category": "Supply Chain",
+    "source": "Global Times",
+    "source_type": "News",
+    "source_url": "https://www.globaltimes.cn/page/202612/1376692.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "rare-earths",
+      "magnets",
+      "trade-data",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.globaltimes.cn/page/202612/1376692.shtml",
+        "label": "Global Times, citing customs data, Dec 22"
+      },
+      {
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-rare-earth-magnet-exports-to-us-highest-since-early-2025",
+        "label": "Bloomberg, Dec 22"
+      }
+    ]
+  },
+  {
+    "id": "mujin-series-d-extension-168m-2026-12",
+    "date": "2026-12-22",
+    "title": "Mujin adds $168 million to its Series D, $70 million of it equity from DENSO and Japanese lenders and funds",
+    "summary": "The other $98 million is debt from Japanese banks. Equity came from DENSO, Hulic, Mizuho Capital, Artemis Ventures, SK Square-backed TGC Square, Tokyo Century and Sumitomo Mitsui Trust; Mujin puts its total raised at $579 million. The Tokyo warehouse- and factory-robot software company datelined the release from its US base in Suwanee, Georgia.",
+    "category": "Funding",
+    "source": "Mujin",
+    "source_type": "Company",
+    "source_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+    "companies": [
+      "mujin"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "physical-ai"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "series-d",
+      "japan",
+      "logistics"
+    ],
+    "sources": [
+      {
+        "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+        "label": "Mujin, Dec 22"
+      }
+    ]
+  },
+  {
+    "id": "kawasaki-foxconn-taiwan-robot-jv-2026-12",
+    "date": "2026-12-22",
+    "title": "Kawasaki and Foxconn's Pan-International agree to form a Taiwan robot venture, starting with semi-humanoids for factories and hospitals",
+    "summary": "Under the memorandum, a Hon Hai venture fund and Pan-International will own 51% and Kawasaki 49%. The venture would build on Kawasaki's industrial and humanoid robots and sell, lease and maintain them, with AI-agent subscriptions; data centers and chip plants come later. No money or timetable was given.",
+    "category": "Competitive",
+    "source": "Kawasaki Heavy Industries",
+    "source_type": "Company",
+    "source_url": "https://www.khi.co.jp/pressrelease/news_261222-2.pdf",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "humanoid",
+      "taiwan",
+      "japan",
+      "joint-venture"
+    ],
+    "sources": [
+      {
+        "url": "https://www.khi.co.jp/pressrelease/news_261222-2.pdf",
+        "label": "Kawasaki Heavy Industries, Dec 22 (Japanese)"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869931",
+        "label": "Taipei Times, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "js-link-humanoid-magnet-contract-2026-12",
+    "date": "2026-12-22",
+    "title": "Korea's JS Link will supply 25 tons of rare-earth magnets for a North American humanoid maker's motors through 2027",
+    "summary": "The contract for sintered NdFeB magnets, including grade 45SH, is worth about 10 billion won ($7.5 million); the customer was not named. JS Link sources non-Chinese feedstock through a partnership with Lynas and has a 1,000-ton-a-year plant in Korea.",
+    "category": "Supply Chain",
+    "source": "BusinessKorea",
+    "source_type": "News",
+    "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284500",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "magnets",
+      "rare-earths",
+      "korea",
+      "humanoid"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284500",
+        "label": "BusinessKorea, Dec 23"
+      },
+      {
+        "url": "https://biz.chosun.com/en/en-finance/2026/12/23/IG44KAIKXFD63N6EBHESRQAJ3I/",
+        "label": "Chosun Biz, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "house-passes-export-controls-modernization-act-2026-12",
+    "date": "2026-12-21",
+    "title": "The House passes the chip export-control package 331-0, and Trump says \"we'll see\" when asked if he will sign it",
+    "summary": "The House passed S. 6088 under suspension of the rules on Dec 21, a day after the Senate, so the bill now goes to the President. Its licence rule and its chip-security rule both leave out chips not designed or marketed for data centers, which keeps on-robot modules outside them. Asked on Dec 22 whether he would sign, Trump told reporters \"We'll see.\" China's commerce ministry said the same day that it would take countermeasures if the United States went ahead.",
+    "category": "Policy",
+    "source": "Office of the Clerk, U.S. House",
+    "source_type": "Government",
+    "source_url": "https://clerk.house.gov/evs/2026/roll382.xml",
+    "companies": [],
+    "policies": [
+      "s6088-export-controls-modernization-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "export-controls",
+      "semiconductors",
+      "congress",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://clerk.house.gov/evs/2026/roll382.xml",
+        "label": "House roll call 382, Dec 21"
+      },
+      {
+        "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+        "label": "Roll Call, Dec 21"
+      },
+      {
+        "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+        "label": "MOFCOM spokesperson, Dec 22 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "jrc-physical-ai-humanoid-firms-2026-12",
+    "date": "2026-12-21",
+    "title": "An EU Joint Research Centre count puts 56% of the world's 207 humanoid-robot firms in China and 13% in the US",
+    "summary": "The Science for Policy Brief mapped more than 36,000 firms that combine advanced manufacturing with AI and robotics. Of 207 humanoid makers it found, 8% are in the EU. It credits China with 59% of global robot installations and the US with stronger venture capital, and says the EU, US and China together hold 73% of the firms it mapped.",
+    "category": "Research",
+    "source": "European Commission Joint Research Centre",
+    "source_type": "Government",
+    "source_url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "humanoid",
+      "europe",
+      "research",
+      "industry-census"
+    ],
+    "sources": [
+      {
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en",
+        "label": "EU Joint Research Centre, Dec 21"
+      }
+    ]
+  },
+  {
+    "id": "asylon-c130-automated-inspection-2026-12",
+    "date": "2026-12-21",
+    "title": "Asylon inspects an Air Force C-130 with robots alone in under three hours and reports more than $30 million in follow-on funding",
+    "summary": "The air-and-ground visual inspection ran at the Warner Robins Air Logistics Complex in Georgia. Asylon says the follow-on money will take robotic inspection to more Air Force aircraft and bases and to Navy ships; it did not name the source. Its Air Force SBIR earlier this month uses Agility's Digit humanoid for the same kind of work.",
+    "category": "Deployment",
+    "source": "Asylon",
+    "source_type": "Company",
+    "source_url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "defense",
+      "air-force",
+      "inspection",
+      "drones"
+    ],
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+        "label": "Asylon via PR Newswire, Dec 21"
+      },
+      {
+        "url": "https://thedefensepost.com/2026/12/22/asylon-robotic-us-c130-inspection/",
+        "label": "The Defense Post, Dec 22"
+      }
+    ]
+  },
+  {
+    "id": "kraken-flagler-beach-usv-factory-2026-12",
+    "date": "2026-12-21",
+    "title": "UK uncrewed-boat maker Kraken takes a former Boston Whaler plant in Florida, planning up to $50 million and 200 jobs",
+    "summary": "The 65-acre Flagler Beach site has more than 246,000 square feet of factory space. Kraken plans its first US-built K3 SCOUT in the first quarter of 2027 and says it aims for more than 1,000 boats a year. The company raised a $175 million Series B in July and names Anduril as a US manufacturing partner.",
+    "category": "Deployment",
+    "source": "Naval News",
+    "source_type": "News",
+    "source_url": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "factory",
+      "defense",
+      "autonomous-vessels",
+      "florida"
+    ],
+    "sources": [
+      {
+        "url": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
+        "label": "Naval News, Dec 21"
+      },
+      {
+        "url": "https://www.observerlocalnews.com/news/2026/dec/21/live-and-work-right-here-in-flagler-county-kraken-to-bring-hundreds-of-jobs/",
+        "label": "Palm Coast Observer, Dec 21"
+      }
+    ]
+  },
+  {
     "id": "ls-cable-chesapeake-magnet-site-2026-12",
     "date": "2026-12-21",
     "title": "LS Cable buys the Virginia site for a rare-earth magnet and copper plant, with construction due to start in spring",
