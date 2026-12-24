@@ -1941,6 +1941,15 @@ body:has(.jump-nav) :is(h2, h3, section, details)[id] { scroll-margin-top: calc(
 .summit-sheet { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
 .summit-recent { margin: 6px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.5; }
 .summit-recent li { margin-bottom: 6px; }
+/* Phones: the 19 organisation rows were 24px tap targets with 16px gaps (760px). Two columns of
+   44px rows; an opened row spans both so its news list keeps the full width. */
+@media (max-width: 540px) {
+  #org-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; }
+  #org-list > details { margin: 0; min-width: 0; }
+  #org-list > details > summary { min-height: 44px; display: flex; align-items: center; }
+  #org-list > details > summary h2 { margin: 0; overflow-wrap: anywhere; }
+  #org-list > details[open] { grid-column: 1 / -1; }
+}
 .summit-posts { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 1.5; }
 .summit-posts li { padding: 10px 0; border-bottom: 1px solid var(--border); }
 #context-body .card { gap: 10px; }
