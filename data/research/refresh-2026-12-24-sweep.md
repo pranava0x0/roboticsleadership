@@ -20,6 +20,7 @@ Items below are not in docs/data/news.json as of this run unless a note says so.
 - Second: https://www.washingtonexaminer.com/news/white-house/4843536/trump-export-control-bill-veto-constitutional-quirk/ (read via https://www.msn.com/en-us/news/other/constitutional-quirk-could-allow-trump-to-block-export-control-bill-without-veto/ar-AA2kdono)
 - Facts: Trump, as quoted: signing would "likely cause a large-scale trade war"; "Why hurt our farmers and ranchers? Everything else that I built up will end, also".
 - China's response (2026-12-24, Foreign Ministry spokesperson Guo Jiakun): "中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制" (do not push the bill into effect, or China will retaliate). https://www.chinanews.com/gn/2026/12-24/10754113.shtml
+- Also unsigned: H.R. 8730, the Connected Vehicle Security Act (tracked 2026-12-17), presented December 22, with no signature or veto as of December 24 (https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions).
 - Tracked company: none directly; updates the 2026-12-21 House-passage record (which already has the "We'll see" remark)
 - Confidence: high on status; the quote is WSJ's, via secondary reprint
 
@@ -79,10 +80,10 @@ Items below are not in docs/data/news.json as of this run unless a note says so.
 
 ### FCC orders an end to imports and sales of XAG drones and nine DJI "white-label" brands
 - Date: 2026-12-22
-- What happened: Under public notice DA 26-1374, the FCC's public safety and engineering bureaus barred further import and marketing of previously authorized drones and parts from China's XAG and of DJI-made equipment sold by nine other companies (Anzu Robotics, Cogito Tech, Fikaxo, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact Robot, WaveGo, Xtra). It takes effect 60 days after Federal Register publication (not yet published) and does not cover federal-government purchases.
+- What happened: Under public notice DA 26-1374, the FCC's public safety and engineering bureaus barred further import and marketing of previously authorized drones and parts from China's XAG and of DJI-made equipment sold by nine other companies (Anzu Robotics, Cogito Tech, Fikaxo, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact Robot, WaveGo, Xtra). It takes effect 60 days after Federal Register publication (not yet published). It does not cover imports for federal use or for commercial testing and product development, and devices already bought can still be used.
 - Primary: https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf (text version read: https://docs.fcc.gov/public/attachments/DA-26-1374A1.txt)
-- Second: https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/
-- Facts: "These prohibitions will take effect 60 days after the publication of this Public Notice in the Federal Register."; "we require all affected parties to cease the continued importation and marketing of the covered equipment identified in this Public Notice within 60 days after publication".
+- Second: https://dig.watch/updates/fcc-xag-dji-drone-import-restrictions
+- Facts: "These prohibitions will take effect 60 days after the publication of this Public Notice in the Federal Register."; "we require all affected parties to cease the continued importation and marketing of the covered equipment identified in this Public Notice within 60 days after publication"; "These prohibitions do not apply to the importation or marketing of equipment for the purpose of use by the federal government, nor for the purpose of commercial testing and product development".
 - Tracked company: none
 - Confidence: high
 
@@ -101,6 +102,15 @@ Items below are not in docs/data/news.json as of this run unless a note says so.
 - Primary: https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716.html (PDF: https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261221328331303661.pdf)
 - Second: https://news.qq.com/rain/a/20261223A0DU7100 (IT之家)
 - Facts: "支持民营企业根据国家战略需要和规划布局，立足自身实际，主动谋划发起人工智能、集成电路、具身智能、生物制造、商业航天、低空装备、新型储能、高端医疗器械、脑机接口等领域重大项目，符合条件的可按程序列为国家重大项目。"
+- Tracked company: none
+- Confidence: high
+
+### Japan puts ¥857.7B for physical-AI foundation models into the FY2027 budget draft
+- Date: 2026-12-23
+- What happened: METI Minister Akazawa and Finance Minister Katayama agreed to put ¥857.7B (about $5.4B at roughly 160 yen per dollar) into the FY2027 budget draft for the Noetra and AIST model-development project under FRONTia, aimed at physical AI in manufacturing, care, healthcare, disaster response and reactor decommissioning. ¥439B of it goes to a new economic-security special account. It is a draft budget and funds model development, not robot purchases.
+- Primary: https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000/ (Nikkei, on Akazawa's announcement)
+- Second: https://www.msn.com/ja-jp/news/other/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%AB%EF%BD%81%EF%BD%89%E3%81%AE%E5%9F%BA%E7%9B%A4%E3%83%A2%E3%83%87%E3%83%AB%E9%96%8B%E7%99%BA%E4%BA%88%E7%AE%978577%E5%84%84%E5%86%86%E3%82%92%E4%BA%86%E6%89%BF-%E8%B2%A1%E5%8B%99%E7%9B%B8/ar-AA2kaylw (Reuters Japan)
+- Facts: "赤沢亮正経済産業相は23日、国産人工知能（AI）開発会社ノエトラを支援する費用として2027年度予算案に8577億円を計上すると発表した" (Nikkei); "うち4390億円は経済安全保障に使う新しい特別会計に計上する".
 - Tracked company: none
 - Confidence: high
 
@@ -151,14 +161,6 @@ Items below are not in docs/data/news.json as of this run unless a note says so.
 - Tracked company: new
 - Confidence: high
 
-### Community delivery-robot firm Xingzhitu (行之途) raises a Pre-A
-- Date: 2026-12-24
-- What happened: Jiangsu Xingzhitu closed a Pre-A from Zhonghui Jin Capital; with debt raised over the same period the stage totals more than RMB 60M (about $8.5M). For indoor-outdoor delivery robots.
-- Primary: https://finance.eastmoney.com/a/202612243963368016.html (Jiemian)
-- Facts: "结合同期相关融资支持，公司本阶段股权+债权融资规模超6000万元"
-- Tracked company: new
-- Confidence: medium (single short press report)
-
 ### Rainbow Robotics' RB-Y1 gets conditional approval out of the FCC's foreign-robot ban
 - Date: 2026-12-23
 - What happened: After a Defense Department security review, the FCC took Rainbow Robotics' RB-Y1 mobile two-arm robot (Samsung subsidiary) off the Covered List through a conditional approval. Final FCC certification is still pending; the company expects it in two to four weeks.
@@ -176,4 +178,79 @@ Items below are not in docs/data/news.json as of this run unless a note says so.
 - Tracked company: none
 - Confidence: high
 
+### EU AI Office publishes GRAIL position paper with six priorities for physical AI
+- Date: 2026-12-22
+- What happened: The European AI Office presented findings of a position paper by members of the Horizon Europe GRAIL project (EUR 40M) from a September 2 workshop: six priorities including a European Physical AI Frontier Programme, a federated robotics infrastructure and data strategy, deployment programmes and safety certification capacity. Recommendations only; the Commission says it will explore how to take them forward.
+- Primary: https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics
+- Second: https://www.unite.ai/grail-paper-urges-europe-to-scale-frontier-robotics-beyond-pilots/
+- Facts: "The position paper resulting from the workshop identifies six priorities for action: Establishing an ambitious European Physical AI Frontier Programme."; "Participation in the workshop does not imply endorsement of the positions stated."
+- Tracked company: none
+- Confidence: high
+
+### RoboSense launches a certified 3D safety lidar for mobile robots
+- Date: 2026-12-22 (release dated 12-23)
+- What happened: RoboSense launched Safety Airy, which it calls the first 3D safety lidar, certified by TÜV Rheinland to Type 3, PL d / Category 3 and SIL 2; the company says customer deliveries are under way. It aims to replace 2D safety scanners on industrial mobile robots.
+- Primary: https://www.prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html
+- Second: https://autonews.gasgoo.com/articles/news/robosense-launches-safety-airy-3d-safety-lidar-2135711700695121921
+- Facts: "Certified by TÜV Rheinland to meet Type 3, PL d / Category 3 and SIL 2 requirements"; "270° horizontally and 90° vertically"; "with customer deliveries already underway". "World's first" is the company's claim.
+- Tracked company: none (RoboSense has tracked records)
+- Confidence: high
+
+### HyProMag USA signs non-binding magnet offtake and finishing MOUs for its Texas plant
+- Date: 2026-12-23
+- What happened: HyProMag USA signed one non-binding MOU with an unnamed US magnet fabricator (sample qualification and possible offtake of recycled NdFeB magnets) and two with unnamed coating and plating firms. The planned Northlake, Texas plant targets about 1,526 t a year, finishing from 2027 and integrated commissioning in 2028.
+- Primary: https://finance.yahoo.com/energy/articles/mkango-magnetic-materials-limited-announces-120000421.html (Mkango release on ACCESS Newswire)
+- Second: https://www.usatoday.com/press-release/story/63235/hypromag-usa-signs-mous-to-advance-u-s-rare-earth-magnet-offtake-and-finishing/
+- Facts: "The MOU is non-binding with respect to future purchase commitments."; "targeting production capacity of approximately 1,526 metric tons per year".
+- Tracked company: none (HyProMag USA has a tracked 2026-12-07 EXIM record)
+- Confidence: high
+
+### Anduril begins demolition for Arsenal-2, its Maryland shipyard
+- Date: 2026-12-22
+- What happened: Anduril has a demolition permit and is clearing buildings at Tradepoint Atlantic (Sparrows Point); new construction is expected early 2027, about 3,100 hires and an opening hoped for in 2030. Baltimore County's deal includes a 30-year, $210M personal property tax break. The yard builds submarine components; Anduril says autonomous systems may come "in the far-off future".
+- Primary: https://www.wypr.org/wypr-news/2026-12-22/anduril-starts-work-on-arsenal-2-in-baltimore-county
+- Facts: "currently demolishing some existing buildings at its site at Tradepoint Atlantic in Sparrows Point to make way for new construction that's expected to get going early next year".
+- Tracked company: Anduril Industries; updates the 2026-10-06 Arsenal-2 record
+- Confidence: high
+
+### Hengong Precision opens a humanoid assembly line with AgiBot in Handan, Hebei
+- Date: 2026-12-20 (first unit), reported 12-22
+- What happened: The first AgiBot Lingxi X2 came off Hengong Precision's assembly line in Cheng'an county, a 7,000 square meter semi-automated line that the trade press puts at 5,000 units a year in phase one. It is Hebei's first whole-humanoid line and AgiBot's first in north China.
+- Primary: https://www.msn.cn/zh-cn/news/other/%E6%B2%B3%E5%8C%97%E9%A6%96%E6%9D%A1%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B4%E6%9C%BA%E5%88%B6%E9%80%A0%E4%BA%A7%E7%BA%BF%E5%9C%A8%E6%88%90%E5%AE%89%E6%8A%95%E4%BA%A7/ar-AA2ka0Cn (People's Daily Online Hebei)
+- Second: https://www.ofweek.com/im/2026-12/ART-201900-8400-30717799.html
+- Facts: "首台具身智能人形机器人“灵犀X2”顺利下线，标志着河北省首条人形智能机器人整机生产线正式投产"; "整条生产线占地7000平方米". The 5,000-unit figure is from the OFweek headline ("一期年产能5000台").
+- Tracked company: AgiBot
+- Confidence: medium (capacity figure from trade press only)
+
+### BIS extends the battery Section 232 comment deadline to January 15, 2027
+- Date: 2026-12-23 (filed for public inspection; publishes 2026-12-29)
+- What happened: Comments on the Section 232 investigation into imported batteries and derivatives, due January 6, are now due January 15, 2027. policies.json record bis-232-batteries-comments-2026-12 still has comment_deadline 2027-01-06, and news record commerce-section-232-batteries-probe-2026-12 mentions January 6. Public inspection had nothing else on robots, drones, the Entity List or rare earths.
+- Primary: https://public-inspection.federalregister.gov/2026-26454.pdf (document 2026-26454)
+- Facts: "originally due January 6, 2027. This notification extends the deadline for written comments to January 15, 2027." The notice's closing paragraph says 2026, a typo.
+- Tracked company: none
+- Confidence: high
+
+### Also seen, too minor to write up
+- 2026-12-24, Xingzhitu (行之途, community delivery robots) Pre-A; equity plus debt above RMB 60M. https://finance.eastmoney.com/a/202612243963368016.html
+- 2026-12-23, Galbot describes AstraBrain URA, real-robot adaptation from minutes of data (company claims). https://www.sohu.com/a/1118916928_122500757
+- 2026-12-22, Faraday Future's robot unit starts an 11,770 sq ft pilot plant in San Bernardino (10,000-a-year is only a stated target). https://finance.yahoo.com/technology/ai/articles/ff-robotics-ffr-begins-operations-133000363.html
+- 2026-12-22, London's Humanoid reports 222,000 task runs on wheeled Alpha robots, mostly not broken out as AI-only. https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027
+- 2026-12-22, Ultra Robotics (tracked) signs a 10-year lease expanding from 7,700 to 30,507 sq ft at Brooklyn's Industry City (signed Nov 30). https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/
+- 2026-12-22, Shield AI runs the X-BAT prototype's engine vertically; no flight yet. Tracked company. https://theaviationist.com/2026/12/22/x-bat-runs-engine-in-vertical-position/
+- 2026-12-23, EU Machinery Regulation: about 800 harmonised standards listed ahead of January 20, 2027. https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/
+- 2026-12-24, new detail on yesterday's Dreame item: JD's injection is about RMB 2B per China Daily's unnamed sources, and Reuters counts RMB 14.2B pledged by local governments to Dreame's venture arm and says its Hong Kong IPO is on hold. https://global.chinadaily.com.cn/a/202612/24/WS6b2c6ddfe4b03ebf851a41a3.html ; https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/ (read via MSN syndication)
+
 ## Rejected as old, re-dated or duplicate
+
+- Already in today's scrape (uncurated rows in news.json): Unitree G1-D at an auto-parts plant, MotionBrain 1.0 (both Pandaily, 12-24).
+- Symbotic buys Fox Robotics (The Robot Report, shown as 12-24): announced February 2026.
+- Agility names Zion Solutions Group as Digit's first integrator (The Robot Report, shown as 12-23): the partnership was announced 2026-05-06.
+- NAPA and Brightpick, 100+ robots (The Robot Report, shown as 12-23): reported 2026-10-20.
+- Other Robot Report pages that Google News dates 12-22/23 (Serve deliveries, Starship $56M, Unbox $28M): not individually dated; treat as old until checked.
+- XPeng Robotics "worth RMB 43B" (36Kr, 12-24): the August 2026 round, already tracked.
+- Saronic's Brownsville 10,000-job shipyard (Rio Grande Guardian, 12-22): retrospective on an earlier announcement.
+- Saronic semi-submersible for the Marines (TWZ, 12-23): feature on DIU awards announced in November.
+- India's first rare-earth magnet plant (Midwest, Hyderabad; coverage 12-22/24): opened 2026-12-14, before this window.
+- DI Dongil's investment in cooking-robot maker Aniai: announced 2026-12-20.
+- Dreame "considering selling" its humanoid affiliate MagicLab (12-24): MagicLab denies it.
+- Sohu and Sina posts saying China's humanoid standards sub-committee was founded in April: undated or AI-written; MIIT's notice is dated 12-22.
