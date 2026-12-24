@@ -1,5 +1,342 @@
 [
   {
+    "id": "us-china-truce-extended-july-2027-2026-12",
+    "date": "2026-12-24",
+    "title": "US and China extend their trade truce six months, to July 10, 2027, as the chip bill waits for a signature",
+    "summary": "China's commerce ministry says both sides agreed to extend the arrangements of the Kuala Lumpur talks, confirmed at the October 2025 Busan summit, from January 10 to July 10, 2027; each side will publish its own implementing notices. The US announcement came on Dec 23 in a joint statement from Treasury Secretary Bessent and USTR Greer. Until those notices appear, which suspended measures roll over (China's October 2025 rare-earth rules, the US Affiliates Rule pause) is not spelled out.",
+    "category": "Policy",
+    "source": "China Ministry of Commerce",
+    "source_type": "Primary",
+    "source_url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_ad459360529c4a17ac03431e17383c3c.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "trade-truce",
+      "rare-earths",
+      "export-controls",
+      "china",
+      "tariffs"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_ad459360529c4a17ac03431e17383c3c.html",
+        "label": "MOFCOM release, Dec 24 (Chinese)"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "label": "CNBC on the Bessent-Greer statement, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "sudo-new-round-3-5b-valuation-2026-12",
+    "date": "2026-12-24",
+    "title": "Shanghai's Sudo says a new round values it above $3.5 billion, with CATL's fund adding to its stake",
+    "summary": "The embodied-AI company, founded in May 2025 by Fudan professor Su Hao and CEO Han Zheng, did not disclose the amount. CATL's Puquan Capital followed on; Sudo's September round of more than RMB 1 billion (about $150 million) was led by Shanghai SDIC Pioneer, Guotai Haitong and Futeng Capital. The company says four of its robots run a cell-stacking step on part of a lithium battery module line. The valuation is the company's, reported by The Paper; the founding, the September round and the battery line come from Southern Metropolis Daily.",
+    "category": "Funding",
+    "source": "The Paper via Sina Finance",
+    "source_type": "News",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffwe7413108.shtml",
+    "companies": [
+      "sudo-tech"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "embodied-ai",
+      "china",
+      "valuation"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffwe7413108.shtml",
+        "label": "The Paper via Sina, Dec 24 (Chinese)"
+      },
+      {
+        "url": "https://www.sohu.com/a/1119312642_161795",
+        "label": "Southern Metropolis Daily via Sohu (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "unitree-g1-d-auto-parts-line-2026-12",
+    "date": "2026-12-24",
+    "title": "Unitree puts its G1-D two-arm humanoid on a car-interior parts line, loading and unloading several kinds of workpiece",
+    "summary": "Unitree said on Dec 23 the customer makes seats, headrests and armrests. A coding agent writes the job sequence, position checks and retry rules as reusable programs, and Unitree's embodied model handles grasping and alignment, so a changeover needs new data only for gripping the new part. No robot count or customer name was given.",
+    "category": "Deployment",
+    "source": "Pandaily",
+    "source_type": "News",
+    "source_url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Positive",
+    "confidence": "Medium",
+    "tags": [
+      "humanoid",
+      "deployment",
+      "automotive",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+        "label": "Pandaily, Dec 24"
+      }
+    ]
+  },
+  {
+    "id": "renesas-atom-humanoid-chips-mou-2026-12",
+    "date": "2026-12-24",
+    "title": "Renesas and Tokyo humanoid maker ATOM agree to study chips for humanoids and trial the robots in Renesas fabs",
+    "summary": "The memorandum covers chips for AI inference, motor control, sensing, communications and power, and trials of ATOM's humanoids moving material and inspecting equipment in Renesas semiconductor plants. It names no money, volumes or dates. ATOM, founded in November 2025, signed ¥4.5 billion of bank credit lines in November.",
+    "category": "Supply Chain",
+    "source": "Renesas",
+    "source_type": "Primary",
+    "source_url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "humanoid",
+      "semiconductors",
+      "japan",
+      "partnership"
+    ],
+    "sources": [
+      {
+        "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+        "label": "Renesas release, Dec 24 (Japanese)"
+      }
+    ]
+  },
+  {
+    "id": "trump-chip-bill-trade-war-text-2026-12",
+    "date": "2026-12-23",
+    "title": "Trump says the chip export bill would \"likely cause a large-scale trade war\"; it is still unsigned",
+    "summary": "The President's text to the Wall Street Journal came hours before the truce extension was announced. S. 6088 was presented to him on Dec 21. On Dec 24 China's foreign ministry urged the US not to put the bill into effect and said China would retaliate if it did. The Constitution gives the President ten days, Sundays excepted, to act; an unsigned bill becomes law unless Congress has adjourned and prevents its return.",
+    "category": "Policy",
+    "source": "CNBC",
+    "source_type": "News",
+    "source_url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+    "companies": [],
+    "policies": [
+      "s6088-export-controls-modernization-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Negative",
+    "confidence": "High",
+    "tags": [
+      "export-controls",
+      "semiconductors",
+      "congress",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "label": "CNBC, Dec 23"
+      },
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+        "label": "Congress.gov actions"
+      },
+      {
+        "url": "https://www.chinanews.com/gn/2026/12-24/10754113.shtml",
+        "label": "China foreign ministry briefing via Chinanews, Dec 24 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "hii-graymatter-ingalls-blasting-2026-12",
+    "date": "2026-12-23",
+    "title": "HII's Ingalls shipyard accepts GrayMatter's autonomous blasting cell, the first physical-AI system at an HII yard",
+    "summary": "The system went into an existing blasting booth at Ingalls in Pascagoula, Mississippi, and passed site acceptance testing less than seven months after the concept. It scans each steel part and blasts it without a CAD model, so workers stay outside the blast zone. It is one validated pilot under HII's HYPR programme, whose up-to-$900 million agreements with GrayMatter and Path Robotics depend on readiness and performance milestones.",
+    "category": "Deployment",
+    "source": "HII via GlobeNewswire",
+    "source_type": "Primary",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/hii-graymatter-robotics-deploy-first-200000575.html",
+    "companies": [
+      "path-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "shipbuilding",
+      "defense",
+      "deployment",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/hii-graymatter-robotics-deploy-first-200000575.html",
+        "label": "HII release, Dec 23"
+      },
+      {
+        "url": "http://hii.com/news/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding/",
+        "label": "HII newsroom"
+      }
+    ]
+  },
+  {
+    "id": "foundry-robotics-erebor-debt-2026-12",
+    "date": "2026-12-23",
+    "title": "Foundry Robotics borrows $40 million from Erebor Bank to expand its Emeryville factory and double its staff",
+    "summary": "The debt follows the $100 million Series A in October. Foundry runs a 130,000-square-foot plant in Emeryville, California, building products on its own robotic cells for defense and commercial customers, whose designs include drones, robot dogs, satellites and underwater vehicles, and plans to hire 100 people in 2027.",
+    "category": "Funding",
+    "source": "Foundry Robotics via Business Wire",
+    "source_type": "Primary",
+    "source_url": "https://finance.yahoo.com/technology/articles/foundry-robotics-secures-40-million-153000256.html",
+    "companies": [
+      "foundry-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "debt",
+      "manufacturing",
+      "defense",
+      "us"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.yahoo.com/technology/articles/foundry-robotics-secures-40-million-153000256.html",
+        "label": "Business Wire release, Dec 23"
+      },
+      {
+        "url": "https://www.abfjournal.com/foundry-robotics-secures-40mm-from-erebor-bank-for-its-autonomous-factory/",
+        "label": "ABF Journal"
+      }
+    ]
+  },
+  {
+    "id": "beijing-robot-industry-white-paper-2026-12",
+    "date": "2026-12-23",
+    "title": "Beijing's robot industry took in RMB 51.8 billion in 2025, and output rose 42% in the first three quarters of 2026",
+    "summary": "A white paper on embodied-AI robots released in Beijing on Dec 23 puts 2025 revenue at RMB 51.8 billion; the city's economy and information technology bureau reports the 42.1% output growth, nearly 1,000 supply-chain firms and more than 40 humanoid makers. The figures cover the whole robot industry, not humanoids alone; work began on 22 group standards, including terrain tests and robot batteries and chargers. RMB 51.8 billion is about $7.6 billion.",
+    "category": "Competitive",
+    "source": "Beijing Youth Daily",
+    "source_type": "News",
+    "source_url": "http://t.ynet.cn/h5/1000141445.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "china",
+      "beijing",
+      "industry-data",
+      "standards"
+    ],
+    "sources": [
+      {
+        "url": "http://t.ynet.cn/h5/1000141445.html",
+        "label": "Beijing Youth Daily, Dec 23 (Chinese)"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/12/24/12079877.shtml",
+        "label": "Xinhua via BJD, Dec 24 (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "fcc-rainbow-rby1-conditional-approval-2026-12",
+    "date": "2026-12-23",
+    "title": "Samsung-owned Rainbow Robotics' RB-Y1 two-arm robot gets a Pentagon conditional approval and comes off the FCC Covered List",
+    "summary": "Korean press report that the Defense Department granted the approval after a security review about three months after the application, and that an FCC notice of Dec 23 removed the robot from the Covered List. Final equipment certification is still pending; the company expects it in two to four weeks. Rainbow is the second Korean maker approved after T-Robotics in October, and the company says it plans to seek approval for its quadrupeds next.",
+    "category": "Policy",
+    "source": "Edaily",
+    "source_type": "News",
+    "source_url": "https://en.edaily.co.kr/news/eda202612245213/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "fcc",
+      "covered-list",
+      "korea",
+      "samsung"
+    ],
+    "sources": [
+      {
+        "url": "https://en.edaily.co.kr/news/eda202612245213/",
+        "label": "Edaily, Dec 24"
+      },
+      {
+        "url": "https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears",
+        "label": "Seoul Economic Daily, Dec 24"
+      }
+    ]
+  },
+  {
+    "id": "air-force-autonomous-warfare-integration-cell-2026-12",
+    "date": "2026-12-23",
+    "title": "The Air Force sets up an Autonomous Warfare Integration Cell to run its drone and robotics work ahead of the 2027 command",
+    "summary": "An Air Force spokesperson told DefenseScoop the cell is the central point for the service's autonomous offensive and defensive drone and robotics efforts, shaping requirements and budgets before the Pentagon's planned Autonomous Warfare Command stands up in October 2027. Maj. Gen. Alan Matney leads it and reports to the vice chief of staff; he said it was 10 days old at a Dec 15 industry day.",
+    "category": "Policy",
+    "source": "DefenseScoop",
+    "source_type": "News",
+    "source_url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "defense",
+      "air-force",
+      "autonomy",
+      "drones"
+    ],
+    "sources": [
+      {
+        "url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/",
+        "label": "DefenseScoop, Dec 23"
+      }
+    ]
+  },
+  {
     "id": "reuters-china-weighs-rare-earth-curbs-chip-bill-2026-12",
     "date": "2026-12-23",
     "title": "Reuters: Beijing is weighing wider rare-earth export curbs, possibly an outright ban, in response to the US chip bill",
@@ -122,6 +459,36 @@
       {
         "url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
         "label": "Pandaily, citing IT Home, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "china-humanoid-standards-subcommittee-2026-12",
+    "date": "2026-12-22",
+    "title": "China sets up a national standards sub-committee for humanoid robots, SAC/TC591/SC5, in Chongqing",
+    "summary": "The sub-committee sits under the national robotics standardization committee, with the Beijing Research Institute of Automation for Machinery Industry as secretariat. MIIT says its job is to speed up priority humanoid standards and take part in international standard-setting. It follows the Dec 18 plan for at least 100 key humanoid standards by 2028.",
+    "category": "Policy",
+    "source": "MIIT via Xinhua",
+    "source_type": "Primary",
+    "source_url": "https://www.xinhuanet.com/20261222/5515d1574c584d81aeb929e3a3cee69e/c.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "standards",
+      "humanoid",
+      "china",
+      "miit"
+    ],
+    "sources": [
+      {
+        "url": "https://www.xinhuanet.com/20261222/5515d1574c584d81aeb929e3a3cee69e/c.html",
+        "label": "MIIT notice via Xinhua, Dec 22 (Chinese)"
       }
     ]
   },
