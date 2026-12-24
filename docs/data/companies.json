@@ -10672,6 +10672,18 @@
         ],
         "url": "https://finance.yahoo.com/technology/ai/articles/foundry-robotics-raises-100-million-150000783.html",
         "confidence": "confirmed"
+      },
+      {
+        "date": "2026-12",
+        "round": "Debt financing",
+        "amount_usd": null,
+        "valuation_usd": null,
+        "investors": [
+          "Erebor Bank"
+        ],
+        "url": "https://finance.yahoo.com/technology/articles/foundry-robotics-secures-40-million-153000256.html",
+        "confidence": "confirmed",
+        "notes": "$40 million of debt, not equity, so it is left out of the funding totals. The company plans to hire 100 people in 2027."
       }
     ],
     "total_funding_usd": null,
@@ -10702,7 +10714,7 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/foundry-robotics-raises-100-million-150000783.html"
       }
     ],
-    "last_updated": "2026-10-30",
+    "last_updated": "2026-12-24",
     "themes": [
       "us-supply-chain"
     ],
@@ -11388,5 +11400,99 @@
       "us-supply-chain"
     ],
     "map_category": "defense"
+  },
+  {
+    "id": "sudo-tech",
+    "name": "Sudo (苏度科技)",
+    "founded": "2025",
+    "hq": {
+      "city": "Shanghai",
+      "state": "Shanghai",
+      "country": "China"
+    },
+    "website": "N/A",
+    "funding_rounds": [
+      {
+        "date": "2026-09",
+        "round": "Funding round",
+        "amount_usd": null,
+        "valuation_usd": null,
+        "investors": [
+          "Shanghai SDIC Pioneer",
+          "Guotai Haitong",
+          "Futeng Capital",
+          "Xiaomi"
+        ],
+        "url": "https://www.sohu.com/a/1119312642_161795",
+        "confidence": "reported",
+        "notes": "More than RMB 1 billion (about $150 million), as recalled by Southern Metropolis Daily in December."
+      },
+      {
+        "date": "2026-12",
+        "round": "Funding round",
+        "amount_usd": null,
+        "valuation_usd": 3500000000,
+        "investors": [
+          "CATL Puquan Capital"
+        ],
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffwe7413108.shtml",
+        "confidence": "reported",
+        "notes": "Company announcement as reported by The Paper: valuation above $3.5 billion, amount not disclosed."
+      }
+    ],
+    "total_funding_usd": null,
+    "latest_valuation_usd": 3500000000,
+    "robot_types": [
+      "manipulator"
+    ],
+    "primary_use_case": "manufacturing",
+    "flagship_product": "sudo R1",
+    "deployments": [
+      {
+        "customer": "Unnamed lithium battery maker",
+        "location": "China",
+        "robot_count": 4,
+        "start_date": null,
+        "status": "reported",
+        "use_case": "Company says four robots run a cell-stacking step on part of a battery module line (described Dec 18).",
+        "source_url": "https://www.sohu.com/a/1119312642_161795"
+      }
+    ],
+    "headcount": null,
+    "headcount_date": null,
+    "target_price_usd": null,
+    "open_source": false,
+    "us_manufactured": false,
+    "defense_contracts": false,
+    "founders": [
+      {
+        "name": "Su Hao",
+        "role": "Chairman / CTO"
+      },
+      {
+        "name": "Han Zheng",
+        "role": "CEO"
+      }
+    ],
+    "ceo": "Han Zheng",
+    "tags": [
+      "embodied-ai",
+      "sim-to-real",
+      "china"
+    ],
+    "data_confidence": "low",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffwe7413108.shtml"
+      },
+      {
+        "url": "https://www.sohu.com/a/1119312642_161795"
+      }
+    ],
+    "last_updated": "2026-12-24",
+    "themes": [
+      "china-scale"
+    ],
+    "map_category": "industrial"
   }
 ]
