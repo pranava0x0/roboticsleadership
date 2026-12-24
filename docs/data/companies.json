@@ -10676,14 +10676,14 @@
       {
         "date": "2026-12",
         "round": "Debt financing",
-        "amount_usd": 40000000,
+        "amount_usd": null,
         "valuation_usd": null,
         "investors": [
           "Erebor Bank"
         ],
         "url": "https://finance.yahoo.com/technology/articles/foundry-robotics-secures-40-million-153000256.html",
         "confidence": "confirmed",
-        "notes": "Debt, not equity. The company plans to hire 100 people in 2027."
+        "notes": "$40 million of debt, not equity, so it is left out of the funding totals. The company plans to hire 100 people in 2027."
       }
     ],
     "total_funding_usd": null,
@@ -11423,9 +11423,9 @@
           "Futeng Capital",
           "Xiaomi"
         ],
-        "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffwe7413108.shtml",
+        "url": "https://www.sohu.com/a/1119312642_161795",
         "confidence": "reported",
-        "notes": "More than RMB 1 billion (about $150 million), as recalled in the December report."
+        "notes": "More than RMB 1 billion (about $150 million), as recalled by Southern Metropolis Daily in December."
       },
       {
         "date": "2026-12",
@@ -11452,10 +11452,10 @@
         "customer": "Unnamed lithium battery maker",
         "location": "China",
         "robot_count": 4,
-        "start_date": "2026-12",
+        "start_date": null,
         "status": "reported",
-        "use_case": "Company says four robots run a cell-stacking step on part of a battery module line.",
-        "source_url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffwe7413108.shtml"
+        "use_case": "Company says four robots run a cell-stacking step on part of a battery module line (described Dec 18).",
+        "source_url": "https://www.sohu.com/a/1119312642_161795"
       }
     ],
     "headcount": null,
