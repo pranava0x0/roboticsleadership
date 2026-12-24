@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-24",
+  "note": "Local scraper run (news --days=4, policy --days=10): 9 news candidates, 0 policy. The open auto/news-2026-12-23 branch held 5 of the same 9. One became a curated record.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-unitree-deploys-g1-d-dual-arm-999",
+      "reason": "rewritten as curated record unitree-g1-d-auto-parts-line-2026-12",
+      "source_url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-51022426",
+      "reason": "opinion column, no new event",
+      "source_url": "https://www.thefp.com/p/tyler-cowen-humans-and-robots-arent"
+    },
+    {
+      "id": "hn-51023414",
+      "reason": "personal newsletter analysis, no new event",
+      "source_url": "https://elenapapanikolaou.substack.com/p/what-is-left-to-buy-softbank-abb"
+    },
+    {
+      "id": "hn-51023549",
+      "reason": "Show HN tool release, off thesis",
+      "source_url": "https://github.com/PlotJuggler/PlotJuggler"
+    },
+    {
+      "id": "hn-51023730",
+      "reason": "game, off topic",
+      "source_url": "https://marcuscouto.com/agi/"
+    },
+    {
+      "id": "hn-51033655",
+      "reason": "FT feature, paywalled, no new event",
+      "source_url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
+    },
+    {
+      "id": "hn-51034172",
+      "reason": "duplicate of the 2026-12-18 MIIT humanoid standards plan record",
+      "source_url": "https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html"
+    },
+    {
+      "id": "rss-motion-brain-releases-motionbr-442",
+      "reason": "minor model release, company figures only",
+      "source_url": "https://pandaily.com/motion-brain-motionbrain-1-0-unified-architecture-embodied-model"
+    },
+    {
+      "id": "rss-the-top-5-robotics-stories-of-262",
+      "reason": "year-end roundup, no new event",
+      "source_url": "https://spectrum.ieee.org/top-robots-stories-2026"
+    }
+  ]
+}

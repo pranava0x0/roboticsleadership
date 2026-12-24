@@ -9,7 +9,7 @@
     "status": "Passed Congress",
     "bill_number": "S. 6088",
     "sponsor": "Sen. Tom Cotton (R-AR)",
-    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\"",
+    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\" On Dec 23 he told the Wall Street Journal it would \"likely cause a large-scale trade war\"; it was presented to him on Dec 21 and was unsigned as of Dec 24.",
     "robotics_scope": "The bill text does not mention robots. The licence rule (Sec. 2) and the chip-security rule (Sec. 4) both exclude chips \"not designed or marketed for use in a data center\", which would leave on-robot modules such as Nvidia's Jetson outside them. It does reach the data-center chips Chinese companies use to train robot models.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
     "estimated_budget_usd": null,
@@ -50,9 +50,13 @@
       {
         "url": "https://news.meaww.com/well-see-trump-signals-reservations-about-bipartisan-bill-to-restrict-ai-chip-exports-to-china",
         "label": "MEAWW on the President's remarks, Dec 22"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "label": "CNBC on the President's text to the WSJ, Dec 23"
       }
     ],
-    "last_updated": "2026-12-23"
+    "last_updated": "2026-12-24"
   },
   {
     "id": "bis-232-batteries-comments-2026-12",
