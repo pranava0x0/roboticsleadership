@@ -418,3 +418,7 @@ Expected the equity aggregate to exclude debt consistently. Mujin’s mixed roun
 ### 2026-12-25 — financing provenance follow-up
 
 Recovered the five missing source URLs in exclusion logs from their matching HN IDs; editorial reasons remain unverified. Added a 200-round classification ledger and four additional original-source access checks, without guessing equity. Corrected the new equity KPI’s drill-down to open its coverage breakdown instead of sorting lifetime financing. Regression fixtures cover that link.
+
+### 2026-12-25 — financing breakdown shared URL — Fixed before merge
+
+A fresh companies.html#financing-breakdown URL left the new asynchronous disclosure closed, although clicking the card after load worked. Global hash initialization ran before list-data insertion. Reapply disclosure state after mounting the breakdown, then scroll its explicit fragment into view. The mount-glue regression fails before the fix, passes after, and checks that ordinary page arrivals do not scroll. Reproduced in headless Chrome before the fix.

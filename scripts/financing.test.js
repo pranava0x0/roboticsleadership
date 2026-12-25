@@ -26,3 +26,17 @@ assert.equal(foundry['2026'].debt,40e6); assert.equal(foundry['2026'].equity,0);
 
 assert.equal(RT.companyKPIs([],payload.funding_by_year,2026)[0].href,'companies.html#financing-breakdown');
 assert(RT.renderFinancingSummary(payload.financing_by_year).includes('id="financing-breakdown"'));
+
+// Exercise the actual mount glue: global initialization runs before the async
+// company list resolves, so a fresh fragment must be applied after insertion.
+import {runInNewContext} from 'node:vm';
+const pageSource = readFileSync(new URL('../docs/companies.html',import.meta.url),'utf8');
+const mountCode = pageSource.slice(pageSource.indexOf("    document.getElementById('financing-coverage').innerHTML"),pageSource.indexOf('    // A ranked row opens'));
+for (const hash of ['#financing-breakdown','']) {
+  const mount = {innerHTML:''}, target = {open:false,scrolled:false,scrollIntoView(){this.scrolled=true}};
+  const location = {hash};
+  const doc = {getElementById(id){return id==='financing-coverage'?mount:target}};
+  runInNewContext(mountCode,{document:doc,location,financingByYear:payload.financing_by_year,RT:{renderFinancingSummary:RT.renderFinancingSummary,applyCollapsibleState(){assert(mount.innerHTML.includes('id="financing-breakdown"'));target.open=hash==='#financing-breakdown'}}});
+  assert.equal(target.open,hash==='#financing-breakdown');
+  assert.equal(target.scrolled,hash==='#financing-breakdown');
+}
