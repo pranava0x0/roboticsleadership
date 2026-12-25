@@ -31,7 +31,7 @@
       },
       {
         "url": "https://english.kyodonews.net/articles/-/95524",
-        "label": "Kyodo News"
+        "label": "Kyodo News, on the plan and budget approvals"
       }
     ]
   },
@@ -211,7 +211,7 @@
     "id": "light-origins-lightmanip-0-2026-12",
     "date": "2026-12-24",
     "title": "Shenzhen's Light Origins releases LightManip-0, one manipulation model for several robot bodies, with a public API beta",
-    "summary": "Light Origins says LightManip-0 puts high-level reasoning and low-level control in one autoregressive stream and was pretrained on teleoperation data from single-arm, dual-arm and humanoid robots, handheld demonstrations and its own simulator. In its own tests, one checkpoint averaged 43.8% success zero-shot on six tasks across three dual-arm robots, against 19.9% for the best baseline. The figures are the company's, reported by Pandaily; the API is in public beta.",
+    "summary": "Light Origins says LightManip-0 puts high-level reasoning and low-level control in one autoregressive stream and was pretrained on teleoperation data from single-arm, dual-arm and humanoid robots, handheld demonstrations and its own simulator. In its own tests, one checkpoint averaged 43.8% success zero-shot on six tasks across three simulated dual-arm robots, against 19.9% for the best baseline. The figures are the company's, reported by Pandaily; the API is in public beta.",
     "category": "Research",
     "source": "Pandaily",
     "source_type": "Secondary",
@@ -344,7 +344,7 @@
     "id": "tesla-emag-clearance-bundeskartellamt-2026-12",
     "date": "2026-12-23",
     "title": "Germany's cartel office clears Tesla to buy parts of EMAG, saying Tesla uses its machines for humanoid robot parts",
-    "summary": "The Bundeskartellamt cleared Tesla's purchase of parts of the EMAG group: production systems and high-precision machine tools, with the related intellectual property and staff. The office says Tesla uses these machines to make components for its products, including humanoid robots, and that Tesla's competitors will still have other suppliers. No price or headcount was given. The deal was listed for review in November.",
+    "summary": "The Bundeskartellamt cleared Tesla's purchase of parts of the EMAG group: production systems and high-precision machine tools, with the related intellectual property and staff. The office says Tesla uses these machines to make components for its products, including humanoid robots, and that Tesla's competitors will still have other suppliers. No price or headcount was given.",
     "category": "Supply Chain",
     "source": "Bundeskartellamt",
     "source_type": "Primary",
@@ -777,7 +777,7 @@
     "id": "fcc-xag-dji-white-label-import-ban-2026-12",
     "date": "2026-12-22",
     "title": "FCC orders an end to imports and sales of XAG drones and DJI equipment sold under nine other brands",
-    "summary": "Public notice DA 26-1374, from the FCC's public safety and engineering bureaus, bars further import and marketing of previously authorized drones and drone parts made by China's XAG, and of DJI-made equipment rebranded by nine firms, among them Anzu Robotics, Cogito, SZ Knowact and Skyhigh Tech. The bar takes effect 60 days after the notice appears in the Federal Register, which had not happened by Dec 25. It does not cover imports for federal use or for commercial testing and product development, and drones already bought can still be flown. The proposals date from FCC notices of July 17 and August 10.",
+    "summary": "Public notice DA 26-1374, from the FCC's public safety and engineering bureaus, bars further import and marketing of previously authorized drones and drone parts made by China's XAG, and of DJI-made drones and communications and video-surveillance equipment rebranded by nine firms, among them Anzu Robotics, Cogito, SZ Knowact and Skyhigh Tech. The bar takes effect 60 days after the notice appears in the Federal Register, which had not happened by Dec 25. It does not cover imports for federal use or for commercial testing and product development, and drones already bought can still be flown. The proposals date from FCC notices of July 17 and August 10.",
     "category": "Policy",
     "source": "Federal Communications Commission",
     "source_type": "Primary",
@@ -849,8 +849,8 @@
   {
     "id": "robosense-safety-airy-3d-safety-lidar-2026-12",
     "date": "2026-12-22",
-    "title": "RoboSense launches Safety Airy, a TÜV-certified 3D safety lidar meant to replace 2D scanners on mobile robots",
-    "summary": "RoboSense says Safety Airy is certified by TÜV Rheinland to Type 3, PL d / Category 3 and SIL 2, covers 270 degrees horizontally and 90 vertically, and combines safety guarding with navigation in one sensor. The company calls it the first 3D safety lidar and says customer deliveries are under way. It marks the Shenzhen lidar maker's entry into industrial functional safety, a market long held by European scanner makers.",
+    "title": "RoboSense launches Safety Airy, a TÜV-certified 3D safety lidar for industrial mobile robots",
+    "summary": "RoboSense says Safety Airy is certified by TÜV Rheinland to Type 3, PL d / Category 3 and SIL 2, covers 270 degrees horizontally and 90 vertically, and combines safety guarding with navigation in one sensor. The company calls it the first 3D safety lidar and says customer deliveries are under way. RoboSense says the launch is its entry into the industrial functional-safety market.",
     "category": "Competitive",
     "source": "RoboSense (PR Newswire)",
     "source_type": "Primary",
