@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-25",
+  "note": "Local scraper run (news --days=4, policy --days=10): 8 news candidates, 0 policy. The open auto/news-2026-12-24 branch held 2 of the same 8 (hn-51037227, rss-humanoid-robots-take-a-step-ba-197). One became a curated record.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-light-origins-unveils-lightman-483",
+      "reason": "rewritten as curated record light-origins-lightmanip-0-2026-12",
+      "source_url": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-51037227",
+      "reason": "YouTube video essay, no new event",
+      "source_url": "https://www.youtube.com/watch?v=4C9pn5lqY30"
+    },
+    {
+      "id": "hn-51041174",
+      "reason": "hobby demo site",
+      "source_url": "https://weplayrobot.com"
+    },
+    {
+      "id": "hn-51043639",
+      "reason": "ProPublica podcast from Nov 12 retelling its August General Dynamics Mesquite investigation; old",
+      "source_url": "https://www.propublica.org/podcast/general-dynamics-mesquite-texas-artillery-factory"
+    },
+    {
+      "id": "hn-51044422",
+      "reason": "YouTube commentary on memory demand, no event",
+      "source_url": "https://www.youtube.com/watch?v=U6nmgTvAfgg"
+    },
+    {
+      "id": "hn-51044626",
+      "reason": "YouTube explainer of a research method, no event",
+      "source_url": "https://www.youtube.com/watch?v=PYSHcBntD84"
+    },
+    {
+      "id": "rss-phancy-open-sources-phai-e1-a-848",
+      "reason": "minor open-weights planner from a 4Paradigm unit; company-reported benchmarks only",
+      "source_url": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source"
+    },
+    {
+      "id": "rss-humanoid-robots-take-a-step-ba-197",
+      "reason": "feature on wheeled humanoids, no new event",
+      "source_url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+    }
+  ]
+}
