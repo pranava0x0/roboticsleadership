@@ -11,3 +11,14 @@ All 200 round entries have factual accounting buckets. Labels alone do not estab
 The ID audit finds 1420→1541 news, 123→125 companies and 100→104 policies from commit 1d4ec2f to current main, with no removed IDs. It includes subsequent local financing field corrections. In-scope dropped logs contain 122 candidates/113 distinct source_url values, not 129/125; five entries lack source_url and all have reasons. These reasons were inventoried, not independently substantiated against all sources; absent URLs and the earlier count discrepancy remain limitations.
 
 Verification: mixed/debt/grant/unspecified/noncomparable fixtures, actual Mujin/Foundry fixtures, annual conservation, payload/KPI/table consistency, full npm suite, schema validation and bake check. Mobile headless Chrome entry-point check: equity KPI $70M, 16 coverage years, no horizontal page overflow. No push, PR, merge or deploy.
+
+
+## Shipping follow-up
+
+The five missing outbound URLs were recovered via the matching HN Algolia item IDs and added to their original exclusion logs, with lookup URLs and hashes retained in exclusion-link-recovery.json. This repairs link provenance, not the editorial reasons. The original 122-candidate/113-URL inventory remains recorded separately from the repaired counts. The earlier 129/125 claim remains unreconciled.
+
+classification-ledger.json inventories every one of the 200 rounds: 169 unspecified, 26 noncomparable, three mixed (two with verified Mujin splits), one debt and one grant. Four further source checks are recorded: Figure September 2025 and Wayve May 2024 were accessible but did not establish instrument splits; Figure February 2024 and Skild January 2026 were access-unverified. Wayve’s “equity” navigation text is about diversity, not financing. These checks justify no additional equity classification. Remaining historical/source coverage is explicitly incomplete. Debt/grant/noncomparable labels retain the existing record’s facts, without claiming fresh independent verification.
+
+The equity KPI now links to the financing breakdown and opens that disclosure; it no longer links to a lifetime financing sort. Authorized shipping proceeds through a focused PR with CI and deployment verification. No unrelated news-scrape PR or ingestion-plan.md is included.
+
+The inclusive December 11–25 window contains 129 dropped candidates (121 distinct source URLs after recovery), whereas the snapshot diff excludes the unchanged December 11 baseline log and contains 122 candidates (114 URLs after recovery). This explains the seven-candidate difference; the prior 125-URL figure is not confirmed. Rewritten/retained candidates are not counted as exclusions.

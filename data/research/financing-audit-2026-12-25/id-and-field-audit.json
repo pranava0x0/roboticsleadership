@@ -550,7 +550,7 @@
   },
   "excluded_candidates": {
     "count": 122,
-    "unique_source_urls": 113,
+    "unique_source_urls": 114,
     "entries": [
       {
         "id": "fedreg-news-2026-25225",
@@ -612,25 +612,33 @@
         "id": "hn-50866831",
         "title": "Are humanoids the right morphology to solve general purpose robotics?",
         "reason": "Personal blog essay; opinion with no new event or data.",
-        "log": "data/research/refresh-2026-12-13-dropped.json"
+        "log": "data/research/refresh-2026-12-13-dropped.json",
+        "source_url": "https://www.nathantsoi.com/blog/parity-of-mechanism-vs-parity-of-outcome/",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50866831"
       },
       {
         "id": "hn-50868811",
         "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
         "reason": "A social post; the Austin RIVR field test is already tracked (2026-12-07).",
-        "log": "data/research/refresh-2026-12-13-dropped.json"
+        "log": "data/research/refresh-2026-12-13-dropped.json",
+        "source_url": "https://twitter.com/Tjernlund/status/2130014687328715242",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50868811"
       },
       {
         "id": "hn-50869788",
         "title": "Amazon testing four-legged delivery robots in Austin",
         "reason": "Duplicate of the tracked 2026-12-07 Amazon/RIVR Austin field-test record.",
-        "log": "data/research/refresh-2026-12-13-dropped.json"
+        "log": "data/research/refresh-2026-12-13-dropped.json",
+        "source_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50869788"
       },
       {
         "id": "hn-50871162",
         "title": "All you need for AI robot controller is Nvidia Jetson",
         "reason": "A small GitHub project announcement; no deployment, company or policy news.",
-        "log": "data/research/refresh-2026-12-13-dropped.json"
+        "log": "data/research/refresh-2026-12-13-dropped.json",
+        "source_url": "https://github.com/WIM-Corporation/PLEM",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50871162"
       },
       {
         "id": "hn-50866831",
@@ -638,7 +646,8 @@
         "source_url": "https://www.nathantsoi.com/blog/parity-of-mechanism-vs-parity-of-outcome/",
         "date": "2026-12-12",
         "reason": "Personal blog essay, no event; already dropped 12-13 (re-added because the drop log had no URL; scraper fixed this run).",
-        "log": "data/research/refresh-2026-12-14-dropped.json"
+        "log": "data/research/refresh-2026-12-14-dropped.json",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50866831"
       },
       {
         "id": "hn-50868811",
@@ -646,7 +655,8 @@
         "source_url": "https://twitter.com/Tjernlund/status/2130014687328715242",
         "date": "2026-12-12",
         "reason": "Social post; Amazon RIVR Austin field test already tracked (2026-12-07). Re-added despite 12-13 drop log.",
-        "log": "data/research/refresh-2026-12-14-dropped.json"
+        "log": "data/research/refresh-2026-12-14-dropped.json",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50868811"
       },
       {
         "id": "hn-50869788",
@@ -654,7 +664,8 @@
         "source_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
         "date": "2026-12-12",
         "reason": "CNBC Dec 8 Austin quadruped test already tracked as amazon RIVR record (2026-12-07). Re-added despite 12-13 drop log.",
-        "log": "data/research/refresh-2026-12-14-dropped.json"
+        "log": "data/research/refresh-2026-12-14-dropped.json",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50869788"
       },
       {
         "id": "hn-50871162",
@@ -662,7 +673,8 @@
         "source_url": "https://github.com/WIM-Corporation/PLEM",
         "date": "2026-12-12",
         "reason": "GitHub repo for a Jetson controller; no event. Re-added despite 12-13 drop log.",
-        "log": "data/research/refresh-2026-12-14-dropped.json"
+        "log": "data/research/refresh-2026-12-14-dropped.json",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50871162"
       },
       {
         "id": "hn-50879494",
@@ -822,9 +834,10 @@
       {
         "id": "hn-50916818",
         "title": "UK's first robotic stone carving factory aims to revive dwindling craft",
-        "source_url": "",
+        "source_url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
         "reason": "UK craft workshop, outside the US/China frame.",
-        "log": "data/research/refresh-2026-12-16-dropped.json"
+        "log": "data/research/refresh-2026-12-16-dropped.json",
+        "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50916818"
       },
       {
         "id": "rss-action-intelligence-launches-d-912",
@@ -1357,13 +1370,21 @@
       }
     ],
     "support_status": "Reasons retained from logs; not independently source-verified. Prior 129/125 claim cannot be treated as verified by this inventory.",
-    "missing_source_urls": [
+    "missing_source_urls": [],
+    "missing_reasons": [],
+    "original_missing_source_urls": [
       "hn-50866831",
       "hn-50868811",
       "hn-50869788",
       "hn-50871162",
       "hn-50916818"
     ],
-    "missing_reasons": []
+    "original_unique_source_urls": 113,
+    "alternate_date_window": {
+      "scope": "Inclusive Dec11\u201325, including baseline-day log unchanged by the snapshot diff",
+      "count": 129,
+      "unique_source_urls_after_recovery": 121,
+      "interpretation": "129 count uses a different date window; 125 URL claim not confirmed. Snapshot-diff inventory remains 122."
+    }
   }
 }

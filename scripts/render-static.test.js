@@ -236,7 +236,7 @@ for (const gone of ['lead-story', 'story-card', 'class="brief', 'kpi-card', 'the
   // KPI hrefs are hand-written literals, not scraped input. safeURL would reject
   // "companies.html?sort=…" and rewrite the card to a dead "#" (caught in review
   // of the WS0 KPI drill-downs).
-  ok(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year)).includes('href="companies.html?sort=funding-desc"'), 'KPI cards keep working internal hrefs');
+  ok(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year)).includes('href="companies.html#financing-breakdown"'), 'KPI cards keep working internal hrefs');
   eq(RT2.renderTopCompanies(payload.records), RT2.renderTopCompanies(cosAll), 'top companies are identical from companies-list.json');
   // Review of PR 357: a companies-list.json cached before funding_by_year existed
   // printed "Classified equity $0". Unknown sums drop the card; the others stay.

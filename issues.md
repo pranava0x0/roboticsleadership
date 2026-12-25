@@ -414,3 +414,7 @@ Expected the source shortcuts in each page’s lede to be available on mobile. T
 ### 2026-12-25 — companies financing aggregate — Fixed locally
 
 Expected the equity aggregate to exclude debt consistently. Mujin’s mixed rounds entered at full face value while Foundry’s $40M debt was numerically null; grants and noncomparable transactions also entered the same sum. Root cause: fundingByYear summed every amount_usd without a financing basis. The fix preserves reported amounts, adds typed tranches, and derives equity, debt, grants, mixed/unspecified and excluded amounts through one accounting function. Unknown tranches are not inferred to be equity. Company lifetime values are labelled reported financing; the coverage table discloses incomplete classification and currency-date limitations. Tests: financing.test.js, render-static.test.js, schema gate and full suite; mobile Chrome entry-point check. Detailed sources and ID/exclusion audit: data/research/financing-audit-2026-12-25/. Next time, never encode exclusions by nulling a known amount; keep the amount and its instrument type separately.
+
+### 2026-12-25 — financing provenance follow-up
+
+Recovered the five missing source URLs in exclusion logs from their matching HN IDs; editorial reasons remain unverified. Added a 200-round classification ledger and four additional original-source access checks, without guessing equity. Corrected the new equity KPI’s drill-down to open its coverage breakdown instead of sorting lifetime financing. Regression fixtures cover that link.
