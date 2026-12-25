@@ -400,3 +400,25 @@ Expected the source shortcuts in each page’s lede to be available on mobile. T
 - **What:** Adding Shandong as an eighth plan series adds a chip to the plan-series nav. In CI, `desktop/china_beijing_plan_targets` went from 4 to 5 interactions; every other task stayed within budget.
 - **Cause:** an intended content addition, not a code bug. A longer chip row pushes the first plan's targets one step further down.
 - **Resolution:** the desktop budget for that one task was raised from 4 to 5 by hand, to the value CI measured. Playwright isn't installed locally, so `--establish-budgets` was not run; the other budgets are unchanged. Status: Fixed (PR #346).
+
+### 2026-12-25 — preview server — sibling-directory traversal — Fixed locally
+
+- **Area:** `scripts/serve.js`; pre-existing containment defect found during current-main review.
+- **Expected:** only files under the `docs/` root are served.
+- **What happened:** an encoded parent-directory separator could reach a sibling named `docs-private-test-*`; the live HTTP regression returned its synthetic marker with status 200.
+- **Root cause:** code bug — `startsWith(ROOT)` accepts sibling paths sharing the directory-name prefix.
+- **Fix:** require the root itself or the root followed by a path separator. The startup message reports the actual bound port so regression tests can use a collision-free ephemeral port.
+- **Tests:** `scripts/serve.test.js` fails before the fix (200 instead of 403), passes after; normal HTML/assets return 200 and missing paths return 404. Included in `npm test`. Full suite, schema validation and bake check pass.
+- **Next time:** test containment with a sibling whose basename starts with the served root’s basename. This test covers lexical traversal, not a general audit of symlinks or preview-server exposure.
+
+### 2026-12-25 — companies financing aggregate — Fixed locally
+
+Expected the equity aggregate to exclude debt consistently. Mujin’s mixed rounds entered at full face value while Foundry’s $40M debt was numerically null; grants and noncomparable transactions also entered the same sum. Root cause: fundingByYear summed every amount_usd without a financing basis. The fix preserves reported amounts, adds typed tranches, and derives equity, debt, grants, mixed/unspecified and excluded amounts through one accounting function. Unknown tranches are not inferred to be equity. Company lifetime values are labelled reported financing; the coverage table discloses incomplete classification and currency-date limitations. Tests: financing.test.js, render-static.test.js, schema gate and full suite; mobile Chrome entry-point check. Detailed sources and ID/exclusion audit: data/research/financing-audit-2026-12-25/. Next time, never encode exclusions by nulling a known amount; keep the amount and its instrument type separately.
+
+### 2026-12-25 — financing provenance follow-up
+
+Recovered the five missing source URLs in exclusion logs from their matching HN IDs; editorial reasons remain unverified. Added a 200-round classification ledger and four additional original-source access checks, without guessing equity. Corrected the new equity KPI’s drill-down to open its coverage breakdown instead of sorting lifetime financing. Regression fixtures cover that link.
+
+### 2026-12-25 — financing breakdown shared URL — Fixed before merge
+
+A fresh companies.html#financing-breakdown URL left the new asynchronous disclosure closed, although clicking the card after load worked. Global hash initialization ran before list-data insertion. Reapply disclosure state after mounting the breakdown, then scroll its explicit fragment into view. The mount-glue regression fails before the fix, passes after, and checks that ordinary page arrivals do not scroll. Reproduced in headless Chrome before the fix.

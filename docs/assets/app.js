@@ -1140,18 +1140,39 @@
   // funding_by_year feeds the page's funding figure: rows carry only the latest
   // round, and a sum per year lets the browser pick its own year, so a page baked
   // on Dec 31 does not label Jan 1 with last year's total.
+  // Only source-typed equity enters the equity subtotal. Legacy labels alone
+  // cannot establish whether a round contains debt or a secondary transaction.
+  function financingByYear(companies) {
+    const years = {};
+    for (const c of companies || []) for (const r of c.funding_rounds || []) {
+      if (!r.date) continue;
+      const y = r.date.slice(0, 4);
+      const out = years[y] ||= {equity: 0, debt: 0, grant: 0, mixed: 0, unspecified: 0, noncomparable: 0, total: 0};
+      const amount = Number.isFinite(r.amount_usd) && r.amount_usd > 0 ? r.amount_usd : 0;
+      const type = r.financing_type || 'unspecified';
+      if (type === 'mixed') {
+        const equity = r.equity_usd || 0, debt = r.debt_usd || 0;
+        out.equity += equity; out.debt += debt;
+        out.mixed += Math.max(0, amount - equity - debt);
+      } else out[type] = (out[type] || 0) + amount;
+      if (type !== 'noncomparable') out.total += amount;
+    }
+    return years;
+  }
   function fundingByYear(companies) {
-    const out = {};
-    (companies || []).forEach((c) => (c.funding_rounds || []).forEach((r) => {
-      if (r.date && r.amount_usd) out[r.date.slice(0, 4)] = (out[r.date.slice(0, 4)] || 0) + r.amount_usd;
-    }));
-    return out;
+    return Object.fromEntries(Object.entries(financingByYear(companies)).map(([year, sums]) => [year, sums.equity]));
+  }
+  function renderFinancingSummary(years) {
+    return `<details class="collapsible-section" id="financing-breakdown"><summary>Financing coverage and exclusions</summary>
+      <p>USD amounts as recorded at reported round dates; historical conversion rates and dates are not consistently recorded and have not been reconstructed. no valuation amounts are summed. Equity includes only explicitly typed tranches. Other historical rounds remain unspecified pending source checks. IPOs, acquisitions, SPACs, secondary sales, rumored and in-progress raises are noncomparable and excluded from financing totals. Company lifetime figures are separately reported snapshots, not sums of these tracked rounds.</p>
+      <div class="table-wrap"><table class="data-table"><thead><tr><th>Year</th><th>Equity</th><th>Debt</th><th>Grants</th><th>Mixed, unsplit</th><th>Unspecified</th><th>Noncomparable (excluded)</th><th>Reported financing</th></tr></thead><tbody>${Object.entries(years || {}).sort(([a],[b]) => b.localeCompare(a)).map(([y,v]) => `<tr><td>${escapeHTML(y)}</td>${['equity','debt','grant','mixed','unspecified','noncomparable','total'].map(k => `<td>${formatUSD(v[k] || 0)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
   }
   function companiesListPayload(companies) {
     const pick = ['id', 'name', 'flagship_product', 'founded', 'latest_valuation_usd', 'hq', 'map_category',
       'primary_use_case', 'total_funding_usd', 'last_updated', 'tags', 'ceo'];
     return {
       funding_by_year: fundingByYear(companies),
+      financing_by_year: financingByYear(companies),
       records: (companies || []).map((c) => {
         const out = {};
         pick.forEach((k) => { if (c[k] !== undefined) out[k] = c[k]; });
@@ -1277,7 +1298,7 @@
     // companies-list.json cached before the field existed (2026-12-13), and the
     // card would read "$0". Leave it out; a year with no rounds still prints zero.
     const funding = byYear
-      ? [{ label: `Tracked funding · ${year}`, value: formatUSD(byYear[year] || 0), sub: `${rows.length} companies tracked`, href: 'companies.html?sort=funding-desc' }]
+      ? [{ label: `Classified equity · ${year}`, value: formatUSD(byYear[year] || 0), sub: `Explicit tranches only; see financing coverage`, href: 'companies.html#financing-breakdown' }]
       : [];
     return [
       ...funding,
@@ -1909,6 +1930,8 @@
     renderUnitreeRows,
     chinaMethodNote,
     companyKPIs,
+    financingByYear,
+    renderFinancingSummary,
     renderKPICards,
     renderInstallGap,
     renderInstallGapCharts,
