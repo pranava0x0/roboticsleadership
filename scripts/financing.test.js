@@ -23,3 +23,6 @@ assert.equal(muj['2025'].equity,133e6); assert.equal(muj['2025'].debt,100e6);
 assert.equal(muj['2026'].equity,70e6); assert.equal(muj['2026'].debt,98e6);
 const foundry = RT.financingByYear(actual.filter(c=>c.id==='foundry-robotics'));
 assert.equal(foundry['2026'].debt,40e6); assert.equal(foundry['2026'].equity,0);
+
+assert.equal(RT.companyKPIs([],payload.funding_by_year,2026)[0].href,'companies.html#financing-breakdown');
+assert(RT.renderFinancingSummary(payload.financing_by_year).includes('id="financing-breakdown"'));

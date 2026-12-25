@@ -1163,7 +1163,7 @@
     return Object.fromEntries(Object.entries(financingByYear(companies)).map(([year, sums]) => [year, sums.equity]));
   }
   function renderFinancingSummary(years) {
-    return `<details class="collapsible-section"><summary>Financing coverage and exclusions</summary>
+    return `<details class="collapsible-section" id="financing-breakdown"><summary>Financing coverage and exclusions</summary>
       <p>USD amounts as recorded at reported round dates; historical conversion rates and dates are not consistently recorded and have not been reconstructed. no valuation amounts are summed. Equity includes only explicitly typed tranches. Other historical rounds remain unspecified pending source checks. IPOs, acquisitions, SPACs, secondary sales, rumored and in-progress raises are noncomparable and excluded from financing totals. Company lifetime figures are separately reported snapshots, not sums of these tracked rounds.</p>
       <div class="table-wrap"><table class="data-table"><thead><tr><th>Year</th><th>Equity</th><th>Debt</th><th>Grants</th><th>Mixed, unsplit</th><th>Unspecified</th><th>Noncomparable (excluded)</th><th>Reported financing</th></tr></thead><tbody>${Object.entries(years || {}).sort(([a],[b]) => b.localeCompare(a)).map(([y,v]) => `<tr><td>${escapeHTML(y)}</td>${['equity','debt','grant','mixed','unspecified','noncomparable','total'].map(k => `<td>${formatUSD(v[k] || 0)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
   }
@@ -1298,7 +1298,7 @@
     // companies-list.json cached before the field existed (2026-12-13), and the
     // card would read "$0". Leave it out; a year with no rounds still prints zero.
     const funding = byYear
-      ? [{ label: `Classified equity · ${year}`, value: formatUSD(byYear[year] || 0), sub: `Explicit tranches only; see financing coverage`, href: 'companies.html?sort=funding-desc' }]
+      ? [{ label: `Classified equity · ${year}`, value: formatUSD(byYear[year] || 0), sub: `Explicit tranches only; see financing coverage`, href: 'companies.html#financing-breakdown' }]
       : [];
     return [
       ...funding,
