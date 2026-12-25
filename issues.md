@@ -400,3 +400,13 @@ Expected the source shortcuts in each page’s lede to be available on mobile. T
 - **What:** Adding Shandong as an eighth plan series adds a chip to the plan-series nav. In CI, `desktop/china_beijing_plan_targets` went from 4 to 5 interactions; every other task stayed within budget.
 - **Cause:** an intended content addition, not a code bug. A longer chip row pushes the first plan's targets one step further down.
 - **Resolution:** the desktop budget for that one task was raised from 4 to 5 by hand, to the value CI measured. Playwright isn't installed locally, so `--establish-budgets` was not run; the other budgets are unchanged. Status: Fixed (PR #346).
+
+### 2026-12-25 — preview server — sibling-directory traversal — Fixed locally
+
+- **Area:** `scripts/serve.js`; pre-existing containment defect found during current-main review.
+- **Expected:** only files under the `docs/` root are served.
+- **What happened:** an encoded parent-directory separator could reach a sibling named `docs-private-test-*`; the live HTTP regression returned its synthetic marker with status 200.
+- **Root cause:** code bug — `startsWith(ROOT)` accepts sibling paths sharing the directory-name prefix.
+- **Fix:** require the root itself or the root followed by a path separator. The startup message reports the actual bound port so regression tests can use a collision-free ephemeral port.
+- **Tests:** `scripts/serve.test.js` fails before the fix (200 instead of 403), passes after; normal HTML/assets return 200 and missing paths return 404. Included in `npm test`. Full suite, schema validation and bake check pass.
+- **Next time:** test containment with a sibling whose basename starts with the served root’s basename. This test covers lexical traversal, not a general audit of symlinks or preview-server exposure.

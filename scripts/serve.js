@@ -7,7 +7,7 @@
  */
 import http from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
-import { resolve, dirname, extname, join } from 'node:path';
+import { resolve, dirname, extname, join, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -34,7 +34,7 @@ const server = http.createServer(async (req, res) => {
     if (pathname === '/' || pathname === '') pathname = '/index.html';
     // Prevent path traversal
     const filePath = resolve(join(ROOT, pathname));
-    if (!filePath.startsWith(ROOT)) {
+    if (filePath !== ROOT && !filePath.startsWith(ROOT + sep)) {
       res.writeHead(403); res.end('Forbidden'); return;
     }
     let s;
@@ -63,5 +63,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(port, () => {
-  console.log(`serving ${ROOT} on http://localhost:${port}/`);
+  console.log(`serving ${ROOT} on http://localhost:${server.address().port}/`);
 });
