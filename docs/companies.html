@@ -200,7 +200,7 @@
     RT.paint(document.getElementById('top-companies'), RT.renderTopCompanies(companies));
     document.getElementById('financing-coverage').innerHTML = RT.renderFinancingSummary(financingByYear);
     RT.applyCollapsibleState();
-    if (location.hash === '#financing-breakdown') document.getElementById('financing-breakdown').scrollIntoView();
+    RT.revealHashTarget(document.getElementById('financing-coverage'));
     // A ranked row opens the sheet in place, as a directory row does. The href stays
     // for a new tab (modifier or middle click) and for a reader without this script.
     document.getElementById('top-companies').addEventListener('click', (e) => {

@@ -36,7 +36,7 @@ for (const hash of ['#financing-breakdown','']) {
   const mount = {innerHTML:''}, target = {open:false,scrolled:false,scrollIntoView(){this.scrolled=true}};
   const location = {hash};
   const doc = {getElementById(id){return id==='financing-coverage'?mount:target}};
-  runInNewContext(mountCode,{document:doc,location,financingByYear:payload.financing_by_year,RT:{renderFinancingSummary:RT.renderFinancingSummary,applyCollapsibleState(){assert(mount.innerHTML.includes('id="financing-breakdown"'));target.open=hash==='#financing-breakdown'}}});
+  runInNewContext(mountCode,{document:doc,location,financingByYear:payload.financing_by_year,RT:{renderFinancingSummary:RT.renderFinancingSummary,applyCollapsibleState(){assert(mount.innerHTML.includes('id="financing-breakdown"'));target.open=hash==='#financing-breakdown'},revealHashTarget(within){assert.equal(within,mount);if(hash==='#financing-breakdown'){target.open=true;target.scrollIntoView()}}}});
   assert.equal(target.open,hash==='#financing-breakdown');
   assert.equal(target.scrolled,hash==='#financing-breakdown');
 }
