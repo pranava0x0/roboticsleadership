@@ -1,15 +1,51 @@
 {
- "date": "2026-12-13",
- "note": "Local scraper run (news --days=4, policy --days=10): 6 news and 0 policy candidates. Two Pandaily items were merged into one curated record; four Hacker News hits were dropped. Open auto/news PR #353 carries the same four HN ids.",
- "kept": [],
- "rewritten": [
-  {"id": "rss-peking-university-s-dagroup-re-418", "title": "Peking University's DAGroup Releases PyRUA-Coder 1.0, a 27B Robot-Use Agent That Acts in Python", "source_url": "https://pandaily.com/peking-university-dagroup-pyrua-coder-1-0-robot-use-agent", "date": "2026-12-13", "curated_as": "china-open-robot-agent-models-eta0-pyrua-2026-12"},
-  {"id": "rss-shanghai-innovation-institute-849", "title": "Shanghai Innovation Institute Open-Sources ETA0-27B Embodied Agent Model for Robot Control", "source_url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model", "date": "2026-12-13", "curated_as": "china-open-robot-agent-models-eta0-pyrua-2026-12"}
- ],
- "dropped": [
-  {"id": "hn-50866831", "title": "Are humanoids the right morphology to solve general purpose robotics?", "reason": "Personal blog essay; opinion with no new event or data."},
-  {"id": "hn-50868811", "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver", "reason": "A social post; the Austin RIVR field test is already tracked (2026-12-07)."},
-  {"id": "hn-50869788", "title": "Amazon testing four-legged delivery robots in Austin", "reason": "Duplicate of the tracked 2026-12-07 Amazon/RIVR Austin field-test record."},
-  {"id": "hn-50871162", "title": "All you need for AI robot controller is Nvidia Jetson", "reason": "A small GitHub project announcement; no deployment, company or policy news."}
- ]
+  "date": "2026-12-13",
+  "note": "Local scraper run (news --days=4, policy --days=10): 6 news and 0 policy candidates. Two Pandaily items were merged into one curated record; four Hacker News hits were dropped. Open auto/news PR #353 carries the same four HN ids.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-peking-university-s-dagroup-re-418",
+      "title": "Peking University's DAGroup Releases PyRUA-Coder 1.0, a 27B Robot-Use Agent That Acts in Python",
+      "source_url": "https://pandaily.com/peking-university-dagroup-pyrua-coder-1-0-robot-use-agent",
+      "date": "2026-12-13",
+      "curated_as": "china-open-robot-agent-models-eta0-pyrua-2026-12"
+    },
+    {
+      "id": "rss-shanghai-innovation-institute-849",
+      "title": "Shanghai Innovation Institute Open-Sources ETA0-27B Embodied Agent Model for Robot Control",
+      "source_url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
+      "date": "2026-12-13",
+      "curated_as": "china-open-robot-agent-models-eta0-pyrua-2026-12"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-50866831",
+      "title": "Are humanoids the right morphology to solve general purpose robotics?",
+      "reason": "Personal blog essay; opinion with no new event or data.",
+      "source_url": "https://www.nathantsoi.com/blog/parity-of-mechanism-vs-parity-of-outcome/",
+      "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50866831"
+    },
+    {
+      "id": "hn-50868811",
+      "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
+      "reason": "A social post; the Austin RIVR field test is already tracked (2026-12-07).",
+      "source_url": "https://twitter.com/Tjernlund/status/2130014687328715242",
+      "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50868811"
+    },
+    {
+      "id": "hn-50869788",
+      "title": "Amazon testing four-legged delivery robots in Austin",
+      "reason": "Duplicate of the tracked 2026-12-07 Amazon/RIVR Austin field-test record.",
+      "source_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50869788"
+    },
+    {
+      "id": "hn-50871162",
+      "title": "All you need for AI robot controller is Nvidia Jetson",
+      "reason": "A small GitHub project announcement; no deployment, company or policy news.",
+      "source_url": "https://github.com/WIM-Corporation/PLEM",
+      "source_url_recovered_from": "https://hn.algolia.com/api/v1/items/50871162"
+    }
+  ]
 }

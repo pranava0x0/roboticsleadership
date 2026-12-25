@@ -1,0 +1,42 @@
+[
+  {
+    "company_id": "figure-ai",
+    "date": "2024-02",
+    "url": "https://www.figure.ai/news/figure-raises-675m",
+    "amount_usd": 675000000,
+    "status": "access-unverified",
+    "error": "HTTP Error 404: Not Found",
+    "claim_outcome": "instrument split not established; classification unchanged"
+  },
+  {
+    "company_id": "figure-ai",
+    "date": "2025-09",
+    "url": "https://www.figure.ai/news/series-c",
+    "amount_usd": 1000000000,
+    "status": "retrieved",
+    "sha256": "c9023804233435aaa3a7bbac9ece8c2bc8b0175e59068f880c2a436c8d61a6d6",
+    "has_equity_word": false,
+    "has_debt_word": false,
+    "claim_outcome": "instrument split not established; classification unchanged"
+  },
+  {
+    "company_id": "skild-ai",
+    "date": "2026-01",
+    "url": "https://www.businesswire.com/news/home/20260114335623/en/Skild-AI-Raises-$1.4B-Now-Valued-Over-$14B",
+    "amount_usd": 1400000000,
+    "status": "access-unverified",
+    "error": "The read operation timed out",
+    "claim_outcome": "instrument split not established; classification unchanged"
+  },
+  {
+    "company_id": "wayve",
+    "date": "2024-05",
+    "url": "https://wayve.ai/press/series-c/",
+    "amount_usd": 1050000000,
+    "status": "retrieved",
+    "sha256": "fe31b039ccfee91745d902eac8d4c1ba4a4e79545657f5c25f661432ed281c40",
+    "has_equity_word": true,
+    "has_debt_word": false,
+    "claim_outcome": "equity word appears in diversity navigation, not financing terms; classification unchanged"
+  }
+]

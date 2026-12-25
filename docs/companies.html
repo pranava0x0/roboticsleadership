@@ -100,6 +100,7 @@
 
     <!-- Company figures, from the front page's strip (2026-12-13). Baked at deploy. -->
     <div class="kpi-strip cols-3" id="kpi-strip" role="group" aria-label="Key indicators"><!--static:companies-kpis:start--><!--static:companies-kpis:end--></div>
+    <div id="financing-coverage"></div>
 
     <!-- Segment summary -->
     <h2 class="section-title">Value by segment</h2>
@@ -124,7 +125,7 @@
         <select class="filter-select" id="f-segment" aria-label="Segment"><option value="">All segments</option></select>
         <select class="filter-select" id="f-sort" aria-label="Sort">
           <option value="valuation-desc">Sort: Valuation (high to low)</option>
-          <option value="funding-desc">Sort: Total funding</option>
+          <option value="funding-desc">Sort: Reported lifetime financing</option>
           <option value="name-asc">Sort: Name (A–Z)</option>
           <option value="founded-desc">Sort: Founded (newest first)</option>
         </select>
@@ -141,7 +142,7 @@
             <th class="hide-mobile">Headquarters</th>
             <th class="hide-mobile">Segment</th>
             <th class="num hide-mobile">Latest valuation</th>
-            <th class="num hide-mobile">Total funding</th>
+            <th class="num hide-mobile">Reported financing</th>
             <th class="num hide-mobile">Deployments</th>
             <th class="hide-mobile col-tight">Last update</th>
           </tr>
@@ -194,9 +195,12 @@
     // The directory paints from companies-list.json (~15 KB gzip: the fields a row and
     // the search read). The full records (~63 KB) and tagged news are fetched when a
     // detail sheet opens; layout-guards.test.js holds both (2026-11-15, 2026-12-12).
-    const { records: companies, funding_by_year: fundingByYear } = await RT.loadCompaniesList();
-    RT.paint(document.getElementById('kpi-strip'), RT.renderKPICards(RT.companyKPIs(companies, fundingByYear)));
+    const { records: companies, funding_by_year: fundingByYear, financing_by_year: financingByYear } = await RT.loadCompaniesList();
+    RT.paint(document.getElementById('kpi-strip'), RT.renderKPICards(RT.companyKPIs(companies, financingByYear ? fundingByYear : undefined)));
     RT.paint(document.getElementById('top-companies'), RT.renderTopCompanies(companies));
+    document.getElementById('financing-coverage').innerHTML = RT.renderFinancingSummary(financingByYear);
+    RT.applyCollapsibleState();
+    RT.revealHashTarget(document.getElementById('financing-coverage'));
     // A ranked row opens the sheet in place, as a directory row does. The href stays
     // for a new tab (modifier or middle click) and for a reader without this script.
     document.getElementById('top-companies').addEventListener('click', (e) => {
@@ -430,7 +434,7 @@
           <dt>Headcount</dt><dd>${c.headcount ? `${RT.formatNumber(c.headcount)}<span class="dd-note">as of ${RT.escapeHTML(RT.formatDate(c.headcount_date))}</span>` : '<span class="muted-cell">Not disclosed</span>'}</dd>
           <dt>Target price</dt><dd class="tnum">${RT.formatUSD(c.target_price_usd, { fallback: '<span class="muted-cell">Not disclosed</span>' })}</dd>
           <dt>Latest valuation</dt><dd class="tnum"><strong>${RT.formatUSD(c.latest_valuation_usd, { fallback: '<span class="muted-cell">Not disclosed</span>' })}</strong></dd>
-          <dt>Total raised</dt><dd class="tnum">${RT.formatUSD(c.total_funding_usd, { fallback: '—' })}</dd>
+          <dt>Reported lifetime financing</dt><dd class="tnum">${RT.formatUSD(c.total_funding_usd, { fallback: '—' })}</dd>
           <dt>US manufactured</dt><dd>${c.us_manufactured ? 'Yes' : 'No / unknown'}</dd>
           <dt>Defense contracts</dt><dd>${c.defense_contracts ? 'Yes' : 'No / none disclosed'}</dd>
           <dt>Open source</dt><dd>${c.open_source ? 'Yes — model / code released' : 'Proprietary'}</dd>
@@ -448,7 +452,7 @@
         </div>
 
         <div class="detail-section">
-          <h3>Funding history</h3>
+          <h3>Financing history</h3>
           ${rounds.length ? `
             <table class="data-table" style="border-radius:8px;border:1px solid var(--border);">
               <thead><tr><th>Date</th><th>Round</th><th class="num">Amount</th><th class="num hide-mobile">Valuation</th><th class="hide-mobile">Lead investors</th></tr></thead>
@@ -456,7 +460,7 @@
                 ${rounds.map(r => `
                   <tr>
                     <td class="tnum">${RT.escapeHTML(RT.formatDate(r.date))}</td>
-                    <td>${RT.escapeHTML(r.round)}</td>
+                    <td>${RT.escapeHTML(r.round)}<br><small>${RT.escapeHTML(r.financing_type || 'unspecified')}${r.equity_usd != null ? '; equity ' + RT.formatUSD(r.equity_usd) : ''}${r.debt_usd != null ? '; debt ' + RT.formatUSD(r.debt_usd) : ''}</small></td>
                     <td class="num">${RT.formatUSD(r.amount_usd, { fallback: '—' })}</td>
                     <td class="num hide-mobile">${RT.formatUSD(r.valuation_usd, { fallback: '—' })}</td>
                     <td class="hide-mobile">${RT.escapeHTML((r.investors || []).slice(0, 3).join(', '))}${(r.investors || []).length > 3 ? '…' : ''}</td>
