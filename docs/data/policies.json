@@ -9,7 +9,7 @@
     "status": "Passed Congress",
     "bill_number": "S. 6088",
     "sponsor": "Sen. Tom Cotton (R-AR)",
-    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\" On Dec 23 he told the Wall Street Journal it would \"likely cause a large-scale trade war\"; it was presented to him on Dec 21 and was unsigned as of Dec 24.",
+    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\" On Dec 23 he told the Wall Street Journal it would \"likely cause a large-scale trade war\"; On Dec 24 he told reporters \"you know I'll sign it.\" It was presented to him on Dec 21 and was unsigned as of the morning of Dec 25.",
     "robotics_scope": "The bill text does not mention robots. The licence rule (Sec. 2) and the chip-security rule (Sec. 4) both exclude chips \"not designed or marketed for use in a data center\", which would leave on-robot modules such as Nvidia's Jetson outside them. It does reach the data-center chips Chinese companies use to train robot models.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
     "estimated_budget_usd": null,
@@ -54,13 +54,17 @@
       {
         "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
         "label": "CNBC on the President's text to the WSJ, Dec 23"
+      },
+      {
+        "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+        "title": "ABC News: Trump says he will sign (Dec 24)"
       }
     ],
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-25"
   },
   {
     "id": "bis-232-batteries-comments-2026-12",
-    "title": "Section 232 investigation of battery imports: Commerce asks for comments by January 6",
+    "title": "Section 232 investigation of battery imports: Commerce asks for comments by January 15",
     "type": "Regulation",
     "level": "Federal",
     "state": "N/A",
@@ -68,7 +72,7 @@
     "status": "Introduced",
     "bill_number": "2026-25552",
     "sponsor": "Bureau of Industry and Security (Commerce)",
-    "summary": "Commerce opened the investigation on November 3, 2026 and asks for comments within 21 days of the December 16 Federal Register notice, which puts the deadline at January 6, 2027 (docket BIS-2026-0199). The scope covers batteries and their parts, cells, anodes, cathodes and electrolytes, battery storage systems, and the inverters, capacitors and battery-management systems that connect them. The notice lists grid storage, electric vehicles and defense systems as uses; it does not name robots. Commerce has 270 days from the start date to report to the President. The notice does not say whether it reaches batteries built into robots.",
+    "summary": "Commerce opened the investigation on November 3, 2026 and asks for comments within 21 days of the December 16 Federal Register notice, which put the deadline at January 6, 2027 (docket BIS-2026-0199). A notice filed December 23 (2026-26454, publishing December 29) extends it by eight days to January 15, 2027, at the request of commenters. The scope covers batteries and their parts, cells, anodes, cathodes and electrolytes, battery storage systems, and the inverters, capacitors and battery-management systems that connect them. The notice lists grid storage, electric vehicles and defense systems as uses; it does not name robots. Commerce has 270 days from the start date to report to the President. The notice does not say whether it reaches batteries built into robots.",
     "full_text_url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
     "robotics_scope": "Batteries, cells, battery-management systems and power conversion. Robots are not named.",
     "estimated_budget_usd": null,
@@ -96,10 +100,14 @@
       },
       {
         "url": "https://www.theepochtimes.com/business/us-launches-national-security-probe-into-imported-batteries-storage-systems-6136061"
+      },
+      {
+        "url": "https://public-inspection.federalregister.gov/2026-26454.pdf",
+        "title": "Extension of comment period, 2026-26454 (public inspection, Dec 23)"
       }
     ],
-    "last_updated": "2026-12-14",
-    "comment_deadline": "2027-01-06"
+    "last_updated": "2026-12-25",
+    "comment_deadline": "2027-01-15"
   },
   {
     "id": "fedreg-2026-24845",
@@ -2628,7 +2636,7 @@
     "status": "In effect",
     "bill_number": null,
     "sponsor": "Federal Communications Commission",
-    "summary": "On July 28, the FCC added foreign-produced advanced robotic devices to its Covered List, based on an Executive Branch interagency national-security determination attached to DA 26-786 as Appendix C. Listing restricts new FCC equipment authorizations and federal subsidies; it does not ban existing ownership. Department of War conditional approvals are an exception. This is separate from Commerce’s Section 232 investigation. The September 18 notice records later approvals and exemptions. On October 22 the FCC granted Intel a one-year waiver for automated guided vehicles in its chip fabs. In late October the FCC listed conditional approvals for Lightberry’s Unitree-based Lumi, ARAPL, ATI Motors, SunScout, Swap Robotics and OMRON, tied to onshoring plans. The FCC's Oct 30 notice (DA 26-1181) lists 13 robot approvals in all, none with an end date. The Nov 18 notice (DA 26-1243) adds Syncrobotic and Bluepath Robotics, for 17 robot makers, and the FCC says 71 companies across all covered categories are now cleared, with the approvals bringing an additional $4.4B and 4,700 jobs. The Dec. 2 notice (DA 26-1284) adds Fabmatics' HEROfab and HEROScout mobile robots and Avridh's Peer3000, for 19 robot approvals. On Dec. 9 Chair Carr said more categories will be added into 2027, without naming them.",
+    "summary": "On July 28, the FCC added foreign-produced advanced robotic devices to its Covered List, based on an Executive Branch interagency national-security determination attached to DA 26-786 as Appendix C. Listing restricts new FCC equipment authorizations and federal subsidies; it does not ban existing ownership. Department of War conditional approvals are an exception. This is separate from Commerce’s Section 232 investigation. The September 18 notice records later approvals and exemptions. On October 22 the FCC granted Intel a one-year waiver for automated guided vehicles in its chip fabs. In late October the FCC listed conditional approvals for Lightberry’s Unitree-based Lumi, ARAPL, ATI Motors, SunScout, Swap Robotics and OMRON, tied to onshoring plans. The FCC's Oct 30 notice (DA 26-1181) lists 13 robot approvals in all, none with an end date. The Nov 18 notice (DA 26-1243) adds Syncrobotic and Bluepath Robotics, for 17 robot makers, and the FCC says 71 companies across all covered categories are now cleared, with the approvals bringing an additional $4.4B and 4,700 jobs. The Dec. 2 notice (DA 26-1284) adds Fabmatics' HEROfab and HEROScout mobile robots and Avridh's Peer3000, for 19 robot approvals. On Dec. 9 Chair Carr said more categories will be added into 2027, without naming them. Separately, a Dec. 22 notice (DA 26-1374) bars further import and marketing of XAG drones and of DJI equipment rebranded by nine firms, 60 days after Federal Register publication. That notice covers drones and their parts, not the robot listing.",
     "full_text_url": "https://docs.fcc.gov/public/attachments/DA-26-996A1.pdf",
     "robotics_scope": "Network-capable foreign-produced advanced robotic devices; DoW conditional approval and FCC equipment-authorization process matter.",
     "estimated_budget_usd": null,
@@ -2676,9 +2684,13 @@
       {
         "title": "Broadband Breakfast: Carr on expanding the Covered List (Dec 9)",
         "url": "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/"
+      },
+      {
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf",
+        "title": "FCC DA 26-1374: XAG and DJI white-label drones (Dec 22)"
       }
     ],
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-25"
   },
   {
     "id": "hr11455-robots-critical-infrastructure",
