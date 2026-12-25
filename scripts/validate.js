@@ -59,6 +59,12 @@ const SCHEMAS = {
       });
       (rec.funding_rounds || []).forEach((r, i) => {
         if (!r.date) addError(`funding_rounds[${i}] missing date`);
+        if (r.financing_type && !['equity', 'debt', 'mixed', 'grant', 'unspecified', 'noncomparable'].includes(r.financing_type)) addError(`funding_rounds[${i}] invalid financing_type`);
+        for (const key of ['amount_usd', 'equity_usd', 'debt_usd']) {
+          if (r[key] != null && (!Number.isFinite(r[key]) || r[key] < 0)) addError(`funding_rounds[${i}] invalid ${key}`);
+        }
+        if (r.financing_type === 'mixed' && (r.equity_usd || 0) + (r.debt_usd || 0) > (r.amount_usd || 0)) addError(`funding_rounds[${i}] tranches exceed financing amount`);
+
         if (!r.round) addError(`funding_rounds[${i}] missing round name`);
         if (r.confidence && !['confirmed', 'reported', 'rumored'].includes(r.confidence)) {
           addError(`funding_rounds[${i}].confidence "${r.confidence}" not in {confirmed, reported, rumored}`);

@@ -226,11 +226,11 @@ for (const gone of ['lead-story', 'story-card', 'class="brief', 'kpi-card', 'the
   // 2026-12-13: KPI cards moved to companies.html and read the directory payload.
   const payload = RT2.companiesListPayload(cosAll);
   const k = RT2.companyKPIs(payload.records, payload.funding_by_year, 2099)[0];
-  eq(k.label, 'Tracked funding · 2099', 'funding KPI label follows the reader\'s year, not the bake year');
+  eq(k.label, 'Classified equity · 2099', 'funding KPI label follows the reader\'s year, not the bake year');
   eq(k.value, RT2.formatUSD(0), 'a year with no rounds shows zero, not the bake year\'s sum');
   const year = Object.keys(payload.funding_by_year).sort().pop();
-  const sum = cosAll.reduce((n, c) => n + (c.funding_rounds || []).filter((r) => r.date && r.date.startsWith(year)).reduce((m, r) => m + (r.amount_usd || 0), 0), 0);
-  eq(payload.funding_by_year[year], sum, 'companies-list sums every round of a year, not only the latest round per company');
+  const sum = cosAll.reduce((n,c) => n + (c.funding_rounds || []).filter(r => r.date?.startsWith(year)).reduce((m,r) => m + (r.financing_type === 'equity' ? r.amount_usd || 0 : r.equity_usd || 0),0),0);
+  eq(payload.funding_by_year[year], sum, 'equity subtotal includes only explicit equity tranches');
   eq(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year, 2026)), RT2.renderKPICards(RT2.companyKPIs(cosAll, payload.funding_by_year, 2026)),
     'company KPI cards are identical from companies-list.json');
   // KPI hrefs are hand-written literals, not scraped input. safeURL would reject
@@ -239,11 +239,11 @@ for (const gone of ['lead-story', 'story-card', 'class="brief', 'kpi-card', 'the
   ok(RT2.renderKPICards(RT2.companyKPIs(payload.records, payload.funding_by_year)).includes('href="companies.html?sort=funding-desc"'), 'KPI cards keep working internal hrefs');
   eq(RT2.renderTopCompanies(payload.records), RT2.renderTopCompanies(cosAll), 'top companies are identical from companies-list.json');
   // Review of PR 357: a companies-list.json cached before funding_by_year existed
-  // printed "Tracked funding $0". Unknown sums drop the card; the others stay.
+  // printed "Classified equity $0". Unknown sums drop the card; the others stay.
   for (const missing of [undefined, null]) {
     const cards = RT2.companyKPIs(payload.records, missing, 2026);
     eq(cards.map((c) => c.label).join('|'), 'Unicorns|Active deployments', 'no funding_by_year: the funding card is left out, not printed as zero');
-    ok(!RT2.renderKPICards(cards).includes('Tracked funding'), 'no funding card in the markup without funding_by_year');
+    ok(!RT2.renderKPICards(cards).includes('Classified equity'), 'no funding card in the markup without funding_by_year');
   }
   eq(RT2.companyKPIs(payload.records, {}, 2026).length, 3, 'an empty funding_by_year is known data: the card prints zero');
   // companies.html bakes the figures and the ranked six (Codex review, PR 357):

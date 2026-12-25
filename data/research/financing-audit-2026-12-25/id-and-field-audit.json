@@ -1,0 +1,1369 @@
+{
+  "base": "1d4ec2f",
+  "head": "ccfdca5f0af04ba83d2f13e2aed3d7ce72ef2228",
+  "datasets": {
+    "news": {
+      "before": 1420,
+      "after": 1541,
+      "added_ids": [
+        "abb-omnicore-robotdriver-2026-12",
+        "agibot-hengong-handan-humanoid-line-2026-12",
+        "agility-business-update-2026-12",
+        "agility-digit5-evt-dvt-timeline-2026-12",
+        "agility-white-house-robotics-roundtable-2026-12",
+        "air-force-autonomous-warfare-integration-cell-2026-12",
+        "aktoria-robotics-seed-2026-12",
+        "amazon-far-ora-open-weights-2026-12",
+        "amazon-fauna-sprout-cnbc-2026-12",
+        "amazon-zipline-drone-agreement-2026-12",
+        "anthropic-arm-mhs-robots-2026-12",
+        "anthropic-fellows-hhh-robots-2026-12",
+        "army-cx2-counter-drone-idiq-2026-12",
+        "artly-8-8m-round-2026-12",
+        "asylon-c130-automated-inspection-2026-12",
+        "atlas-hmgma-parts-sequencing-2026-12",
+        "autofac-seed-fluid-lines-2026-12",
+        "beijing-etown-2027-half-marathon-rules-2026-12",
+        "beijing-robot-industry-white-paper-2026-12",
+        "booster-1-home-humanoid-presale-2026-12",
+        "boston-dynamics-veho-spot-delivery-2026-12",
+        "changsha-embodied-ai-eight-measures-2026-12",
+        "china-humanoid-standards-subcommittee-2026-12",
+        "china-humanoid-standards-system-guide-2026-12",
+        "china-magnet-exports-us-november-2026-12",
+        "china-open-robot-agent-models-eta0-pyrua-2026-12",
+        "china-robot-id-code-standard-2026-12",
+        "commerce-section-232-batteries-probe-2026-12",
+        "cvsa-clears-congress-2026-12",
+        "d-robotics-10m-chips-sunrise-7-2026-12",
+        "daimon-robotics-strategic-round-2026-12",
+        "deere-orchard-price-251m-10k-2026-12",
+        "dow-autonomous-vehicle-orchestrator-winners-2026-12",
+        "eu-ai-office-grail-physical-ai-paper-2026-12",
+        "faa-part-108-bvlos-clears-oira-2026-12",
+        "faraday-future-exits-ev-manufacturing-robotics-2026-12",
+        "fcc-rainbow-rby1-conditional-approval-2026-12",
+        "fcc-xag-dji-white-label-import-ban-2026-12",
+        "feagine-fi-1-preview-api-2026-12",
+        "figure-the-loop-400-robot-rl-2026-12",
+        "foundry-robotics-erebor-debt-2026-12",
+        "gausium-tesco-express-1300-stores-2026-12",
+        "generative-bionics-gene01-first-batch-2026-12",
+        "genisom-guian-joint-module-line-2026-12",
+        "guangzhou-ai-promotion-regulation-2026-12",
+        "hii-graymatter-ingalls-blasting-2026-12",
+        "hikvision-ends-hikrobot-chinext-spinoff-2026-12",
+        "hit-humanoiddojo-benchmark-2026-12",
+        "house-passes-export-controls-modernization-act-2026-12",
+        "house-rejects-fy2027-ndaa-2026-12",
+        "hr11455-robots-critical-infrastructure-2026-12",
+        "hr8730-connected-vehicle-security-house-2026-12",
+        "hyprlabs-roobot-delivery-2026-12",
+        "inspatio-r2s2r-open-source-2026-12",
+        "japan-fy2027-budget-physical-ai-models-2026-12",
+        "japan-growth-plan-ai-robot-targets-2026-12",
+        "jrc-physical-ai-humanoid-firms-2026-12",
+        "js-link-humanoid-magnet-contract-2026-12",
+        "kawasaki-foxconn-taiwan-robot-jv-2026-12",
+        "keel-path-robotics-columbia-weld-cell-2026-12",
+        "kepler-gpt-6-3-astra-assembly-2026-12",
+        "kia-ces-2027-atlas-logistics-2026-12",
+        "kraken-flagler-beach-usv-factory-2026-12",
+        "kuka-sterling-heights-plant-2026-12",
+        "kunwei-series-c-force-sensors-2026-12",
+        "lg-ul-3115-robot-vla-certification-2026-12",
+        "lige-wanwu-deepseek-hongshan-2026-12",
+        "light-origins-lightmanip-0-2026-12",
+        "lingyi-meta-humanoid-odm-report-2026-12",
+        "lionsbot-series-b2-freudenberg-2026-12",
+        "ls-cable-chesapeake-magnet-site-2026-12",
+        "machina-huntsville-agreement-approved-2026-12",
+        "micron-humanoid-memory-call-2026-12",
+        "midcentury-robodeploy-0-benchmark-2026-12",
+        "mofcom-summons-us-carmakers-cvsa-2026-12",
+        "mujin-series-d-extension-168m-2026-12",
+        "nbs-nov-2026-robot-output",
+        "ndrc-private-firms-embodied-ai-major-projects-2026-12",
+        "nn-inc-humanoid-gears-2026-12",
+        "nvidia-gear-supersonic-g1-2026-12",
+        "oshkosh-army-caml-medium-autonomy-2026-12",
+        "path-robotics-columbus-expansion-2026-12",
+        "pentagon-agincourt-industry-day-fy27-2026-12",
+        "persim-labs-seed-2026-12",
+        "physical-intelligence-1-5b-round-2026-12",
+        "physical-intelligence-pi1-2026-12",
+        "pla-nvidia-chip-tenders-strider-cset-2026-12",
+        "pudu-series-e-plus-2026-12",
+        "renesas-atom-humanoid-chips-mou-2026-12",
+        "reuters-china-weighs-rare-earth-curbs-chip-bill-2026-12",
+        "reuters-europe-humanoid-funding-gap-2026-12",
+        "rhoda-dva-live-german-automaker-2026-12",
+        "robosense-safety-airy-3d-safety-lidar-2026-12",
+        "robust-ai-vitamin-shoppe-carter-2026-12",
+        "saronic-marauder-army-cargo-2026-12",
+        "senate-ndaa-fy2027-cloture-fails-2026-12",
+        "senate-passes-export-controls-modernization-act-2026-12",
+        "seres-airob-robot-brand-2026-12",
+        "shanghai-ai-consumption-plan-robots-2026-12",
+        "sudo-new-round-3-5b-valuation-2026-12",
+        "tars-robotics-joint-stock-reform-2026-12",
+        "tesla-emag-clearance-bundeskartellamt-2026-12",
+        "ti5-shanghai-joint-module-lines-2026-12",
+        "toyota-motomachi-factory-of-the-future-2026-12",
+        "trump-chip-bill-trade-war-text-2026-12",
+        "trump-says-will-sign-s6088-2026-12",
+        "ubtech-thinker-rsi-walker-c1-2026-12",
+        "uma-tendon-hand-china-export-controls-2026-12",
+        "unitree-g1-d-auto-parts-line-2026-12",
+        "unitree-idle-ipo-proceeds-cash-management-2026-12",
+        "unitree-robotskills-open-source-2026-12",
+        "unitree-unifolm-wbt-dataset-v3-2026-12",
+        "us-china-truce-extended-july-2027-2026-12",
+        "westmag-80m-series-a-2026-12",
+        "wuji-hand-hong-kong-ipo-filing-2026-12",
+        "x-humanoid-symbiosis-plan-3bn-2026-12",
+        "x-humanoid-wheeled-gen3-models-2026-12",
+        "x-square-xrzero-g1-2026-12",
+        "xinhua-china-robotics-h1-revenue-2026-12",
+        "youibot-hong-kong-ipo-opens-2026-12",
+        "zhongke-diwuji-ubtech-rounds-2026-12"
+      ],
+      "removed_ids": [],
+      "changed_fields": {
+        "fcc-carr-covered-list-into-2027-2026-12": [
+          "summary"
+        ],
+        "amazon-rivr-austin-field-test-2026-12": [
+          "summary",
+          "title"
+        ],
+        "overland-ai-series-b-factory-2026-12": [
+          "companies"
+        ],
+        "reflection-robotics-rm-1-2026-12": [
+          "title"
+        ]
+      }
+    },
+    "companies": {
+      "before": 123,
+      "after": 125,
+      "added_ids": [
+        "overland-ai",
+        "sudo-tech"
+      ],
+      "removed_ids": [],
+      "changed_fields": {
+        "alloy-robotics": [
+          "funding_rounds"
+        ],
+        "anduril": [
+          "funding_rounds"
+        ],
+        "maven-robotics": [
+          "funding_rounds"
+        ],
+        "general-intuition": [
+          "funding_rounds"
+        ],
+        "neura-robotics": [
+          "funding_rounds"
+        ],
+        "locus-robotics": [
+          "funding_rounds"
+        ],
+        "ubtech": [
+          "funding_rounds"
+        ],
+        "xpeng-robotics": [
+          "funding_rounds"
+        ],
+        "bleu-robotics": [
+          "funding_rounds"
+        ],
+        "sunday-robotics": [
+          "funding_rounds"
+        ],
+        "hebi-robotics": [
+          "funding_rounds"
+        ],
+        "unitree": [
+          "funding_rounds"
+        ],
+        "agibot": [
+          "funding_rounds"
+        ],
+        "machenta": [
+          "funding_rounds"
+        ],
+        "ultra": [
+          "funding_rounds"
+        ],
+        "six-robotics": [
+          "funding_rounds"
+        ],
+        "origin-construction": [
+          "funding_rounds"
+        ],
+        "engineai": [
+          "funding_rounds"
+        ],
+        "foundry-robotics": [
+          "funding_rounds",
+          "last_updated"
+        ],
+        "tutor-intelligence": [
+          "funding_rounds"
+        ],
+        "robco": [
+          "funding_rounds"
+        ],
+        "physical-intelligence": [
+          "financials",
+          "flagship_product",
+          "funding_rounds",
+          "last_updated",
+          "latest_valuation_usd",
+          "total_funding_usd"
+        ],
+        "deep-robotics": [
+          "funding_rounds"
+        ],
+        "arbe-robotics": [
+          "funding_rounds"
+        ],
+        "electric-sheep": [
+          "funding_rounds"
+        ],
+        "feather-robotics": [
+          "funding_rounds"
+        ],
+        "agility-robotics": [
+          "funding_rounds"
+        ],
+        "proception": [
+          "funding_rounds"
+        ],
+        "edgerun": [
+          "funding_rounds"
+        ],
+        "astribot": [
+          "funding_rounds"
+        ],
+        "carbon-robotics": [
+          "funding_rounds"
+        ],
+        "machina-labs": [
+          "funding_rounds"
+        ],
+        "westmag": [
+          "funding_rounds",
+          "last_updated",
+          "tags",
+          "total_funding_usd"
+        ],
+        "nox-metals": [
+          "funding_rounds"
+        ],
+        "serve-robotics": [
+          "funding_rounds"
+        ],
+        "anybotics": [
+          "funding_rounds"
+        ],
+        "1x-technologies": [
+          "funding_rounds"
+        ],
+        "universal-robots": [
+          "funding_rounds"
+        ],
+        "symbotic": [
+          "funding_rounds"
+        ],
+        "mujin": [
+          "financials",
+          "funding_rounds",
+          "last_updated",
+          "sources",
+          "total_funding_usd"
+        ],
+        "genesis-ai": [
+          "funding_rounds"
+        ],
+        "knowin": [
+          "funding_rounds"
+        ],
+        "mecka-ai": [
+          "funding_rounds"
+        ],
+        "richtech-robotics": [
+          "funding_rounds"
+        ],
+        "siasun": [
+          "funding_rounds"
+        ],
+        "wayve": [
+          "funding_rounds"
+        ],
+        "galbot": [
+          "funding_rounds"
+        ],
+        "orangewood-labs": [
+          "funding_rounds"
+        ],
+        "embo": [
+          "funding_rounds"
+        ],
+        "bedrock-robotics": [
+          "funding_rounds"
+        ],
+        "roboparty": [
+          "funding_rounds"
+        ],
+        "dyna-robotics": [
+          "funding_rounds"
+        ],
+        "path-robotics": [
+          "deployments",
+          "funding_rounds",
+          "last_updated"
+        ],
+        "collaborative-robotics": [
+          "funding_rounds"
+        ],
+        "striding-ai": [
+          "funding_rounds"
+        ],
+        "aerovironment": [
+          "funding_rounds"
+        ],
+        "skild-ai": [
+          "funding_rounds"
+        ],
+        "eka-robotics": [
+          "funding_rounds"
+        ],
+        "zhifeng-chuangyuan": [
+          "funding_rounds"
+        ],
+        "irobot": [
+          "funding_rounds"
+        ],
+        "tric-robotics": [
+          "funding_rounds"
+        ],
+        "bonsai-robotics": [
+          "funding_rounds"
+        ],
+        "humble-robotics": [
+          "funding_rounds"
+        ],
+        "minerva-humanoids": [
+          "funding_rounds"
+        ],
+        "zeromatter": [
+          "funding_rounds"
+        ],
+        "world-labs": [
+          "funding_rounds"
+        ],
+        "apptronik": [
+          "funding_rounds"
+        ],
+        "sanctuary-ai": [
+          "funding_rounds"
+        ],
+        "boston-dynamics": [
+          "deployments",
+          "funding_rounds",
+          "last_updated"
+        ],
+        "kuka": [
+          "funding_rounds"
+        ],
+        "field-ai": [
+          "funding_rounds"
+        ],
+        "intuitive-surgical": [
+          "funding_rounds"
+        ],
+        "xilect": [
+          "funding_rounds"
+        ],
+        "figure-ai": [
+          "funding_rounds"
+        ],
+        "odyssey": [
+          "funding_rounds"
+        ],
+        "safeworld": [
+          "funding_rounds"
+        ],
+        "dexterity": [
+          "funding_rounds"
+        ],
+        "generalist-ai": [
+          "funding_rounds"
+        ],
+        "acorn-biolabs": [
+          "funding_rounds"
+        ],
+        "mind-robotics": [
+          "funding_rounds"
+        ],
+        "neolix": [
+          "funding_rounds"
+        ],
+        "sima-ai": [
+          "funding_rounds"
+        ],
+        "shield-ai": [
+          "funding_rounds"
+        ],
+        "gecko-robotics": [
+          "funding_rounds"
+        ],
+        "dobot": [
+          "funding_rounds"
+        ],
+        "9-mothers-corporation": [
+          "funding_rounds"
+        ],
+        "viam": [
+          "funding_rounds"
+        ],
+        "bright-machines": [
+          "funding_rounds"
+        ],
+        "archon-robotics": [
+          "funding_rounds"
+        ],
+        "robotera": [
+          "funding_rounds"
+        ],
+        "abb-robotics": [
+          "funding_rounds"
+        ],
+        "pickle-robot": [
+          "funding_rounds"
+        ],
+        "formic": [
+          "funding_rounds"
+        ],
+        "dream-labs": [
+          "funding_rounds"
+        ],
+        "robust-ai": [
+          "funding_rounds"
+        ],
+        "gen-reasoning": [
+          "funding_rounds"
+        ],
+        "zipline": [
+          "deployments",
+          "funding_rounds",
+          "last_updated"
+        ],
+        "weave-robotics": [
+          "funding_rounds"
+        ],
+        "monumental": [
+          "funding_rounds"
+        ],
+        "ouster": [
+          "funding_rounds"
+        ],
+        "standard-bots": [
+          "funding_rounds"
+        ],
+        "walden-robotics": [
+          "funding_rounds"
+        ],
+        "agile-robots": [
+          "funding_rounds"
+        ],
+        "fourier-intelligence": [
+          "funding_rounds"
+        ],
+        "skydio": [
+          "funding_rounds"
+        ],
+        "delta-intelligence": [
+          "funding_rounds"
+        ],
+        "danu-robotics": [
+          "funding_rounds"
+        ],
+        "aseon-labs": [
+          "funding_rounds"
+        ],
+        "covariant": [
+          "funding_rounds"
+        ],
+        "diligent-robotics": [
+          "funding_rounds"
+        ],
+        "xdof": [
+          "funding_rounds"
+        ],
+        "antioch-robotics": [
+          "funding_rounds"
+        ],
+        "efort": [
+          "funding_rounds"
+        ]
+      }
+    },
+    "policies": {
+      "before": 100,
+      "after": 104,
+      "added_ids": [
+        "bis-232-batteries-comments-2026-12",
+        "hr11455-robots-critical-infrastructure",
+        "hr8730-connected-vehicle-security-act",
+        "s6088-export-controls-modernization-act"
+      ],
+      "removed_ids": [],
+      "changed_fields": {
+        "ndaa-fy2027-sec917-rascom": [
+          "last_updated",
+          "sources",
+          "summary"
+        ],
+        "proc-11055-drone-tariffs-2026": [
+          "last_updated",
+          "sources",
+          "summary"
+        ],
+        "ustr-301-excess-capacity-proposed-action-2026-11": [
+          "last_updated",
+          "sources",
+          "summary"
+        ],
+        "fcc-covered-list-robots-inverters-2026": [
+          "last_updated",
+          "sources",
+          "summary"
+        ]
+      }
+    }
+  },
+  "excluded_candidates": {
+    "count": 122,
+    "unique_source_urls": 113,
+    "entries": [
+      {
+        "id": "fedreg-news-2026-25225",
+        "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+        "date": "2026-12-11",
+        "reason": "DOL H-1B/PERM wage rule; not robotics",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "hn-50861791",
+        "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+        "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+        "date": "2026-12-12",
+        "reason": "Wired on Black Forest Labs buying mimic; event tracked as bfl-acquires-mimic-robotics-2026-12",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "hn-50863019",
+        "title": "Sandwich Bench: Can a vision model make a sandwich with a real-scale robot arm?",
+        "source_url": "https://github.com/zjs81/sandwich-bench",
+        "date": "2026-12-12",
+        "reason": "Hobbyist GitHub benchmark (sandwich-making arm); not an event",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "rss-cas-space-plans-2027-lihong-2-383",
+        "title": "CAS Space Plans 2027 Lihong-2 Suborbital Flight Carrying Robotphoenix Reagent-Handling Robot",
+        "source_url": "https://pandaily.com/cas-space-lihong-2-robotphoenix-reagent-handling-robot-2027",
+        "date": "2026-12-12",
+        "reason": "2027 suborbital payload plan; a lab-automation robot, off-thesis",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "rss-why-cataract-surgery-is-an-eye-921",
+        "title": "Why cataract surgery is an eye-opening challenge for robots",
+        "source_url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+        "date": "2026-12-11",
+        "reason": "Explainer feature, no event",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "rss-the-hidden-data-problem-holdin-635",
+        "title": "The hidden data problem holding back physical AI",
+        "source_url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+        "date": "2026-12-11",
+        "reason": "Sponsored-style opinion piece, no event",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "fedreg-2026-25225",
+        "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+        "date": "2026-12-11",
+        "reason": "DOL H-1B/PERM wage rule; not robotics (policies.json candidate)",
+        "log": "data/research/refresh-2026-12-12-dropped.json"
+      },
+      {
+        "id": "hn-50866831",
+        "title": "Are humanoids the right morphology to solve general purpose robotics?",
+        "reason": "Personal blog essay; opinion with no new event or data.",
+        "log": "data/research/refresh-2026-12-13-dropped.json"
+      },
+      {
+        "id": "hn-50868811",
+        "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
+        "reason": "A social post; the Austin RIVR field test is already tracked (2026-12-07).",
+        "log": "data/research/refresh-2026-12-13-dropped.json"
+      },
+      {
+        "id": "hn-50869788",
+        "title": "Amazon testing four-legged delivery robots in Austin",
+        "reason": "Duplicate of the tracked 2026-12-07 Amazon/RIVR Austin field-test record.",
+        "log": "data/research/refresh-2026-12-13-dropped.json"
+      },
+      {
+        "id": "hn-50871162",
+        "title": "All you need for AI robot controller is Nvidia Jetson",
+        "reason": "A small GitHub project announcement; no deployment, company or policy news.",
+        "log": "data/research/refresh-2026-12-13-dropped.json"
+      },
+      {
+        "id": "hn-50866831",
+        "title": "Are humanoids the right morphology to solve general purpose robotics?",
+        "source_url": "https://www.nathantsoi.com/blog/parity-of-mechanism-vs-parity-of-outcome/",
+        "date": "2026-12-12",
+        "reason": "Personal blog essay, no event; already dropped 12-13 (re-added because the drop log had no URL; scraper fixed this run).",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50868811",
+        "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
+        "source_url": "https://twitter.com/Tjernlund/status/2130014687328715242",
+        "date": "2026-12-12",
+        "reason": "Social post; Amazon RIVR Austin field test already tracked (2026-12-07). Re-added despite 12-13 drop log.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50869788",
+        "title": "Amazon testing four-legged delivery robots in Austin",
+        "source_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+        "date": "2026-12-12",
+        "reason": "CNBC Dec 8 Austin quadruped test already tracked as amazon RIVR record (2026-12-07). Re-added despite 12-13 drop log.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50871162",
+        "title": "All you need for AI robot controller is Nvidia Jetson",
+        "source_url": "https://github.com/WIM-Corporation/PLEM",
+        "date": "2026-12-12",
+        "reason": "GitHub repo for a Jetson controller; no event. Re-added despite 12-13 drop log.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50879494",
+        "title": "Robot 'Children' Are Becoming Real Family in Aging Japan",
+        "source_url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
+        "date": "2026-12-13",
+        "reason": "Bloomberg feature on companion robots in Japan; off-thesis (not US-China capability or policy).",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50883634",
+        "title": "We Gave Five AIs a Robot, a Package and a Gun",
+        "source_url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun",
+        "date": "2026-12-14",
+        "reason": "LessWrong post on AI agents controlling a robot with a gun prop; blog experiment, no institution or data.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50884028",
+        "title": "Show HN: A robot that physically operate an iPhone",
+        "source_url": "https://github.com/physiclaw/PhysiClaw",
+        "date": "2026-12-14",
+        "reason": "Show HN hobby project (robot that taps an iPhone).",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50884766",
+        "title": "Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE",
+        "source_url": "https://docs.openbrowser.me/blog/not-a-robot-speedrun",
+        "date": "2026-12-14",
+        "reason": "Browser agent solving a CAPTCHA game; \"robot\" is a keyword hit, not robotics.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "rss-hit-shenzhen-led-team-releases-158",
+        "title": "HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
+        "source_url": "https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark",
+        "date": "2026-12-14",
+        "reason": "HumanoidDojo benchmark (HIT Shenzhen + 14 partners, 56 tasks); an academic benchmark release, logged as a lead for the R&D benchmarks table.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "rss-striding-ai-tsinghua-and-infin-715",
+        "title": "Striding AI, Tsinghua and Infinigence AI Open-Source Lento 1.0 Robot-Use Agent and RUAInfer",
+        "source_url": "https://pandaily.com/striding-ai-lento-1-ruainfer-real-time-robot-use-agent",
+        "date": "2026-12-14",
+        "reason": "Lento 1.0 robot-use agent; the 12-12 record already covers Chinese open robot-agent models (ETA0, PyRUA); lead only.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "rss-deptrum-launches-nova-egocentr-699",
+        "title": "DEPTRUM Launches Nova Egocentric Data Capture System for Embodied AI Training",
+        "source_url": "https://pandaily.com/deptrum-nova-egocentric-data-capture-system-embodied-ai",
+        "date": "2026-12-14",
+        "reason": "Wearable data-capture product launch; minor, single source.",
+        "log": "data/research/refresh-2026-12-14-dropped.json"
+      },
+      {
+        "id": "hn-50889719",
+        "title": "Robots will rule the battlefield, says Ukraine's former defense minister",
+        "source_url": "https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/",
+        "date": "2026-12-14",
+        "reason": "Ukraine drone warfare opinion piece; outside the US/China frame and held under the open drone scope call",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "hn-50895327",
+        "title": "I built my son a robot to teach him my values",
+        "source_url": "https://james.belchamber.com/articles/i-built-my-son-a-robot/",
+        "date": "2026-12-14",
+        "reason": "Personal hobby project post",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "hn-50896635",
+        "title": "How to Train Your Robot: The LanceDB Edition",
+        "source_url": "https://huggingface.co/blog/CarolinePascal/how-to-train-your-robot-the-lancedb-edition",
+        "date": "2026-12-14",
+        "reason": "Database vendor tutorial",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "hn-50898185",
+        "title": "AI Agents Guide Robot to Paint with More Dynamic Brushstrokes",
+        "source_url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+        "date": "2026-12-14",
+        "reason": "Art research demo, no deployment or policy angle",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "hn-50899686",
+        "title": "The Rise of the Robots",
+        "source_url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+        "date": "2026-12-15",
+        "reason": "General essay title, no robotics event",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "rss-simplexity-robotics-launches-i-868",
+        "title": "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms",
+        "source_url": "https://pandaily.com/simplexity-robotics-ix-wheeled-arm-embodied-platform",
+        "date": "2026-12-15",
+        "reason": "Product launch with one unnamed supermarket deployment; no figures to compare",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "rss-noetix-robotics-launches-full-552",
+        "title": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+        "source_url": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
+        "date": "2026-12-15",
+        "reason": "Expressive robot head product launch; decoration on the thesis",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "rss-video-friday-kangaroo-hit-the-716",
+        "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+        "source_url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+        "date": "2026-12-11",
+        "reason": "Weekly video roundup, no single event",
+        "log": "data/research/refresh-2026-12-15-dropped.json"
+      },
+      {
+        "id": "hn-50905403",
+        "title": "Show HN: Mango \u2013 open-source agentic harness for end-to-end robot design",
+        "source_url": "https://mango.keivalya.com/",
+        "reason": "Hobby project on HN, no adoption or thesis angle.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "hn-50909474",
+        "title": "Automatica \u2013 Robot versus Music \u2013 Cymatics",
+        "source_url": "https://nigelstanford.ultrawave.net/automatica",
+        "reason": "Music video featuring industrial arms, not news.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "hn-50910432",
+        "title": "The U.S. Has the Chips but China Controls the Robots",
+        "source_url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+        "reason": "On-thesis commentary, but paywalled and (per the Times' Chinese edition) carries no new figures; the install gap it describes is already on china.html.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "hn-50913119",
+        "title": "PaperSolver: Solving Paper Simulation for Robotics",
+        "source_url": "https://twitter.com/paidev/status/2132999952465023250",
+        "reason": "X post about a hobby simulator.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "hn-50913514",
+        "title": "Paper Simulation for Robotics",
+        "source_url": "https://github.com/leanmcp/papersolver",
+        "reason": "Same project as hn-50913119.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "hn-50916818",
+        "title": "UK's first robotic stone carving factory aims to revive dwindling craft",
+        "source_url": "",
+        "reason": "UK craft workshop, outside the US/China frame.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "rss-action-intelligence-launches-d-912",
+        "title": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+        "source_url": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
+        "reason": "Product launch with one hotel trial in Suzhou and a one-operator-to-six-robots claim; no customers, funding or volumes.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "rss-will-a-cuter-robot-get-physica-63",
+        "title": "Will a cuter robot get physical AI into homes faster?",
+        "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+        "reason": "Feature on Tuesday Labs' teleoperated Voxel demo; $20,000 preorders for 2028 delivery, no round disclosed.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "rss-how-tarsbot-is-moving-embodied-133",
+        "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+        "source_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+        "reason": "Sponsored IEEE Spectrum content; its Aptiv deployment figures repeat TARS's Nov 16 release, and the only new figure is a 10,000-unit 2027 claim.",
+        "log": "data/research/refresh-2026-12-16-dropped.json"
+      },
+      {
+        "id": "hn-50921246",
+        "title": "Rerun DB \u2013 a database purpose built for robotics",
+        "source_url": "https://rerun.com/blog/inside-rerun-db",
+        "reason": "Developer-tool blog post on HN; no funding, deployment or thesis angle.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "hn-50923749",
+        "title": "Sapphire (YC W27) model scores #1 on WGO bench for robotics annotations",
+        "source_url": "https://benchmarks.usenua.com",
+        "reason": "Self-reported annotation benchmark on a vendor page; no independent read.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "hn-50929599",
+        "title": "Rob the Bots: Free Robot Mascots in SVG, PNG, WebP, GIF and ICO",
+        "source_url": "https://robots.dosa.dev/",
+        "reason": "Clip-art site, off-topic.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-horizon-robotics-lab-releases-938",
+        "title": "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+        "source_url": "https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework",
+        "reason": "Agent framework with self-reported benchmark gains, relayed from IT Home; Horizon's HWM-0 world model was tracked 12-09 and this adds no deployment or figure a reader needs.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-meet-the-robots-helping-fedex-643",
+        "title": "Meet the robots helping FedEx deliver packages through the holidays",
+        "source_url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-",
+        "reason": "Seasonal feature on robots FedEx already runs; no new deployment figure.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-from-trailer-to-pallet-pixmo-r-968",
+        "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+        "source_url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-sad",
+        "reason": "Single-site customer story for a small vendor.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-abb-wants-ai-developers-to-put-694",
+        "title": "ABB wants AI developers to put its robots to work",
+        "source_url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+        "reason": "Same news as the curated 12-16 record on ABB RobotDriver.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-the-best-of-times-the-worst-of-34",
+        "title": "The best of times, the worst of times: robotics investing in 2026",
+        "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-",
+        "reason": "Year-end opinion column; no new figure with a traceable source.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-ping-pong-robot-is-a-breakthro-996",
+        "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+        "source_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+        "reason": "Article body renders by script and could not be read; no primary found for the claim.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "rss-inside-siemens-humanoid-robot-602",
+        "title": "Inside Siemens\u2019 humanoid robot tests with PIA Automation and AGIBOT",
+        "source_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and",
+        "reason": "Same test as the curated 11-30 record pia-agibot-siemens-amberg-2026-11.",
+        "log": "data/research/refresh-2026-12-17-dropped.json"
+      },
+      {
+        "id": "hn-50935328",
+        "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "reason": "Hobby demo of a small model on a Jetson; no company or US-China bearing.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50935411",
+        "source_url": "https://github.com/walterjansma/umi-101",
+        "reason": "Show HN hobby project.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50936431",
+        "source_url": "https://www.nature.com/articles/s44182-026-00123-x",
+        "reason": "Academic bio-inspired sensing paper; no tracked entity.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50938433",
+        "source_url": "https://meg.camp/writing/robot-video-labeling",
+        "reason": "Personal blog benchmark of VLM labelling.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50939404",
+        "source_url": "https://mightycamera.com/pro",
+        "reason": "Show HN product page.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50942662",
+        "source_url": "https://baremetalbrawl.co.uk/",
+        "reason": "Game, not robotics industry.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50945263",
+        "source_url": "https://www.palladiummag.com/2025/01/03/one-of-you/",
+        "reason": "2025 essay on a robot-carved statue; art, not industry.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "hn-50948837",
+        "source_url": "https://www.youtube.com/watch?v=nYNO-f4VChw",
+        "reason": "Internship promo video.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "rss-horizon-robotics-unveils-journ-201",
+        "source_url": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+        "reason": "Autonomous-driving chip for 2027; AV is held out of scope (see 2026-12-08). Logged for the China compute backlog line.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "rss-how-to-win-your-first-customer-215",
+        "source_url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+        "reason": "Advice column (auto PR #365); no news event.",
+        "log": "data/research/refresh-2026-12-18-dropped.json"
+      },
+      {
+        "id": "fedreg-news-2026-25902",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+        "reason": "ITAR USML Categories IV and XV (launch vehicles, spacecraft); space export reform, not robotics.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "fedreg-news-2026-25903",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+        "reason": "EAR Combined Space Reform; space items, not robotics.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "fedreg-2026-25902",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+        "reason": "Policy-side copy of the ITAR space rule; not robotics.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "fedreg-2026-25903",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+        "reason": "Policy-side copy of the EAR space rule; not robotics.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "hn-50950609",
+        "source_url": "https://chinafactor.news/2026/11/11/china-robot-training-data-boom-bust/",
+        "reason": "Newsletter essay from Nov 11 with no new primary figures.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "hn-50953547",
+        "source_url": "https://youtu.be/J_rwlnkMcm4?si=FqR8thINHuvcT54O",
+        "reason": "YouTube talk on small on-device models; no company or US-China bearing.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "rss-intel-s-vp-of-robotics-on-how-426",
+        "source_url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+        "reason": "Executive interview, no news.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "rss-createme-wants-to-use-robots-t-639",
+        "source_url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+        "reason": "Company profile with no new round, site or output figure.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "rss-boston-dynamics-targets-2x-spe-194",
+        "source_url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+        "reason": "Follow-up to the tracked Dec 16 Atlas sequencing-pilot record; a speed target, no new deployment.",
+        "log": "data/research/refresh-2026-12-19-dropped.json"
+      },
+      {
+        "id": "hn-50965387",
+        "source_url": "https://github.com/samarkandiy/eyro.ai",
+        "reason": "Show HN for a personal index of robotics datasets; no news event, no company or policy on the site.",
+        "log": "data/research/refresh-2026-12-20-dropped.json"
+      },
+      {
+        "id": "hn-50967419",
+        "source_url": "https://randsinrepose.com/archives/managing-robots/",
+        "reason": "Management essay on AI coding agents; not about physical robots.",
+        "log": "data/research/refresh-2026-12-20-dropped.json"
+      },
+      {
+        "id": "rss-engineai-releases-awaken-hi-si-628",
+        "source_url": "https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset",
+        "reason": "A second checkpoint and a simulation teleoperation dataset (1,795 episodes) for EngineAI's Awaken-HI, already tracked as engineai-awaken-hi-bfm-models-2026-11; an incremental release, not a new event.",
+        "log": "data/research/refresh-2026-12-20-dropped.json"
+      },
+      {
+        "id": "hn-50981133",
+        "source_url": "https://en.wikipedia.org/wiki/The_Humanoids",
+        "reason": "Wikipedia page for a 1949 novel.",
+        "log": "data/research/refresh-2026-12-21-dropped.json"
+      },
+      {
+        "id": "hn-50984256",
+        "source_url": "https://tree.learntosolveit.com/",
+        "reason": "Evolution visualisation; not about robots.",
+        "log": "data/research/refresh-2026-12-21-dropped.json"
+      },
+      {
+        "id": "hn-50975737",
+        "source_url": "https://tyne.one/monetize-robotics-data",
+        "reason": "Show HN landing page for a robot-data marketplace; no customers, funding or figures. Also the only id in auto PR 371.",
+        "log": "data/research/refresh-2026-12-21-dropped.json"
+      },
+      {
+        "id": "hn-50984581",
+        "source_url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+        "reason": "Opinion round-up behind a paywall; only the first paragraph was readable and it reports no event.",
+        "log": "data/research/refresh-2026-12-21-dropped.json"
+      },
+      {
+        "id": "rss-chery-fulwin-t9l-to-be-first-m-956",
+        "source_url": "https://pandaily.com/chery-fulwin-t9l-horizon-starry-6p-kkclaw-whole-vehicle-agent-os",
+        "reason": "Passenger-car cockpit chip; not robotics.",
+        "log": "data/research/refresh-2026-12-21-dropped.json"
+      },
+      {
+        "id": "rss-taichuai-open-sources-zdtaichu-673",
+        "source_url": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+        "reason": "Smaller follow-up to ZDTaichu5.0 with self-reported benchmarks; noted in the backlog for the base-model list (it builds on Qwen3.5-4B).",
+        "log": "data/research/refresh-2026-12-21-dropped.json"
+      },
+      {
+        "id": "fedreg-news-2026-26032",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
+        "reason": "ERISA association health plans; not robotics.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51014797",
+        "source_url": "https://www.youtube.com/watch?v=smGFa8xLJ9k",
+        "reason": "YouTube video of the Figure Loop; written up from figure.ai as figure-the-loop-400-robot-rl-2026-12.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-50989878",
+        "source_url": "https://mariozechner.at/posts/2026-05-30-shitty-robot/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-50989948",
+        "source_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-50991228",
+        "source_url": "https://danielkov.com/writing/i-let-a-robot-approve-everyones-pull-requests/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-50993671",
+        "source_url": "https://techstatecraft.org/robot-cyber/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-50995337",
+        "source_url": "https://github.com/matank001/firstlaw",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-50998664",
+        "source_url": "https://vhartmann.com/robot-chess-bench/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51001408",
+        "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+        "reason": "Robot Report opinion column; site returns 403 to curl.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51001533",
+        "source_url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51003371",
+        "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+        "reason": "Ars feature on Maximo; its 300,000-task figure is already tracked (maximo-300k-tasks-2026-10) and the rest is forward guidance from an interview.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51003874",
+        "source_url": "https://aditya.bhatts.org/TheBlindSkateboarder/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51006017",
+        "source_url": "https://moai.studio/blog/posts/the-robots-got-hands.html",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51007962",
+        "source_url": "https://elenapapanikolaou.substack.com/p/what-a-factory-robot-really-costs",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51010502",
+        "source_url": "https://www.dwarkesh.com/p/sergey-levine-2",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51014445",
+        "source_url": "https://twitter.com/Figure_robot/status/2135405145169047564",
+        "reason": "Figure post on X; written up from figure.ai as figure-the-loop-400-robot-rl-2026-12.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51014954",
+        "source_url": "https://twitter.com/josefchen/status/2135428964067717503",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51015503",
+        "source_url": "https://www.youtube.com/watch?v=AIaGzigoxgw",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51015578",
+        "source_url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51015862",
+        "source_url": "https://www.pi.website/join-us?ashby_jid=eb3ed968-630f-429a-9e44-5508b77d554b",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51017119",
+        "source_url": "https://idlewords.com/talks/robot_armies.htm",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51018934",
+        "source_url": "https://iyerarnav.bearblog.dev/home-robot-manipulation-lab/",
+        "reason": "Hobby, essay, job post or research demo; not a US-China robotics development.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "rss-deeproute-ai-starts-shenzhen-d-425",
+        "source_url": "https://pandaily.com/deeproute-ai-next-generation-robotaxi-shenzhen-demonstration-operations",
+        "reason": "Robotaxi demonstration operations; off-thesis for this site.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "fedreg-2026-26032",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
+        "reason": "ERISA association health plans; not robotics.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "rss-the-2026-robotics-year-in-revi-358",
+        "source_url": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+        "reason": "Year-in-review roundup of stories already tracked.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "rss-video-friday-all-terrain-quadr-568",
+        "source_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+        "reason": "Weekly video roundup.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "sweep-softbank-daiwa-house",
+        "source_url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+        "reason": "Sweep lead: Japanese construction humanoid test with no maker named; off the US-China thesis.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "sweep-mofcom-gallium-fines",
+        "source_url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html",
+        "reason": "Sweep lead: gallium export fines; power-chip input, not a robot input.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "sweep-bionit-labs",
+        "source_url": "https://www.startupbusiness.it/le-mani-robotiche-di-bionit-labs-raccolgono-67-milioni-di-euro/228243/",
+        "reason": "Sweep lead: EUR 6.7M Italian prosthetic-hand round; small and off-thesis.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "search-archon-robotics-seed",
+        "source_url": "https://humanoid.guide/archon-robotics-raises-seed-funding-for-humanoid-foundation-model/",
+        "reason": "Own search: Shanghai seed round known only from one LinkedIn post with no amount; revisit when a company or Chinese press release appears.",
+        "log": "data/research/refresh-2026-12-23-dropped.json"
+      },
+      {
+        "id": "hn-51022426",
+        "reason": "opinion column, no new event",
+        "source_url": "https://www.thefp.com/p/tyler-cowen-humans-and-robots-arent",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "hn-51023414",
+        "reason": "personal newsletter analysis, no new event",
+        "source_url": "https://elenapapanikolaou.substack.com/p/what-is-left-to-buy-softbank-abb",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "hn-51023549",
+        "reason": "Show HN tool release, off thesis",
+        "source_url": "https://github.com/PlotJuggler/PlotJuggler",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "hn-51023730",
+        "reason": "game, off topic",
+        "source_url": "https://marcuscouto.com/agi/",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "hn-51033655",
+        "reason": "FT feature, paywalled, no new event",
+        "source_url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "hn-51034172",
+        "reason": "duplicate of the 2026-12-18 MIIT humanoid standards plan record",
+        "source_url": "https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "rss-motion-brain-releases-motionbr-442",
+        "reason": "minor model release, company figures only",
+        "source_url": "https://pandaily.com/motion-brain-motionbrain-1-0-unified-architecture-embodied-model",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "rss-the-top-5-robotics-stories-of-262",
+        "reason": "year-end roundup, no new event",
+        "source_url": "https://spectrum.ieee.org/top-robots-stories-2026",
+        "log": "data/research/refresh-2026-12-24-dropped.json"
+      },
+      {
+        "id": "hn-51037227",
+        "reason": "YouTube video essay, no new event",
+        "source_url": "https://www.youtube.com/watch?v=4C9pn5lqY30",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      },
+      {
+        "id": "hn-51041174",
+        "reason": "hobby demo site",
+        "source_url": "https://weplayrobot.com",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      },
+      {
+        "id": "hn-51043639",
+        "reason": "ProPublica podcast from Nov 12 retelling its August General Dynamics Mesquite investigation; old",
+        "source_url": "https://www.propublica.org/podcast/general-dynamics-mesquite-texas-artillery-factory",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      },
+      {
+        "id": "hn-51044422",
+        "reason": "YouTube commentary on memory demand, no event",
+        "source_url": "https://www.youtube.com/watch?v=U6nmgTvAfgg",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      },
+      {
+        "id": "hn-51044626",
+        "reason": "YouTube explainer of a research method, no event",
+        "source_url": "https://www.youtube.com/watch?v=PYSHcBntD84",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      },
+      {
+        "id": "rss-phancy-open-sources-phai-e1-a-848",
+        "reason": "minor open-weights planner from a 4Paradigm unit; company-reported benchmarks only",
+        "source_url": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      },
+      {
+        "id": "rss-humanoid-robots-take-a-step-ba-197",
+        "reason": "feature on wheeled humanoids, no new event",
+        "source_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "log": "data/research/refresh-2026-12-25-dropped.json"
+      }
+    ],
+    "support_status": "Reasons retained from logs; not independently source-verified. Prior 129/125 claim cannot be treated as verified by this inventory.",
+    "missing_source_urls": [
+      "hn-50866831",
+      "hn-50868811",
+      "hn-50869788",
+      "hn-50871162",
+      "hn-50916818"
+    ],
+    "missing_reasons": []
+  }
+}
