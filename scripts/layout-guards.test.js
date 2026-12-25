@@ -458,5 +458,13 @@ test('supply-chain share rows stay compact on phones and no page asks a phone re
   assert(!hovers.length, `copy tells readers to hover, which a phone cannot: ${hovers.join(', ')}`);
 });
 
+test('rd method note ships closed with its bake slot inside (2026-12-25, 5.8 -> 5.1 phone screens)', () => {
+  const rd = read('rd.html');
+  const note = (rd.match(/<details class="collapsible-section rd-method" id="rd-method-note">[\s\S]*?<\/details>/) || [''])[0];
+  assert(note, 'rd method note is no longer a collapsible <details>');
+  assert(/<summary>[\s\S]*How to read this page[\s\S]*<\/summary>/.test(note), 'rd method note lost its heading in the summary');
+  assert(note.includes('<!--static:rd-method:start-->'), 'rd-method bake slot moved out of the note');
+});
+
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed) process.exit(1);

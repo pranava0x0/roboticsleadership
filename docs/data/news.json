@@ -1,5 +1,82 @@
 [
   {
+    "id": "japan-growth-plan-ai-robot-targets-2026-12",
+    "date": "2026-12-25",
+    "title": "Japan's Cabinet adopts a growth plan targeting 350,000 AI robots in use by 2030 and four times FY2025's reducer and actuator capacity",
+    "summary": "The Japan Growth Strategy Execution Plan, adopted by the Cabinet on Dec 25, sets 2030 targets for physical AI: more than ¥2 trillion of a world robot market of just under ¥8 trillion, 350,000 AI robots in use in Japan, and four times FY2025's production capacity for AI-robot reducers and actuators. It assumes ¥4.6 trillion of public and private investment over five years, at least ¥1.5 trillion of it from the government, and keeps the 2040 aims of a 30% world share and 10 million robots. The FY2027 budget bill approved the same day carries the ¥857.7 billion for physical-AI models; the Diet still has to pass it.",
+    "category": "Policy",
+    "source": "Cabinet Secretariat of Japan",
+    "source_type": "Primary",
+    "source_url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "japan",
+      "industrial-policy",
+      "physical-ai",
+      "targets",
+      "actuators"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf",
+        "label": "Japan Growth Strategy Execution Plan, PDF pages 16 and 51 (Japanese)"
+      },
+      {
+        "url": "https://english.kyodonews.net/articles/-/95524",
+        "label": "Kyodo News, on the plan and budget approvals"
+      }
+    ]
+  },
+  {
+    "id": "trump-says-will-sign-s6088-2026-12",
+    "date": "2026-12-24",
+    "title": "Trump now says he will sign the chip export-control bill, a day after warning it could start a trade war",
+    "summary": "Speaking to reporters on Christmas Eve, the President said of S. 6088, the Export Controls Modernization Act: \"you know I'll sign it. But a lot of the details are up to the president.\" On Dec 23 he had told the Wall Street Journal the bill would likely cause a large-scale trade war. It was presented to him on Dec 21 and was unsigned as of the morning of Dec 25; China's foreign ministry repeated on Dec 25 that it would take countermeasures if the law is carried out.",
+    "category": "Policy",
+    "source": "ABC News",
+    "source_type": "Secondary",
+    "source_url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+    "companies": [],
+    "policies": [
+      "s6088-export-controls-modernization-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "export-controls",
+      "chips",
+      "congress",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+        "label": "ABC News, Dec 24"
+      },
+      {
+        "url": "https://www.latimes.com/business/story/2026-12-24/trump-says-he-will-soon-sign-chip-export-control-bill",
+        "label": "Bloomberg via the Los Angeles Times, Dec 24"
+      },
+      {
+        "url": "https://global.chinadaily.com.cn/a/202612/25/WS6b2e2ba2e4b03ebf851a4716.html",
+        "label": "China Daily on the foreign ministry's Dec 25 response"
+      }
+    ]
+  },
+  {
     "id": "us-china-truce-extended-july-2027-2026-12",
     "date": "2026-12-24",
     "title": "US and China extend their trade truce six months, to July 10, 2027, as the chip bill waits for a signature",
@@ -127,6 +204,240 @@
       {
         "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
         "label": "Renesas release, Dec 24 (Japanese)"
+      }
+    ]
+  },
+  {
+    "id": "light-origins-lightmanip-0-2026-12",
+    "date": "2026-12-24",
+    "title": "Shenzhen's Light Origins releases LightManip-0, one manipulation model for several robot bodies, with a public API beta",
+    "summary": "Light Origins says LightManip-0 puts high-level reasoning and low-level control in one autoregressive stream and was pretrained on teleoperation data from single-arm, dual-arm and humanoid robots, handheld demonstrations and its own simulator. In its own tests, one checkpoint averaged 43.8% success zero-shot on six tasks across three simulated dual-arm robots, against 19.9% for the best baseline. The figures are the company's, reported by Pandaily; the API is in public beta.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "foundation-models",
+      "manipulation",
+      "china",
+      "embodied-ai"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+        "label": "Pandaily, Dec 25"
+      }
+    ]
+  },
+  {
+    "id": "toyota-motomachi-factory-of-the-future-2026-12",
+    "date": "2026-12-23",
+    "title": "Toyota will shut Motomachi's mass-production lines from 2029 to 2033 to rebuild them around AI and robotics",
+    "summary": "Toyota says it will fully renovate the mass-production lines at its Motomachi plant in Toyota City, suspending output in 2029 and resuming in 2033, with other domestic plants covering supply. The rebuilt plant is to be a \"Factory of the Future\" running what Toyota calls Factory Automation 3.0, which it describes as fusing AI and robotics with the Toyota Production System, to be rolled out across the company. No cost, capacity or robot count was given.",
+    "category": "Deployment",
+    "source": "Toyota Motor Corporation",
+    "source_type": "Primary",
+    "source_url": "https://global.toyota/en/newsroom/corporate/45103686.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "toyota",
+      "japan",
+      "automotive",
+      "factory-automation"
+    ],
+    "sources": [
+      {
+        "url": "https://global.toyota/en/newsroom/corporate/45103686.html",
+        "label": "Toyota release, Dec 23"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/toyotas-motomachi-plant-to-become-factory-of-the-future/",
+        "label": "Automotive World"
+      }
+    ]
+  },
+  {
+    "id": "changsha-embodied-ai-eight-measures-2026-12",
+    "date": "2026-12-23",
+    "title": "Changsha offers up to RMB 8 million a project for embodied-AI research and robot parts such as reducers and dexterous hands",
+    "summary": "Changsha's industry and finance bureaus issued eight measures for embodied AI. Research projects and the industrialization of parts including servo motors, precision reducers, joint modules, six-axis force sensors and dexterous hands can each get up to RMB 8 million (about $1.18 million). Firms that deploy the robots can get 10% of the upgrade spend, up to RMB 10 million, and firms buying compute, model or token services can get up to 30% of the cost, capped at RMB 2 million. The reports give no total budget.",
+    "category": "Policy",
+    "source": "IT Times via Sohu",
+    "source_type": "Secondary",
+    "source_url": "https://www.sohu.com/a/1119675720_121423427",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "china",
+      "local-policy",
+      "subsidies",
+      "embodied-ai",
+      "components"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1119675720_121423427",
+        "label": "IT Times via Sohu, Dec 25 (Chinese)"
+      },
+      {
+        "url": "https://feng.ifeng.com/c/8z8bd4ZJgKC",
+        "label": "Changsha Evening News via ifeng (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "japan-fy2027-budget-physical-ai-models-2026-12",
+    "date": "2026-12-23",
+    "title": "Japan puts ¥857.7 billion for physical-AI foundation models into its FY2027 budget draft",
+    "summary": "Economy minister Akazawa said the FY2027 budget draft will carry ¥857.7 billion to support Noetra, the domestic model developer, and its work with the national research institute AIST, aimed at physical AI for manufacturing, care, healthcare, disaster response and reactor decommissioning. Of that, ¥439 billion goes into a new special account for economic security. The money is for developing models, not for buying robots, and the draft still has to pass the Diet.",
+    "category": "Policy",
+    "source": "Nikkei",
+    "source_type": "Secondary",
+    "source_url": "https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "japan",
+      "budget",
+      "physical-ai",
+      "foundation-models"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000/",
+        "label": "Nikkei, Dec 23 (Japanese)"
+      },
+      {
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%AB%EF%BD%81%EF%BD%89%E3%81%AE%E5%9F%BA%E7%9B%A4%E3%83%A2%E3%83%87%E3%83%AB%E9%96%8B%E7%99%BA%E4%BA%88%E7%AE%978577%E5%84%84%E5%86%86%E3%82%92%E4%BA%86%E6%89%BF-%E8%B2%A1%E5%8B%99%E7%9B%B8/ar-AA2kaylw",
+        "label": "Reuters (Japanese), via MSN"
+      }
+    ]
+  },
+  {
+    "id": "tesla-emag-clearance-bundeskartellamt-2026-12",
+    "date": "2026-12-23",
+    "title": "Germany's cartel office clears Tesla to buy parts of EMAG, saying Tesla uses its machines for humanoid robot parts",
+    "summary": "The Bundeskartellamt cleared Tesla's purchase of parts of the EMAG group: production systems and high-precision machine tools, with the related intellectual property and staff. The office says Tesla uses these machines to make components for its products, including humanoid robots, and that Tesla's competitors will still have other suppliers. No price or headcount was given.",
+    "category": "Supply Chain",
+    "source": "Bundeskartellamt",
+    "source_type": "Primary",
+    "source_url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+    "companies": [
+      "tesla-optimus"
+    ],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "tesla",
+      "optimus",
+      "machine-tools",
+      "acquisition",
+      "germany"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+        "label": "Bundeskartellamt press release, Dec 23 (German)"
+      },
+      {
+        "url": "https://www.wochenblatt-reporter.de/c-wirtschaft-handel/tesla-greift-im-kreis-goeppingen-zu-uebernahme-von-emag-genehmigt_a980185",
+        "label": "Wochenblatt Reporter (German)"
+      }
+    ]
+  },
+  {
+    "id": "eu-ai-office-grail-physical-ai-paper-2026-12",
+    "date": "2026-12-23",
+    "title": "EU AI Office publishes a GRAIL position paper calling for a European physical-AI frontier programme",
+    "summary": "The European AI Office presented a position paper by members of GRAIL, a €40 million Horizon Europe project on robot foundation models, drawn from a September 2 workshop of more than 80 experts in Brussels. It lists six priorities: a European Physical AI Frontier Programme, a federated robotics infrastructure with a data strategy, deployment and scale-up programmes, testing and safety-certification capacity, full-stack industrial capacity with production at scale, and making Europe's robotics capabilities easier for user industries to reach. These are recommendations; the page says taking part in the workshop does not imply endorsement.",
+    "category": "Policy",
+    "source": "European Commission, AI Office",
+    "source_type": "Primary",
+    "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "foundation-models",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "eu",
+      "physical-ai",
+      "foundation-models",
+      "europe"
+    ],
+    "sources": [
+      {
+        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+        "label": "European Commission news article, Dec 23"
+      },
+      {
+        "url": "https://www.unite.ai/grail-paper-urges-europe-to-scale-frontier-robotics-beyond-pilots/",
+        "label": "Unite.AI"
+      }
+    ]
+  },
+  {
+    "id": "army-cx2-counter-drone-idiq-2026-12",
+    "date": "2026-12-23",
+    "title": "Army gives El Segundo's CX2 a counter-drone IDIQ with a $100M ceiling",
+    "summary": "The Army awarded CX2 Inc. a firm-fixed-price indefinite-delivery, indefinite-quantity contract to buy commercial systems for countering drones, small drones included, with an estimated completion date of December 22, 2029 (W912CH-27-D-A023). The $100 million is a ceiling: no order amount was announced with the award. The Army received 76 bids.",
+    "category": "Funding",
+    "source": "U.S. Department of War",
+    "source_type": "Primary",
+    "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "defense",
+      "counter-drone",
+      "contract",
+      "army"
+    ],
+    "sources": [
+      {
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+        "label": "Contracts for Dec. 23, 2026"
       }
     ]
   },
@@ -459,6 +770,148 @@
       {
         "url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
         "label": "Pandaily, citing IT Home, Dec 23"
+      }
+    ]
+  },
+  {
+    "id": "fcc-xag-dji-white-label-import-ban-2026-12",
+    "date": "2026-12-22",
+    "title": "FCC orders an end to imports and sales of XAG drones and DJI equipment sold under nine other brands",
+    "summary": "Public notice DA 26-1374, from the FCC's public safety and engineering bureaus, bars further import and marketing of previously authorized drones and drone parts made by China's XAG, and of DJI-made drones and communications and video-surveillance equipment rebranded by nine firms, among them Anzu Robotics, Cogito, SZ Knowact and Skyhigh Tech. The bar takes effect 60 days after the notice appears in the Federal Register, which had not happened by Dec 25. It does not cover imports for federal use or for commercial testing and product development, and drones already bought can still be flown. The proposals date from FCC notices of July 17 and August 10.",
+    "category": "Policy",
+    "source": "Federal Communications Commission",
+    "source_type": "Primary",
+    "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf",
+    "companies": [],
+    "policies": [
+      "fcc-covered-list-robots-inverters-2026"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "fcc",
+      "covered-list",
+      "drones",
+      "dji",
+      "import-restriction",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf",
+        "label": "FCC public notice DA 26-1374, released Dec 22"
+      },
+      {
+        "url": "https://dig.watch/updates/fcc-xag-dji-drone-import-restrictions",
+        "label": "Digital Watch summary"
+      }
+    ]
+  },
+  {
+    "id": "ndrc-private-firms-embodied-ai-major-projects-2026-12",
+    "date": "2026-12-22",
+    "title": "China's NDRC invites private firms to start major projects in embodied AI that can be listed as national projects",
+    "summary": "An implementation plan from the NDRC and seven other agencies on private participation in major national projects (document 1766 of 2026, dated December 3 and posted December 22) says private companies may initiate major projects in fields including AI, integrated circuits, embodied intelligence, commercial space and brain-computer interfaces, and that qualifying projects can be listed as national major projects. The plan names no funding or targets.",
+    "category": "Policy",
+    "source": "National Development and Reform Commission",
+    "source_type": "Primary",
+    "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "china",
+      "ndrc",
+      "embodied-ai",
+      "industrial-policy"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716.html",
+        "label": "NDRC notice (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261223A0DU7100",
+        "label": "IT Home via Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "robosense-safety-airy-3d-safety-lidar-2026-12",
+    "date": "2026-12-22",
+    "title": "RoboSense launches Safety Airy, a TÜV-certified 3D safety lidar for industrial mobile robots",
+    "summary": "RoboSense says Safety Airy is certified by TÜV Rheinland to Type 3, PL d / Category 3 and SIL 2, covers 270 degrees horizontally and 90 vertically, and combines safety guarding with navigation in one sensor. The company calls it the first 3D safety lidar and says customer deliveries are under way. RoboSense says the launch is its entry into the industrial functional-safety market.",
+    "category": "Competitive",
+    "source": "RoboSense (PR Newswire)",
+    "source_type": "Primary",
+    "source_url": "https://www.prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "lidar",
+      "safety",
+      "sensors",
+      "china",
+      "amr"
+    ],
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
+        "label": "RoboSense release, Dec 23"
+      },
+      {
+        "url": "https://autonews.gasgoo.com/articles/news/robosense-launches-safety-airy-3d-safety-lidar-2135711700695121921",
+        "label": "Gasgoo"
+      }
+    ]
+  },
+  {
+    "id": "faa-part-108-bvlos-clears-oira-2026-12",
+    "date": "2026-12-22",
+    "title": "The White House finishes its review of the FAA's final rule for drones flying beyond visual line of sight, with changes",
+    "summary": "OIRA concluded its review of the FAA final rule \"Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations\" (RIN 2120-AL82, the Part 108 rule) on Dec 22 as consistent with change. It had been under review since July 10. The rule has not been published, so what changed and what it allows are not yet known. Routine beyond-line-of-sight flight is what drone delivery and inspection fleets need to scale without a waiver for each operation.",
+    "category": "Policy",
+    "source": "Reginfo.gov (OIRA)",
+    "source_type": "Primary",
+    "source_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1460211",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "faa",
+      "drones",
+      "bvlos",
+      "regulation"
+    ],
+    "sources": [
+      {
+        "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1460211",
+        "label": "OIRA conclusion record, RIN 2120-AL82"
+      },
+      {
+        "url": "https://dronexl.co/2026/12/24/part-108-clears-white-house-review-with-changes/",
+        "label": "DroneXL, Dec 24"
       }
     ]
   },
@@ -1067,6 +1520,43 @@
       {
         "url": "https://www.msn.com/en-us/news/other/3-projects-investing-188-million-bringing-278-jobs-to-huntsville/ar-AA2k3IH5",
         "label": "AL.com via MSN, Dec 21"
+      }
+    ]
+  },
+  {
+    "id": "agibot-hengong-handan-humanoid-line-2026-12",
+    "date": "2026-12-20",
+    "title": "AgiBot's Lingxi X2 comes off a new assembly line in Handan, Hebei's first whole-humanoid line",
+    "summary": "The first Lingxi X2 humanoid rolled off Hengong Precision's line in Cheng'an county, Handan, which People's Daily Online calls Hebei's first production line for complete humanoid robots. The line covers 7,000 square meters. Trade press (OFweek) puts phase-one capacity at 5,000 units a year; the official report gives no capacity figure.",
+    "category": "Supply Chain",
+    "source": "People's Daily Online (Hebei)",
+    "source_type": "Secondary",
+    "source_url": "https://www.msn.cn/zh-cn/news/other/%E6%B2%B3%E5%8C%97%E9%A6%96%E6%9D%A1%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B4%E6%9C%BA%E5%88%B6%E9%80%A0%E4%BA%A7%E7%BA%BF%E5%9C%A8%E6%88%90%E5%AE%89%E6%8A%95%E4%BA%A7/ar-AA2ka0Cn",
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "agibot",
+      "humanoid",
+      "factory",
+      "china",
+      "hebei"
+    ],
+    "sources": [
+      {
+        "url": "https://www.msn.cn/zh-cn/news/other/%E6%B2%B3%E5%8C%97%E9%A6%96%E6%9D%A1%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B4%E6%9C%BA%E5%88%B6%E9%80%A0%E4%BA%A7%E7%BA%BF%E5%9C%A8%E6%88%90%E5%AE%89%E6%8A%95%E4%BA%A7/ar-AA2ka0Cn",
+        "label": "People's Daily Online Hebei, via MSN (Chinese)"
+      },
+      {
+        "url": "https://www.ofweek.com/im/2026-12/ART-201900-8400-30717799.html",
+        "label": "OFweek (Chinese), capacity figure"
       }
     ]
   },
