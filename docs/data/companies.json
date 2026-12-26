@@ -11706,5 +11706,192 @@
       "china-scale"
     ],
     "map_category": "industrial"
+  },
+  {
+    "id": "inspire-robots",
+    "name": "Inspire Robots (因时科技)",
+    "founded": "N/A",
+    "hq": {
+      "city": "Beijing",
+      "state": "Beijing",
+      "country": "China"
+    },
+    "website": "N/A",
+    "funding_rounds": [
+      {
+        "date": "2026-12",
+        "round": "Series C3",
+        "amount_usd": null,
+        "valuation_usd": null,
+        "investors": [
+          "China Internet Investment Fund",
+          "CICC Capital"
+        ],
+        "url": "https://news.qq.com/rain/a/20261225A0ICS000",
+        "confidence": "reported",
+        "notes": "Several hundred million yuan, co-led by the China Internet Investment Fund and CICC Capital funds (IPO Zaozhidao, Dec 25).",
+        "financing_type": "unspecified"
+      }
+    ],
+    "total_funding_usd": null,
+    "latest_valuation_usd": null,
+    "robot_types": [
+      "dexterous hand",
+      "actuator"
+    ],
+    "primary_use_case": "components",
+    "flagship_product": "Dexterous robot hands and micro servo actuators",
+    "deployments": [],
+    "headcount": null,
+    "headcount_date": null,
+    "target_price_usd": null,
+    "open_source": false,
+    "us_manufactured": false,
+    "defense_contracts": false,
+    "founders": [],
+    "ceo": "N/A",
+    "tags": [
+      "dexterous-hands",
+      "components",
+      "china"
+    ],
+    "data_confidence": "low",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261225A0ICS000"
+      },
+      {
+        "url": "https://www.sohu.com/a/1119929693_122054251"
+      }
+    ],
+    "last_updated": "2026-12-26",
+    "themes": [
+      "china-scale",
+      "us-supply-chain"
+    ],
+    "map_category": "enablers"
+  },
+  {
+    "id": "moke-robotics",
+    "name": "Moke Robotics (莫刻机器人)",
+    "founded": "2026",
+    "hq": {
+      "city": "Beijing",
+      "state": "Beijing",
+      "country": "China"
+    },
+    "website": "N/A",
+    "funding_rounds": [
+      {
+        "date": "2026-12",
+        "round": "Angel+",
+        "amount_usd": null,
+        "valuation_usd": null,
+        "investors": [
+          "Delian Capital",
+          "CDB Capital",
+          "Zhongguancun Science City Fund",
+          "Qianhai Fangzhou",
+          "Binfu Capital",
+          "Alpha Startups",
+          "Monolith"
+        ],
+        "url": "https://news.qq.com/rain/a/20261225A0CFLG00",
+        "confidence": "reported",
+        "notes": "STAR Market Daily: several hundred million yuan. DeepTech gives that as the total of three rounds since April 2026.",
+        "financing_type": "unspecified"
+      }
+    ],
+    "total_funding_usd": null,
+    "latest_valuation_usd": null,
+    "robot_types": [
+      "foundation model"
+    ],
+    "primary_use_case": "robot foundation models",
+    "flagship_product": "N/A",
+    "deployments": [],
+    "headcount": null,
+    "headcount_date": null,
+    "target_price_usd": null,
+    "open_source": false,
+    "us_manufactured": false,
+    "defense_contracts": false,
+    "founders": [],
+    "ceo": "N/A",
+    "tags": [
+      "embodied-ai",
+      "foundation-model",
+      "china"
+    ],
+    "data_confidence": "low",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261225A0CFLG00"
+      },
+      {
+        "url": "https://www.sohu.com/a/1119701726_122014422"
+      }
+    ],
+    "last_updated": "2026-12-26",
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "map_category": "brains"
+  },
+  {
+    "id": "neros",
+    "name": "Neros Technologies",
+    "founded": "N/A",
+    "hq": {
+      "city": "Torrance",
+      "state": "CA",
+      "country": "USA"
+    },
+    "website": "https://neros.tech",
+    "funding_rounds": [],
+    "total_funding_usd": null,
+    "latest_valuation_usd": null,
+    "robot_types": [
+      "drone"
+    ],
+    "primary_use_case": "defense",
+    "flagship_product": "Archer FPV drone; Bandit interceptor",
+    "deployments": [
+      {
+        "customer": "US SOCOM, US Marine Corps, Ukraine",
+        "location": "USA / Ukraine",
+        "robot_count": null,
+        "start_date": "2026-12",
+        "status": "reported",
+        "use_case": "Company says Bandit counter-drone interceptors are shipping (Dec 23); no quantity or contract named.",
+        "source_url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/"
+      }
+    ],
+    "headcount": null,
+    "headcount_date": null,
+    "target_price_usd": null,
+    "open_source": false,
+    "us_manufactured": true,
+    "defense_contracts": true,
+    "founders": [],
+    "ceo": "N/A",
+    "tags": [
+      "drones",
+      "counter-uas",
+      "defense"
+    ],
+    "data_confidence": "low",
+    "sources": [
+      {
+        "url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/"
+      }
+    ],
+    "last_updated": "2026-12-26",
+    "themes": [
+      "defense-procurement",
+      "us-supply-chain"
+    ],
+    "map_category": "defense"
   }
 ]
