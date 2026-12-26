@@ -3087,16 +3087,16 @@
   },
   {
     "id": "fcc-et-24-136-china-test-labs-2026",
-    "title": "FCC draft order: test labs in non-reciprocal economies (ET Docket 24-136)",
+    "title": "FCC rule: test labs in non-reciprocal economies (ET Docket 24-136)",
     "type": "Regulation",
     "level": "Federal",
     "state": "N/A",
     "introduced_date": "2026-10-07",
-    "status": "Draft",
+    "status": "Introduced",
     "bill_number": "ET Docket 24-136",
     "sponsor": "FCC",
-    "summary": "An FCC draft order scheduled for consideration on October 29, 2026 would end recognition of test labs and certification bodies in economies without reciprocal arrangements, with a transition ending December 1, 2028. It would affect the authorization process for covered radio-frequency equipment, including some connected robots. The draft is not yet an adopted rule.",
-    "full_text_url": "https://docs.fcc.gov/public/attachments/DOC-425721A1.pdf",
+    "summary": "The FCC adopted the order on October 29, 2026; it was filed for public inspection on December 23 and publishes in the Federal Register on December 28 (2026-26331), taking effect 60 days later. It limits recognition of test labs, certification bodies and lab accreditation bodies to those in the United States or in economies with reciprocal arrangements, with a transition for affected labs ending December 1, 2028; authorizations granted before then stay valid. It reaches the authorization of covered radio-frequency equipment, including the radios in some connected robots and drones, which the rule does not name.",
+    "full_text_url": "https://public-inspection.federalregister.gov/2026-26331.pdf",
     "robotics_scope": "Potential effects on testing and authorization of covered radio-frequency equipment, including some connected robots; not every robot requires certification.",
     "estimated_budget_usd": null,
     "beneficiaries": [
@@ -3107,7 +3107,7 @@
     "application_url": null,
     "tags": [
       "federal",
-      "draft",
+      "federal-register",
       "fcc",
       "china",
       "testing"
@@ -3118,13 +3118,16 @@
     ],
     "sources": [
       {
+        "url": "https://public-inspection.federalregister.gov/2026-26331.pdf"
+      },
+      {
         "url": "https://docs.fcc.gov/public/attachments/DOC-425721A1.pdf"
       },
       {
         "url": "https://docs.fcc.gov/public/attachments/DOC-421311A1.pdf"
       }
     ],
-    "last_updated": "2026-10-26"
+    "last_updated": "2026-12-26"
   },
   {
     "id": "s-3275-humanoid-robot",
@@ -4317,5 +4320,48 @@
       }
     ],
     "last_updated": "2026-12-18"
+  },
+  {
+    "id": "dot-drone-infrastructure-inspection-grants-fy26",
+    "title": "DOT Drone Infrastructure Inspection Grants (FY26)",
+    "type": "Incentive Program",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2026-12",
+    "status": "Active",
+    "bill_number": "DOT-HASS-FY26-DIIG",
+    "sponsor": "US Department of Transportation",
+    "summary": "A $9 million grant round, posted Dec 21, 2026, for state, local and tribal governments to use drones to inspect, maintain and build infrastructure, with awards of $250,000 to $4.5 million. Applications close Feb 19, 2027. The notice bars grants for a covered unmanned aircraft system or to a covered foreign entity for such projects unless an exemption or waiver applies, so Chinese-made drones are out.",
+    "full_text_url": "https://www.grants.gov/search-results-detail/363242",
+    "robotics_scope": "Drones for infrastructure inspection by public bodies",
+    "estimated_budget_usd": 9000000,
+    "beneficiaries": [
+      "State and local governments",
+      "Tribal governments"
+    ],
+    "agency_responsible": [
+      "dot"
+    ],
+    "startup_eligible": false,
+    "application_url": "https://www.grants.gov/search-results-detail/363242",
+    "tags": [
+      "federal",
+      "drones",
+      "grant",
+      "covered-uas"
+    ],
+    "sources": [
+      {
+        "url": "https://www.grants.gov/search-results-detail/363242"
+      },
+      {
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355951"
+      }
+    ],
+    "last_updated": "2026-12-26",
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ]
   }
 ]
