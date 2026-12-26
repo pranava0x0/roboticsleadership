@@ -534,6 +534,7 @@
     // label hides with its sections when filtering empties the group).
     let html = '';
     let firstSection = true;
+    const openFirst = window.matchMedia('(min-width: 761px)').matches;
     CLUSTERS.forEach((cluster) => {
       html += `<div class="e-cluster"><p class="e-cluster-label">${cluster.label}</p>`;
       cluster.sections.forEach((id) => {
@@ -562,9 +563,11 @@
             </div>
           </article>`;
         }).join('');
-        // Collapsed by default (first area open): the page was 14 desktop / 32 phone screens
-        // with every area expanded. Chips, hashes and the filter open what they point at.
-        html += `<details class="collapsible-section e-section" id="${id}" ${firstSection ? 'open' : ''}>
+        // Collapsed by default (first area open on desktop): the page was 14 desktop / 32 phone
+        // screens with every area expanded. Below 761px every area ships closed, since the jump
+        // chips above already list them (2026-12-26: 5.7 -> ~4.1 phone screens).
+        // Chips, hashes and the filter open what they point at.
+        html += `<details class="collapsible-section e-section" id="${id}" ${firstSection && openFirst ? 'open' : ''}>
           <summary>
             <h2 class="section-title">${s.title} <span class="e-cand-count e-sec-n">${s.items.length}</span></h2>
             <p class="muted" style="font-size:13px;margin:-4px 0 10px;">${s.sub}</p>
