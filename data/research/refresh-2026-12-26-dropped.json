@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26",
+  "note": "Local scraper run (news --days=4, policy --days=10): 6 news candidates, 0 policy. The open auto/news-2026-12-25 branch held 2 of the same 6 (hn-51049766, hn-51049773). One became a curated record.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-ace-robotics-unveils-xiaoman-x-801",
+      "reason": "rewritten as curated record ace-robotics-dual-brain-launch-2026-12",
+      "source_url": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture"
+    }
+  ],
+  "dropped": [
+    {"id": "hn-51049766", "reason": "1975 essay, no new event", "source_url": "https://www.pbdot.com/in-praise-of-robots.html"},
+    {"id": "hn-51049773", "reason": "hobby blog post about a 2019 board", "source_url": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/"},
+    {"id": "hn-51053277", "reason": "psychology paper on human-robot interaction, off-thesis", "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1936740/full"},
+    {"id": "hn-51054981", "reason": "opinion post on X, no event", "source_url": "https://twitter.com/npew/status/2136595923979604240"},
+    {"id": "rss-video-friday-happy-robot-holid-96", "reason": "holiday video roundup, no event", "source_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026"}
+  ]
+}

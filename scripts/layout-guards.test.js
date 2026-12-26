@@ -94,9 +94,10 @@ test('policies scope lines clamp to two lines on phones and the detail sheet sti
   assert(/<dt>Scope<\/dt><dd>\$\{RT\.escapeHTML\(p\.robotics_scope\)\}/.test(read('policies.html')), 'detail sheet no longer prints the full scope the clamp hides');
 });
 
-test('energy application areas are collapsible <details>, only the first ships open, and the filter restores their state', () => {
+test('energy application areas are collapsible <details>, only the first ships open (desktop only), and the filter restores their state', () => {
   const energy = read('energy.html');
-  assert(/<details class="collapsible-section e-section" id="\$\{id\}" \$\{firstSection \? 'open' : ''\}>/.test(energy), 'sections are not details with a first-only open flag');
+  assert(/<details class="collapsible-section e-section" id="\$\{id\}" \$\{firstSection && openFirst \? 'open' : ''\}>/.test(energy), 'sections are not details with a first-only open flag');
+  assert(/const openFirst = window\.matchMedia\('\(min-width: 761px\)'\)\.matches/.test(energy), 'first area is not closed on phones');
   assert(/prevOpen/.test(energy), 'filter does not remember and restore section state');
   assert(/target\.tagName === 'DETAILS'\) target\.open = true/.test(energy), 'jump chips do not open their target');
   assert(/autoOpened/.test(energy) && /!d\.dataset\.autoOpened/.test(read('assets/app.js')), 'filter-opened sections are persisted as if the reader chose them');
@@ -464,6 +465,12 @@ test('rd method note ships closed with its bake slot inside (2026-12-25, 5.8 -> 
   assert(note, 'rd method note is no longer a collapsible <details>');
   assert(/<summary>[\s\S]*How to read this page[\s\S]*<\/summary>/.test(note), 'rd method note lost its heading in the summary');
   assert(note.includes('<!--static:rd-method:start-->'), 'rd-method bake slot moved out of the note');
+});
+
+test('a figure cell keeps its number on one line but lets its label wrap (2026-12-26, companies 5.7 -> 4.5 desktop screens)', () => {
+  const css = read('assets/styles.css');
+  assert(/\.data-table td\.num \{[^}]*white-space: nowrap/.test(css), 'figure cells no longer keep the number on one line');
+  assert(/\.data-table td\.num \.secondary-line \{ white-space: normal; \}/.test(css), 'a long round label can widen the funding column again');
 });
 
 console.log(`\n${passed} passed, ${failed} failed`);
