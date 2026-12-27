@@ -17,7 +17,7 @@ NEW_NEWS = [
         "id": "miit-2027-work-plan-humanoid-open-call-2026-12",
         "date": "2026-12-26",
         "title": "China's industry ministry puts \"open call\" innovation tasks for humanoid robots and embodied AI on its 2027 work list",
-        "summary": "At its national work conference on Dec 25-26, MIIT set ten tasks for 2027. One is to run \"揭榜挂帅\" open-call innovation tasks, in which firms bid to solve problems the state lists, in humanoid robots and embodied AI, alongside biomanufacturing, hydrogen equipment and atomic-level manufacturing. The same list includes building ultra-large computing clusters. The readout gives no budget, target or deadline for the robot tasks; a call notice would set those.",
+        "summary": "At its national work conference on Dec 25-26, MIIT set ten tasks for 2027. Under the fifth, industrial upgrading, it will run \"揭榜挂帅\" open-call innovation tasks, in which firms bid to solve problems the state lists, in humanoid robots and embodied AI, alongside biomanufacturing, hydrogen equipment and atomic-level manufacturing. The same list includes building ultra-large computing clusters. The readout gives no budget, target or deadline for the robot tasks; a call notice would set those.",
         "category": "Policy",
         "source": "MIIT work conference readout, via Sohu",
         "source_type": "Primary",
@@ -57,7 +57,7 @@ NEW_NEWS = [
         "id": "ccid-2027-outlook-humanoid-output-exports-2026-12",
         "date": "2026-12-26",
         "title": "A ministry think tank says China made over 40,000 humanoids in the first half and exported nearly 17,000 \"intelligent bionic robots\" in nine months",
-        "summary": "The China Center for Information Industry Development (CCID), under MIIT, released a 2027 outlook for embodied AI, summarised by CCTV News. It says China had more than 400 humanoid models and made more than 40,000 humanoids in the first half of 2026, repeats the forecast of over 100,000 for the year that MIIT gave in October, and puts Chinese firms above 90% of global humanoid shipments, without a stated method. Exports of intelligent bionic robots in the first nine months were nearly 17,000 units worth RMB 1.417 billion (about $209 million). CCID's report expects humanoids to reach a commercial boom after 2030.",
+        "summary": "The China Center for Information Industry Development (CCID), under MIIT, released a 2027 outlook for embodied AI, summarised by CCTV News. It says China had more than 400 humanoid models and made more than 40,000 humanoids in the first half of 2026, forecasts more than 100,000 for the year, and puts Chinese firms above 90% of global humanoid shipments, without a stated method. Exports of intelligent bionic robots in the first nine months were nearly 17,000 units worth RMB 1.417 billion (about $209 million). CCID's report expects humanoids to reach a commercial boom after 2030.",
         "category": "Supply Chain",
         "source": "CCTV News, via Sina Finance",
         "source_type": "Secondary",
@@ -96,7 +96,7 @@ NEW_NEWS = [
         "id": "ubtech-5000th-industrial-humanoid-2026-12",
         "date": "2026-12-26",
         "title": "UBTech says it has built 5,000 industrial humanoids, counting wheeled Cruzr models as well as Walker S robots",
-        "summary": "UBTech marked its 5,000th industrial humanoid, a Walker S3, at a ceremony on Dec 26. The company says the 5,000 cover the Walker S series, Cruzr S2 and Cruzr Y1, so not all are legged, and the figure is units built, not units delivered or paid for. The count is the company's.",
+        "summary": "UBTech marked its 5,000th industrial humanoid, a Walker S3, at a ceremony that Sina Finance dates to Dec 26. The company says the 5,000 cover the Walker S series, Cruzr S2 and Cruzr Y1, so not all are legged, and the figure is units built, not units delivered or paid for. The count is the company's.",
         "category": "Deployment",
         "source": "Sina Finance (Hong Kong stocks)",
         "source_type": "Secondary",
@@ -135,7 +135,7 @@ NEW_NEWS = [
     {
         "id": "xpeng-brian-gu-shares-robotics-unit-2026-12",
         "date": "2026-12-25",
-        "title": "XPeng's vice chairman sells 2 million shares, about HK$79 million, to buy new shares in its humanoid unit",
+        "title": "XPeng's vice chairman sells 2 million shares, about HK$79 million; an XPeng executive says the money buys new shares in its humanoid unit",
         "summary": "Brian Gu sold 2 million XPeng shares in Hong Kong on Dec 21 for about HK$79.3 million (about $10 million) and disclosed the sale to the SEC on Dec 23. XPeng vice president Yu Tao said on Dec 25 that the money goes to new shares in the robotics business, which is raising $900 million at a $6.3 billion post-money valuation; Caixin reports Gu pledged $20 million to that round in August.",
         "category": "Funding",
         "source": "Caixin",
@@ -155,8 +155,8 @@ NEW_NEWS = [
     {
         "id": "dexmal-dexloop-open-source-2026-12",
         "date": "2026-12-25",
-        "title": "Beijing's Dexmal open-sources DexLoop, which keeps retraining robot policies from fleet data while the robots work",
-        "summary": "Dexmal published DexLoop on GitHub on Dec 16 and described it to the press on Dec 25. It runs reinforcement learning on real robots asynchronously between the robots and the cloud, with people taking over to correct mistakes. Dexmal says it has more than 200 robots deployed at three sites, an average autonomous success rate of 93.1% on 16 tasks, and turnaround for a single task cut from 10-30 hours or more to four; the figures are the company's.",
+        "title": "Beijing's Dexmal describes DexLoop, a system it says keeps retraining robot policies from fleet data while the robots work",
+        "summary": "Dexmal posted a DexLoop project site on GitHub on Dec 16, with result data and a report but no training code; Sohu reported on Dec 25 that the company had open-sourced it. Dexmal says DexLoop runs reinforcement learning on real robots asynchronously between the robots and the cloud, with people taking over to correct mistakes. Dexmal says it has more than 200 robots deployed at three sites, an average autonomous success rate of 93.1% on 16 tasks, and turnaround for a single task cut from 10-30 hours or more to four; the figures are the company's.",
         "category": "Research",
         "source": "Sohu",
         "source_type": "Secondary",
@@ -166,7 +166,7 @@ NEW_NEWS = [
         "themes": ["china-scale", "foundation-models"],
         "sentiment": "Neutral",
         "confidence": "Medium",
-        "tags": ["dexmal", "open-source", "reinforcement-learning", "fleet-learning", "china"],
+        "tags": ["dexmal", "reinforcement-learning", "fleet-learning", "china"],
         "sources": [
             {"url": "https://www.sohu.com/a/1119843480_122502583", "label": "Sohu (Chinese)"},
             {"url": "https://github.com/dexmal/dexloop", "label": "DexLoop repository"},
@@ -205,7 +205,7 @@ POLICY_TEXT = {
 # supply-chain KPI: a counted half-year figure replaces a growth forecast.
 SC_TEXT = (
     '{ "label": "China humanoid output", "value": "Up to +94%", "sub": "TrendForce 2026 growth forecast, not realized output", "sources": ["https://www.trendforce.com/presscenter/news/20260409-13007.html"] },',
-    '{ "label": "China humanoid output, H1 2026", "value": "40K+", "sub": "MIIT and CCID count; full-year forecast above 100,000", "sources": ["https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmtzu0473695.shtml"] },',
+    '{ "label": "China humanoid output, H1 2026", "value": "40K+", "sub": "CCID count; full-year forecast above 100,000", "sources": ["https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmtzu0473695.shtml"] },',
 )
 
 DROP = {"hn-51061103", "hn-51062935", "rss-engineai-says-its-robots-can-r-661"}
