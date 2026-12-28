@@ -4,6 +4,13 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2026-12-28 — news data — an IDC market share was printed as Chinese makers' share — Fixed
+- **Area:** `docs/data/news.json` record `idc-china-humanoid-shipment-share-2026-09`.
+- **Description:** the record said China "accounts for 77.9% of global humanoid robot shipments" and set that beside Counterpoint's 86% for Chinese makers. IDC's 77.9% is the Chinese market's share (robots shipped into China); IDC puts Chinese makers above 95%. Its TechNode source now returns 404.
+- **Root cause:** data bug. The record was written from TechNode's headline, not IDC's own post, which gives both figures.
+- **Fix:** title and summary rewritten with both figures and a dated correction line; IDC's blog is now the primary source, the dead TechNode link kept and labelled (`data/research/refresh-2026-12-28-build.py`). Found by the 2026-12-28 sweep.
+- **Regression tests:** none; a share figure's basis (market vs maker) is a reading check, noted in REFRESH.md.
+
 ### 2026-12-21 — X harvest, energy.html — the list harvest returned zero posts, and card links were 19px tap targets — Fixed
 - **Area:** `scripts/x-harvest.browser.js`, `docs/energy.html`.
 - **Description:** X removed `<time>` and `[data-testid="tweetText"]` from the list search, and the harvester required the first to find a post's link, so it collected nothing. Separately, 99 source and "Tracked" links on the energy page were 19px tall on touch screens, against the 44px rule in DESIGN.md.

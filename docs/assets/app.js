@@ -624,6 +624,12 @@
       ? `<p class="summary">${escapeHTML(summaryText)}</p>`
       : '';
 
+    // When the title already opens the source and the footer holds nothing
+    // else, "Read original" is a second link to the same page; phones hide
+    // that row (styles.css, .footer-row.link-only).
+    const archive = archiveLink(n.archive_url);
+    const linkOnly = !opts.linkToFeed && !companyPills && !policyPills && !conf && !archive;
+
     return `
       <article class="feed-card" id="${escapeHTML(n.id)}">
         <div class="top-row">
@@ -638,11 +644,11 @@
         </div>
         <h3><a href="${titleLink}"${titleTarget}>${escapeHTML(n.title)}</a></h3>
         ${summaryBlock}
-        <div class="footer-row">
+        <div class="footer-row${linkOnly ? ' link-only' : ''}">
           ${companyPills}${policyPills}${conf}
           <span class="row-end">
             <a href="${escapeHTML(safeURL(n.source_url))}" target="_blank" rel="noopener">Read original</a>
-            ${archiveLink(n.archive_url)}
+            ${archive}
           </span>
         </div>
       </article>

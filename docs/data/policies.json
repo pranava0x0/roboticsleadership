@@ -9,7 +9,7 @@
     "status": "Passed Congress",
     "bill_number": "S. 6088",
     "sponsor": "Sen. Tom Cotton (R-AR)",
-    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\" On Dec 23 he told the Wall Street Journal it would \"likely cause a large-scale trade war\". On Dec 24 he told reporters \"you know I'll sign it.\" It was presented to him on Dec 21; Congress.gov still listed that as the latest action on Dec 27.",
+    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\" On Dec 23 he told the Wall Street Journal it would \"likely cause a large-scale trade war\". On Dec 24 he told reporters \"you know I'll sign it.\" It was presented to him on Dec 21. On Dec 27 he wrote that he would not sign it but \"will allow this misguided Legislation to move forward\"; AP reports it becomes law on Jan. 1 without his signature.",
     "robotics_scope": "The bill text does not mention robots. The licence rule (Sec. 2) and the chip-security rule (Sec. 4) both exclude chips \"not designed or marketed for use in a data center\", which would leave on-robot modules such as Nvidia's Jetson outside them. It does reach the data-center chips Chinese companies use to train robot models.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
     "estimated_budget_usd": null,
@@ -58,9 +58,13 @@
       {
         "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
         "title": "ABC News: Trump says he will sign (Dec 24)"
+      },
+      {
+        "url": "https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/",
+        "label": "AP via Chicago Tribune, Dec 27"
       }
     ],
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-28"
   },
   {
     "id": "bis-232-batteries-comments-2026-12",
@@ -3095,8 +3099,8 @@
     "status": "Introduced",
     "bill_number": "ET Docket 24-136",
     "sponsor": "FCC",
-    "summary": "The FCC adopted the order on October 29, 2026; it was filed for public inspection on December 23 and publishes in the Federal Register on December 28 (2026-26331), taking effect 60 days later. It limits recognition of test labs, certification bodies and lab accreditation bodies to those in the United States or in economies with reciprocal arrangements, with a transition for affected labs ending December 1, 2028; authorizations granted before then stay valid. It reaches the authorization of covered radio-frequency equipment, including the radios in some connected robots and drones, which the rule does not name.",
-    "full_text_url": "https://public-inspection.federalregister.gov/2026-26331.pdf",
+    "summary": "The FCC adopted the order on October 29, 2026; it was published in the Federal Register on December 28 (91 FR 86069, document 2026-26331) and takes effect February 26, 2027. It limits recognition of test labs, certification bodies and lab accreditation bodies to those in the United States or in economies with reciprocal arrangements, with a transition for affected labs ending December 1, 2028; authorizations granted before then stay valid. It reaches the authorization of covered radio-frequency equipment, including the radios in some connected robots and drones, which the rule does not name.",
+    "full_text_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
     "robotics_scope": "Potential effects on testing and authorization of covered radio-frequency equipment, including some connected robots; not every robot requires certification.",
     "estimated_budget_usd": null,
     "beneficiaries": [
@@ -3118,7 +3122,7 @@
     ],
     "sources": [
       {
-        "url": "https://public-inspection.federalregister.gov/2026-26331.pdf"
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
       },
       {
         "url": "https://docs.fcc.gov/public/attachments/DOC-425721A1.pdf"
@@ -3127,7 +3131,7 @@
         "url": "https://docs.fcc.gov/public/attachments/DOC-421311A1.pdf"
       }
     ],
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-28"
   },
   {
     "id": "s-3275-humanoid-robot",
