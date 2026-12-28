@@ -30,8 +30,8 @@ NEW_NEWS = [
         "China's draft AI law, six chapters and 81 articles, gets its first reading at the NPC Standing Committee",
         "Lawmakers began reading the draft Artificial Intelligence Law at the Standing Committee session that runs Dec 28-31, Xinhua reported. "
         "It sets up a national coordination mechanism, tiered and category-based governance, specific rules for \"key AI technologies\", and life-cycle safety risk controls. "
-        "The full text has not been published, and none of the summaries read names robots or embodied AI. "
-        "A public-comment draft usually follows a first reading on npc.gov.cn.",
+        "The full text has not been published, and the published summaries do not mention robots or embodied AI. "
+        "Drafts are usually posted on npc.gov.cn for public comment after a first reading.",
         "Policy", "Xinhua, via China Daily", "Primary",
         "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
         ["china-scale", "policy-momentum"], ["ai-law", "npc", "governance", "china"],
@@ -81,7 +81,7 @@ NEW_NEWS = [
         "korea-magnet-imports-china-share-nov-2026-12", "2026-12-28",
         "China supplied 96.9% of the permanent magnets South Korea imported in November, by weight",
         "Korea Customs Service figures cited by Global Economic show 1,075 tonnes of metal permanent magnets imported in November, 96.9% of it from China, against 92.9% a year earlier and 93.5% for 2025. "
-        "The paper ties the figure to Samsung's and LG's humanoid plans and to China's rare-earth export pause, which runs to January. "
+        "The paper ties the figure to Samsung's and LG's humanoid plans and to China's pause on its October 2025 rare-earth export controls, which runs to Jan. 10. "
         "The count covers all metal permanent magnets, not only those for robot motors.",
         "Supply Chain", "Global Economic", "Secondary",
         "https://www.g-enews.com/article/IT-Science/2026/12/202612271731125985fbbec65dfb_1",
@@ -105,7 +105,7 @@ NEW_NEWS = [
     rec(
         "tesla-first-cybercab-customer-delivery-2026-12", "2026-12-28",
         "Tesla delivers its first Cybercab to an outside buyer while NHTSA's compliance probe stays open",
-        "Elon Musk posted the first Cybercab delivery to an external customer, Reuters reported. "
+        "Elon Musk posted on Dec 23 that Tesla had made its first Cybercab delivery to an external customer, Reuters reported on Dec 28. "
         "The two-seater has no steering wheel or pedals, is offered to select buyers at $29,990 plus $299 a month, and can be used only where Tesla's robotaxi service is approved. "
         "NHTSA opened a probe in September into how Tesla self-certified the car, covering about 1,000 vehicles; Reuters notes that is not a finding of a violation.",
         "Deployment", "Reuters, via Insurance Journal", "Secondary",
@@ -219,6 +219,12 @@ POLICY_URLS = {
         "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
     ),
 }
+POLICY_SOURCES = [
+    # (old JSON text, new JSON text), applied once while the old text is there.
+    ('{\n        "url": "https://public-inspection.federalregister.gov/2026-26331.pdf"\n      }',
+     '{\n        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"\n      }'),
+]
+S6088_AP = "https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/"
 LAST_UPDATED = {"s6088-export-controls-modernization-act", "fcc-et-24-136-china-test-labs-2026"}
 
 CHINA_TEXT = (
@@ -257,17 +263,29 @@ def main() -> None:
     added = [r for r in NEW_NEWS if r["id"] not in have]
     news = sorted(added, key=lambda r: r["date"], reverse=True) + news
     for r in news:
-        r.update(CORRECTIONS.get(r["id"], {}))
+        if r["id"] in CORRECTIONS and r.get("source") == "TechNode":
+            r.update(CORRECTIONS[r["id"]])
     NEWS.write_text(json.dumps(news, indent=2, ensure_ascii=False) + "\n")
 
     # policies.json is edited by text so the rest of the file keeps its bytes.
     pol = POL.read_text()
+    fresh = {pid for pid, (old, _) in POLICY_TEXT.items() if json.dumps(old)[1:-1] in pol}
     for old, new in POLICY_TEXT.values():
         # The texts sit inside JSON strings, so quotes must go in escaped.
         pol = pol.replace(json.dumps(old)[1:-1], json.dumps(new, ensure_ascii=False)[1:-1])
     for old, new in POLICY_URLS.values():
         pol = pol.replace(f'"full_text_url": "{old}"', f'"full_text_url": "{new}"')
-    for pid in LAST_UPDATED:
+    for old, new in POLICY_SOURCES:
+        pol = pol.replace(old, new, 1)
+    data = json.loads(pol)
+    s6088 = next(x for x in data if x["id"] == "s6088-export-controls-modernization-act")
+    if not any(x.get("url") == S6088_AP for x in s6088["sources"]):
+        last = json.dumps(s6088["sources"][-1]["url"])
+        i = pol.index(f'"url": {last}', pol.index('"id": "s6088-export-controls-modernization-act"'))
+        j = pol.index("}", i) + 1
+        indent = pol[pol.rindex("\n", 0, pol.rindex("{", 0, i)) + 1:pol.rindex("{", 0, i)]
+        pol = pol[:j] + ",\n" + indent + "{\n" + indent + '  "url": ' + json.dumps(S6088_AP) + ",\n" + indent + '  "label": "AP via Chicago Tribune, Dec 27"\n' + indent + "}" + pol[j:]
+    for pid in LAST_UPDATED & fresh:
         # last_updated is each record's final field, so the first one after its id is its own.
         lu = pol.index('"last_updated": "', pol.index(f'"id": "{pid}"'))
         pol = pol[:lu] + '"last_updated": "2026-12-28"' + pol[lu + len('"last_updated": "YYYY-MM-DD"'):]
@@ -275,7 +293,9 @@ def main() -> None:
     json.loads(POL.read_text())
 
     china = CHINA.read_text()
-    CHINA.write_text(china.replace(*CHINA_TEXT))
+    china = china.replace(*CHINA_TEXT)
+    china = china.replace("and China’s on its own exports, as of December 27, 2026.", "and China’s on its own exports, as of December 28, 2026.")
+    CHINA.write_text(china)
     print(f"news +{len(added)} (total {len(news)})")
 
 
