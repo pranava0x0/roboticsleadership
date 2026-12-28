@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-28",
+  "note": "Local scraper run (news --days=4, policy --days=10): 3 news candidates, 0 policy. One was rewritten as a curated record.",
+  "kept": [],
+  "rewritten": [
+    {"id": "rss-dexmal-open-sources-dm1-flash-773", "as": "dexmal-dm1-flash-open-source-2026-12", "reason": "kept the event; title and summary rewritten with the company's trial counts and attribution", "source_url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model"}
+  ],
+  "dropped": [
+    {"id": "hn-51077407", "reason": "conference talk on identifying humans online, not robotics", "source_url": "https://media.ccc.de/v/40c3-3612-counter-automation-intelligence-identifying-humans-on-the-internet"},
+    {"id": "hn-51082764", "reason": "hobby open-source dataset tool, no industry or US-China event", "source_url": "https://github.com/abhishek0093/robocheck"}
+  ]
+}
