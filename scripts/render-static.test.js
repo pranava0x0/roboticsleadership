@@ -83,6 +83,13 @@ ok(!card.includes('<img src=x'), 'renderNewsCard escapes markup in a title');
 ok(!card.includes('onmouseover="evil()"'), 'renderNewsCard neutralises attribute breakout in a category');
 ok(!card.includes('javascript:'), 'renderNewsCard rejects a javascript: source_url via safeURL');
 
+// Phones hide a footer that only repeats the title's link (2026-12-28).
+const plain = { id: 'p', title: 'T', category: 'Funding', source: 'S', date: '2026-12-28', summary: 'x', source_url: 'https://example.com/a' };
+ok(RT.renderNewsCard(plain, [], []).includes('footer-row link-only'), 'a footer holding only "Read original" is marked link-only');
+ok(!RT.renderNewsCard({ ...plain, companies: ['acme'] }, [], []).includes('link-only'), 'a footer with a company pill is not link-only');
+ok(!RT.renderNewsCard({ ...plain, archive_url: 'https://web.archive.org/x' }, [], []).includes('link-only'), 'a footer with an archive link is not link-only');
+ok(!RT.renderNewsCard(plain, [], [], { linkToFeed: true }).includes('link-only'), 'a card whose title links the feed keeps "Read original"');
+
 // ---------- Slot machinery ----------
 const SAMPLE = '<p><!--static:a:start-->placeholder<!--static:a:end--></p>';
 eq(fillSlot(SAMPLE, 'a', 'CONTENT'), '<p><!--static:a:start-->CONTENT<!--static:a:end--></p>',
