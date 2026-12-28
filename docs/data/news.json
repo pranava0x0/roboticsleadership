@@ -1,5 +1,467 @@
 [
   {
+    "id": "china-draft-ai-law-first-reading-2026-12",
+    "date": "2026-12-28",
+    "title": "China's draft AI law, six chapters and 81 articles, gets its first reading at the NPC Standing Committee",
+    "summary": "Lawmakers began reading the draft Artificial Intelligence Law at the Standing Committee session that runs Dec 28-31, Xinhua reported. It sets up a national coordination mechanism, tiered and category-based governance, specific rules for \"key AI technologies\", and life-cycle safety risk controls. The full text has not been published, and the published summaries do not mention robots or embodied AI. Drafts are usually posted on npc.gov.cn for public comment after a first reading.",
+    "category": "Policy",
+    "source": "Xinhua, via China Daily",
+    "source_type": "Primary",
+    "source_url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "ai-law",
+      "npc",
+      "governance",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+        "label": "Xinhua via China Daily"
+      },
+      {
+        "url": "https://www.sohu.com/a/1120777849_122014422",
+        "label": "Jiemian via Sohu (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "dexmal-dm1-flash-open-source-2026-12",
+    "date": "2026-12-28",
+    "title": "Dexmal open-sources DM1-Flash, a 5-billion-parameter robot model it says succeeded on 63% of 534 real-robot trials",
+    "summary": "Beijing's Dexmal released the weights and inference code for DM1-Flash on GitHub and Hugging Face. In its own zero-shot test of 178 tasks and 534 trials the model succeeded 336 times (62.92%), against 24.16% for its earlier DM0.5; with reasoning off the rate was 54.87%. Dexmal says it was pretrained on more than 1 million hours of robot data, including first-person video and simulation. All figures are the company's.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "dexmal",
+      "open-source",
+      "foundation-model",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+        "label": "Pandaily"
+      },
+      {
+        "url": "https://github.com/dexmal",
+        "label": "Dexmal on GitHub"
+      }
+    ]
+  },
+  {
+    "id": "idc-humanoid-shipments-2026-forecast-70k-2026-12",
+    "date": "2026-12-28",
+    "title": "IDC expects about 70,000 humanoid robots to ship worldwide in 2026, up from 18,000 in 2025",
+    "summary": "IDC China told National Business Daily it expects 2026 shipments of about 70,000 humanoids, up 289%. It is a shipment forecast, so it does not compare with CCID's count of Chinese output (40,000+ in the first half). The report says research, exhibition and government data-collection centres took 83.8% of shipments in 2025 and 69.8% in the first half of 2026.",
+    "category": "Supply Chain",
+    "source": "National Business Daily, via East Money",
+    "source_type": "Secondary",
+    "source_url": "https://wap.eastmoney.com/a/202612283965313154.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "idc",
+      "humanoid",
+      "shipments",
+      "forecast"
+    ],
+    "sources": [
+      {
+        "url": "https://wap.eastmoney.com/a/202612283965313154.html",
+        "label": "National Business Daily via East Money (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "korea-magnet-imports-china-share-nov-2026-12",
+    "date": "2026-12-28",
+    "title": "China supplied 96.9% of the permanent magnets South Korea imported in November, by weight",
+    "summary": "Korea Customs Service figures cited by Global Economic show 1,075 tonnes of metal permanent magnets imported in November, 96.9% of it from China, against 92.9% a year earlier and 93.5% for 2025. The paper ties the figure to Samsung's and LG's humanoid plans and to China's pause on its October 2025 rare-earth export controls, which runs to Jan. 10. The count covers all metal permanent magnets, not only those for robot motors.",
+    "category": "Supply Chain",
+    "source": "Global Economic",
+    "source_type": "Secondary",
+    "source_url": "https://www.g-enews.com/article/IT-Science/2026/12/202612271731125985fbbec65dfb_1",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "rare-earths",
+      "magnets",
+      "korea",
+      "imports"
+    ],
+    "sources": [
+      {
+        "url": "https://www.g-enews.com/article/IT-Science/2026/12/202612271731125985fbbec65dfb_1",
+        "label": "Global Economic (Korean)"
+      }
+    ]
+  },
+  {
+    "id": "tesla-first-cybercab-customer-delivery-2026-12",
+    "date": "2026-12-28",
+    "title": "Tesla delivers its first Cybercab to an outside buyer while NHTSA's compliance probe stays open",
+    "summary": "Elon Musk posted on Dec 23 that Tesla had made its first Cybercab delivery to an external customer, Reuters reported on Dec 28. The two-seater has no steering wheel or pedals, is offered to select buyers at $29,990 plus $299 a month, and can be used only where Tesla's robotaxi service is approved. NHTSA opened a probe in September into how Tesla self-certified the car, covering about 1,000 vehicles; Reuters notes that is not a finding of a violation.",
+    "category": "Deployment",
+    "source": "Reuters, via Insurance Journal",
+    "source_type": "Secondary",
+    "source_url": "https://www.insurancejournal.com/news/national/2026/12/28/897069.htm",
+    "companies": [
+      "tesla-optimus"
+    ],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "tesla",
+      "robotaxi",
+      "cybercab",
+      "nhtsa"
+    ],
+    "sources": [
+      {
+        "url": "https://www.insurancejournal.com/news/national/2026/12/28/897069.htm",
+        "label": "Reuters via Insurance Journal"
+      }
+    ]
+  },
+  {
+    "id": "xpeng-turing-chip-unit-l4-trucks-2026-12",
+    "date": "2026-12-28",
+    "title": "XPeng's Turing chip company signs a framework deal to build Level 4 controllers for heavy trucks",
+    "summary": "Jirui Zhixin, the XPeng company that holds its Turing AI chip business, signed a three-way framework agreement with autonomous-driving firm Sinian Zhijia and Joyson's Joynext to build high-compute domain controllers and Level 4 heavy-load driving systems. XPeng rates the chip at 750 TOPS and says it already runs in its cars and humanoid robots. It is a framework agreement, with no orders disclosed.",
+    "category": "Supply Chain",
+    "source": "ifeng Tech",
+    "source_type": "Secondary",
+    "source_url": "https://tech.ifeng.com/c/8zDYQevVB74",
+    "companies": [
+      "xpeng-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "xpeng",
+      "chips",
+      "autonomous-trucks",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://tech.ifeng.com/c/8zDYQevVB74",
+        "label": "ifeng Tech (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261228A0ADZZ00",
+        "label": "National Business Daily via QQ (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "lingtong-figurobot-pre-a-2026-12",
+    "date": "2026-12-28",
+    "title": "LingTong Robot, a maker of desktop-size humanoids, raises a Pre-A of nearly RMB 100 million",
+    "summary": "LingTong (FIGUROBOT) says West Lake Sci-Tech Investment and Qingzhi Capital backed the round, which pays for deliveries, a production plant and product work. It sells a humanoid about 60 cm tall, a 28 cm head-and-torso robot crowdfunded in Japan, and a research model. Nearly RMB 100 million is under $14.7 million.",
+    "category": "Funding",
+    "source": "Stockstar (company release)",
+    "source_type": "Primary",
+    "source_url": "https://finance.stockstar.com/IG2026122800015786.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "lingtong",
+      "humanoid",
+      "funding",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.stockstar.com/IG2026122800015786.shtml",
+        "label": "Company release via Stockstar (Chinese)"
+      },
+      {
+        "url": "https://auto.gasgoo.com/news/202612/28I70482305C601.shtml",
+        "label": "Gasgoo (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "yiru-jingzhi-urology-robot-pre-a-2026-12",
+    "date": "2026-12-28",
+    "title": "Beijing surgical-robot maker Yiru Jingzhi raises a Pre-A of tens of millions of yuan for kidney-stone robots",
+    "summary": "Bohang Capital led the round, with Qichen Guanzhen, Zhongqi Capital and Jinke Junchuang following. Yiru Jingzhi's ultrasound-guided kidney puncture robot has finished a 148-case registration trial and has filed for approval, which the company expects in the first quarter of 2027.",
+    "category": "Funding",
+    "source": "PEdaily",
+    "source_type": "Secondary",
+    "source_url": "https://news.pedaily.cn/202612/573762.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "surgical-robots",
+      "medical",
+      "funding",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://news.pedaily.cn/202612/573762.shtml",
+        "label": "PEdaily (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "faraday-ffr-san-bernardino-robot-plant-trial-2026-12",
+    "date": "2026-12-28",
+    "title": "Faraday Future's robot unit says trial production has begun at a San Bernardino plant designed for 10,000 robots",
+    "summary": "In Jia Yueting's weekly update, FF Robotics said its new San Bernardino plant started trial production this week, with design capacity of 10,000 units and staged expansion. It also said a new quadruped will be shown in Las Vegas in January. These are company statements; no output figures were given.",
+    "category": "Supply Chain",
+    "source": "IT Home, via Sina Tech",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrzyq6060077.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "faraday-future",
+      "manufacturing",
+      "california"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrzyq6060077.shtml",
+        "label": "IT Home via Sina Tech (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "s6088-trump-will-not-sign-law-jan-1-2026-12",
+    "date": "2026-12-27",
+    "title": "Trump says he will not sign the chip export bill, S. 6088, and AP reports it becomes law on Jan. 1 without his signature",
+    "summary": "On Dec 27 the President called the Export Controls Modernization Act \"bad and dangerous\" but wrote: \"I will allow this misguided Legislation to move forward.\" Three days earlier he had said he would sign it. AP reports it becomes law on Jan. 1. The bill requires licences for advanced chips sold to companies in China and other Country Group D:5 countries and excludes chips not designed or marketed for data centers, which leaves on-robot modules such as Nvidia's Jetson outside it.",
+    "category": "Policy",
+    "source": "AP, via Chicago Tribune",
+    "source_type": "Secondary",
+    "source_url": "https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/",
+    "companies": [],
+    "policies": [
+      "s6088-export-controls-modernization-act"
+    ],
+    "themes": [
+      "us-supply-chain",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "export-controls",
+      "chips",
+      "congress",
+      "s6088"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/",
+        "label": "AP via Chicago Tribune"
+      },
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
+        "label": "S. 6088 text"
+      }
+    ]
+  },
+  {
+    "id": "inovance-40000th-industrial-robot-nanjing-2026-12",
+    "date": "2026-12-26",
+    "title": "Inovance rolls its 40,000th industrial robot of the year off the line in Nanjing",
+    "summary": "Inovance, a Chinese automation maker, marked its 40,000th industrial robot of 2026 at its Jiangning base on Dec 26. The district says the base produced RMB 1.65 billion (about $243 million) of output from January to November, up nearly 50%, and will have capacity for 120,000 robots and 280,000 sets of related products a year when fully built; a second phase is about to start.",
+    "category": "Deployment",
+    "source": "Jiangning district report, via ifeng",
+    "source_type": "Primary",
+    "source_url": "https://feng.ifeng.com/c/8zAkFe40Wfr",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Positive",
+    "confidence": "High",
+    "tags": [
+      "inovance",
+      "industrial-robots",
+      "nanjing",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://feng.ifeng.com/c/8zAkFe40Wfr",
+        "label": "Jiangning district via ifeng (Chinese)"
+      },
+      {
+        "url": "https://m.sohu.com/a/1120409800_121448078",
+        "label": "Sohu (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "agibot-chimelong-600-robots-2026-12",
+    "date": "2026-12-26",
+    "title": "AgiBot says more than 600 of its robots now work at Chimelong's Hengqin park, twice the number at opening",
+    "summary": "AgiBot says over 600 robots sit at more than 100 points in the Chimelong park, up from 300 announced at its Sept 24 opening. From opening to Nov 30 it counts over 3 million visitor interactions, 118,000 hours online and 4,000 km walked. These are company figures, and hours online are not autonomous working hours.",
+    "category": "Deployment",
+    "source": "Shangguan News, via East Money",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612273965295517.html",
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "agibot",
+      "humanoid",
+      "theme-park",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612273965295517.html",
+        "label": "Shangguan News via East Money (Chinese)"
+      },
+      {
+        "url": "https://finance.china.com/TMT/13004688/20261226/50089520.html",
+        "label": "China.com Finance (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "lingchu-li-ning-warehouse-picking-2026-12",
+    "date": "2026-12-25",
+    "title": "Lingchu Intelligence says its wheeled humanoids pick boxed shoes on live orders at a Li Ning warehouse",
+    "summary": "Shanghai's Xuhui district reported that robots from Lingchu Intelligence pick shoe boxes out of mixed totes at Li Ning's East China logistics centre and fill real orders, with people handling exceptions. The company gives 190 boxes an hour detected and picking accuracy above 99%; it did not say how many robots are at work.",
+    "category": "Deployment",
+    "source": "Xuhui district account, via QQ News",
+    "source_type": "Primary",
+    "source_url": "https://news.qq.com/rain/a/20261225A0HKNG00",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "lingchu",
+      "humanoid",
+      "warehouse",
+      "logistics",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261225A0HKNG00",
+        "label": "Xuhui district via QQ News (Chinese)"
+      },
+      {
+        "url": "https://www.jfdaily.com/sgh/detail?id=4120160",
+        "label": "Shangguan News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "china-data-bureau-2027-embodied-datasets-2026-12",
+    "date": "2026-12-25",
+    "title": "China's National Data Bureau puts multimodal datasets on its 2027 list as AI extends into embodied intelligence",
+    "summary": "At the 2027 national data work conference on Dec 25, bureau head Liu Liehong said next year's work should follow AI as it moves toward agents and extends to embodied intelligence and the physical world, and should strengthen high-quality multimodal datasets. The readout sets no robot-specific target or budget.",
+    "category": "Policy",
+    "source": "National data work conference readout, reposted by smartcity.team",
+    "source_type": "Secondary",
+    "source_url": "https://www.smartcity.team/news/2026chinadatawork/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "national-data-bureau",
+      "datasets",
+      "embodied-ai",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.smartcity.team/news/2026chinadatawork/",
+        "label": "Conference readout, reposted (Chinese)"
+      },
+      {
+        "url": "https://cj.sina.com.cn/articles/view/5182171545/134e1a99902002m98b",
+        "label": "Jiemian via Sina Finance (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "miit-2027-work-plan-humanoid-open-call-2026-12",
     "date": "2026-12-26",
     "title": "China's industry ministry puts \"open call\" innovation tasks for humanoid robots and embodied AI on its 2027 work list",
@@ -21681,12 +22143,12 @@
   },
   {
     "id": "idc-china-humanoid-shipment-share-2026-09",
-    "title": "China accounts for 77.9% of global humanoid robot shipments in H1 2026, IDC says",
+    "title": "China took 77.9% of global humanoid shipments as a market in H1 2026, and Chinese makers over 95%, IDC says",
     "date": "2026-09-29",
-    "source": "TechNode",
-    "source_type": "News",
-    "source_url": "https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-2026-idc-says/",
-    "summary": "IDC data cited by TechNode puts China at 77.9% of global humanoid robot shipments in H1 2026. Counterpoint put the Chinese makers' share at about 86% for the same period.",
+    "source": "IDC",
+    "source_type": "Primary",
+    "source_url": "https://www.idc.com/resource-center/blog/%e5%8d%8a%e5%b9%b4%e5%87%ba%e8%b4%a7-2-5-%e4%b8%87%e5%8f%b0%ef%bc%8c%e5%90%8c%e6%af%94%e5%a2%9e%e9%95%bf432-1%ef%bc%9a%e5%85%a8%e7%90%83%e4%ba%ba%e5%bd%a2%e6%9c%ba%e5%99%a8%e4%ba%ba%e5%95%86%e4%b8%9a/",
+    "summary": "IDC says more than 19,000 humanoids shipped into China in the first half of 2026, up 426.3%, about 77.9% of the global market, and that Chinese makers shipped more than 95% of all humanoids worldwide. The first figure counts where robots went and the second who made them, so neither compares directly with Counterpoint's estimate of about 86% for Chinese makers. Corrected 2026-12-28: this record first gave the 77.9% as Chinese makers' share.",
     "category": "Competitive",
     "companies": [],
     "policies": [],
@@ -21701,6 +22163,16 @@
       "shipments",
       "idc",
       "market-share"
+    ],
+    "sources": [
+      {
+        "url": "https://www.idc.com/resource-center/blog/%e5%8d%8a%e5%b9%b4%e5%87%ba%e8%b4%a7-2-5-%e4%b8%87%e5%8f%b0%ef%bc%8c%e5%90%8c%e6%af%94%e5%a2%9e%e9%95%bf432-1%ef%bc%9a%e5%85%a8%e7%90%83%e4%ba%ba%e5%bd%a2%e6%9c%ba%e5%99%a8%e4%ba%ba%e5%95%86%e4%b8%9a/",
+        "label": "IDC blog, Sept 29 (Chinese)"
+      },
+      {
+        "url": "https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-2026-idc-says/",
+        "label": "TechNode (link dead as of 2026-12-28)"
+      }
     ]
   },
   {
