@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-29",
+  "note": "Local scraper run (news --days=4, policy --days=10): 4 news candidates, 0 policy. One was rewritten as a curated record.",
+  "kept": [],
+  "rewritten": [
+    {"id": "rss-tencent-hunyuan-releases-hypa-43", "as": "tencent-hunyuan-hypa-2026-12", "reason": "kept the event; scraper filed it under Funding and had no attribution; rewritten with the benchmark figures marked as Tencent's simulation results", "source_url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control"}
+  ],
+  "dropped": [
+    {"id": "hn-51085457", "reason": "2013 classics paper on ancient Greek automata, not current robotics news", "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DBC2382196660C31F8269227B05D883/S1750270513000079a.pdf/did_the_greeks_believe_in_their_robots.pdf"},
+    {"id": "hn-51085908", "reason": "hobby GitHub repository for multi-robot traffic control, no company or deployment", "source_url": "https://github.com/iwsakethakitha/DO---fleet"},
+    {"id": "rss-10-most-popular-robotics-stori-203", "reason": "year-end list of a publisher's most-read stories, no new event", "source_url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/"}
+  ]
+}
