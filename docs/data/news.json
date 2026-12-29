@@ -1,5 +1,450 @@
 [
   {
+    "id": "robbyant-series-a-rmb6b-2026-12",
+    "date": "2026-12-29",
+    "title": "Ant Group's robot-model company Robbyant raises RMB 6 billion (about $884 million) in its first outside round",
+    "summary": "Robbyant said it closed a RMB 6 billion Series A with more than 20 investors, among them China Telecom's AI fund, Inovance's investment arm, Lens Technology, Shenzhen Capital Group, Legend Capital, Primavera and Cathay Capital, with Ant Group taking part again. The money goes to robot foundation models and commercial rollout. The company was founded in December 2024, and registry data cited by Zhidongxi show this is its first round. No valuation was disclosed. Chinese press calls it the largest single embodied-AI round in Shanghai.",
+    "category": "Funding",
+    "source": "The Paper, via Tencent News (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://news.qq.com/rain/a/20261229A08BQZ00",
+    "companies": [
+      "robbyant"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "series-a",
+      "embodied-ai",
+      "china",
+      "ant-group"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261229A08BQZ00",
+        "label": "The Paper, company announcement and investors (Chinese)"
+      },
+      {
+        "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+        "label": "TechNode"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261229A09YTD00",
+        "label": "Zhidongxi, with the CEO's staff letter (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "shanghai-intelligent-economy-plan-2026-12",
+    "date": "2026-12-29",
+    "title": "Shanghai sets a target of 20,000 embodied-AI robots in real use by 2028, inside a plan for an AI industry above RMB 850 billion",
+    "summary": "The city government's plan (沪府办发〔2026〕31号, issued Dec 14 and published Dec 29) aims by 2028 for 20,000 embodied-AI robots applied in real settings, 85% agent use in key fields, more than 3,000 new AI firms and an AI industry above RMB 850 billion (about $125 billion). Its embodied-AI item calls for work on robot models, operating systems, chips, batteries, joint modules and dexterous hands, for real-world data collection, and for pilots in manufacturing, health and elder care, and retail. It sits beside Shanghai's 2025 embodied-AI plan, which counted firms, products and a RMB 50 billion core industry rather than robots in use.",
+    "category": "Policy",
+    "source": "Shanghai Municipal Government",
+    "source_type": "Primary",
+    "source_url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "china",
+      "shanghai",
+      "industrial-policy",
+      "embodied-ai",
+      "deployment-target"
+    ],
+    "sources": [
+      {
+        "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+        "label": "Plan text (Chinese)"
+      },
+      {
+        "url": "https://www.chinanews.com/cj/2026/12-29/10756726.shtml",
+        "label": "China News Service (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "korea-humanoid-safety-guide-2026-12",
+    "date": "2026-12-29",
+    "title": "South Korea's industry and labor ministries publish a humanoid safety guide that allows work without fences after a risk assessment",
+    "summary": "The voluntary guide covers two-legged and wheeled humanoids under three hazard groups (falls, collisions and crushing, battery and electrical) and comes with a self-check list. A workplace may run humanoids without safety fences once it completes a risk assessment and the task-specific measures required under the Occupational Safety and Health Act; isolation is still required where residual risk is high, and research labs and data-collection sites get simpler criteria. The ministries say it sets site rules before international standards exist and will brief companies in January. It is guidance, not a binding standard.",
+    "category": "Policy",
+    "source": "Ministry of Trade, Industry and Energy (Korea)",
+    "source_type": "Primary",
+    "source_url": "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172594/view",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "korea",
+      "safety",
+      "humanoid",
+      "standards",
+      "workplace"
+    ],
+    "sources": [
+      {
+        "url": "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172594/view",
+        "label": "MOTIE and MOEL joint release (Korean)"
+      },
+      {
+        "url": "https://www.koreaherald.com/article/10983164",
+        "label": "Korea Herald"
+      }
+    ]
+  },
+  {
+    "id": "fcc-test-lab-further-notice-2026-12",
+    "date": "2026-12-29",
+    "title": "FCC asks for comments by Jan 28 on wider bans for test labs linked to foreign adversaries and on moving self-declared testing onshore",
+    "summary": "The further notice in ET Docket 24-136 (FCC 26-73, Federal Register 2026-26475, published Dec 29) proposes legal-entity identifiers for test labs, certification bodies and accreditors, wider participation bans that would reach entities linked to foreign adversaries, and a rule that testing for a Supplier's Declaration of Conformity take place in the United States or a reciprocal economy. Comments are due 30 days after publication and replies 60 days after. It is a proposal; the final rule on test-lab recognition published Dec 28. Robots and drones with radios are reached only through their testing and certification.",
+    "category": "Policy",
+    "source": "Federal Register",
+    "source_type": "Primary",
+    "source_url": "https://www.federalregister.gov/public-inspection/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+    "companies": [],
+    "policies": [
+      "fcc-et-24-136-test-lab-fnprm-2026"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "fcc",
+      "equipment-authorization",
+      "test-labs",
+      "comment-period"
+    ],
+    "sources": [
+      {
+        "url": "https://www.federalregister.gov/public-inspection/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+        "label": "Federal Register public inspection, 2026-26475"
+      },
+      {
+        "url": "https://public-inspection.federalregister.gov/2026-26475.pdf",
+        "label": "Notice PDF"
+      }
+    ]
+  },
+  {
+    "id": "ubtech-yancheng-contract-2026-12",
+    "date": "2026-12-29",
+    "title": "UBTech wins a RMB 244 million (about $36 million) contract to equip a humanoid manufacturing base in Yancheng",
+    "summary": "A winning-bid notice on the Yancheng public-resource trading platform, as reported by Time Finance and Gelonghui, names UBTech for a RMB 244 million project in the Yannan high-tech zone with a 365-day build. The buyer is Yancheng Haishu Intelligent Technology. UBTech is to supply a mixed fleet of industrial, wheeled, service and lifelike humanoids with hands, battery-swap stations, data-collection terminals, simulation workstations and an embodied-AI platform. The buyer's ownership has not been established, so this record does not call it a government purchase.",
+    "category": "Deployment",
+    "source": "Time Finance, via Tencent News (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://news.qq.com/rain/a/20261229A0E8UD00",
+    "companies": [
+      "ubtech"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "ubtech",
+      "contract",
+      "humanoid",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261229A0E8UD00",
+        "label": "Time Finance, citing the bid notice (Chinese)"
+      },
+      {
+        "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-29/doc-inkfurpq1860213.shtml",
+        "label": "Gelonghui via Sina Finance (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "agibot-nora-launch-2026-12",
+    "date": "2026-12-29",
+    "title": "AgiBot launches NORA, a 174 cm humanoid for entertainment and retail, with a commercial version due in 2027",
+    "summary": "AgiBot says NORA stands 174 cm, weighs 49 kg, has 103 degrees of freedom including 21 in each hand, and can perform about 30 dance styles. It is aimed at stage shows and shops; a commercial version is due in 2027 and no price was given. All specifications are the company's.",
+    "category": "Competitive",
+    "source": "Yicai (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://m.yicai.com/news/103511573.html",
+    "companies": [
+      "agibot"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "agibot",
+      "humanoid",
+      "product-launch",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://m.yicai.com/news/103511573.html",
+        "label": "Yicai (Chinese)"
+      },
+      {
+        "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+        "label": "TechNode"
+      }
+    ]
+  },
+  {
+    "id": "youibot-hk-ipo-delayed-2026-12",
+    "date": "2026-12-28",
+    "title": "Youibot postpones its Hong Kong listing two days before trading was due to start, and will refund subscriptions",
+    "summary": "Hefei's Youibot (03671.HK) said on Dec 28 that it would delay its global offering and listing, citing factors including current market conditions, and gave no new date. It had closed the book on a HK$563 million offer at HK$16.20 a share and was due to start trading on Dec 30 as a Chapter 18C listing; money is refunded without interest. A test-equipment maker due to list the same day delayed too.",
+    "category": "Funding",
+    "source": "The Paper, via East Money (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612293966592683.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Negative",
+    "confidence": "High",
+    "tags": [
+      "ipo",
+      "hong-kong",
+      "mobile-manipulation",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612293966592683.html",
+        "label": "The Paper via East Money, on both companies' announcements (Chinese)"
+      },
+      {
+        "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30718988.html",
+        "label": "OFweek Robot (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "ces-2027-robotics-exhibitors-china-us-2026-12",
+    "date": "2026-12-28",
+    "title": "Chinese companies outnumber American ones among CES 2027 robotics exhibitors, 237 to 212, by CTA's count",
+    "summary": "Seoul Economic Daily, citing the Consumer Technology Association's list as of Dec 24, counts 793 exhibitors in the robotics category: 237 from China, 212 from the United States and 145 from South Korea. China had 149 at CES 2026, when the US led. The count measures booths in one category at one trade show, not output or capability.",
+    "category": "Competitive",
+    "source": "Seoul Economic Daily",
+    "source_type": "Secondary",
+    "source_url": "https://en.sedaily.com/business/2026/12/28/chinese-robot-firms-surge-59-percent-overtake-us-at-ces-2027",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "ces",
+      "trade-show",
+      "exhibitors",
+      "china",
+      "korea"
+    ],
+    "sources": [
+      {
+        "url": "https://en.sedaily.com/business/2026/12/28/chinese-robot-firms-surge-59-percent-overtake-us-at-ces-2027",
+        "label": "Seoul Economic Daily, citing CTA"
+      }
+    ]
+  },
+  {
+    "id": "unitree-dex5s-open-source-2026-12",
+    "date": "2026-12-28",
+    "title": "Unitree open-sources control code that lets its Dex5-S hand spin a pen and copy finger motion seen by an ordinary camera",
+    "summary": "Unitree released reinforcement-learning and world-model control trained in parallel simulation, and glove-free teleoperation of all 22 degrees of freedom from a standard camera. TechNode gives the hand's starting price as RMB 39,900 (about $5,900). Unitree gave no success rates.",
+    "category": "Research",
+    "source": "TechNode",
+    "source_type": "Secondary",
+    "source_url": "https://technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking/",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "unitree",
+      "dexterous-hands",
+      "open-source",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking/",
+        "label": "TechNode"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261228A0F05R00",
+        "label": "Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "tencent-hunyuan-hypa-2026-12",
+    "date": "2026-12-28",
+    "title": "Tencent's Hunyuan team releases Hypa, which runs robot arms through the same agent tooling used for coding",
+    "summary": "Hypa (Hunyuan Physical Agent) gives an agent five interfaces to a robot: its specification, its state, camera and depth observations, motion commands, and a call to end the task. Tencent trained Hy4-Hypa on 300,000 general agent trajectories and 100,000 robot manipulation trajectories, and says average success on two dual-arm simulation benchmarks rose from 34.0% to 64.7%, with per-task cost down from $1.28 to $0.52. All results are in simulation and are Tencent's; real-robot tests come next.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "tencent",
+      "agents",
+      "robot-models",
+      "simulation",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+        "label": "Pandaily, citing IT Home"
+      }
+    ]
+  },
+  {
+    "id": "byd-horizon-robotics-stake-2026-12",
+    "date": "2026-12-27",
+    "title": "BYD agrees to buy about HK$390 million of new Horizon Robotics shares and adds embodied AI to their partnership",
+    "summary": "Under the Dec 25 agreement BYD subscribes for 113.4 million new Class B shares at HK$3.439, about HK$390 million, plus 92.9 million warrants at HK$4.20 that would take the total to about HK$780 million. A five-year framework extends the companies' work from driver assistance and chips to embodied intelligence. Horizon's shareholders must approve it.",
+    "category": "Funding",
+    "source": "CnEVPost",
+    "source_type": "Secondary",
+    "source_url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "byd",
+      "horizon-robotics",
+      "chips",
+      "investment",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+        "label": "CnEVPost, citing the HKEX filing"
+      },
+      {
+        "url": "https://finance.sina.com.cn/cj/2026-12-28/doc-inkfssvz4610243.shtml",
+        "label": "Sina Finance (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "penghu-underwater-drone-2026-12",
+    "date": "2026-12-27",
+    "title": "Taiwan's coast guard recovers a suspected Chinese underwater drone on a Penghu beach, marked with a Chinese defence firm's name",
+    "summary": "The torpedo-shaped vehicle is about 5 m long and 1 m wide, weighs roughly a tonne, and bears the name of Xi'an Tianhe Defense Technology, a listed Chinese defence company, CNA reports. It was sent to Taipei for examination. No operator or mission has been confirmed, and the maker is known only from the marking.",
+    "category": "Geopolitics",
+    "source": "Focus Taiwan (CNA)",
+    "source_type": "Secondary",
+    "source_url": "https://focustaiwan.tw/society/202612270013",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "taiwan",
+      "underwater-drone",
+      "uuv",
+      "china",
+      "defense"
+    ],
+    "sources": [
+      {
+        "url": "https://focustaiwan.tw/society/202612270013",
+        "label": "Focus Taiwan (CNA), citing the Coast Guard Administration"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870207",
+        "label": "Taipei Times"
+      }
+    ]
+  },
+  {
+    "id": "mirros-three-rounds-100m-2026-12",
+    "date": "2026-12-27",
+    "title": "MirroS, a six-month-old Beijing physical-AI model company, says it has raised more than $100 million in three rounds",
+    "summary": "36Kr reports that the latest round brings in Hesai, Fortune Capital, CDB Capital, Li Auto and a Zhongguancun Science City fund; HSG led the first round. MirroS models the physical world through code and works with hardware partners instead of building robots. It plans a first foundation model in early 2027. The amounts are the company's.",
+    "category": "Funding",
+    "source": "36Kr (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://eu.36kr.com/zh/p/4131289995912713",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "world-models",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://eu.36kr.com/zh/p/4131289995912713",
+        "label": "36Kr (Chinese)"
+      }
+    ]
+  },
+  {
     "id": "china-draft-ai-law-first-reading-2026-12",
     "date": "2026-12-28",
     "title": "China's draft AI law, six chapters and 81 articles, gets its first reading at the NPC Standing Committee",
