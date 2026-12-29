@@ -11893,5 +11893,75 @@
       "us-supply-chain"
     ],
     "map_category": "defense"
+  },
+  {
+    "id": "robbyant",
+    "name": "Robbyant",
+    "founded": "2024",
+    "hq": {
+      "city": "Shanghai",
+      "state": null,
+      "country": "China"
+    },
+    "website": "https://www.robbyant.com",
+    "funding_rounds": [
+      {
+        "date": "2026-12",
+        "round": "Series A",
+        "amount_usd": 884000000,
+        "valuation_usd": null,
+        "investors": [
+          "China Telecom AI fund",
+          "Inovance",
+          "Lens Technology",
+          "Shenzhen Capital Group",
+          "Legend Capital",
+          "Primavera Capital",
+          "Cathay Capital",
+          "Beijing Robot Fund",
+          "Ant Group"
+        ],
+        "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+        "confidence": "reported",
+        "financing_type": "equity"
+      }
+    ],
+    "total_funding_usd": 884000000,
+    "latest_valuation_usd": null,
+    "robot_types": [
+      "foundation_model"
+    ],
+    "primary_use_case": "robot foundation models (the LingBot series) for manipulation, navigation and touch, from Ant Group",
+    "flagship_product": "LingBot open models",
+    "deployments": [],
+    "headcount": null,
+    "headcount_date": null,
+    "target_price_usd": null,
+    "open_source": true,
+    "us_manufactured": false,
+    "defense_contracts": false,
+    "founders": [],
+    "ceo": "Zhu Xing",
+    "tags": [
+      "china",
+      "embodied-ai",
+      "foundation-models",
+      "ant-group"
+    ],
+    "data_confidence": "medium",
+    "sources": [
+      {
+        "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261229A09YTD00"
+      }
+    ],
+    "last_updated": "2026-12-29",
+    "themes": [
+      "foundation-models",
+      "china-scale"
+    ],
+    "map_category": "brains"
   }
 ]

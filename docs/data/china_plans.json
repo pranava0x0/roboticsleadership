@@ -899,6 +899,55 @@
       ]
     },
     {
+      "id": "shanghai-intelligent-economy-2026-2028",
+      "series": "shanghai-embodied",
+      "short_en": "Shanghai 2026",
+      "title_en": "Shanghai Implementation Plan for Advancing 'Model-Shaped Shanghai' and Accelerating the Intelligent Economy",
+      "title_zh": "上海市关于深入推进“模塑申城”加快智能经济发展的实施方案",
+      "issuer_en": "General Office of Shanghai Municipal People's Government",
+      "level": "municipal",
+      "issued": "2026-12-14",
+      "period": "2026-2028",
+      "status": "in force",
+      "doc_number": "沪府办发〔2026〕31号",
+      "url_zh": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+      "url_en": null,
+      "translation": "ours",
+      "changes": [
+        "Versus Shanghai 2025: The first Shanghai target that counts robots in use (20,000 by 2028). The 2025 plan counted breakthroughs, firms, products and a RMB 50 billion core industry; this one is an AI-wide plan with embodied AI as one item, so its RMB 850 billion covers all of AI and does not compare with the 2025 figure."
+      ],
+      "targets": [
+        {
+          "category": "deployment",
+          "text_en": "20,000 embodied-AI robots applied in real settings by 2028",
+          "quote_zh": "推动2万台具身智能机器人实景应用",
+          "section": "一、工作目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "production",
+          "text_en": "AI industry above RMB 850 billion (all of AI, not robots alone)",
+          "quote_zh": "带动人工智能产业规模超8500亿元",
+          "section": "一、工作目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "firms",
+          "text_en": "Incubate more than 3,000 new AI firms",
+          "quote_zh": "孵化人工智能相关创新企业3000家以上",
+          "section": "一、工作目标",
+          "deadline": "2028"
+        },
+        {
+          "category": "other",
+          "text_en": "Work on embodied models, operating systems, chips, high-performance batteries, joint modules and dexterous hands (no numbers)",
+          "quote_zh": "加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
+          "section": "（八）加快具身智能产品实景推广",
+          "deadline": "2028"
+        }
+      ]
+    },
+    {
       "id": "shanghai-embodied-ai-2025",
       "series": "shanghai-embodied",
       "short_en": "Shanghai 2025",
