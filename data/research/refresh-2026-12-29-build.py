@@ -122,7 +122,7 @@ NEW_NEWS = [
         "ces-2027-robotics-exhibitors-china-us-2026-12", "2026-12-28",
         "Chinese companies outnumber American ones among CES 2027 robotics exhibitors, 237 to 212, by CTA's count",
         "Seoul Economic Daily, citing the Consumer Technology Association's list as of Dec 24, counts 793 exhibitors in the robotics category: 237 from China, 212 from the United States and 145 from South Korea. "
-        "China had 149 at CES 2026, when the US led. The count measures booths in one category at one trade show, not output or capability.",
+        "China had 149 at CES 2026, when the US led. The count is of exhibitors in one category at one trade show, not output or capability.",
         "Competitive", "Seoul Economic Daily", "Secondary",
         "https://en.sedaily.com/business/2026/12/28/chinese-robot-firms-surge-59-percent-overtake-us-at-ces-2027",
         ["china-scale"], ["ces", "trade-show", "exhibitors", "china", "korea"],
@@ -177,13 +177,14 @@ NEW_NEWS = [
     ),
     rec(
         "mirros-three-rounds-100m-2026-12", "2026-12-27",
-        "MirroS, a six-month-old Beijing physical-AI model company, says it has raised more than $100 million in three rounds",
+        "MirroS, a six-month-old Chinese physical-AI model company, says it has raised more than $100 million in three rounds",
         "36Kr reports that the latest round brings in Hesai, Fortune Capital, CDB Capital, Li Auto and a Zhongguancun Science City fund; HSG led the first round. "
         "MirroS models the physical world through code and works with hardware partners instead of building robots. It plans a first foundation model in early 2027. The amounts are the company's.",
         "Funding", "36Kr (Chinese)", "Secondary",
         "https://eu.36kr.com/zh/p/4131289995912713",
         ["china-scale", "foundation-models"], ["funding", "world-models", "china"],
-        [("https://eu.36kr.com/zh/p/4131289995912713", "36Kr (Chinese)")],
+        [("https://eu.36kr.com/zh/p/4131289995912713", "36Kr (Chinese)"),
+         ("https://finance.biggo.com/news/91d18afb-9e13-4460-a213-950385a2c2b0", "BigGo Finance")],
         confidence="Medium",
     ),
 ]
@@ -247,7 +248,7 @@ ROBBYANT = {
     "us_manufactured": False,
     "defense_contracts": False,
     "founders": [],
-    "ceo": None,
+    "ceo": "Zhu Xing",
     "tags": ["china", "embodied-ai", "foundation-models", "ant-group"],
     "data_confidence": "medium",
     "sources": [
