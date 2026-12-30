@@ -54,7 +54,7 @@ NEW_NEWS = [
         "Xiaomi published Xiaomi-Robotics-2, one model meant to follow plain-language instructions in places it has not seen. "
         "In 96 trials across 48 open tasks it succeeded 52 times (54.2%); tool use was weakest, at 5 of 18. "
         "The factory run took place at a box-folding station in Xiaomi's EV plant, and the company gave no error rate for it. "
-        "Xiaomi plans to open-source the model but has not released the weights. All results are its own tests.",
+        "Xiaomi plans to open-source the model but has not released the weights. The trial and factory results are its own tests.",
         "Research", "Xiaomi", "Primary",
         "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
         ["china-scale", "foundation-models"], ["xiaomi", "robot-models", "factory", "china"],
@@ -142,7 +142,8 @@ NEW_NEWS = [
         "Competitive", "TechCrunch", "Secondary",
         "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
         ["china-scale"], ["xpeng", "iron", "humanoid", "forecast", "china"],
-        [("https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/", "TechCrunch interview")],
+        [("https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/", "TechCrunch interview"),
+         ("https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizxtsc9542565.shtml", "Securities Times, via Sina Finance, on the November dates (Chinese)")],
         companies=["xpeng-robotics"],
     ),
     rec(
@@ -163,7 +164,8 @@ NEW_NEWS = [
         "It names grid storage, electric vehicles and defense uses, and does not say whether batteries built into robots are covered.",
         "Policy", "Federal Register", "Primary", "https://public-inspection.federalregister.gov/2026-26454.pdf",
         ["policy-momentum", "us-supply-chain"], ["section-232", "batteries", "tariffs", "comment-period"],
-        [("https://public-inspection.federalregister.gov/2026-26454.pdf", "Extension of comment period, 2026-26454")],
+        [("https://public-inspection.federalregister.gov/2026-26454.pdf", "Extension of comment period, 2026-26454"),
+         ("https://public-inspection.federalregister.gov/2026-25552.pdf", "Original notice with the scope, 2026-25552")],
         policies=["bis-232-batteries-comments-2026-12"],
     ),
     rec(
@@ -192,14 +194,15 @@ NEW_NEWS = [
     ),
     rec(
         "china-gallium-fines-japanese-firms-2026-12", "2026-12-23",
-        "China fines two Japanese-owned companies more than $77 million for exporting gallium without permits",
-        "China's Commerce Ministry fined a Shin-Etsu unit more than $66 million and Ganzhou Santoku Rare Earth more than $11 million, and ordered both to stop and hand over the proceeds. "
-        "Gallium goes into power chips and radar parts and has been under Chinese export licensing since 2023. "
-        "The case does not involve robots; it shows how Beijing enforces the licensing system that also covers rare earths.",
-        "Supply Chain", "Associated Press", "Secondary",
-        "https://www.messenger-inquirer.com/ap/ap_international_news/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_426ffec1-9986-52d2-9d5e-a3c724b608fb.html",
+        "China fines two Japanese-owned rare-earth companies RMB 519 million (about $76 million) for exporting gallium without licences",
+        "China's Commerce Ministry fined Shin-Etsu (Changting) Technology about RMB 445 million and Ganzhou Santoku Rare Earth RMB 73.5 million, ordered both to stop and confiscated the gains. It did not say how much gallium was shipped or where. "
+        "Gallium goes into radio-frequency and power chips and has been under Chinese export licensing since August 2023. "
+        "The Shin-Etsu unit also makes alloys for rare-earth magnets, the kind used in robot motors, though the fines concern gallium only.",
+        "Supply Chain", "Yicai Global", "Secondary",
+        "https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports",
         ["us-supply-chain", "china-scale"], ["gallium", "export-controls", "critical-minerals", "japan", "china"],
-        [("https://www.messenger-inquirer.com/ap/ap_international_news/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_426ffec1-9986-52d2-9d5e-a3c724b608fb.html", "Associated Press")],
+        [("https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports", "Yicai Global, on the ministry's notice"),
+         ("https://www.messenger-inquirer.com/ap/ap_international_news/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_426ffec1-9986-52d2-9d5e-a3c724b608fb.html", "Associated Press")],
         sentiment="Negative",
     ),
 ]
@@ -217,7 +220,7 @@ PA_WAYMO = {
     "bill_number": "Act 130 of 2022",
     "sponsor": "Pennsylvania Department of Transportation",
     "summary": "PennDOT certified Waymo on 2026-12-28 to run vehicles without a driver in selected municipalities of Allegheny, Delaware, Montgomery and Philadelphia counties, the first such approval in the state. Freeways are excluded and need a new application. Paid rides need further authorization from the Public Utility Commission and, in Philadelphia, the Philadelphia Parking Authority. Act 130 requires PennDOT to approve an applicant that meets its minimum criteria; the department says it will ask the legislature for stronger oversight powers.",
-    "robotics_scope": "Driverless passenger vehicles on local roads. Sidewalk delivery robots fall under a separate state law.",
+    "robotics_scope": "Driverless passenger vehicles on local roads.",
     "estimated_budget_usd": None,
     "beneficiaries": [],
     "agency_responsible": [],
@@ -259,6 +262,10 @@ def main() -> None:
     news = json.loads(NEWS.read_text())
     have = {r["id"] for r in news}
     added = [r for r in NEW_NEWS if r["id"] not in have]
+    later = " Commerce later extended the deadline to January 15, 2027."
+    for r in news:
+        if r["id"] == "commerce-section-232-batteries-probe-2026-12" and later not in r["summary"]:
+            r["summary"] += later
     NEWS.write_text(json.dumps(added + news, indent=2, ensure_ascii=False) + "\n")
 
     pol = POL.read_text()
@@ -287,6 +294,7 @@ def main() -> None:
          "First NEO home robots shipped in December 2026 to friends and family of the company; developers follow in 2027, then the rest of the reservation list. No unit count was given"),
         ('"source_url": "https://www.1x.tech/ja_jp/discover/neo-factory"', f'"source_url": "{ONEX}"'),
         ('"us_manufactured": false', '"us_manufactured": true'),
+        ("customer deliveries were planned to start in 2026. Capacity", "customer deliveries were planned to start in 2026. In December 2026 it said the first units had shipped to friends and family of the company who held pre-orders, and gave no count. Capacity"),
         ('"last_updated": "2026-10-26"', '"last_updated": "2026-12-30"'),
     ])
     listed = '"sources": [\n      {\n        "url": "https://www.therobotreport.com/1x-announces'

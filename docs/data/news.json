@@ -35,7 +35,7 @@
     "id": "xiaomi-robotics-2-2026-12",
     "date": "2026-12-30",
     "title": "Xiaomi says two robots running its new model folded 3,294 boxes in 20 hours at its car plant",
-    "summary": "Xiaomi published Xiaomi-Robotics-2, one model meant to follow plain-language instructions in places it has not seen. In 96 trials across 48 open tasks it succeeded 52 times (54.2%); tool use was weakest, at 5 of 18. The factory run took place at a box-folding station in Xiaomi's EV plant, and the company gave no error rate for it. Xiaomi plans to open-source the model but has not released the weights. All results are its own tests.",
+    "summary": "Xiaomi published Xiaomi-Robotics-2, one model meant to follow plain-language instructions in places it has not seen. In 96 trials across 48 open tasks it succeeded 52 times (54.2%); tool use was weakest, at 5 of 18. The factory run took place at a box-folding station in Xiaomi's EV plant, and the company gave no error rate for it. Xiaomi plans to open-source the model but has not released the weights. The trial and factory results are its own tests.",
     "category": "Research",
     "source": "Xiaomi",
     "source_type": "Primary",
@@ -313,6 +313,10 @@
       {
         "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
         "label": "TechCrunch interview"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizxtsc9542565.shtml",
+        "label": "Securities Times, via Sina Finance, on the November dates (Chinese)"
       }
     ]
   },
@@ -375,6 +379,10 @@
       {
         "url": "https://public-inspection.federalregister.gov/2026-26454.pdf",
         "label": "Extension of comment period, 2026-26454"
+      },
+      {
+        "url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
+        "label": "Original notice with the scope, 2026-25552"
       }
     ]
   },
@@ -450,12 +458,12 @@
   {
     "id": "china-gallium-fines-japanese-firms-2026-12",
     "date": "2026-12-23",
-    "title": "China fines two Japanese-owned companies more than $77 million for exporting gallium without permits",
-    "summary": "China's Commerce Ministry fined a Shin-Etsu unit more than $66 million and Ganzhou Santoku Rare Earth more than $11 million, and ordered both to stop and hand over the proceeds. Gallium goes into power chips and radar parts and has been under Chinese export licensing since 2023. The case does not involve robots; it shows how Beijing enforces the licensing system that also covers rare earths.",
+    "title": "China fines two Japanese-owned rare-earth companies RMB 519 million (about $76 million) for exporting gallium without licences",
+    "summary": "China's Commerce Ministry fined Shin-Etsu (Changting) Technology about RMB 445 million and Ganzhou Santoku Rare Earth RMB 73.5 million, ordered both to stop and confiscated the gains. It did not say how much gallium was shipped or where. Gallium goes into radio-frequency and power chips and has been under Chinese export licensing since August 2023. The Shin-Etsu unit also makes alloys for rare-earth magnets, the kind used in robot motors, though the fines concern gallium only.",
     "category": "Supply Chain",
-    "source": "Associated Press",
+    "source": "Yicai Global",
     "source_type": "Secondary",
-    "source_url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_426ffec1-9986-52d2-9d5e-a3c724b608fb.html",
+    "source_url": "https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports",
     "companies": [],
     "policies": [],
     "themes": [
@@ -472,6 +480,10 @@
       "china"
     ],
     "sources": [
+      {
+        "url": "https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports",
+        "label": "Yicai Global, on the ministry's notice"
+      },
       {
         "url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_426ffec1-9986-52d2-9d5e-a3c724b608fb.html",
         "label": "Associated Press"
@@ -6111,7 +6123,7 @@
     "id": "commerce-section-232-batteries-probe-2026-12",
     "date": "2026-12-11",
     "title": "Commerce opens a Section 232 investigation into imported batteries and battery storage, with comments due Jan 6",
-    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027 (21 days after the Federal Register notice, filed for public inspection on Dec 11), and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute.",
+    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027 (21 days after the Federal Register notice, filed for public inspection on Dec 11), and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute. Commerce later extended the deadline to January 15, 2027.",
     "category": "Policy",
     "source": "Federal Register (public inspection)",
     "source_type": "Primary",
