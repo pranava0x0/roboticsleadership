@@ -88,6 +88,14 @@ test('policies executive table is capped, offers Show more / Show all, and filte
   assert(/addEventListener\(ev, \(\) => render\(\)\)/.test(policies), 'filter listener passes its event to render()');
 });
 
+test('policies congress table shows 8 bills on phones with a Show all button, and every bill from 761px', () => {
+  const policies = read('policies.html');
+  assert(/const CONGRESS_PAGE = window\.matchMedia\('\(max-width: 760px\)'\)\.matches \? 8 : Infinity;/.test(policies), 'CONGRESS_PAGE cap missing');
+  assert(/congressRows\.slice\(0, congressShown\)/.test(policies), 'congress rows are not sliced by the cap');
+  assert(/if \(!keepShown\) \{[^}]*congressShown = CONGRESS_PAGE/.test(policies), 'a filter change does not reset the congress cap');
+  assert(/id="congress-all-btn"/.test(policies) && /congress-more-row'\)\.hidden = congressRows\.length <= congressShown/.test(policies), 'Show all button missing or never hidden');
+});
+
 test('policies scope lines clamp to two lines on phones and the detail sheet still prints the full scope', () => {
   const css = read('assets/styles.css');
   assert(/#congress-table td \.secondary-line,\s*#executive-table td \.secondary-line \{[^}]*-webkit-line-clamp: 2/.test(css), 'policies scope-line clamp missing');
