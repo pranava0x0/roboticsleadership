@@ -149,10 +149,6 @@
           <tbody id="congress-tbody"></tbody>
         </table>
       </div>
-      <div id="congress-more-row" class="more-row" hidden>
-        <span id="congress-more-status" class="muted" aria-live="polite"></span>
-        <button class="btn ghost" type="button" id="congress-all-btn">Show all</button>
-      </div>
     </details>
 
     <details class="collapsible-section" id="sec-executive" open>
@@ -545,11 +541,8 @@
     // A phone gets 8 rows, not 15: the 15-row table was 1,525px at 375px wide.
     const EXEC_PAGE = window.matchMedia('(max-width: 760px)').matches ? 8 : 15;
     let execShown = EXEC_PAGE;
-    // Bills: the newest 8 on a phone (14 rows ran 1,470px at 375px wide), every bill from 761px.
-    const CONGRESS_PAGE = window.matchMedia('(max-width: 760px)').matches ? 8 : Infinity;
-    let congressShown = CONGRESS_PAGE;
     function render(keepShown) {
-      if (!keepShown) { execShown = EXEC_PAGE; congressShown = CONGRESS_PAGE; }
+      if (!keepShown) execShown = EXEC_PAGE;
       const search = document.getElementById('f-search').value.trim();
       const level = document.getElementById('f-level').value;
       const status = document.getElementById('f-status').value;
@@ -591,7 +584,7 @@
       const executiveRows = rows.filter(p => p.level === 'Federal' && p.type !== 'Bill');
 
       document.getElementById('congress-tbody').innerHTML = congressRows.length
-        ? congressRows.slice(0, congressShown).map(p => `
+        ? congressRows.map(p => `
           <tr data-id="${RT.escapeHTML(p.id)}" tabindex="0">
             <td>
               <strong>${RT.escapeHTML(p.title)}</strong>
@@ -626,9 +619,6 @@
             `;
           }).join('')
         : '<tr><td colspan="5" class="muted center">No executive items match.</td></tr>';
-
-      document.getElementById('congress-more-row').hidden = congressRows.length <= congressShown;
-      document.getElementById('congress-more-status').textContent = `Showing ${Math.min(congressShown, congressRows.length)} of ${congressRows.length}`;
 
       const execRemaining = Math.max(executiveRows.length - execShown, 0);
       document.getElementById('exec-more-row').hidden = execRemaining === 0;
@@ -841,13 +831,6 @@
     }
     document.getElementById('exec-more-btn').addEventListener('click', () => { execShown += EXEC_PAGE; render(true); });
     document.getElementById('exec-all-btn').addEventListener('click', () => { execShown = Infinity; render(true); });
-    document.getElementById('congress-all-btn').addEventListener('click', () => {
-      const firstNew = congressShown;
-      congressShown = Infinity;
-      render(true);
-      // The button hides itself, so hand focus to the first row it revealed.
-      document.querySelectorAll('#congress-tbody tr')[firstNew]?.focus({ preventScroll: true });
-    });
     function unique(arr) { return [...new Set(arr.filter(Boolean))]; }
 
     render();
