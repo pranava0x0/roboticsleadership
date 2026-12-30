@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-30",
+  "note": "Local scraper run (news --days=4, policy --days=10): 13 news candidates, 0 policy. Six were rewritten as curated records.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "hn-51103484",
+      "as": "israel-idf-robotics-branch-2026-12",
+      "reason": "event kept; the headline states a goal reported by Israeli media as a plan",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push"
+    },
+    {
+      "id": "hn-51107175",
+      "as": "1x-neo-first-deliveries-2026-12",
+      "reason": "event kept; the title omits that deliveries so far went to company friends and family",
+      "source_url": "https://www.1x.tech/discover/1x-2026-update"
+    },
+    {
+      "id": "rss-zeroth-m1-reaches-5-000-unit-m-330",
+      "as": "zeroth-m1-5000-units-2026-12",
+      "reason": "event kept; height and price added so it is not read as a full-size humanoid count",
+      "source_url": "https://pandaily.com/zeroth-m1-consumer-humanoid-robot-5000-unit-mass-production-delivery"
+    },
+    {
+      "id": "rss-xiaomi-releases-xiaomi-robotic-965",
+      "as": "xiaomi-robotics-2-2026-12",
+      "reason": "event kept; sourced to the company post",
+      "source_url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run"
+    },
+    {
+      "id": "rss-ai-robotics-releases-alphabrai-866",
+      "as": "ai2-robotics-alphabrain-2-2026-12",
+      "reason": "event kept; sourced to the paper",
+      "source_url": "https://pandaily.com/ai2-robotics-alphabrain-2-embodied-model-hour-scale-memory"
+    },
+    {
+      "id": "rss-xpeng-ceo-says-humanoid-robots-770",
+      "as": "xpeng-ceo-humanoid-profit-forecast-2026-12",
+      "reason": "event kept; marked as a forecast",
+      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-51107524",
+      "reason": "single surgical case at a UK hospital, no company, funding or policy event",
+      "source_url": "https://www.hellorayo.co.uk/greatest-hits/devon/news/devon-man-becomes-second-patient-in-the-world-to-undergo-a-new-robotic-procedure"
+    },
+    {
+      "id": "hn-51110617",
+      "reason": "hobby reverse-engineering notes for a pet robot",
+      "source_url": "https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md"
+    },
+    {
+      "id": "hn-51111317",
+      "reason": "personal essay on a hobby arm; the wider heuristic-learning thread is in the backlog",
+      "source_url": "https://xuyangzz.github.io/essays/so101-sim-to-real.html"
+    },
+    {
+      "id": "hn-51112464",
+      "reason": "opinion newsletter, no event",
+      "source_url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion"
+    },
+    {
+      "id": "hn-51112543",
+      "reason": "hobby kit video",
+      "source_url": "https://www.youtube.com/shorts/7rymxuUEC8M"
+    },
+    {
+      "id": "hn-51115393",
+      "reason": "general AI outlook article, no robotics event",
+      "source_url": "https://www.ibtimes.sg/100000-robots-ai-smarter-humans-major-cyberattacks-mass-job-losses-microsoft-ai-chiefs-98239"
+    },
+    {
+      "id": "rss-10-robotics-funding-deals-wort-996",
+      "reason": "year-end list of funding rounds already tracked one by one",
+      "source_url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
+    }
+  ]
+}

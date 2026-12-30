@@ -1,5 +1,496 @@
 [
   {
+    "id": "boston-dynamics-capital-increase-2027-2026-12",
+    "date": "2026-12-30",
+    "title": "Hyundai is reported to be preparing a share issue of about ₩1 trillion at Boston Dynamics for early 2027",
+    "summary": "The Korea Economic Daily, citing industry sources, says the money would pay for research and production facilities before Atlas mass production in 2028, and that Hyundai affiliates would most likely buy the new shares. It would be the first issue since the group and its chairman took full ownership in the third quarter. The paper puts Boston Dynamics' equity at ₩274.8 billion at the end of September, down from ₩568.0 billion in June. The board has not voted, and the size and timing depend on that vote.",
+    "category": "Funding",
+    "source": "Korea Economic Daily (Korean)",
+    "source_type": "Secondary",
+    "source_url": "https://www.hankyung.com/article/2026123019101",
+    "companies": [
+      "boston-dynamics"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "boston-dynamics",
+      "hyundai",
+      "atlas",
+      "capital-increase",
+      "humanoid"
+    ],
+    "sources": [
+      {
+        "url": "https://www.hankyung.com/article/2026123019101",
+        "label": "Korea Economic Daily (Korean)"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-robotics-2-2026-12",
+    "date": "2026-12-30",
+    "title": "Xiaomi says two robots running its new model folded 3,294 boxes in 20 hours at its car plant",
+    "summary": "Xiaomi published Xiaomi-Robotics-2, one model meant to follow plain-language instructions in places it has not seen. In 96 trials across 48 open tasks it succeeded 52 times (54.2%); tool use was weakest, at 5 of 18. The factory run took place at a box-folding station in Xiaomi's EV plant, and the company gave no error rate for it. Xiaomi plans to open-source the model but has not released the weights. The trial and factory results are its own tests.",
+    "category": "Research",
+    "source": "Xiaomi",
+    "source_type": "Primary",
+    "source_url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "xiaomi",
+      "robot-models",
+      "factory",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+        "label": "Xiaomi technical post"
+      },
+      {
+        "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "qianjue-b1-round-2026-12",
+    "date": "2026-12-30",
+    "title": "Qianjue Technology, which sells robot control models to other makers, raises a B1 round of several hundred million yuan",
+    "summary": "Two investors, 宁创投 and 钟山科创基金, joined the round and existing backer InnoAngel added money. The company says its software has been adapted to more than 50 robot types, among them humanoids, quadrupeds, wheeled robots and arms, and that the money will go to predictive world models and hiring. It gave no exact amount or valuation.",
+    "category": "Funding",
+    "source": "NetEase, via Sina Finance (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/stock/t/2026-12-30/doc-inkfwqek9430017.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "series-b",
+      "embodied-ai",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/stock/t/2026-12-30/doc-inkfwqek9430017.shtml",
+        "label": "NetEase, via Sina Finance (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261230A06YNG00",
+        "label": "Guandian New Media, via Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "1x-neo-first-deliveries-2026-12",
+    "date": "2026-12-29",
+    "title": "1X ships its first NEO home robots to company friends and family; developers come next, in 2027",
+    "summary": "1X's year-end update says December's first deliveries went to friends and family of the company who hold pre-orders. Developers follow, starting in the Bay Area, then the rest of the reservation list; 1X gave no unit count and no date for ordinary buyers. It has removed remote operation by a human from the core product and says NEO now runs on its own with its model on board, a claim no outside party has tested. The company moved its headquarters to San Carlos, California, where a second factory has started production beside the one in Hayward.",
+    "category": "Deployment",
+    "source": "1X",
+    "source_type": "Primary",
+    "source_url": "https://www.1x.tech/discover/1x-2026-update",
+    "companies": [
+      "1x-technologies"
+    ],
+    "policies": [],
+    "themes": [
+      "industrial-deployments",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "1x",
+      "neo",
+      "home-robot",
+      "humanoid",
+      "deliveries"
+    ],
+    "sources": [
+      {
+        "url": "https://www.1x.tech/discover/1x-2026-update",
+        "label": "1X 2026 update"
+      },
+      {
+        "url": "https://www.1x.tech/discover/neo-factory",
+        "label": "1X on the Hayward factory"
+      }
+    ]
+  },
+  {
+    "id": "china-trade-in-cleaning-robots-2027-2026-12",
+    "date": "2026-12-29",
+    "title": "China will subsidise home cleaning robots in 2027: 15% off a robot vacuum or window cleaner, up to RMB 500",
+    "summary": "The notice from China's planning commission and finance ministry (发改环资〔2026〕1897号) adds household cleaning robots to the national consumer trade-in programme. A buyer gets 15% of the price, up to RMB 500 (about $74), for one of each type. The 2027 consumer list has three groups: new-energy cars, home safety and cleaning-robot purchases, and gas boilers in the north. Equipment-renewal money continues for industrial upgrades, but the notice does not name industrial or humanoid robots.",
+    "category": "Policy",
+    "source": "National Development and Reform Commission",
+    "source_type": "Primary",
+    "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "china",
+      "subsidy",
+      "consumer-robots",
+      "robot-vacuum",
+      "ndrc"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+        "label": "Notice (Chinese)"
+      },
+      {
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf",
+        "label": "Attachment with rates and caps (Chinese PDF)"
+      },
+      {
+        "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261229_1410922.html",
+        "label": "NDRC questions and answers (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "pentagon-delists-cxmt-1260h-2026-12",
+    "date": "2026-12-29",
+    "title": "The Pentagon removes memory-chip maker CXMT from its list of Chinese military companies, citing a court ruling won by lidar maker Hesai",
+    "summary": "The Federal Register notice (91 FR 86986) says the removal complies with an August 18 appeals-court decision in Hesai's case against the Defense Department. The court faulted the department for not letting Hesai contest its own listing; Hesai makes lidar for cars and robots. The removal is \"without prejudice\", so CXMT can be listed again on other grounds. The notice covers CXMT only; it does not touch Unitree, RoboSense or Autel, which were added in June.",
+    "category": "Policy",
+    "source": "Federal Register",
+    "source_type": "Primary",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "1260h",
+      "cxmt",
+      "hesai",
+      "chips",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company",
+        "label": "Federal Register notice, 2026-26493"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870300",
+        "label": "Bloomberg, via Taipei Times"
+      }
+    ]
+  },
+  {
+    "id": "zeroth-m1-5000-units-2026-12",
+    "date": "2026-12-29",
+    "title": "Suzhou's Zeroth says it has built 5,000 of its M1, a 49 cm home robot that sells for RMB 10,999 in China",
+    "summary": "The company marked the 5,000th M1 at a ceremony on Dec 29. Batch deliveries began in October, and it says units are in kindergartens, elder-care centres and homes. Its 2,000 square metre plant makes more than 100 a day. At 49 cm tall and about $1,620, the M1 is a companion robot and does not compare with full-size humanoid shipments. All figures are the company's.",
+    "category": "Deployment",
+    "source": "Sina Tech (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1805894.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "zeroth",
+      "home-robot",
+      "humanoid",
+      "china",
+      "production"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1805894.shtml",
+        "label": "Sina Tech (Chinese)"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261230A0CURN00",
+        "label": "Tencent News, with height and price (Chinese)"
+      },
+      {
+        "url": "https://pandaily.com/zeroth-m1-consumer-humanoid-robot-5000-unit-mass-production-delivery",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "ai2-robotics-alphabrain-2-2026-12",
+    "date": "2026-12-29",
+    "title": "Shenzhen's AI² Robotics publishes AlphaBrain 2.0, a robot model with a memory it says reaches back about 2.4 hours",
+    "summary": "The paper reports 93.2% success on the RoboTwin 2.0 simulation benchmark, 46.8% on RoboDojo and 77.5% on tasks with the company's own AlphaBot 2. Its 64.7% on RoboCasa365 is below the 69.2% Xiaomi reported a day later on the same benchmark. The company says it will release the model; the weights were not public on Dec 30. No outside group has repeated the results.",
+    "category": "Research",
+    "source": "arXiv",
+    "source_type": "Primary",
+    "source_url": "https://arxiv.org/abs/2612.45040",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "ai2-robotics",
+      "robot-models",
+      "memory",
+      "simulation",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45040",
+        "label": "AlphaBrain 2.0 paper"
+      },
+      {
+        "url": "https://pandaily.com/ai2-robotics-alphabrain-2-embodied-model-hour-scale-memory",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "xpeng-ceo-humanoid-profit-forecast-2026-12",
+    "date": "2026-12-29",
+    "title": "XPeng's chief executive forecasts that humanoids will earn the company more than cars within three to four years",
+    "summary": "He Xiaopeng told TechCrunch that IRON goes into mass production in January 2027, with business customers first, and that about 75% of XPeng's car technology carries over to the robot. This is a forecast. In November XPeng dated IRON's release to outside commercial customers to the second quarter of 2027.",
+    "category": "Competitive",
+    "source": "TechCrunch",
+    "source_type": "Secondary",
+    "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "companies": [
+      "xpeng-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "xpeng",
+      "iron",
+      "humanoid",
+      "forecast",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "label": "TechCrunch interview"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizxtsc9542565.shtml",
+        "label": "Securities Times, via Sina Finance, on the November dates (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "schaeffler-solid-state-moby-2026-12",
+    "date": "2026-12-29",
+    "title": "Schaeffler will run Noble Machines' Moby humanoid on its own solid-state battery at CES",
+    "summary": "Schaeffler says the show, Jan 6-9, will be the first time its solid-state cells and pack supply all of a humanoid's operating power. The announcement gives no runtime, charging time or energy density, so it shows that the pack works in a robot and leaves open whether it beats a lithium-ion one.",
+    "category": "Supply Chain",
+    "source": "Robotics & Automation News",
+    "source_type": "Secondary",
+    "source_url": "https://roboticsandautomationnews.com/2026/12/29/schaeffler-to-demonstrate-solid-state-batteries-powering-noble-machines-moby-humanoid/109432/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "schaeffler",
+      "noble-machines",
+      "batteries",
+      "solid-state",
+      "ces"
+    ],
+    "sources": [
+      {
+        "url": "https://roboticsandautomationnews.com/2026/12/29/schaeffler-to-demonstrate-solid-state-batteries-powering-noble-machines-moby-humanoid/109432/",
+        "label": "Robotics & Automation News"
+      }
+    ]
+  },
+  {
+    "id": "commerce-232-batteries-deadline-extended-2026-12",
+    "date": "2026-12-29",
+    "title": "Commerce moves the comment deadline in its battery import investigation from January 6 to January 15",
+    "summary": "The extension (Federal Register 2026-26454, published Dec 29) came at the request of commenters. The Section 232 investigation covers battery cells, parts, storage systems and battery-management systems. It names grid storage, electric vehicles and defense uses, and does not say whether batteries built into robots are covered.",
+    "category": "Policy",
+    "source": "Federal Register",
+    "source_type": "Primary",
+    "source_url": "https://public-inspection.federalregister.gov/2026-26454.pdf",
+    "companies": [],
+    "policies": [
+      "bis-232-batteries-comments-2026-12"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "section-232",
+      "batteries",
+      "tariffs",
+      "comment-period"
+    ],
+    "sources": [
+      {
+        "url": "https://public-inspection.federalregister.gov/2026-26454.pdf",
+        "label": "Extension of comment period, 2026-26454"
+      },
+      {
+        "url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
+        "label": "Original notice with the scope, 2026-25552"
+      }
+    ]
+  },
+  {
+    "id": "pennsylvania-waymo-driverless-2026-12",
+    "date": "2026-12-28",
+    "title": "Pennsylvania approves Waymo for driverless operation in parts of the Philadelphia and Pittsburgh areas, the state's first such approval",
+    "summary": "The state transportation department certified Waymo under Act 130 of 2022 for selected municipalities in Allegheny, Delaware, Montgomery and Philadelphia counties, freeways excluded. Paid rides still need the Public Utility Commission and, in Philadelphia, the Philadelphia Parking Authority. The department says the law obliges it to approve any applicant that meets the minimum criteria, and that it will ask legislators for stronger powers.",
+    "category": "Policy",
+    "source": "Pennsylvania Department of Transportation",
+    "source_type": "Primary",
+    "source_url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities",
+    "companies": [],
+    "policies": [
+      "pa-act-130-waymo-driverless-2026"
+    ],
+    "themes": [
+      "policy-momentum",
+      "physical-ai"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "waymo",
+      "robotaxi",
+      "pennsylvania",
+      "autonomous-vehicles"
+    ],
+    "sources": [
+      {
+        "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities",
+        "label": "PennDOT release"
+      },
+      {
+        "url": "https://billypenn.com/2026/12/29/waymo-philadelphia-driverless-cars-approval/",
+        "label": "Billy Penn"
+      }
+    ]
+  },
+  {
+    "id": "israel-idf-robotics-branch-2026-12",
+    "date": "2026-12-28",
+    "title": "Israel's military opens a robotics branch; Israeli media report a goal of about one million drones by the end of 2028",
+    "summary": "The Robotics, Autonomous Systems and Depth Operations Force now sits beside the ground, air and naval forces. Israeli outlets also report end-2028 goals of about 10,000 ground robots and 1,000 uncrewed boats. The military's own announcement gives no numbers, and no budget has been published.",
+    "category": "Geopolitics",
+    "source": "Trending Topics",
+    "source_type": "Secondary",
+    "source_url": "https://www.trendingtopics.eu/israel-robot-army-idf-million-drones/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "defense-procurement"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "israel",
+      "drones",
+      "defense",
+      "ground-robots"
+    ],
+    "sources": [
+      {
+        "url": "https://www.trendingtopics.eu/israel-robot-army-idf-million-drones/",
+        "label": "Trending Topics, citing the IDF and Israeli media"
+      },
+      {
+        "url": "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028/",
+        "label": "DroneXL"
+      }
+    ]
+  },
+  {
+    "id": "china-gallium-fines-japanese-firms-2026-12",
+    "date": "2026-12-23",
+    "title": "China fines two Japanese-owned rare-earth companies RMB 519 million (about $76 million) for exporting gallium without licences",
+    "summary": "China's Commerce Ministry fined Shin-Etsu (Changting) Technology about RMB 445 million and Ganzhou Santoku Rare Earth RMB 73.5 million, ordered both to stop and confiscated the gains. It did not say how much gallium was shipped or where. Gallium goes into radio-frequency and power chips and has been under Chinese export licensing since August 2023. The Shin-Etsu unit also makes alloys for rare-earth magnets, the kind used in robot motors, though the fines concern gallium only.",
+    "category": "Supply Chain",
+    "source": "Yicai Global",
+    "source_type": "Secondary",
+    "source_url": "https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Negative",
+    "confidence": "High",
+    "tags": [
+      "gallium",
+      "export-controls",
+      "critical-minerals",
+      "japan",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports",
+        "label": "Yicai Global, on the ministry's notice"
+      },
+      {
+        "url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_426ffec1-9986-52d2-9d5e-a3c724b608fb.html",
+        "label": "Associated Press"
+      }
+    ]
+  },
+  {
     "id": "robbyant-series-a-rmb6b-2026-12",
     "date": "2026-12-29",
     "title": "Ant Group's robot-model company Robbyant raises RMB 6 billion (about $884 million) in its first outside round",
@@ -5632,7 +6123,7 @@
     "id": "commerce-section-232-batteries-probe-2026-12",
     "date": "2026-12-11",
     "title": "Commerce opens a Section 232 investigation into imported batteries and battery storage, with comments due Jan 6",
-    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027 (21 days after the Federal Register notice, filed for public inspection on Dec 11), and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute.",
+    "summary": "Commerce says it began the national-security investigation on Nov 3 and will publish a request for public comment in the Federal Register on Dec 16. The scope covers batteries, cells, anodes, cathodes, electrolytes and storage systems used in grids, electric vehicles and defense systems; robots are not named. Comments on docket BIS-2026-0199 are due Jan 6, 2027 (21 days after the Federal Register notice, filed for public inspection on Dec 11), and Commerce has 270 days from the start date to report to the President. The October robotics proclamation was issued under the same statute. Commerce later extended the deadline to January 15, 2027.",
     "category": "Policy",
     "source": "Federal Register (public inspection)",
     "source_type": "Primary",

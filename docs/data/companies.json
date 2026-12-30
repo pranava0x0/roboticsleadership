@@ -4,9 +4,9 @@
     "name": "1X Technologies",
     "founded": "2014",
     "hq": {
-      "city": "Moss",
-      "state": "N/A",
-      "country": "Norway"
+      "city": "San Carlos",
+      "state": "CA",
+      "country": "USA"
     },
     "website": "https://www.1x.tech",
     "funding_rounds": [
@@ -50,20 +50,20 @@
     "flagship_product": "NEO",
     "deployments": [
       {
-        "customer": "Consumer pre-orders",
+        "customer": "Pre-order holders (company friends and family)",
         "location": "USA",
         "robot_count": null,
         "start_date": "2026",
-        "status": "planned",
-        "use_case": "NEO household assistance offered by preorder; consumer deliveries planned, not a verified deployment count",
-        "source_url": "https://www.1x.tech/ja_jp/discover/neo-factory"
+        "status": "pilot",
+        "use_case": "First NEO home robots shipped in December 2026 to friends and family of the company; developers follow in 2027, then the rest of the reservation list. No unit count was given",
+        "source_url": "https://www.1x.tech/discover/1x-2026-update"
       }
     ],
     "headcount": null,
     "headcount_date": null,
     "target_price_usd": 20000,
     "open_source": false,
-    "us_manufactured": false,
+    "us_manufactured": true,
     "defense_contracts": false,
     "founders": [
       {
@@ -82,6 +82,9 @@
     "data_confidence": "high",
     "sources": [
       {
+        "url": "https://www.1x.tech/discover/1x-2026-update"
+      },
+      {
         "url": "https://www.therobotreport.com/1x-announces-pre-order-launch-neo-humanoid-robot/",
         "archive_url": "https://web.archive.org/web/20260529030912/https://www.therobotreport.com/1x-announces-pre-order-launch-neo-humanoid-robot/"
       },
@@ -93,7 +96,7 @@
         "url": "https://www.1x.tech/ja_jp/discover/neo-factory"
       }
     ],
-    "last_updated": "2026-10-26",
+    "last_updated": "2026-12-30",
     "themes": [
       "cost-trajectory"
     ],
@@ -102,7 +105,7 @@
       "revenue_year": null,
       "net_income_usd": null,
       "net_income_year": null,
-      "details": "Private company. NEO was offered for preorder. In April 2026, 1X said its Hayward factory was ramping toward an initial capacity of 10,000 NEOs per year and that early units were prioritized for internal development and home testing; customer deliveries were planned to start in 2026. Capacity and preorders are not robots delivered. A reported ~$1B Series C at a ~$10B valuation remained unconfirmed in the cited reporting.",
+      "details": "Private company. NEO was offered for preorder. In April 2026, 1X said its Hayward factory was ramping toward an initial capacity of 10,000 NEOs per year and that early units were prioritized for internal development and home testing; customer deliveries were planned to start in 2026. In December 2026 it said the first units had shipped to friends and family of the company who held pre-orders, and gave no count. Capacity and preorders are not robots delivered. A reported ~$1B Series C at a ~$10B valuation remained unconfirmed in the cited reporting.",
       "sources": [
         {
           "url": "https://www.1x.tech/ja_jp/discover/neo-factory"
