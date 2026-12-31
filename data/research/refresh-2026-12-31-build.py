@@ -6,7 +6,9 @@ companies.json are edited by text replacement so the rest of each file keeps its
 bytes. Yuan converts at USD/CNY 6.7855.
 """
 import json
+import logging
 from pathlib import Path
+from typing import Any, Dict, List, Sequence, Tuple
 
 ROOT = Path(__file__).resolve().parents[2]
 NEWS = ROOT / "docs/data/news.json"
@@ -14,8 +16,10 @@ POL = ROOT / "docs/data/policies.json"
 COS = ROOT / "docs/data/companies.json"
 
 
-def rec(id, date, title, summary, category, source, source_type, source_url, themes, tags,
-        sources, companies=(), sentiment="Neutral", confidence="High", policies=()):
+def rec(id: str, date: str, title: str, summary: str, category: str, source: str, source_type: str,
+        source_url: str, themes: List[str], tags: List[str], sources: List[Tuple[str, str]],
+        companies: Sequence[str] = (), sentiment: str = "Neutral", confidence: str = "High",
+        policies: Sequence[str] = ()) -> Dict[str, Any]:
     return {
         "id": id, "date": date, "title": title, "summary": summary, "category": category,
         "source": source, "source_type": source_type, "source_url": source_url,
@@ -166,7 +170,7 @@ def swap(text: str, old: str, new: str) -> str:
     return text.replace(old, new)
 
 
-def in_record(text: str, rec_id: str, edits: list) -> str:
+def in_record(text: str, rec_id: str, edits: List[Tuple[str, str]]) -> str:
     """Apply swaps only inside the record with this id."""
     i = text.index(f'\n    "id": "{rec_id}"')
     end = text.find("\n  },", i)
@@ -203,8 +207,9 @@ def main() -> None:
     ])
     json.loads(cos)
     COS.write_text(cos)
-    print(f"news +{len(added)} (total {len(news) + len(added)})")
+    logging.info("news +%d (total %d)", len(added), len(news) + len(added))
 
 
 if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
     main()
