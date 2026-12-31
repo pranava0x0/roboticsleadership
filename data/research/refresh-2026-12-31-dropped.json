@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "note": "Local scraper run (news --days=4, policy --days=10): 5 news candidates, 0 policy. Two were rewritten as curated records.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "hn-51119503",
+      "as": "jd-suqian-robot-control-centres-2026-12",
+      "reason": "event kept as the control-centre opening; the purchase target was already tracked on Nov 4",
+      "source_url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+    },
+    {
+      "id": "rss-amap-releases-abot-sim-0-embod-479",
+      "as": "amap-abot-sim-0-2026-12",
+      "reason": "event kept; sourced to the arXiv paper",
+      "source_url": "https://pandaily.com/amap-abot-sim-0-embodied-simulation-platform-3d-assets"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-51123839",
+      "reason": "vendor blog on a file format, no event",
+      "source_url": "https://rerun.com/blog/robotics-data-format-capabilities"
+    },
+    {
+      "id": "rss-vitai-robotics-launches-vt-tac-341",
+      "reason": "data-collection glove with no price, date or outside test; one of several similar launches this month",
+      "source_url": "https://pandaily.com/vitai-robotics-vt-tacglove-visuotactile-data-collection-glove"
+    },
+    {
+      "id": "rss-why-demos-don-t-ship-inside-an-282",
+      "reason": "vendor feature article, no event",
+      "source_url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+    }
+  ]
+}

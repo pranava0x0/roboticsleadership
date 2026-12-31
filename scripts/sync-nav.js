@@ -90,11 +90,11 @@ export function mapHTML(nav) {
     const base = d.page.split(/[?#]/)[0];
     return `      <li><a href="data/${esc(d.file)}">${esc(d.file)}</a><span class="map-blurb">${esc(d.label)}. Shown on <a href="${esc(d.page)}">${esc(labelOf.get(base) || base)}</a>.</span></li>`;
   };
-  out.push(`    <h2 class="section-title rule" id="map-data">Data files</h2>\n    <p class="map-note">The pages draw from these JSON files. Each one opens as plain data.</p>\n    <ul class="map-data">\n${nav.data.map(dataItem).join('\n')}\n    </ul>`);
+  out.push(`    <details class="collapsible-section" id="map-data">\n    <summary><h2 class="section-title">Data files</h2></summary>\n    <p class="map-note">The pages draw from these JSON files. Each one opens as plain data.</p>\n    <ul class="map-data">\n${nav.data.map(dataItem).join('\n')}\n    </ul>`);
   // No data/ prefix and no link on these: they are built at deploy and are not
   // in the repository, so a local link would 404.
   out.push(`    <h3 class="map-sub">Built from the files above at each deploy</h3>\n    <ul class="map-data">\n${nav.derived.map((d) =>
-    `      <li><span class="map-file">${esc(d.file)}</span><span class="map-blurb">${esc(d.label)}.</span></li>`).join('\n')}\n    </ul>`);
+    `      <li><span class="map-file">${esc(d.file)}</span><span class="map-blurb">${esc(d.label)}.</span></li>`).join('\n')}\n    </ul>\n    </details>`);
   return `\n${out.join('\n\n')}\n    `;
 }
 

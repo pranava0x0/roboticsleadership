@@ -4372,11 +4372,11 @@
     "level": "Federal",
     "state": "N/A",
     "introduced_date": "2026-05-11",
-    "status": "Passed Senate",
+    "status": "Signed",
     "bill_number": "H.R. 8730",
     "sponsor": "Rep. John Moolenaar (R-MI)",
-    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote on Dec 9, 2026. The Senate passed it on Dec 16 by unanimous consent with Sen. Moreno's amendment, which loosens the cap on ownership or control by covered-country parties to 25% by the end of 2029 and 20% from 2030, and the House agreed to the Senate version 405-7 on Dec 17. It bars covered vehicles until at least 2042, with Commerce able to grant exemptions. As of Dec 18 it awaits the President's signature.",
-    "robotics_scope": "The Commerce rule it extends covers automated-driving software as well as connectivity systems, so it reaches robotaxis and driverless trucks with Chinese software. It does not cover robots other than road vehicles. Passing both chambers is not enactment until it is signed.",
+    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote on Dec 9, 2026. The Senate passed it on Dec 16 by unanimous consent with Sen. Moreno's amendment, which loosens the cap on ownership or control by covered-country parties to 25% by the end of 2029 and 20% from 2030, and the House agreed to the Senate version 405-7 on Dec 17. It bars covered vehicles until at least 2042, with Commerce able to grant exemptions. The President signed it on Dec 30, according to Reuters and Bloomberg. The vehicle ban starts Jan 1, 2027. Commerce must propose matching rules within 90 days and finish them within a year; vehicles over 10,000 pounds mostly have until the end of 2032.",
+    "robotics_scope": "The Commerce rule it extends covers automated-driving software as well as connectivity systems, so it reaches robotaxis and driverless trucks with Chinese software. It does not cover robots other than road vehicles. Driving software that the existing rule does not reach has until model year 2030, and companies that have sold, built or run fleets of passenger vehicles in the U.S. for at least five years are exempt from the vehicle ban for model years before 2030.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
     "estimated_budget_usd": null,
     "beneficiaries": [],
@@ -4398,13 +4398,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions"
       },
       {
+        "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042/"
+      },
+      {
         "url": "https://landline.media/bill-to-ban-chinese-connected-vehicles-clears-house/"
       },
       {
         "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
       }
     ],
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-31"
   },
   {
     "id": "dot-drone-infrastructure-inspection-grants-fy26",
