@@ -43,7 +43,7 @@ NEW_NEWS = [
         "China objects to the new U.S. law barring Chinese cars and driving software, which Trump signed on Dec 30",
         "Trump signed the Connected Vehicle Security Act on Wednesday, Reuters and Bloomberg reported; China's foreign ministry said on Thursday that it firmly opposes the law. "
         "From January 1, 2027 it bars vehicles from makers tied to China, Russia, Iran or North Korea, along with the software that runs automated driving. "
-        "It covers road vehicles only, not other robots. Software that Commerce's existing rule does not reach has until model year 2030, and a company that has run a U.S. passenger fleet for at least five years may keep using barred vehicles of model years before 2030. "
+        "It covers road vehicles only, not other robots. Software that Commerce's existing rule does not reach has until model year 2030, and companies that have sold, built or run fleets of passenger vehicles in the U.S. for at least five years are exempt from the vehicle ban for model years before 2030. "
         "The bans last 15 years unless Commerce extends them.",
         "Policy", "Congress.gov (enrolled text)", "Primary", CVSA,
         ["policy-momentum", "us-supply-chain"], ["connected-vehicles", "robotaxi", "autonomous-vehicles", "china"],
@@ -112,7 +112,7 @@ NEW_NEWS = [
         "x-square-deep-robotics-quanxta-q1-2026-12", "2026-12-30",
         "X Square Robot and DEEP Robotics put an arm on a wheeled-leg robot so it can inspect power equipment and work the switches",
         "Quanxta Q1 finds its own way around a site, then opens cabinet doors, presses buttons and turns knobs when a remote operator tells it to. "
-        "X Square supplies the robot model and the arm, DEEP Robotics the robot body and its movement control. "
+        "X Square supplies the robot model, DEEP Robotics the robot body and its movement control. "
         "The companies say it is in field tests at power sites and will be shown at CES in January. They gave no price, order or test results.",
         "Deployment", "ITHome (company release, Chinese)", "Primary", QUANXTA,
         ["china-scale", "industrial-deployments"], ["x-square-robot", "deep-robotics", "inspection", "quadruped", "energy", "china"],
@@ -123,7 +123,7 @@ NEW_NEWS = [
     rec(
         "amap-abot-sim-0-2026-12", "2026-12-30",
         "Alibaba's map unit releases ABot-Sim 0, a robot simulator, with 3,520 free 3D objects",
-        "Amap reports that robots trained only on about 1,000 simulated runs per task succeeded 91.67% of the time at stocking and picking from real supermarket shelves. "
+        "Amap reports that an existing robot model, fine-tuned only on about 1,000 simulated runs per task, succeeded 91.67% of the time at stocking and picking from real supermarket shelves. "
         "On a harder two-handed job, adding simulated runs to 200 real ones raised success from 28.33% to 73.33%. "
         "The release also includes 34 editable indoor scenes. The tests are Amap's own, on two kinds of robot.",
         "Research", "arXiv", "Primary", ABOT,
@@ -145,11 +145,11 @@ NEW_NEWS = [
         companies=["unitree"],
     ),
     rec(
-        "jd-3-million-robots-five-years-2026-12", "2026-12-29",
-        "JD.com says it will buy 3 million robots, 1 million driverless vans and 100,000 drones over five years",
-        "Chief executive Sandy Xu gave the figures at an event in Suqian, where JD is opening centres to monitor and dispatch its robots, vans and drones. "
-        "JD also plans about 80 robot-industry bases and wants 10 million hours of robot training data. "
-        "For scale, factories worldwide installed about 603,000 industrial robots in 2025, by the International Federation of Robotics' count. JD did not say what it counts as a robot. The total is a plan, with no orders or suppliers named.",
+        "jd-suqian-robot-control-centres-2026-12", "2026-12-29",
+        "JD.com opens control centres in Suqian to run its robots, driverless vans and drones, and repeats its 3-million-robot target",
+        "The centres in the Jiangsu city will monitor and dispatch the machines, and chief executive Sandy Xu announced them on Dec 29. "
+        "Xu restated the five-year plan first reported in November: 3 million robots, 1 million driverless vans, 100,000 drones and about 80 robot-industry bases. "
+        "For scale, factories worldwide installed about 603,000 industrial robots in 2025, by the International Federation of Robotics' count. JD did not say what it counts as a robot. It named no orders or suppliers.",
         "Deployment", "Sina Tech (Chinese)", "Secondary", JD,
         ["china-scale", "industrial-deployments"], ["jd", "logistics", "delivery-robots", "drones", "china"],
         [(JD, "Sina Tech (Chinese)"), (JD2, "Heavy Tech Asia")],
@@ -188,7 +188,7 @@ def main() -> None:
         ("As of Dec 18 it awaits the President's signature.",
          "The President signed it on Dec 30, according to Reuters and Bloomberg. The vehicle ban starts Jan 1, 2027. Commerce must propose matching rules within 90 days and finish them within a year; vehicles over 10,000 pounds mostly have until the end of 2032."),
         ("Passing both chambers is not enactment until it is signed.",
-         "Driving software that the existing rule does not reach has until model year 2030, and companies that have run U.S. passenger fleets for at least five years may operate barred vehicles of model years before 2030."),
+         "Driving software that the existing rule does not reach has until model year 2030, and companies that have sold, built or run fleets of passenger vehicles in the U.S. for at least five years are exempt from the vehicle ban for model years before 2030."),
         ('"url": "https://landline.media/', f'"url": "{CVSA_NEWS}"\n      }},\n      {{\n        "url": "https://landline.media/'),
         ('"last_updated": "2026-12-18"', '"last_updated": "2026-12-31"'),
     ])

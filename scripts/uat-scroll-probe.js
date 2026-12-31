@@ -19,8 +19,9 @@ window.__uat = async (W, H) => {
     const errs = [];
     await new Promise((res) => { f.onload = res; f.src = p + '.html'; });
     try { f.contentWindow.addEventListener('error', (e) => errs.push(String(e.message))); } catch (e) { /* cross-origin */ }
-    let prev = -1, cur = 0, n = 0;
-    while (prev !== cur && n < 14) { prev = cur; await new Promise((r) => setTimeout(r, 700)); cur = f.contentDocument.documentElement.scrollHeight; n++; }
+    // Three equal reads, not two: with every page loading at once a slow fetch can pause mid-render.
+    let cur = -1, same = 0, n = 0;
+    while (same < 2 && n < 20) { await new Promise((r) => setTimeout(r, 700)); const h = f.contentDocument.documentElement.scrollHeight; same = h === cur ? same + 1 : 0; cur = h; n++; }
     const d = f.contentDocument;
     const det = [...d.querySelectorAll('details')];
     const row = {
