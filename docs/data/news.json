@@ -1,5 +1,348 @@
 [
   {
+    "id": "cvsa-signed-china-objects-2026-12",
+    "date": "2026-12-31",
+    "title": "China objects to the new U.S. law barring Chinese cars and driving software, which Trump signed on Dec 30",
+    "summary": "Trump signed the Connected Vehicle Security Act on Wednesday, Reuters and Bloomberg reported; China's foreign ministry said on Thursday that it firmly opposes the law. From January 1, 2027 it bars vehicles from makers tied to China, Russia, Iran or North Korea, along with the software that runs automated driving. It covers road vehicles only, not other robots. Software that Commerce's existing rule does not reach has until model year 2030, and a company that has run a U.S. passenger fleet for at least five years may keep using barred vehicles of model years before 2030. The bans last 15 years unless Commerce extends them.",
+    "category": "Policy",
+    "source": "Congress.gov (enrolled text)",
+    "source_type": "Primary",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
+    "companies": [],
+    "policies": [
+      "hr8730-connected-vehicle-security-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "connected-vehicles",
+      "robotaxi",
+      "autonomous-vehicles",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
+        "label": "Enrolled text of H.R. 8730"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042/",
+        "label": "CnEVPost, citing Reuters and Bloomberg on the signing"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261231A0A6YL00",
+        "label": "The Paper on the foreign ministry briefing (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "manifold-ai-a1-round-2026-12",
+    "date": "2026-12-31",
+    "title": "Manifold AI, which builds world models for robots, raises more than RMB 300 million from Beijing city funds and others",
+    "summary": "The A1 round is worth about $44 million. New investors include the Zhongguancun Science City fund, Beijing's information-industry and AI funds, and a listed company it did not name. Manifold says it has raised more than RMB 1 billion (about $147 million) in total since it was founded in May 2025, at a valuation above $1 billion. The money is for scaling up its physical-AI models. The figures are the company's.",
+    "category": "Funding",
+    "source": "National Business Daily, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612313969122142.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "world-models",
+      "beijing",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612313969122142.html",
+        "label": "National Business Daily, via Eastmoney (Chinese)"
+      },
+      {
+        "url": "https://www.dahecube.com/live/918655.html",
+        "label": "Dahe Cube (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "ti5-rounds-near-1b-yuan-2026-12",
+    "date": "2026-12-31",
+    "title": "Robot-joint maker Ti5 says its recent funding rounds add up to nearly RMB 1 billion",
+    "summary": "The total, about $147 million, covers several rounds; Ti5 gave no size for any one of them and no valuation. Investors include state funds from Shanghai's Lingang area and Hangzhou, with China Mobile's fund, Matrix Partners China and SenseTime Guoxiang adding to earlier stakes. Ti5 sells joint modules to robot makers and says each automated line at its Shanghai plant finishes one every 90 seconds.",
+    "category": "Funding",
+    "source": "Zhitong Finance, via Tencent News (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://news.qq.com/rain/a/20261231A0BJU500",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "actuators",
+      "joint-modules",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261231A0BJU500",
+        "label": "Zhitong Finance, via Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "qiyuan-10000-units-2026-12",
+    "date": "2026-12-31",
+    "title": "Shanghai's Qiyuan says it has built 10,000 personal robots and will start overseas sales in 2027",
+    "summary": "The count is of robots produced, not sold. It covers small companion machines: the fold-up Q1 and the T1, which switches between wheels and four legs. Prices start at RMB 19,999 (about $2,950), and first customer deliveries were in October. The number does not compare with full-size humanoid shipments. It is the company's own.",
+    "category": "Deployment",
+    "source": "Xinmin Evening News, via Tencent News (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://news.qq.com/rain/a/20261231A05JHC00",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "qiyuan",
+      "home-robot",
+      "consumer-robots",
+      "production",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261231A05JHC00",
+        "label": "Xinmin Evening News, via Tencent News (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "geely-evabot-own-plants-2027-2026-12",
+    "date": "2026-12-31",
+    "title": "Geely plans to put its EvaBot robot to work in its own car plants and showrooms in 2027",
+    "summary": "The carmaker set out the plan at an internal briefing on Dec 30, according to Chinese outlet Cailian. It also described EvaCab, a robotaxi business that would bundle vehicles, dispatch and maintenance. The report gives no robot count, price or budget.",
+    "category": "Deployment",
+    "source": "CnEVPost",
+    "source_type": "Secondary",
+    "source_url": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "geely",
+      "automotive",
+      "factory",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/",
+        "label": "CnEVPost, citing Cailian"
+      }
+    ]
+  },
+  {
+    "id": "pudu-150m-2b-valuation-2026-12",
+    "date": "2026-12-30",
+    "title": "Service-robot maker Pudu announces about $150 million in new funding at a valuation above $2 billion",
+    "summary": "The valuation counts the new money. Pudu says it will spend on new products, manufacturing and its supply chain. The release names no investors and does not say whether the total includes the RMB 608 million Series E+ reported on Dec 21, so the two should not be added together.",
+    "category": "Funding",
+    "source": "Pudu Robotics, via Robotics Tomorrow",
+    "source_type": "Primary",
+    "source_url": "https://www.roboticstomorrow.com/news/2026/12/30/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion/27558/",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "funding",
+      "pudu",
+      "service-robots",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.roboticstomorrow.com/news/2026/12/30/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion/27558/",
+        "label": "Pudu release, reprinted by Robotics Tomorrow"
+      }
+    ]
+  },
+  {
+    "id": "x-square-deep-robotics-quanxta-q1-2026-12",
+    "date": "2026-12-30",
+    "title": "X Square Robot and DEEP Robotics put an arm on a wheeled-leg robot so it can inspect power equipment and work the switches",
+    "summary": "Quanxta Q1 finds its own way around a site, then opens cabinet doors, presses buttons and turns knobs when a remote operator tells it to. X Square supplies the robot model and the arm, DEEP Robotics the robot body and its movement control. The companies say it is in field tests at power sites and will be shown at CES in January. They gave no price, order or test results.",
+    "category": "Deployment",
+    "source": "ITHome (company release, Chinese)",
+    "source_type": "Primary",
+    "source_url": "https://www.ithome.com/1/049/932.htm",
+    "companies": [
+      "deep-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "x-square-robot",
+      "deep-robotics",
+      "inspection",
+      "quadruped",
+      "energy",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ithome.com/1/049/932.htm",
+        "label": "Company release, via ITHome (Chinese)"
+      },
+      {
+        "url": "https://x.com/XSquareRobot/status/2138490092620824918",
+        "label": "X Square Robot on X"
+      }
+    ]
+  },
+  {
+    "id": "amap-abot-sim-0-2026-12",
+    "date": "2026-12-30",
+    "title": "Alibaba's map unit releases ABot-Sim 0, a robot simulator, with 3,520 free 3D objects",
+    "summary": "Amap reports that robots trained only on about 1,000 simulated runs per task succeeded 91.67% of the time at stocking and picking from real supermarket shelves. On a harder two-handed job, adding simulated runs to 200 real ones raised success from 28.33% to 73.33%. The release also includes 34 editable indoor scenes. The tests are Amap's own, on two kinds of robot.",
+    "category": "Research",
+    "source": "arXiv",
+    "source_type": "Primary",
+    "source_url": "https://arxiv.org/abs/2612.45318",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "simulation",
+      "open-source",
+      "alibaba",
+      "amap",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45318",
+        "label": "ABot-Sim 0 paper"
+      },
+      {
+        "url": "https://pandaily.com/amap-abot-sim-0-embodied-simulation-platform-3d-assets",
+        "label": "Pandaily"
+      }
+    ]
+  },
+  {
+    "id": "pentagon-china-report-unitree-training-2026-12",
+    "date": "2026-12-29",
+    "title": "The Pentagon's yearly China report says the Chinese military uses Unitree robot dogs in training",
+    "summary": "A photo caption on page 56 says the PLA \"has incorporated quadruped robots from the Chinese company Unitree Robotics into its training\"; the Pentagon added Unitree to its list of Chinese military companies in June. The report calls autonomous systems \"a particular area of focus for the PLA in 2025\", with examples that are drones and undersea craft. It says private Chinese companies made \"significant progress\" on humanoid robots, and that the PLA tried to buy AI models from firms such as DeepSeek and Alibaba.",
+    "category": "Policy",
+    "source": "U.S. Department of War",
+    "source_type": "Primary",
+    "source_url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF#page=64",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "pla",
+      "unitree",
+      "defense",
+      "quadruped",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF#page=64",
+        "label": "2026 China Military Power Report, printed page 56"
+      },
+      {
+        "url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF#page=62",
+        "label": "The same report, printed pages 54 and 55"
+      },
+      {
+        "url": "https://defensescoop.com/2026/12/30/2026-china-military-power-report/",
+        "label": "DefenseScoop"
+      }
+    ]
+  },
+  {
+    "id": "jd-3-million-robots-five-years-2026-12",
+    "date": "2026-12-29",
+    "title": "JD.com says it will buy 3 million robots, 1 million driverless vans and 100,000 drones over five years",
+    "summary": "Chief executive Sandy Xu gave the figures at an event in Suqian, where JD is opening centres to monitor and dispatch its robots, vans and drones. JD also plans about 80 robot-industry bases and wants 10 million hours of robot training data. For scale, factories worldwide installed about 603,000 industrial robots in 2025, by the International Federation of Robotics' count. JD did not say what it counts as a robot. The total is a plan, with no orders or suppliers named.",
+    "category": "Deployment",
+    "source": "Sina Tech (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuvvk1205829.shtml",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "jd",
+      "logistics",
+      "delivery-robots",
+      "drones",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuvvk1205829.shtml",
+        "label": "Sina Tech (Chinese)"
+      },
+      {
+        "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+        "label": "Heavy Tech Asia"
+      }
+    ]
+  },
+  {
     "id": "boston-dynamics-capital-increase-2027-2026-12",
     "date": "2026-12-30",
     "title": "Hyundai is reported to be preparing a share issue of about ₩1 trillion at Boston Dynamics for early 2027",

@@ -4,6 +4,16 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 
 ---
 
+## ▶ Added 2026-12-31 (scheduled refresh)
+
+- [ ] **(high) Jan 1-2: two laws to restamp.** S. 6088 becomes law without a signature (AP says Jan 1, one relay of Bloomberg says Jan 2) and H.R. 8730's vehicle ban starts Jan 1. When congress.gov shows the public law numbers, add them to both policy rows and to china.html's trade-controls table, and change the S. 6088 status. On Dec 31 congress.gov still showed both as presented to the President.
+- [ ] **(medium) Reframe for an RFI or draft report: Congress has now written a country-of-origin software rule for driverless road vehicles, and robots have no equivalent.** H.R. 8730 reaches "automated driving system" software in road vehicles, with civil penalties of at least $1.5M. Sidewalk robots, warehouse vehicles and humanoids fall outside its "motor vehicle" definition; the FCC Covered List and the 232 proclamation reach their hardware, not their software. A question for commenters: should the connected-vehicle model (covered software, authorizations, trusted-supplier list) extend to mobile robots?
+- [ ] **(medium) Commerce rulemaking under H.R. 8730.** Proposed rule due within 90 days of signing (about March 30, 2027), final rule within a year. Add a `comment_deadline` when the proposal publishes.
+- [ ] **(medium) Policy idea: the 2026 China Military Power Report as a source for the reports tab.** Printed pages 54 to 56 cover autonomous systems, AI procurement, humanoids and Unitree quadrupeds in PLA training. Save the page text under `data/research/policy-deep-*/raw/` before adding a `reports.json` record, since the test checks quotations against saved text.
+- [ ] **(medium) China's draft AI law comment text.** npc.gov.cn timed out on Dec 31 and no report of the comment period opening was found; check again from Jan 1.
+- [ ] **(low) R&D idea: "Is Robot Learning Over?"** Two widely shared X essays on Dec 30 (Chris Paxton; Andrew Kang) argue that coding agents and general models are overtaking robot-specific learning. Pairs with the Dec 30 pen-spinning lead; wait for papers before changing rd.html.
+- [ ] **(low) Leads not added Dec 31:** Dubai's driverless-vehicle permits and fines (Dec 22 resolution; no US or China angle yet); Rerun's $36M Series A (one weak source); a RMB 400M shoe-robot order claimed by both 影身智能 and 中科慧灵; FedEx and Dexterity; Simbe's $26M; RoboSense SC1 camera; CASBOT A3; the Dec 30 Section 232 copper tariff (15% on refined copper), which may matter for motor costs; REK's suit against its former CTO; GenRobot Dex 2.0 glove. Write-ups in `data/research/refresh-2026-12-31-sweep.md`.
+
 ## ▶ Added 2026-12-30 (scheduled refresh)
 
 - [ ] **(medium) Policy idea: consumer demand as an instrument.** China's 2027 trade-in notice pays 15% (up to RMB 500) toward a robot vacuum or window cleaner (record `china-trade-in-cleaning-robots-2027-2026-12`), beside Korea's 1,400-robot public purchase and Shanghai's 20,000-robot target. The policy tab covers supply, procurement and trade limits; a short comparison of demand-side tools would show which of them the US has. Add an `intl_policy.json` China entry once the notice and attachment text are saved under `data/research/`.

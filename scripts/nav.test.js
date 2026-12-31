@@ -79,6 +79,13 @@ test('every section on the map points at something in its page', () => {
   }
 });
 
+test('the map keeps its data-file list in one closed section (2026-12-31, map 5.6 -> 3.3 phone screens)', () => {
+  const map = read('map.html');
+  const m = map.match(/<details class="collapsible-section" id="map-data">([\s\S]*?)<\/details>/);
+  assert(m, 'map-data is missing or ships open');
+  for (const d of [...nav.data, ...nav.derived]) assert(m[1].includes(d.file), `${d.file} is outside the closed section`);
+});
+
 test('the map lists every data file: tracked ones linked, deploy-built ones named', () => {
   const dataDir = resolve(DOCS, 'data');
   const onDisk = readdirSync(dataDir).filter((f) => f.endsWith('.json'));
