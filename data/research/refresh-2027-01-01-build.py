@@ -45,6 +45,13 @@ DEEP = "https://finance.eastmoney.com/a/202612313969455811.html"
 AGILINK = "https://finance.eastmoney.com/a/202612313969477642.html"
 DRONEID = "https://finance.eastmoney.com/a/202701013969816519.html"
 
+SYNAPX = "https://finance.eastmoney.com/a/202701013969826670.html"
+LINGJING = "https://finance.eastmoney.com/a/202612313969396987.html"
+MSCAPE = ("https://autonews.gasgoo.com/articles/news/mscape-raises-hundreds-of-millions-of-yuan-in-pre-a"
+          "-and-series-a-funding-2138643585209569281")
+REPEN = "https://finance.eastmoney.com/a/202612233962209617.html"
+CPUC = "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
+
 # Newest first; within a date, the order is the order the front page should take.
 NEW_NEWS = [
     rec(
@@ -83,6 +90,16 @@ NEW_NEWS = [
         confidence="Medium",
     ),
     rec(
+        "synapx-tendon-hand-pilot-line-2027-01", "2027-01-01",
+        "China's SynapX opens a pilot line for tendon-driven robot hands and aims for capacity of about 20,000 a year in 2027",
+        "The line in Beijing's Haidian district is planned for several hundred hands a month, and the company began shipping in December, Jiemian reports. "
+        "The 20,000 figure is a target for a larger factory it wants running by June, according to a person Jiemian did not name.",
+        "Supply Chain", "Jiemian, via Eastmoney (Chinese)", "Secondary", SYNAPX,
+        ["china-scale"], ["synapx", "dexterous-hands", "production", "components", "china"],
+        [(SYNAPX, "Jiemian, via Eastmoney (Chinese)")],
+        confidence="Low",
+    ),
+    rec(
         "galbot-rua-robodojo-agent-track-2027-01", "2027-01-01",
         "Galbot reports 95.65% success on a simulated robot-arm benchmark where the next entry scored 82.81%",
         "Galbot-RUA is an agent that drives a robot with camera images and joint readings, and the score is for the Agent Track of RoboDojo, 34 simulated tasks. "
@@ -91,13 +108,14 @@ NEW_NEWS = [
         "Research", "Pandaily", "Secondary", GALBOT,
         ["china-scale", "foundation-models"], ["galbot", "robodojo", "benchmark", "robot-agents", "china"],
         [(GALBOT, "Pandaily, citing Galbot")],
+        companies=["galbot"],
         confidence="Medium",
     ),
     rec(
         "tesla-optimus-gen-3-video-2026-12", "2026-12-31",
         "Tesla shows Optimus Gen 3 playing soccer and carrying a couch, and says no one was controlling the robots",
         "In the 2-minute-38-second video the robots also sort groceries into bins, and one picks an object off the floor on its second try. "
-        "Tesla says they run on their own cameras and computers. No outside group has checked that, and earlier Optimus demonstrations used remote operators. "
+        "Tesla says they run on their own cameras and computers. No outside group has checked that, and earlier Optimus demonstrations appeared to use remote operators. "
         "An on-screen note says the robot is not for sale. Tesla gave no price, production count or results from factory work.",
         "Competitive", "Tesla, on X", "Primary", OPT,
         ["physical-ai", "industrial-deployments"], ["tesla", "optimus", "humanoid", "demo"],
@@ -110,8 +128,8 @@ NEW_NEWS = [
         "China publishes its draft AI law, with safety duties for machines that act on their own in public places, homes and workplaces",
         "Article 47 never uses the word \"robot\". It covers providers of AI agents that can act \"in the physical environment with a high degree of autonomy\". "
         "They would have to meet rules on operating areas and emergencies in public, protect people's safety and dignity at home, and set up monitoring and traceable responsibility at work. "
-        "Providers that ignore an order to fix problems could be fined up to RMB 500,000 (about $74,000), and up to RMB 10 million (about $1.5 million) in the gravest cases. "
-        "Article 71 lets the government retaliate against foreign limits on Chinese AI. Comments close January 29. The English here is this site's translation.",
+        "Fines would run up to RMB 10 million (about $1.5 million) in the gravest cases. "
+        "Article 71 lets the government retaliate against foreign limits on Chinese AI that it considers discriminatory and in breach of international law. Comments close January 29. The English here is this site's translation.",
         "Policy", "National People's Congress (Chinese)", "Primary", AILAW,
         ["china-scale", "policy-momentum"], ["ai-law", "npc", "robot-safety", "governance", "china"],
         [(AILAW, "Draft AI law, National People's Congress (PDF, Chinese)"),
@@ -120,10 +138,10 @@ NEW_NEWS = [
     ),
     rec(
         "china-humanoid-rental-losses-2026-12", "2026-12-31",
-        "Renting out a Unitree G1 humanoid in China now brings as little as RMB 300 a day, and newer rental firms say they lose money",
-        "That is about $44, without an engineer; with one, the day rate is just over RMB 1,000, down from a peak of RMB 20,000, a manager at one rental firm told Yicai. "
+        "Renting out a Unitree G1 humanoid in China now brings as little as RMB 300 a day, and one newer rental firm says it loses money",
+        "That is about $44, without an engineer. A manager at one rental firm told Yicai that daily rates have fallen from a peak of RMB 20,000 to just over RMB 1,000. "
         "The firm bought dozens of robots last spring and says it loses money every month. "
-        "Most rentals are for shows. Counterpoint Research says 13% of the robots shipped to renters worldwide in the first half of 2026 went to manufacturing and 5% to warehousing and logistics.",
+        "Most rentals are for shows. Counterpoint Research says 13% of shipments worldwide in the first half of 2026 went to manufacturers and 5% to warehousing and logistics.",
         "Deployment", "Yicai Global", "Secondary", YICAI,
         ["china-scale", "cost-trajectory"], ["rental", "humanoid", "unitree", "pricing", "china"],
         [(YICAI, "Yicai Global")],
@@ -157,12 +175,45 @@ NEW_NEWS = [
         "A new U.S. supply-chain law names robotics as an emerging technology and gives Commerce until late April to list critical goods",
         "The President signed the Promoting Resilient Supply Chains Act (S. 257) on Dec 30. "
         "Commerce has 120 days to set up a working group and to designate critical industries, supply chains and goods, with a public comment period. "
-        "A good can qualify if going without it would badly harm U.S. security and an emerging technology, and the law's list of those includes robotics, automated vehicles and AI. "
+        "A good can qualify if going without it would badly harm U.S. national or economic security and either critical infrastructure or an emerging technology. The law's list of emerging technologies includes robotics, automated vehicles and AI. "
         "A national strategy is due within 18 months. The law authorizes no new money.",
         "Policy", "Congress.gov (enrolled text)", "Primary", S257,
         ["policy-momentum", "us-supply-chain"], ["supply-chain", "commerce", "critical-goods", "federal"],
         [(S257, "Enrolled text of S. 257"), (WH7, "White House list of bills signed Dec 30")],
         policies=["s257-promoting-resilient-supply-chains-act"],
+    ),
+    rec(
+        "mscape-pre-a-a-rounds-2026-12", "2026-12-30",
+        "Robot-computer maker MScape raises several hundred million yuan over two rounds to design its own chip",
+        "State-backed SDIC Xiandao led the Pre-A round and Guofu Rongtong led the A. MScape, called Lingjing Zhiyuan in Chinese, gave no amount for either round and no valuation. "
+        "It makes the onboard computer and operating system for robots, and will use the money for a robot chip and for sales abroad, run from Singapore.",
+        "Funding", "Securities Times, via Eastmoney (Chinese)", "Secondary", LINGJING,
+        ["china-scale", "foundation-models"], ["funding", "chips", "compute", "china"],
+        [(LINGJING, "Securities Times, via Eastmoney (Chinese)"), (MSCAPE, "Gasgoo")],
+        confidence="Medium",
+    ),
+    rec(
+        "miit-rare-earth-penalty-benchmarks-2026-12", "2026-12-23",
+        "China's industry ministry sets out how it will calculate fines under its rare-earth rules",
+        "The table took effect when it was published. Brokerage China Securities says it is the first to give calculable penalties for six kinds of violation of the Rare Earth Management Regulations. "
+        "Rare earths go into the magnets in most robot joint motors.",
+        "Supply Chain", "Jiemian, via Eastmoney (Chinese)", "Secondary", REPEN,
+        ["us-supply-chain", "china-scale"], ["rare-earths", "magnets", "enforcement", "china"],
+        [(REPEN, "Jiemian, citing the industry ministry (Chinese)"),
+         ("https://finance.eastmoney.com/a/202612313968702015.html", "China Securities note, via Eastmoney (Chinese)")],
+        confidence="Medium",
+    ),
+    rec(
+        "cpuc-staff-waymo-minors-penalty-2026-12", "2026-12-22",
+        "California regulators' staff propose a $2.5 million penalty on Waymo for carrying minors without an adult",
+        "The proposed order covers trips between August 2023 and July 2025. California bars driverless services from carrying anyone under 18 without an adult. "
+        "Waymo has 30 days to accept or ask for a hearing, and the commissioners could vote on February 4. "
+        "A separate proceeding is considering whether to allow such rides.",
+        "Policy", "California Public Utilities Commission", "Primary", CPUC,
+        ["policy-momentum"], ["waymo", "robotaxi", "california", "enforcement"],
+        [(CPUC, "CPUC announcement, Dec 22"),
+         ("https://www.mercurynews.com/2026/12/24/regional-2-5-million-fine-proposed-for-waymo-regarding-minors-riding-alone/", "Mercury News")],
+        policies=["ca-cpuc-av-passenger-programs"],
     ),
 ]
 

@@ -12,7 +12,7 @@ Prioritized list of features, enhancements, and known gaps. Review weekly; demot
 - [ ] **(medium) China's countermeasures to the car law.** The commerce ministry promised them on Jan 1 with no date. Watch mofcom.gov.cn, and Jan 10, when the rare-earth pause ends unless both sides publish the truce notices.
 - [ ] **(medium) Comment windows closing in the next three weeks:** Jan 5 (Section 301, FDA robotic devices), Jan 7 (drone parts), Jan 15 (batteries 232), Jan 19 (remote chip access), Jan 28 (FCC labs). Update each record's status after its date.
 - [ ] **(low) Optimus Gen 3 follow-up.** Tesla's Q4 2026 update (late January) may give a production count. Nothing outside Tesla confirms the no-teleoperation claim.
-- [ ] **(low) Leads not added Jan 1:** Clone Robotics' Torso 4 (own post, no figures); Cyngn's rename to Material Robotics (ticker MTRB from Jan 4); MScape's rounds (Gasgoo); state drone laws in California, Washington and South Carolina (Jan 1; no robotics or China angle).
+- [ ] **(low) Leads not added Jan 1:** Clone Robotics' Torso 4 (own post, no figures); Cyngn's rename to Material Robotics (ticker MTRB from Jan 4); state drone laws in California, Washington and South Carolina (Jan 1; no robotics or China angle).
 
 ## ▶ Added 2026-12-31 (scheduled refresh)
 
