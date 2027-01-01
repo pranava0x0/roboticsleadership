@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "note": "Local scraper run (news --days=4, policy --days=10): 9 news candidates, 0 policy. One was rewritten as a curated record.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-galbot-says-galbot-rua-tops-ro-774",
+      "as": "galbot-rua-robodojo-agent-track-2027-01",
+      "reason": "event kept; rewritten to say the benchmark is simulated and the scores are the company's",
+      "source_url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-51131992",
+      "reason": "living-cell 'neurobots' lab video; not robotics industry, policy or supply chain",
+      "source_url": "https://www.youtube.com/watch?v=jenXIqUE4vA"
+    },
+    {
+      "id": "hn-51132008",
+      "reason": "a prompt-style how-to guide, not news",
+      "source_url": "https://theskill.net/skills/skl_yhy0l53j7b5099e8e7wv/robot-reinforcement-learning"
+    },
+    {
+      "id": "hn-51134760",
+      "reason": "hobby music project",
+      "source_url": "https://neuronsforpeace.com"
+    },
+    {
+      "id": "hn-51135362",
+      "reason": "social video promoting GPU rental",
+      "source_url": "https://www.tiktok.com/@progressive.slop/video/7724250086582045966"
+    },
+    {
+      "id": "hn-51142107",
+      "reason": "vendor blog post about dataset tooling; no event",
+      "source_url": "https://rerun.com/blog/counterfactual-learning"
+    },
+    {
+      "id": "hn-51143234",
+      "reason": "fan translation of a video game",
+      "source_url": "https://aeongenesis.net/news?date=2026-12-31T15:00:00-08:00"
+    },
+    {
+      "id": "hn-51144255",
+      "reason": "unattributed summary page of a robot-dog experiment; no named lab or paper",
+      "source_url": "https://noteai.com/s/g8IN7WixIEVbic"
+    },
+    {
+      "id": "rss-is-your-organization-ready-for-781",
+      "reason": "buyer-advice column, no event",
+      "source_url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/"
+    }
+  ]
+}

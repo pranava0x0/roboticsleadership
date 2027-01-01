@@ -1,5 +1,50 @@
 [
   {
+    "id": "s257-promoting-resilient-supply-chains-act",
+    "title": "Promoting Resilient Supply Chains Act of 2025",
+    "type": "Bill",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2025-01-27",
+    "status": "Signed",
+    "bill_number": "S. 257",
+    "sponsor": "Sen. Maria Cantwell (D-WA)",
+    "summary": "Puts the Assistant Secretary of Commerce for Industry and Analysis in charge of mapping critical supply chains and reducing reliance on countries that pose a national-security risk (Sec. 2). Within 120 days of signing, about April 29, 2027, Commerce must set up a Supply Chain Resilience Working Group and designate critical industries, supply chains and goods, with a period of public comment (Sec. 3). A first report to Congress is due within a year and a national strategy within 18 months. No new funds are authorized (Sec. 5), and the law ends after 10 years (Sec. 6). The Senate passed it on June 26, 2025, the House on Dec 9, 2026, and the President signed it on Dec 30, 2026.",
+    "robotics_scope": "Section 7 lists robotics among the emerging technologies, beside AI, automated vehicles, unmanned delivery systems and advanced manufacturing. A \"critical good\" is one whose absence would have a debilitating impact on national or economic security and on critical infrastructure or an emerging technology, so robot parts such as magnets or actuators could be designated. None has been yet.",
+    "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/257/text",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [
+      "doc"
+    ],
+    "startup_eligible": false,
+    "application_url": null,
+    "tags": [
+      "federal",
+      "supply-chain",
+      "manufacturing"
+    ],
+    "themes": [
+      "us-supply-chain",
+      "policy-momentum"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/257/text",
+        "label": "Enrolled text, Congress.gov"
+      },
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/257/all-actions",
+        "label": "Congress.gov actions"
+      },
+      {
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+        "label": "White House list of bills signed Dec 30"
+      }
+    ],
+    "last_updated": "2027-01-01"
+  },
+  {
     "id": "pa-act-130-waymo-driverless-2026",
     "title": "Pennsylvania — Act 130 certification for driverless operation (Waymo)",
     "type": "Regulation",
@@ -4375,7 +4420,7 @@
     "status": "Signed",
     "bill_number": "H.R. 8730",
     "sponsor": "Rep. John Moolenaar (R-MI)",
-    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote on Dec 9, 2026. The Senate passed it on Dec 16 by unanimous consent with Sen. Moreno's amendment, which loosens the cap on ownership or control by covered-country parties to 25% by the end of 2029 and 20% from 2030, and the House agreed to the Senate version 405-7 on Dec 17. It bars covered vehicles until at least 2042, with Commerce able to grant exemptions. The President signed it on Dec 30, according to Reuters and Bloomberg. The vehicle ban starts Jan 1, 2027. Commerce must propose matching rules within 90 days and finish them within a year; vehicles over 10,000 pounds mostly have until the end of 2032.",
+    "summary": "Bars importing, making, selling or reselling motor vehicles and related software and connectivity hardware associated with China, Russia, Iran or North Korea. It writes the Commerce Department's connected-vehicle rule into statute, adds Iran and North Korea to it, and delays some hardware prohibitions. Passed the House by voice vote on Dec 9, 2026. The Senate passed it on Dec 16 by unanimous consent with Sen. Moreno's amendment, which loosens the cap on ownership or control by covered-country parties to 25% by the end of 2029 and 20% from 2030, and the House agreed to the Senate version 405-7 on Dec 17. It bars covered vehicles until at least 2042, with Commerce able to grant exemptions. The President signed it on Dec 30. The vehicle ban starts Jan 1, 2027. Commerce must propose matching rules within 90 days and finish them within a year; vehicles over 10,000 pounds mostly have until the end of 2032.",
     "robotics_scope": "The Commerce rule it extends covers automated-driving software as well as connectivity systems, so it reaches robotaxis and driverless trucks with Chinese software. It does not cover robots other than road vehicles. Driving software that the existing rule does not reach has until model year 2030, and companies that have sold, built or run fleets of passenger vehicles in the U.S. for at least five years are exempt from the vehicle ban for model years before 2030.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
     "estimated_budget_usd": null,
@@ -4401,13 +4446,16 @@
         "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042/"
       },
       {
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      },
+      {
         "url": "https://landline.media/bill-to-ban-chinese-connected-vehicles-clears-house/"
       },
       {
         "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
       }
     ],
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   {
     "id": "dot-drone-infrastructure-inspection-grants-fy26",

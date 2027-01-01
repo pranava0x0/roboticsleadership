@@ -1862,7 +1862,8 @@
     "latest_valuation_usd": null,
     "robot_types": [
       "quadruped",
-      "wheeled-legged robot"
+      "wheeled-legged robot",
+      "humanoid"
     ],
     "primary_use_case": "inspection / maintenance",
     "flagship_product": "Jueying X30 inspection quadruped; Lynx M20 wheeled-legged robot",
@@ -1892,10 +1893,11 @@
     ],
     "data_confidence": "medium",
     "sources": [
+      "https://finance.eastmoney.com/a/202612313969455811.html",
       "https://www.scmp.com/tech/tech-trends/article/3335806/chinas-deep-robotics-raises-us70-million-fresh-funds-sector-draws-more-investors",
       "https://www.yicaiglobal.com/news/chinas-deep-robotics-raises-usd707-million-to-speed-rd-of-embodied-ai-robot-adoption"
     ],
-    "last_updated": "2026-06-12",
+    "last_updated": "2027-01-01",
     "themes": [
       "china-scale",
       "industrial-deployments"
@@ -5325,7 +5327,7 @@
       "humanoid"
     ],
     "primary_use_case": "manufacturing",
-    "flagship_product": "Optimus V3 (production ramp; V3 is not the version planned for commercial sale)",
+    "flagship_product": "Optimus Gen 3, also called V3 (production ramp; not the version planned for commercial sale)",
     "deployments": [
       {
         "customer": "Tesla (internal)",
@@ -5370,7 +5372,7 @@
         "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
       }
     ],
-    "last_updated": "2026-11-11",
+    "last_updated": "2027-01-01",
     "themes": [
       "cost-trajectory",
       "industrial-deployments"
