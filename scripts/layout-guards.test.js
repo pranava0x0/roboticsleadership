@@ -56,6 +56,22 @@ test('china trade-controls table ships closed, has a jump link, and stacks on ph
   assert(unlabelled === rows.length, `${unlabelled - rows.length} cells besides the first in a row have no data-label`);
 });
 
+test('the trade-controls closing sentence counts the same measures as the table (2027-01-01)', () => {
+  const sec = read('china.html').match(/id="sec-trade-controls">([\s\S]*?)<\/details>/)[1];
+  const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+  const rows = sec.match(/<tr role="row"><td[\s\S]*?<\/tr>/g);
+  const us = rows.filter((r) => /data-label="Issued by">U\.S\./.test(r));
+  const cn = rows.filter((r) => /data-label="Issued by">China/.test(r));
+  assert(us.length + cn.length === rows.length, 'a measure is issued by neither the U.S. nor China');
+  const open = us.filter((r) => /data-label="Status">(Proposed|Suspended|Passed Congress)/.test(r));
+  const m = sec.match(/(\w+) of the (\w+) U\.S\. measures are proposals, paused or awaiting signature; ([^.]*)\./);
+  assert(m, 'closing sentence not found');
+  assert(words.indexOf(m[1].toLowerCase()) === open.length, 'count of U.S. measures not yet in force');
+  assert(words.indexOf(m[2].toLowerCase()) === us.length, 'count of U.S. measures');
+  const cnSaid = (m[3].match(/\bone\b/g) || []).length;
+  assert(cnSaid === cn.length, 'the sentence does not account for every Chinese measure');
+});
+
 test('china Unitree case table ships closed, without an id, and opens only from 761px (2026-12-16)', () => {
   const china = read('china.html');
   const m = china.match(/<details class="collapsible-section unitree-case">([\s\S]*?)<\/details>/);

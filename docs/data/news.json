@@ -1,5 +1,490 @@
 [
   {
+    "id": "mofcom-countermeasures-connected-vehicle-law-2027-01",
+    "date": "2027-01-01",
+    "title": "China's commerce ministry says it will announce countermeasures to the U.S. ban on Chinese cars",
+    "summary": "The ministry said on January 1 that the Connected Vehicle Security Act breaks World Trade Organization rules and that China \"will announce countermeasures in due course\". It gave no measures and no date. The White House has confirmed that the President signed the law on Dec 30. Its October 2025 rare-earth export rules, which cover inputs to robot motors, are paused until January 10; a December truce extension would move that to July 10 once both sides publish notices.",
+    "category": "Policy",
+    "source": "Ministry of Commerce, via Sina Finance (Chinese)",
+    "source_type": "Primary",
+    "source_url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhchsi9898418.shtml",
+    "companies": [],
+    "policies": [
+      "hr8730-connected-vehicle-security-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "connected-vehicles",
+      "countermeasures",
+      "trade",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhchsi9898418.shtml",
+        "label": "Ministry of Commerce statement, via Sina Finance (Chinese)"
+      },
+      {
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+        "label": "White House list of bills signed Dec 30"
+      },
+      {
+        "url": "https://www.mid-day.com/news/world-news/article/china-condemns-us-law-barring-chinese-vehicles-warns-of-retaliation-23666410",
+        "label": "Mid-Day"
+      }
+    ]
+  },
+  {
+    "id": "china-embodied-ai-funding-2026-total-2027-01",
+    "date": "2027-01-01",
+    "title": "Chinese embodied-AI companies announced 615 funding rounds in 2026, and the money fell by a quarter in the second half",
+    "summary": "The disclosed amounts add up to RMB 157.6 billion (about $23.2 billion) from January 4 to December 29, by International Finance News's count of IT Juzi data. First-half rounds raised RMB 90.4 billion and second-half rounds RMB 67.1 billion, a 25.8% drop, while the number of rounds rose from 300 to 315. The newspaper calls its count incomplete. A separate Yicai tally found at least 29 Chinese robot companies that went bankrupt, dissolved or stopped operating between January 2025 and November 2026.",
+    "category": "Funding",
+    "source": "International Finance News, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202701013969832285.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "it-juzi",
+      "embodied-ai",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202701013969832285.html",
+        "label": "International Finance News, via Eastmoney (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "china-drone-id-code-standard-2027-01",
+    "date": "2027-01-01",
+    "title": "China starts requiring a 20-character ID code on every civil drone",
+    "summary": "The mandatory national standard took effect on January 1. Civil drones made, sold or used in China must be registered in a national product system, and drones built by hobbyists get their own code format. The standard also sets how a drone reports and broadcasts its code in flight. A separate, voluntary code for robots starts February 1.",
+    "category": "Policy",
+    "source": "Cailian, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202701013969816519.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "drones",
+      "identification",
+      "standards",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202701013969816519.html",
+        "label": "Cailian, via Eastmoney (Chinese)"
+      },
+      {
+        "url": "https://finance.eastmoney.com/a/202701013969845926.html",
+        "label": "Beijing News, via Eastmoney (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "synapx-tendon-hand-pilot-line-2027-01",
+    "date": "2027-01-01",
+    "title": "China's SynapX opens a pilot line for tendon-driven robot hands and aims for capacity of about 20,000 a year in 2027",
+    "summary": "The line in Beijing's Haidian district is planned for several hundred hands a month, and the company began shipping in December, Jiemian reports. The 20,000 figure is a target for a larger factory it wants running by June, according to a person Jiemian did not name.",
+    "category": "Supply Chain",
+    "source": "Jiemian, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202701013969826670.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Low",
+    "tags": [
+      "synapx",
+      "dexterous-hands",
+      "production",
+      "components",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202701013969826670.html",
+        "label": "Jiemian, via Eastmoney (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "galbot-rua-robodojo-agent-track-2027-01",
+    "date": "2027-01-01",
+    "title": "Galbot reports 95.65% success on a simulated robot-arm benchmark where the next entry scored 82.81%",
+    "summary": "Galbot-RUA is an agent that drives a robot with camera images and joint readings, and the score is for the Agent Track of RoboDojo, 34 simulated tasks. A faster mode cut the median task from 1,050.8 to 377.0 seconds, and average success fell to 90.8%. All the figures are Galbot's. It gave no results on real robots.",
+    "category": "Research",
+    "source": "Pandaily",
+    "source_type": "Secondary",
+    "source_url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
+    "companies": [
+      "galbot"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "galbot",
+      "robodojo",
+      "benchmark",
+      "robot-agents",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
+        "label": "Pandaily, citing Galbot"
+      }
+    ]
+  },
+  {
+    "id": "tesla-optimus-gen-3-video-2026-12",
+    "date": "2026-12-31",
+    "title": "Tesla shows Optimus Gen 3 playing soccer and carrying a couch, and says no one was controlling the robots",
+    "summary": "In the 2-minute-38-second video the robots also sort groceries into bins, and one picks an object off the floor on its second try. Tesla says they run on their own cameras and computers. No outside group has checked that, and earlier Optimus demonstrations appeared to use remote operators. An on-screen note says the robot is not for sale. Tesla gave no price, production count or results from factory work.",
+    "category": "Competitive",
+    "source": "Tesla, on X",
+    "source_type": "Primary",
+    "source_url": "https://x.com/Tesla/status/2138675713834365309",
+    "companies": [
+      "tesla-optimus"
+    ],
+    "policies": [],
+    "themes": [
+      "physical-ai",
+      "industrial-deployments"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "tesla",
+      "optimus",
+      "humanoid",
+      "demo"
+    ],
+    "sources": [
+      {
+        "url": "https://x.com/Tesla/status/2138675713834365309",
+        "label": "Tesla on X"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+        "label": "Teslarati, on the video and its disclaimer"
+      },
+      {
+        "url": "https://gizmodo.com/teslas-robot-soccer-promo-addresses-criticism-raises-more-questions-2000859302",
+        "label": "Gizmodo, on the earlier remote-operated demonstrations"
+      }
+    ]
+  },
+  {
+    "id": "china-draft-ai-law-text-robot-duties-2026-12",
+    "date": "2026-12-31",
+    "title": "China publishes its draft AI law, with safety duties for machines that act on their own in public places, homes and workplaces",
+    "summary": "Article 47 never uses the word \"robot\". It covers providers of AI agents that can act \"in the physical environment with a high degree of autonomy\". They would have to meet rules on operating areas and emergencies in public, protect people's safety and dignity at home, and set up monitoring and traceable responsibility at work. Fines would run up to RMB 10 million (about $1.5 million) in the gravest cases. Article 71 lets the government retaliate against foreign limits on Chinese AI that it considers discriminatory and in breach of international law. Comments close January 29. The English here is this site's translation.",
+    "category": "Policy",
+    "source": "National People's Congress (Chinese)",
+    "source_type": "Primary",
+    "source_url": "http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "ai-law",
+      "npc",
+      "robot-safety",
+      "governance",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf",
+        "label": "Draft AI law, National People's Congress (PDF, Chinese)"
+      },
+      {
+        "url": "http://www.npc.gov.cn/flcaw/",
+        "label": "NPC list of drafts open for comment (Chinese)"
+      },
+      {
+        "url": "https://china.caixin.com/2027-01-01/102521315.html",
+        "label": "Caixin (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "china-humanoid-rental-losses-2026-12",
+    "date": "2026-12-31",
+    "title": "Renting out a Unitree G1 humanoid in China now brings as little as RMB 300 a day, and one newer rental firm says it loses money",
+    "summary": "That is about $44, without an engineer. A manager at one rental firm told Yicai that daily rates have fallen from a peak of RMB 20,000 to just over RMB 1,000. The firm bought dozens of robots last spring and says it loses money every month. Most rentals are for shows. Counterpoint Research says 13% of shipments worldwide in the first half of 2026 went to manufacturers and 5% to warehousing and logistics.",
+    "category": "Deployment",
+    "source": "Yicai Global",
+    "source_type": "Secondary",
+    "source_url": "https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants",
+    "companies": [
+      "unitree"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Negative",
+    "confidence": "Medium",
+    "tags": [
+      "rental",
+      "humanoid",
+      "unitree",
+      "pricing",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants",
+        "label": "Yicai Global"
+      }
+    ]
+  },
+  {
+    "id": "deep-robotics-star-filing-humanoid-sales-2026-12",
+    "date": "2026-12-31",
+    "title": "DEEP Robotics' share-sale filing shows it sold six humanoids in the first half of 2026; robot dogs still bring in most of its revenue",
+    "summary": "The Hangzhou company wants to raise about RMB 2.5 billion (about $368 million) on Shanghai's STAR Market. Humanoids were 1.08% of first-half revenue and its Jueying robot dogs 53.21%. The average price of its larger dog fell from RMB 357,300 in 2023 to RMB 228,200. It plans yearly capacity for 38,800 robot dogs, 15,000 wheeled-leg robots and 3,000 humanoids, and the exchange has asked how it will sell them.",
+    "category": "Funding",
+    "source": "China Business Journal, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612313969455811.html",
+    "companies": [
+      "deep-robotics"
+    ],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "cost-trajectory"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "ipo",
+      "deep-robotics",
+      "quadruped",
+      "humanoid",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612313969455811.html",
+        "label": "China Business Journal, citing the prospectus (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "agilink-20000-omnihand-2026-12",
+    "date": "2026-12-31",
+    "title": "Chinese robot-hand maker AgiLink says it has built 20,000 hands and now uses one on the line that makes them",
+    "summary": "The count is of OmniHand units produced at a plant in Shaoxing, not units sold, and AgiLink did not say over what period. The company says the hand fastens screws at a test station. The figures are its own.",
+    "category": "Supply Chain",
+    "source": "Jiemian, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612313969477642.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "agilink",
+      "dexterous-hands",
+      "production",
+      "components",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612313969477642.html",
+        "label": "Jiemian, via Eastmoney (Chinese)"
+      },
+      {
+        "url": "https://finance.eastmoney.com/a/202612313969528997.html",
+        "label": "Guandian, via Eastmoney (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "s257-resilient-supply-chains-act-signed-2026-12",
+    "date": "2026-12-30",
+    "title": "A new U.S. supply-chain law names robotics as an emerging technology and gives Commerce until late April to list critical goods",
+    "summary": "The President signed the Promoting Resilient Supply Chains Act (S. 257) on Dec 30. Commerce has 120 days to set up a working group and to designate critical industries, supply chains and goods, with a public comment period. A good can qualify if going without it would badly harm U.S. national or economic security and either critical infrastructure or an emerging technology. The law's list of emerging technologies includes robotics, automated vehicles and AI. A national strategy is due within 18 months. The law authorizes no new money.",
+    "category": "Policy",
+    "source": "Congress.gov (enrolled text)",
+    "source_type": "Primary",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/257/text",
+    "companies": [],
+    "policies": [
+      "s257-promoting-resilient-supply-chains-act"
+    ],
+    "themes": [
+      "policy-momentum",
+      "us-supply-chain"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "supply-chain",
+      "commerce",
+      "critical-goods",
+      "federal"
+    ],
+    "sources": [
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/257/text",
+        "label": "Enrolled text of S. 257"
+      },
+      {
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+        "label": "White House list of bills signed Dec 30"
+      }
+    ]
+  },
+  {
+    "id": "mscape-pre-a-a-rounds-2026-12",
+    "date": "2026-12-30",
+    "title": "Robot-computer maker MScape raises several hundred million yuan over two rounds to design its own chip",
+    "summary": "State-backed SDIC Xiandao led the Pre-A round and Guofu Rongtong led the A. MScape, called Lingjing Zhiyuan in Chinese, gave no amount for either round and no valuation. It makes the onboard computer and operating system for robots, and will use the money for a robot chip and for sales abroad, run from Singapore.",
+    "category": "Funding",
+    "source": "Securities Times, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612313969396987.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "china-scale",
+      "foundation-models"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "funding",
+      "chips",
+      "compute",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612313969396987.html",
+        "label": "Securities Times, via Eastmoney (Chinese)"
+      },
+      {
+        "url": "https://autonews.gasgoo.com/articles/news/mscape-raises-hundreds-of-millions-of-yuan-in-pre-a-and-series-a-funding-2138643585209569281",
+        "label": "Gasgoo"
+      }
+    ]
+  },
+  {
+    "id": "miit-rare-earth-penalty-benchmarks-2026-12",
+    "date": "2026-12-23",
+    "title": "China's industry ministry sets out how it will calculate fines under its rare-earth rules",
+    "summary": "The table took effect when it was published. Brokerage China Securities says it is the first to give calculable penalties for six kinds of violation of the Rare Earth Management Regulations. Rare earths go into the magnets in most robot joint motors.",
+    "category": "Supply Chain",
+    "source": "Jiemian, via Eastmoney (Chinese)",
+    "source_type": "Secondary",
+    "source_url": "https://finance.eastmoney.com/a/202612233962209617.html",
+    "companies": [],
+    "policies": [],
+    "themes": [
+      "us-supply-chain",
+      "china-scale"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "Medium",
+    "tags": [
+      "rare-earths",
+      "magnets",
+      "enforcement",
+      "china"
+    ],
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612233962209617.html",
+        "label": "Jiemian, citing the industry ministry (Chinese)"
+      },
+      {
+        "url": "https://finance.eastmoney.com/a/202612313968702015.html",
+        "label": "China Securities note, via Eastmoney (Chinese)"
+      }
+    ]
+  },
+  {
+    "id": "cpuc-staff-waymo-minors-penalty-2026-12",
+    "date": "2026-12-22",
+    "title": "California regulators' staff propose a $2.5 million penalty on Waymo for carrying minors without an adult",
+    "summary": "The proposed order covers trips between August 2023 and July 2025. California bars driverless services from carrying anyone under 18 without an adult. Waymo has 30 days to accept or ask for a hearing, and the commissioners could vote on February 4. A separate proceeding is considering whether to allow such rides.",
+    "category": "Policy",
+    "source": "California Public Utilities Commission",
+    "source_type": "Primary",
+    "source_url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations",
+    "companies": [],
+    "policies": [
+      "ca-cpuc-av-passenger-programs"
+    ],
+    "themes": [
+      "policy-momentum"
+    ],
+    "sentiment": "Neutral",
+    "confidence": "High",
+    "tags": [
+      "waymo",
+      "robotaxi",
+      "california",
+      "enforcement"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations",
+        "label": "CPUC announcement, Dec 22"
+      },
+      {
+        "url": "https://www.mercurynews.com/2026/12/24/regional-2-5-million-fine-proposed-for-waymo-regarding-minors-riding-alone/",
+        "label": "Mercury News"
+      }
+    ]
+  },
+  {
     "id": "cvsa-signed-china-objects-2026-12",
     "date": "2026-12-31",
     "title": "China objects to the new U.S. law barring Chinese cars and driving software, which Trump signed on Dec 30",
