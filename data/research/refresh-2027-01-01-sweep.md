@@ -88,3 +88,67 @@ Not researched here (covered by the coordinator): Tesla Optimus Gen 3, China's d
 - Confidence: medium.
 - Limits: penalty amounts and the six categories not read; open the MIIT attachment before adding.
 - Dedupe: "裁量权", "discretion benchmark", "rare earth management": no hit.
+
+### India issues letters of intent to five firms for 5,400 tonnes a year of rare-earth magnet capacity
+- Date of event: 2026-12-28 (written reply in the Lok Sabha, "Monday"). Published 2026-12-29.
+- Why new: no India magnet record.
+- Facts: A minister told parliament that five beneficiaries hold letters of intent for a combined 5,400 tonnes a year of rare-earth permanent magnets. The scheme is Rs 7,280 crore: Rs 750 crore capital subsidy, Rs 6,450 crore sales-linked incentives and Rs 80 crore administration. Beneficiaries have two years to build.
+- Primary URL: not opened (parliamentary reply not read).
+- Source: https://www.devdiscourse.com/article/business/4026598-india-advances-rare-earth-magnet-manufacturing-push-5-companies-receive-lois-for-5400-tonne-capacity (ANI)
+- Second source: https://www.alcircle.com/news/india-confirms-lois-for-5-400-mtpa-rare-earth-magnets-under-72-8b-scheme-122582 (headline only; page text did not load)
+- Quote: "combined annual manufacturing capacity of 5,400 metric tonnes"
+- Confidence: medium-high.
+- Limits: company names and the date the letters were issued not read.
+- Dedupe: "India" with "magnet" in news.json/policies.json: no hit.
+
+### China's first mandatory standard for combined driving-assistance systems applies from January 1
+- Date of event: 2027-01-01. Published 2026-12-30.
+- Why new: no record of this standard.
+- Facts: China's standards administration says the compulsory national standard on safety requirements for combined driving-assistance systems in connected vehicles (《智能网联汽车组合驾驶辅助系统安全要求》) applies from January 1, 2027. It covers driver assistance, not driverless operation.
+- Primary URL: not opened.
+- Source: https://finance.eastmoney.com/a/202612303967813929.html (Cailian 财联社)
+- Second source: https://finance.eastmoney.com/a/202612303967944675.html (CCTV News 央视新闻)
+- Quote: "强制性国家标准将实施" (the mandatory national standard will take effect)
+- Confidence: medium.
+- Limits: both articles seen as search excerpts only; GB number and contents not read. Borderline scope for a robotics site.
+- Dedupe: "组合驾驶辅助", "combined driving assist": no hit.
+
+## Smaller items
+- State drone laws from January 1: California AB 2113 ($500 infraction for flying within 400 feet of amusement parks or ticketed outdoor events), a $150 yearly commercial-drone fee in Washington, and wider no-fly buffers around South Carolina prisons and military bases (2026-12-31): https://fstoppers.com/legal/3-state-drone-laws-take-effect-jan-1-including-500-fine-near-california-concerts-906421 (bill texts not read)
+- South Korea's science minister's New Year address (dated 2027-01-01) sets a 2027 goal of localising core physical-AI technology and expanding trials at industrial sites; no robotics figure: https://www.unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development/
+- Xi Jinping's New Year message (2026-12-31) discusses AI and computing clusters; no mention of robots in the text read: https://finance.eastmoney.com/a/202612313969337947.html
+- Federal Register API, Dec 30 onward: no hit for robot, unmanned aircraft, autonomous vehicle or rare earth magnet; nothing relevant seen in the public-inspection list for Jan 4.
+
+## Leftovers from 2026-12-31 not authored (details in that sweep)
+- Dubai driverless-vehicle fines, permits and fees (medium-high).
+- 影身智能 rounds and RMB 400 million shoe-robot order (medium-low; no link to CASBOT's similar figure found or ruled out).
+- CASBOT A3 round, RoboSense SC1 camera, LG Innotek and Samsung SDS CES previews, Rerun US$36 million (weak), DeepRoute.ai team merger.
+
+## Resolved or rejected (do not add)
+- Simbe Robotics "US$26 million Series A" (The Robot Report headline dated Dec 30 in Google News): a September 2019 round, re-dated.
+- FedEx and Dexterity trailer loading in Maryland: coverage of the expansion dates to late July 2026. The Dec 30 article refused an automated fetch, so any new detail is unchecked.
+- Leju ChiNext "IPO update" (Dec 30): Shenzhen's review status is unchanged since Sept 30, already tracked.
+
+## Leads not verified
+- Energy Fuels "US$725 million loan pact" with the US government (EnergyNow headline, Dec 31): page returned 403, and SEC full-text search showed no Energy Fuels 8-K mentioning the figure between Dec 20 and Jan 1. Needs a company release.
+- LinkerBot (灵心巧手) Hong Kong IPO as early as H1 2027 at above RMB 21 billion (Sohu headline, Dec 30): article not opened.
+- "China lists 10 US firms for export control and bars 46 from procurement" (Chosun Chinese edition headline, Dec 31): not opened, no matching announcement found; may be old.
+- Hesai says robot-related products are now more than half of revenue (China Business Journal, Jan 1): search excerpt only, period not stated, not deduped. https://finance.eastmoney.com/a/202701013969601286.html
+- Telexistence physical-AI data hub in the Philippines (Nikkei Asia headline, Dec 30): not opened.
+- Reports of Chinese limits on emotional dependence on companion or humanoid robots (FT via aggregators, Dec 29-30): not opened; may be the already tracked humanoid standards drafts.
+- China's counterespionage implementing rules mentioning AI and drones (RFI headline, Dec 30): not opened.
+
+## Ranked order
+1. Waymo, US$2.5 million proposed penalty (high).
+2. DEEP Robotics STAR filing: 6 humanoids sold in H1 2026 (medium).
+3. Civil-drone ID code standard in force January 1 (medium-high).
+4. India letters of intent for 5,400 tonnes of magnets (medium-high).
+5. Lingjing Zhiyuan Pre-A and A rounds (medium-high).
+6. Dubai driverless-vehicle rules, from the Dec 31 sweep (medium-high).
+7. AgiLink 20,000th dexterous hand (medium).
+8. China rare-earth penalty standards (medium; read the MIIT attachment first).
+9. China driving-assistance standard (medium; borderline scope).
+10. SynapX pilot line (medium-low).
+
+## Access notes
+- 403 or refused: The Robot Report article pages, EnergyNow, the Shanghai exchange query, MIIT site search. Google News returned one 429. Bing News returned nothing for most Chinese queries; Eastmoney search was the useful Chinese source. WebSearch and browser tools were not used.
