@@ -33,7 +33,11 @@ export function parseStatus(xml) {
   const has = (re) => actions.concat(latest || []).some((a) => re.test(a.text));
   const house = has(/^(On passage Passed|On motion to suspend the rules and pass the bill.*Agreed to|Passed\/agreed to in House)/i);
   const senate = has(/^(Passed Senate|Passed\/agreed to in Senate)/i);
-  const amended = has(/^Passed Senate with (an )?amendments?\b/i);
+  // The House marks every amended passage "as amended", so it counts only when the Senate went first.
+  const dateOf = (re) => actions.filter((a) => re.test(a.text)).map((a) => a.date).sort()[0];
+  const housePassed = dateOf(/^(On passage Passed|On motion to suspend the rules and pass the bill).*/i);
+  const amended = has(/^Passed Senate with (an )?amendments?\b/i)
+    || (has(/pass the bill, as amended.*Agreed to|^Passed House \(Amended\)/i) && dateOf(/^Passed Senate/i) < housePassed);
   const agreed = has(/(House|Senate) agreed to (the )?(House|Senate) amendment|agree to the (House|Senate) amendment.*Agreed to|Conference report agreed to/i);
   let stage = 'Introduced';
   if (has(/Became Public Law|Signed by President/i)) stage = 'Signed';

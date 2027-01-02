@@ -28,6 +28,15 @@ const tests = {
     assert.equal(parseStatus(file(two, ['2026-10-02', 'Message on Senate action sent to the House.'])).stage, 'Passed House');
     assert.equal(parseStatus(file([...two, item('2026-10-09', 'On motion that the House agree to the Senate amendment Agreed to by voice vote.')], ['2026-10-09', 'Motion to reconsider laid on the table.'])).stage, 'Passed Congress');
   },
+  'a House amendment to a Senate bill needs the Senate to agree (Codex review, PR 395)': () => {
+    const two = [item('2026-09-10', 'Passed Senate without amendment by Unanimous Consent.'), item('2026-10-01', 'On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.')];
+    assert.notEqual(parseStatus(file(two, ['2026-10-02', 'Message on House action received in Senate.'])).stage, 'Passed Congress');
+    assert.equal(parseStatus(file([...two, item('2026-10-09', 'Senate agreed to the House amendment to S. 1 by Unanimous Consent.')], ['2026-10-09', 'Message on Senate action sent to the House.'])).stage, 'Passed Congress');
+  },
+  'a House bill amended before the Senate passes it unchanged has cleared Congress': () => {
+    const two = [item('2026-12-14', 'On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.'), item('2026-12-16', 'Passed Senate without amendment by Unanimous Consent.')];
+    assert.equal(parseStatus(file(two, ['2026-12-16', 'Message on Senate action sent to the House.'])).stage, 'Passed Congress');
+  },
   'one chamber, a referral and a signing': () => {
     assert.equal(parseStatus(file([item('2026-09-10', 'On passage Passed by the Yeas and Nays: 220 - 200.')], ['2026-09-11', 'Received in the Senate.'])).stage, 'Passed House');
     assert.equal(parseStatus(file([], ['2026-04-02', 'Referred to the House Committee on Oversight and Government Reform.'])).stage, 'Introduced');
