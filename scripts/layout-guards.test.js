@@ -64,7 +64,7 @@ test('the trade-controls closing sentence counts the same measures as the table 
   const cn = rows.filter((r) => /data-label="Issued by">China/.test(r));
   assert(us.length + cn.length === rows.length, 'a measure is issued by neither the U.S. nor China');
   const open = us.filter((r) => /data-label="Status">(Proposed|Suspended|Passed Congress)/.test(r));
-  const m = sec.match(/(\w+) of the (\w+) U\.S\. measures are proposals, paused or awaiting signature; ([^.]*)\./);
+  const m = sec.match(/(\w+) of the (\w+) U\.S\. measures are proposals, paused or not yet confirmed as law; ([^.]*)\./);
   assert(m, 'closing sentence not found');
   assert(words.indexOf(m[1].toLowerCase()) === open.length, 'count of U.S. measures not yet in force');
   assert(words.indexOf(m[2].toLowerCase()) === us.length, 'count of U.S. measures');
