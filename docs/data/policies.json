@@ -1,5 +1,53 @@
 [
   {
+    "id": "dfars-magnets-mine-to-magnet-2027",
+    "title": "Defense purchasing rule on magnets: no production step in China, from the mine on",
+    "type": "Regulation",
+    "level": "Federal",
+    "state": "N/A",
+    "introduced_date": "2024-05-30",
+    "status": "In effect",
+    "bill_number": "DFARS 225.7018",
+    "sponsor": "Department of Defense",
+    "summary": "Bars defense contractors from delivering neodymium or samarium-cobalt magnets that were mined, refined, separated, melted or produced in China, Russia, Iran or North Korea. Until December 31, 2026, the rule began at the step where the metals are melted into an alloy; from January 1, 2027, it starts at the mine. Tungsten and tantalum are covered on the same terms. Exempt are most off-the-shelf products, electronic devices, and neodymium magnets recycled in the United States, and officials can allow a purchase when compliant magnets are not available at a reasonable price. The change comes from section 854 of the FY2024 defense authorization act and was written into the rules on May 30, 2024.",
+    "robotics_scope": "The text does not mention robots. These magnets are in most robot joint motors and drone motors, so it reaches robots and drones built for the military unless an exemption applies. It does not touch civilian sales.",
+    "full_text_url": "https://www.law.cornell.edu/cfr/text/48/225.7018-2",
+    "estimated_budget_usd": null,
+    "beneficiaries": [],
+    "agency_responsible": [
+      "dod"
+    ],
+    "startup_eligible": false,
+    "application_url": null,
+    "tags": [
+      "federal",
+      "procurement",
+      "rare-earths",
+      "magnets",
+      "china"
+    ],
+    "themes": [
+      "us-supply-chain",
+      "defense-procurement",
+      "policy-momentum"
+    ],
+    "sources": [
+      {
+        "url": "https://www.law.cornell.edu/cfr/text/48/225.7018-2",
+        "label": "DFARS 225.7018-2, restriction"
+      },
+      {
+        "url": "https://www.law.cornell.edu/cfr/text/48/225.7018-3",
+        "label": "DFARS 225.7018-3, exceptions"
+      },
+      {
+        "url": "https://www.law.cornell.edu/cfr/text/48/252.225-7052",
+        "label": "DFARS 252.225-7052, contract clause"
+      }
+    ],
+    "last_updated": "2027-01-02"
+  },
+  {
     "id": "s257-promoting-resilient-supply-chains-act",
     "title": "Promoting Resilient Supply Chains Act of 2025",
     "type": "Bill",
@@ -135,7 +183,7 @@
     "status": "Passed Congress",
     "bill_number": "S. 6088",
     "sponsor": "Sen. Tom Cotton (R-AR)",
-    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it by unanimous consent on Dec 20, the day it was introduced, and the House passed it 331-0 on Dec 21. Asked on Dec 22 whether he would sign it, the President said \"We'll see; I'm looking at it now.\" On Dec 23 he told the Wall Street Journal it would \"likely cause a large-scale trade war\". On Dec 24 he told reporters \"you know I'll sign it.\" It was presented to him on Dec 21. On Dec 27 he wrote that he would not sign it but \"will allow this misguided Legislation to move forward\"; AP reports it becomes law on Jan. 1 without his signature.",
+    "summary": "Requires a licence to export advanced chips to companies located or headquartered in China and other Country Group D:5 countries, with 15 days' notice to Congress before an approval and no general licences (Sec. 2). It also presses allies to match U.S. controls on chipmaking tools (Sec. 3), requires security features such as location checks on exported advanced chips (Sec. 4), and strengthens enforcement (Sec. 5). The Senate passed it on Dec 20, the day it was introduced, and the House 331-0 on Dec 21. The President first said he would sign it, then wrote on Dec 27 that he would not but \"will allow this misguided Legislation to move forward\". Press reports gave Jan 1, 2027 as the date it becomes law without his signature; Congress.gov still listed it as with the President on Jan 2.",
     "robotics_scope": "The bill text does not mention robots. The licence rule (Sec. 2) and the chip-security rule (Sec. 4) both exclude chips \"not designed or marketed for use in a data center\", which would leave on-robot modules such as Nvidia's Jetson outside them. It does reach the data-center chips Chinese companies use to train robot models.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
     "estimated_budget_usd": null,
@@ -188,9 +236,13 @@
       {
         "url": "https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/",
         "label": "AP via Chicago Tribune, Dec 27"
+      },
+      {
+        "url": "https://mx.ibtimes.com/us-china-ai-chip-export-ban-10104",
+        "label": "IBTimes on the Jan 1 effective date"
       }
     ],
-    "last_updated": "2026-12-28"
+    "last_updated": "2027-01-02"
   },
   {
     "id": "bis-232-batteries-comments-2026-12",
@@ -2824,7 +2876,7 @@
   },
   {
     "id": "hr11455-robots-critical-infrastructure",
-    "title": "H.R. 11455: a bar on operating robots from certain entities or countries on critical-infrastructure property",
+    "title": "No Trojan Robots Act of 2026 (H.R. 11455): a bar on Chinese-linked robots at critical-infrastructure sites",
     "type": "Bill",
     "level": "Federal",
     "state": "N/A",
@@ -2832,9 +2884,9 @@
     "status": "Committee",
     "bill_number": "H.R. 11455",
     "sponsor": "Rep. John Moolenaar (R-MI), with Rep. Debbie Dingell (D-MI)",
-    "summary": "Introduced December 15 and referred to the House Energy and Commerce Committee the same day. Its official title: \"To prohibit the operation on critical infrastructure property of certain robots produced by, or incorporating connectivity hardware from, certain entities or countries, and for other purposes.\" As of December 16 the text was not published, so the covered countries, robots, properties and penalties are unknown. Separate from the GUARD Act (H.R. 9129), which works through the FCC's Covered List rather than a ban on operation.",
-    "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
-    "robotics_scope": "The title names robots produced by, or carrying connectivity hardware from, certain entities or countries, operating on critical-infrastructure property. Scope beyond the title is unknown until the text is printed.",
+    "summary": "Would bar anyone from operating a covered ground robot on critical-infrastructure property: at once for robots bought after enactment, and after five years for older ones. The Commerce Secretary could waive the ban for national-security objectives, research, or robots found to pose no risk, and could fine violators up to the limit in the International Emergency Economic Powers Act. Commerce would have 180 days to publish guidance, with at least 30 days for comment. Introduced December 15 and referred to House Energy and Commerce, with no action since. Separate from the GUARD Act (H.R. 9129), which works through the FCC's Covered List. The 119th Congress ends on January 3, 2027, and the bill lapses with it.",
+    "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11455/text",
+    "robotics_scope": "Ground robots that work away from their operator, including quadrupeds and humanoids. A robot is covered if a company tied to China, Russia, Iran or North Korea designed, made or supplied it, or if it carries wireless parts from those countries, whoever built it. Road vehicles, rail stock, medical devices and simple remote-controlled toys are excluded.",
     "estimated_budget_usd": null,
     "beneficiaries": [],
     "agency_responsible": [],
@@ -2853,6 +2905,10 @@
     ],
     "sources": [
       {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455/text",
+        "label": "H.R. 11455 text, Congress.gov"
+      },
+      {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
         "label": "Congress.gov, H.R. 11455"
       },
@@ -2861,7 +2917,7 @@
         "label": "Congress.gov, cosponsors"
       }
     ],
-    "last_updated": "2026-12-16"
+    "last_updated": "2027-01-02"
   },
   {
     "id": "guard-act-hr9129",
@@ -3104,17 +3160,17 @@
   },
   {
     "id": "chip-equip-act-hr6207",
-    "title": "Chip EQUIP Act (H.R. 6207) — bars foreign-adversary semiconductor manufacturing equipment purchases",
+    "title": "Chip EQUIP Act (H.R. 6207): no Chinese chipmaking machines in CHIPS Act-funded projects",
     "type": "Bill",
     "level": "Federal",
     "state": "N/A",
     "introduced_date": "2025-11-20",
-    "status": "Committee",
+    "status": "Passed Congress",
     "bill_number": "H.R. 6207",
     "sponsor": "Rep. Zoe Lofgren (D-CA), with Rep. Jay Obernolte (R-CA), Rep. Raja Krishnamoorthi (D-IL), Rep. John Moolenaar (R-MI), Rep. Greg Landsman (D-OH) and Rep. Erin Houchin (R-IN)",
-    "summary": "The Chip Equipment Quality, Usefulness, and Integrity Protection Act (\"Chip EQUIP Act\") would prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or their subsidiaries. Referred to the House Committees on Energy and Commerce and on Science, Space, and Technology; reported out of the full House Energy & Commerce Committee by a 39-0 roll call vote on September 16, 2026, alongside the GUARD Act in the same markup window — a companion bill, S. 3301, carries the same name in the Senate. Extends the chip/equipment export-control logic already central to the US-China tech contest explicitly into the equipment that manufactures semiconductors, which in turn are the compute layer under every robotics platform.",
+    "summary": "Requires CHIPS Act awards to bar the funded project from buying, installing or using complete chipmaking machines made, assembled or refurbished by a foreign entity of concern, for ten years from the date of the agreement. Parts and subsystems are exempt, as are machines already installed or allowed under earlier agreements, and Commerce can grant waivers. The House passed it by voice vote on December 14, 2026, and the Senate by unanimous consent on December 16. It reached the President on December 22; Congress.gov still showed it there on January 2, 2027. It was reported out of House Energy and Commerce 39-0 on September 16.",
     "full_text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6207/text",
-    "robotics_scope": "Indirect but structural: targets the semiconductor-manufacturing-equipment supply chain that produces the compute (including robot-compute chips like D-Robotics' Sunrise line) every robotics platform depends on, rather than robots themselves.",
+    "robotics_scope": "The list of barred machines includes automated material-handling systems, which move wafers around a chip plant. Otherwise indirect: the bill concerns the factories that make chips, including those robots run on.",
     "estimated_budget_usd": null,
     "beneficiaries": [],
     "agency_responsible": [],
@@ -3134,13 +3190,18 @@
     ],
     "sources": [
       {
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207/text"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207/text",
+        "label": "H.R. 6207 enrolled text"
+      },
+      {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207/all-actions",
+        "label": "Congress.gov actions"
       },
       {
         "url": "https://energycommerce.house.gov/posts/cmt-subcommittee-advances-12-bills-to-strengthen-american-competitiveness-and-enhance-consumer-protections"
       }
     ],
-    "last_updated": "2026-09-16"
+    "last_updated": "2027-01-02"
   },
   {
     "id": "fedreg-2026-19704",

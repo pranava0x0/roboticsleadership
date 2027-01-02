@@ -4,6 +4,13 @@ Living bug log. Each entry: date, area, description, root cause, status. On reso
 
 ## Open
 
+### 2027-01-02 — policy data — H.R. 6207 read "Committee" for 17 days after it passed Congress — Fixed
+- **Area:** `docs/data/policies.json` record `chip-equip-act-hr6207`.
+- **Description:** the Chip EQUIP Act passed the House on Dec 14 and the Senate on Dec 16, and reached the President on Dec 22. The site still showed the September committee vote.
+- **Root cause:** process gap. Nothing re-read a tracked bill after its record was written; the scrapers and sweeps only look for new stories.
+- **Fix:** the record was rewritten from the enrolled text, and `scripts/check-bills.js` (`npm run check:bills`) now compares every tracked federal bill with govinfo's bill-status files. All 15 bill numbers match as of today.
+- **Regression tests:** `scripts/check-bills.test.js`, which includes this bill's action history.
+
 ### 2026-12-28 — news data — an IDC market share was printed as Chinese makers' share — Fixed
 - **Area:** `docs/data/news.json` record `idc-china-humanoid-shipment-share-2026-09`.
 - **Description:** the record said China "accounts for 77.9% of global humanoid robot shipments" and set that beside Counterpoint's 86% for Chinese makers. IDC's 77.9% is the Chinese market's share (robots shipped into China); IDC puts Chinese makers above 95%. Its TechNode source now returns 404.

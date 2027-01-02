@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-02",
+  "note": "Local scraper run (news --days=4, policy --days=10): 6 news candidates, 0 policy. Two were rewritten as curated records.",
+  "kept": [],
+  "rewritten": [
+    {
+      "id": "rss-spacs-are-back-and-robot-maker-504",
+      "as": "robotics-spacs-2026-pitchbook-2027-01",
+      "reason": "event kept; rewritten from the full article",
+      "source_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    },
+    {
+      "id": "hn-51155062",
+      "as": "chongqing-hospital-humanoid-pipac-2026-12",
+      "reason": "event kept; rewritten from China News Service and Humanoids Daily",
+      "source_url": "https://www.humanoidsdaily.com/news/chongqing-hospital-humanoid-robot-pipac-chemotherapy"
+    }
+  ],
+  "dropped": [
+    {
+      "id": "hn-51145791",
+      "reason": "a manager's essay about a desk setup; no robotics news",
+      "source_url": "https://randsinrepose.com/archives/the-robot-setup/"
+    },
+    {
+      "id": "hn-51146740",
+      "reason": "a personal code repository on robot \"consciousness\"; not news",
+      "source_url": "https://github.com/ConsciousMissing/a1b2c3"
+    },
+    {
+      "id": "hn-51149458",
+      "reason": "a hobby servo protocol library; no adoption or company news",
+      "source_url": "https://github.com/ghetea-patrick/jurvo"
+    },
+    {
+      "id": "hn-51157895",
+      "reason": "a newspaper's list of predictions for 2027; the site does not carry forecasts as news",
+      "source_url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027"
+    }
+  ]
+}

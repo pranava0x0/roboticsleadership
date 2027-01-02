@@ -50,6 +50,7 @@ cd <active-worktree>           # the .claude/worktrees/<name> dir, NOT the bare 
 node scripts/scraper-news.js   # fetches enabled RSS sources, dedupes by source_url, writes
 node scripts/scraper-policy.js # fetches Federal Register, dedupes by html_url, writes
 node scripts/validate.js       # MUST pass clean before declaring done
+npm run check:bills            # tracked federal bills vs govinfo; fix any BEHIND row by hand
 # Optional monthly: node scripts/archive-sources.js   (and --save-missing)
 ```
 
@@ -206,6 +207,8 @@ If nothing new was learned, skip the edit and say so. This is what keeps the ski
 
 ## Learned patterns
 <!-- Auto-maintained by Step 5. Newest first. Keep each entry to 1-2 sentences. -->
+
+- **2027-01-02 (scheduled full-site refresh)** — **Run `npm run check:bills` (new, about 25 s) every time: it compares each tracked federal bill with govinfo's public status files and prints `BEHIND` when the site lags.** H.R. 6207 had passed both chambers and reached the President on Dec 22 while the site still said "Committee"; no scraper, sweep or X post had raised it. govinfo lags signings, so still read the White House bill lists. The same pass over congress.gov showed that H.R. 11455's text had been printed. Scheduled rule changes are news on the day they start: the Pentagon's mine-to-magnet rule was written in May 2024 and took effect Jan 1, and only the sweep noticed. Before citing a test result, read the tester's disclosures page: Robocurve's says it gets free credits from two of the labs it compares and that one lab's model did the grading. Sources this run (15 records): the sweep 7, X 3 (MagicLab, the STAR Market Daily feature, Robocurve), own reading of congress.gov 3, the scrapers 2 (the SPAC count, the Chongqing hospital). The X export worked with one inline collector and one `get_page_text` read (84 posts).
 
 - **2027-01-01 (scheduled full-site refresh)** — **China's open draft laws are readable with `curl`: `npc.gov.cn/flcaw/flca-list?flag=0&type=0&page=1&per_page=100` lists them with comment dates and ids, and `npc.gov.cn/flcaw/flca/<id>/attachment.pdf` is the full text (`pypdf` reads it; the site refuses Chrome).** Search a draft for what a robot does as well as for the word: the AI law never says 机器人, but Article 47 covers agents that act "in the physical environment", which no press account read that day mentioned. The White House's "signed N bills" pages list every bill in one line each; that list showed S. 257, which names robotics and which neither the sweep nor the trade press had. congress.gov lagged the Dec 30 signings by at least two days. Sources this run: own reading 6 of 14 records (NPC, White House, commerce ministry, Yicai, International Finance News, and Tesla, which X surfaced first), the sweep 7, the scrapers 1. Ask the sweep agent at launch to append items as it verifies them: its file was empty for the first 15 minutes. Review caught a rule stated wider than its text (Article 71), a detail the source did not give (a day rate "with an engineer") and a missing company id, so check each record's `companies` against `companies.json` before committing. Run fix: supply-chain.html's stage numbers moved into the stage names (phone 5.9 -> 5.8 screens).
 
