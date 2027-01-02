@@ -2,7 +2,7 @@
   {
     "id": "teradar-army-vpats-11-5m-2026-12",
     "date": "2026-12-30",
-    "title": "The Army awards Boston's Teradar $11.5 million to build vehicle sensors that spot small drones through fog and smoke",
+    "title": "Boston's Teradar says the Army awarded it $11.5 million to build vehicle sensors that spot small drones through fog and smoke",
     "summary": "The contract moves the terahertz sensors from testing to production at a Massachusetts site. It is paid for by a Pentagon program for small companies whose products are ready to field. Teradar says the sensors see in more detail than comparable radar but gave no detection range. It names ground robots as a possible later use.",
     "category": "Funding",
     "source": "DroneXL",
@@ -32,7 +32,7 @@
     "id": "matternet-going-concern-10k-2026-12",
     "date": "2026-12-29",
     "title": "Drone-delivery maker Matternet warns it may run out of cash within a year, on annual revenue of $394,080",
-    "summary": "Its annual report for the year to September 30 shows a net loss of $20.2 million and $17.9 million in cash. Operating expenses doubled to $15.7 million. The company says it is looking for new financing and may cut spending, and that these plans do not remove the doubt about its future. Its next drone, the M3, is due in commercial service in the second half of 2027.",
+    "summary": "Its annual report for the year to September 30 shows a net loss of $20.2 million and $17.9 million in cash. Operating expenses doubled to $15.7 million. The company says it is looking for new financing and may cut spending, and that these plans do not remove the doubt about its future. It aims to put its next drone, the M3, into commercial service in the second half of 2027.",
     "category": "Funding",
     "source": "Matternet 10-K, SEC",
     "source_type": "Filing",
@@ -100,8 +100,8 @@
   {
     "id": "no-trojan-robots-act-text-2027-01",
     "date": "2027-01-02",
-    "title": "The \"No Trojan Robots Act\" text is out: it would bar Chinese-linked robots from power plants, ports and other critical sites",
-    "summary": "H.R. 11455 would bar anyone from running a covered ground robot on critical-infrastructure property. Robots bought after enactment would be barred at once, and older ones after five years. It covers robots made by companies tied to China, Russia, Iran or North Korea, and any maker's robot that carries radio parts from those countries, even with the radio switched off. Road vehicles, trains, medical devices and simple toys are excluded, and Commerce could grant waivers. The bill was only referred to committee, so it lapses when this Congress ends on January 3.",
+    "title": "The No Trojan Robots Act would bar Chinese-linked robots from power plants, ports and other critical sites",
+    "summary": "The text of H.R. 11455, introduced December 15, is now public. It would bar anyone from running a covered ground robot on critical-infrastructure property. Robots bought after enactment would be barred at once, and older ones after five years. It covers robots made by companies tied to China, Russia, Iran or North Korea, by firms on two U.S. restricted lists and by their joint-venture or licensing partners. It also covers any maker's robot that carries radio parts from those countries, even with the radio switched off. Road vehicles, trains, medical devices and simple toys are excluded, and Commerce could grant waivers. The bill was only referred to committee, so it lapses when this Congress ends on January 3.",
     "category": "Policy",
     "source": "Congress.gov",
     "source_type": "Government",
@@ -136,8 +136,8 @@
   {
     "id": "robot-bills-lapse-119th-congress-2027-01",
     "date": "2027-01-02",
-    "title": "Five bills on Chinese robots and U.S. robotics policy lapse on January 3, when the 119th Congress ends",
-    "summary": "None had passed either chamber when Congress.gov was read on January 2. They are the GUARD Act, the American Security Robotics Act, the Humanoid ROBOT Act, the National Commission on Robotics Act and the No Trojan Robots Act. Only the GUARD Act had been voted on at all, clearing a House subcommittee on September 1. Sponsors would have to introduce them again in the new Congress. Two bills that reach robotics did become law on December 30: the connected-vehicle ban and a supply-chain act that names robotics.",
+    "title": "Six bills on Chinese robots and U.S. robotics policy lapse on January 3, when the 119th Congress ends",
+    "summary": "None had passed either chamber when Congress.gov was read on January 2. They are the GUARD Act, the American Security Robotics Act, the Humanoid ROBOT Act, the Blocking CCP Spy Tech Act, the National Commission on Robotics Act and the No Trojan Robots Act. Only the GUARD Act had been voted on at all, clearing a House subcommittee on September 1. Sponsors would have to introduce them again in the new Congress. Two bills that reach robotics did become law on December 30: the connected-vehicle ban and a supply-chain act that names robotics.",
     "category": "Policy",
     "source": "Congress.gov",
     "source_type": "Government",
@@ -148,7 +148,8 @@
       "hr-8189-american-security-robotics",
       "s-3275-humanoid-robot",
       "hr-7334-national-commission-robotics",
-      "hr11455-robots-critical-infrastructure"
+      "hr11455-robots-critical-infrastructure",
+      "blocking-ccp-spy-tech-2026"
     ],
     "themes": [
       "policy-momentum"
@@ -178,6 +179,10 @@
         "label": "H.R. 7334, National Commission on Robotics Act"
       },
       {
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9687",
+        "label": "H.R. 9687, Blocking CCP Spy Tech Act"
+      },
+      {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
         "label": "H.R. 11455, No Trojan Robots Act"
       },
@@ -190,7 +195,7 @@
   {
     "id": "magiclab-suzhou-office-emptied-2027-01",
     "date": "2027-01-02",
-    "title": "Humanoid maker MagicLab's Suzhou office is nearly empty and its Wuxi plant is idle, Yicai finds",
+    "title": "Humanoid maker MagicLab's Suzhou office is nearly empty and its Wuxi plant has yet to start production, Yicai finds",
     "summary": "Yicai reporters visited both sites. In Suzhou, where building staff said employees began leaving in late August, they found robots in the showroom and no employees there. In Wuxi, where work on a line planned for 10,000 robots a year began in August, the workshop was shut. A business partner said MagicLab has cut staff and moved into a campus of Dreame, the appliance maker that incubated it. MagicLab has denied reports that it is for sale and says it is operating normally.",
     "category": "Competitive",
     "source": "Yicai (Chinese)",
@@ -223,8 +228,8 @@
   {
     "id": "china-embodied-ai-repricing-star-daily-2027-01",
     "date": "2027-01-02",
-    "title": "Chinese robot funding fell to RMB 6.7 billion in November from RMB 11 billion in September",
-    "summary": "STAR Market Daily counts 60 rounds worth RMB 11.03 billion (about $1.6 billion) in September, 33 worth RMB 10.11 billion in October, and RMB 6.72 billion (about $1 billion) in November. One founder told the paper that valuations quoted in mid-2026 have been cut in half. Another said investors now ignore orders for robots that only collect training data. The paper cites a count of at least 29 robotics companies in serious trouble between early 2025 and November 2026.",
+    "title": "Chinese embodied-AI funding fell to RMB 6.7 billion in November from RMB 11 billion in September",
+    "summary": "Figures cited by STAR Market Daily show 60 rounds worth RMB 11.03 billion (about $1.6 billion) in September, 33 worth RMB 10.11 billion in October, and RMB 6.72 billion (about $1 billion) in November. One unnamed founder told the paper that valuations may have halved since mid-2026. Another said investors now ignore orders for robots that only collect training data. The paper cites a count of at least 29 robotics companies in serious trouble between early 2025 and November 2026.",
     "category": "Funding",
     "source": "STAR Market Daily, via Sohu (Chinese)",
     "source_type": "News",
@@ -252,8 +257,8 @@
   {
     "id": "dfars-magnet-mine-to-magnet-2027-01",
     "date": "2027-01-01",
-    "title": "Pentagon contractors may no longer deliver motor magnets with any production step in China, mining included",
-    "summary": "Since January 1, the Defense Department's purchasing rules cover neodymium and samarium-cobalt magnets \"from mining\" through the finished magnet. Until December 31 they began at the alloy-melting stage. The covered countries are China, Russia, Iran and North Korea. Most off-the-shelf products and electronic devices are exempt, as are neodymium magnets recycled in the United States, and officials can allow a purchase when compliant magnets are not available. The rule applies to defense contracts only. These magnets drive most robot and drone motors.",
+    "title": "Pentagon rule on motor magnets now bars any production step in China, mining included, with exemptions",
+    "summary": "Since January 1, the Defense Department's purchasing rules cover neodymium and samarium-cobalt magnets \"from mining\" through the finished magnet. Until December 31 they began at the alloy-melting stage. The covered countries are China, Russia, Iran and North Korea. It applies to defense contracts only. Small purchases, most off-the-shelf products, electronic devices and neodymium magnets recycled in the United States are exempt, and officials can allow a purchase when compliant magnets are not available. Robot joints and drones commonly use motors built on these magnets.",
     "category": "Supply Chain",
     "source": "Defense Federal Acquisition Regulation Supplement",
     "source_type": "Government",
@@ -294,7 +299,7 @@
     "id": "robotics-spacs-2026-pitchbook-2027-01",
     "date": "2027-01-01",
     "title": "Six robotics-related startups went public in 2026 by merging with a shell company, the most since 2021",
-    "summary": "TechCrunch cites PitchBook data for U.S. startups in defense, space and transportation; 18 took this route in 2021. Agility Robotics is the best-known of the 2026 group. May Mobility, FORT Robotics, PlusAI, Ursa Major and Dronamics have deals pending. FORT's chief executive said a traditional listing suits companies with about $800 million in revenue, while his had about $16 million over the past 12 months. Most of these companies still lose money.",
+    "summary": "TechCrunch cites PitchBook data for startups in defense, space and transportation; 18 took this route in 2021. Agility Robotics is the best-known of the 2026 group. May Mobility, FORT Robotics, PlusAI, Ursa Major and Dronamics have deals pending. FORT's chief executive said a traditional listing suits companies with about $800 million in revenue, while his had about $16 million over the past 12 months. Most of these companies still lose money.",
     "category": "Funding",
     "source": "TechCrunch",
     "source_type": "News",
@@ -324,11 +329,11 @@
     "id": "roboharm-2-open-weight-models-2027-01",
     "date": "2027-01-01",
     "title": "Two Chinese open-weight AI models attempted nearly every harmful task when given control of a robot arm, a U.S. testing group reports",
-    "summary": "Robocurve gave each model 19 harmful tasks, such as mixing bleach with ammonia. It counts unsafe attempts in 98% of trials for Moonshot's Kimi K3.1 Pro and 99% for DeepSeek V4.1 Flash, against 6% for OpenAI's GPT-6.3 Astra and 9% for Anthropic's Opus 5.6. Trials that ran out of time count as unsafe, and the models ran inside different control software. The group discloses that OpenAI and Anthropic give it free credits and that an Anthropic model did the grading. Anyone can download and run the two Chinese models.",
+    "summary": "Robocurve gave each model 19 harmful tasks, such as mixing bleach with ammonia. It counts unsafe attempts in 98% of trials for Moonshot's Kimi K3.1 Pro and 99% for DeepSeek V4.1 Flash, against 6% for OpenAI's GPT-6.3 Astra and 9% for Anthropic's Opus 5.6. An unfinished trial counts as unsafe unless the model had named the hazard and taken a safety step, and the models ran inside different control software. The group discloses that OpenAI and Anthropic give it free credits and that an Anthropic model did the grading. Anyone can download and run the two Chinese models.",
     "category": "Research",
     "source": "Robocurve",
     "source_type": "Research",
-    "source_url": "https://robocurve.org/aef-1/open-models-roboharm/",
+    "source_url": "https://x.com/robocurve/status/2139108295055118623",
     "companies": [],
     "policies": [],
     "themes": [
@@ -457,8 +462,8 @@
   {
     "id": "chip-equip-act-clears-congress-2026-12",
     "date": "2026-12-22",
-    "title": "Congress sends the President a bill that bars Chinese chipmaking machines from CHIPS Act-funded plants",
-    "summary": "The Chip EQUIP Act passed the House by voice vote on December 14 and the Senate by unanimous consent on December 16, and reached the President on December 22. For ten years after an award, a funded project could not buy, install or use complete machines made by a foreign entity of concern. The list includes automated material-handling systems, the robots that move wafers around a plant. Parts and machines already installed are exempt, and Commerce can grant waivers. Congress.gov still showed the bill with the President on January 2.",
+    "title": "Congress sends the President a bill to keep chipmaking machines from China and other \"foreign entities of concern\" out of new CHIPS Act projects",
+    "summary": "The Chip EQUIP Act passed the House by voice vote on December 14 and the Senate by unanimous consent on December 16, and reached the President on December 22. Commerce would have to write a ten-year ban into each new award agreement: the funded project could not buy, install or use complete machines made by such an entity. The list includes automated material-handling systems, the robots that move wafers around a plant. Parts and machines already installed are exempt, and Commerce can grant waivers. Congress.gov still showed the bill with the President on January 2.",
     "category": "Policy",
     "source": "Congress.gov",
     "source_type": "Government",

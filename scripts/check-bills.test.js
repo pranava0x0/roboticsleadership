@@ -23,6 +23,11 @@ const tests = {
     assert.ok(isBehind('Committee', s.stage));
     assert.ok(!isBehind('Passed Congress', s.stage));
   },
+  'a Senate amendment keeps a bill short of Congress until the House agrees': () => {
+    const two = [item('2026-09-10', 'On passage Passed by the Yeas and Nays: 220 - 200.'), item('2026-10-01', 'Passed Senate with an amendment by Unanimous Consent.')];
+    assert.equal(parseStatus(file(two, ['2026-10-02', 'Message on Senate action sent to the House.'])).stage, 'Passed House');
+    assert.equal(parseStatus(file([...two, item('2026-10-09', 'On motion that the House agree to the Senate amendment Agreed to by voice vote.')], ['2026-10-09', 'Motion to reconsider laid on the table.'])).stage, 'Passed Congress');
+  },
   'one chamber, a referral and a signing': () => {
     assert.equal(parseStatus(file([item('2026-09-10', 'On passage Passed by the Yeas and Nays: 220 - 200.')], ['2026-09-11', 'Received in the Senate.'])).stage, 'Passed House');
     assert.equal(parseStatus(file([], ['2026-04-02', 'Referred to the House Committee on Oversight and Government Reform.'])).stage, 'Introduced');

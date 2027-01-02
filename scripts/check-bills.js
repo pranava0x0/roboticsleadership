@@ -33,9 +33,12 @@ export function parseStatus(xml) {
   const has = (re) => actions.concat(latest || []).some((a) => re.test(a.text));
   const house = has(/^(On passage Passed|On motion to suspend the rules and pass the bill.*Agreed to|Passed\/agreed to in House)/i);
   const senate = has(/^(Passed Senate|Passed\/agreed to in Senate)/i);
+  const amended = has(/^Passed Senate with (an )?amendments?\b/i);
+  const agreed = has(/(House|Senate) agreed to (the )?(House|Senate) amendment|agree to the (House|Senate) amendment.*Agreed to|Conference report agreed to/i);
   let stage = 'Introduced';
   if (has(/Became Public Law|Signed by President/i)) stage = 'Signed';
-  else if (has(/Presented to President/i) || (house && senate)) stage = 'Passed Congress';
+  // A second chamber that amends sends the bill back, so two passages alone do not finish it.
+  else if (has(/Presented to President/i) || (house && senate && (agreed || !amended))) stage = 'Passed Congress';
   else if (house) stage = 'Passed House';
   else if (senate) stage = 'Passed Senate';
   return { stage, latest };
